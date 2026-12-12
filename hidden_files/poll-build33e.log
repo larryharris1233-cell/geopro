@@ -1,0 +1,4 @@
+23:45:11 status: NEW | url: None
+23:46:11 status: IN_PROGRESS | url: None
+00:07:19 status: FINISHED | url: https://expo.dev/artifacts/eas/LFT5WA_-V-eFNEaxXXgWxct0YCtnV7fXBH1zwwAWblw.apk
+FINAL: {"id": "73068df3-7db6-4b73-9760-16b2d6f9bc3c", "status": "FINISHED", "platform": "ANDROID", "createdAt": "2026-11-21T23:45:07.932Z", "artifacts": {"buildUrl": "https://expo.dev/artifacts/eas/LFT5WA_-V-eFNEaxXXgWxct0YCtnV7fXBH1zwwAWblw.apk"}}

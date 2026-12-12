@@ -1,0 +1,56 @@
+// GeoPro / Hammer Lane Co — Firestore security rules for the
+// weigh-station backend (Build #55, project HaulPro
+// haulpro-510903, (default) database).
+//
+// Design (Austin's spec, Dec 8 + Dec 11, 2026):
+// - `stations/{id}`: the station registry. Seeded once by the
+//   project owner (owner/admin access bypasses rules) with the
+//   bundled dataset and status 'unavailable'. ANYONE may read
+//   it (the app ships no sign-in); NO client may write it — a
+//   station's live status never comes from this collection, it
+//   comes from driver reports below.
+// - `reports/{id}`: driver reports, { stationId, status:
+//   'open'|'closed', reportedAt, source }. Anyone may read
+//   them (other drivers' statuses are the whole point) and
+//   anyone may CREATE one well-formed report; nobody may edit
+//   or delete one, so a report can never be rewritten after
+//   the fact. A report counts as fresh for 3 hours in the app,
+//   then the station falls back to UNAVAILABLE — a status is
+//   never guessed.
+// - Everything else: denied.
+//
+// Deploy: Google Cloud Console → Firestore Database → Rules →
+// paste this file → Publish. (Or `firebase deploy
+// --only firestore:rules` with this file named in
+// firebase.json.)
+rules_version = '2';
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    match /stations/{stationId} {
+      allow read: if true;
+      allow write: if false;
+    }
+
+    match /reports/{reportId} {
+      allow read: if true;
+      allow create: if
+        request.resource.data.keys().hasOnly(
+          ['stationId', 'status', 'reportedAt', 'source']) &&
+        request.resource.data.stationId is string &&
+        request.resource.data.stationId.size() > 0 &&
+        request.resource.data.stationId.size() <= 64 &&
+        request.resource.data.status in ['open', 'closed'] &&
+        request.resource.data.source == 'driver' &&
+        request.resource.data.reportedAt is timestamp &&
+        request.resource.data.reportedAt > request.time - duration.value(10, 'm') &&
+        request.resource.data.reportedAt < request.time + duration.value(5, 'm');
+      allow update, delete: if false;
+    }
+
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}

@@ -1,0 +1,1 @@
+{"description":"Local native module: GNSS satellite count (satellites used in the position fix) for the Map screen's SAT chip (build #33).","main":"index.ts","name":"hammerlane-gnss","private":true,"types":"index.ts","version":"1.0.0"}

@@ -1,0 +1,53 @@
+fresh apk url obtained: True
+apk bytes: 165707776
+keys loaded: google 39 here 43
+FG point (<=0.15 mi, facility attach tolerance)
+F2-5: "Maddox Simpson Parkway Lebanon" (no number, no state)
+  PICKER (3):
+    [0] 36.17297, -86.29908 | Maddox-Simpson Parkway, Lebanon, TN 37090 | approx: street
+    [1] 36.17371, -86.30063 | Maddox-Simpson Parkway, Lebanon, TN 37090 | approx: street
+    [2] 36.17717, -86.28441 | Maddox Simpson Pkwy, Lebanon, TN 37090 | approx: street
+  => PASS F2-5 no-state street query → picker containing the TN candidate (silent pin = FAIL)
+EFG-1: "EFG Lebanon TN" (facility name only — must never pin Indiana)
+  => PASS EFG-1 never an Indiana pin — not found: not found
+
+===== SECTION 4: negative — no city-centroid pin for a street query =====
+NEG-1: "99999 Maddox Simpson Pkwy, Lebanon, IN"
+  PICKER (3):
+    [0] 36.17297, -86.29908 | Maddox-Simpson Parkway, Lebanon, TN 37090 | approx: street
+    [1] 36.17717, -86.28441 | Maddox Simpson Pkwy, Lebanon, TN 37090 | approx: street
+    [2] 36.17371, -86.30063 | Maddox-Simpson Parkway, Lebanon, TN 37090 | approx: street
+  => PASS NEG-1 no approx=city pin (picker / street-grade / not-found are honest)
+
+===== SECTION 5: picker ordering (GPS state first) =====
+ORD-1: "100 N Main St, Springfield" with gpsState=MO
+  PICKER (3):
+    [0] 36.51680, -86.88385 | 100 N Main St, Springfield, TN 37172-2113
+    [1] 37.41350, -102.61641 | 100 N Main St, Springfield, CO 81073-1120
+    [2] 45.37938, -68.21765 | 100 Main ST, Springfield, ME 04487
+  => PASS ORD-1 picker spans >=2 states, MO candidate first when present — states in order: TN, CO, ME
+ORD-2: "Maddox Simpson Parkway Lebanon" with gpsState=TN
+  PICKER (3):
+    [0] 36.17297, -86.29908 | Maddox-Simpson Parkway, Lebanon, TN 37090 | approx: street
+    [1] 36.17371, -86.30063 | Maddox-Simpson Parkway, Lebanon, TN 37090 | approx: street
+    [2] 36.17717, -86.28441 | Maddox Simpson Pkwy, Lebanon, TN 37090 | approx: street
+  => PASS ORD-2 TN candidate ordered first when the driver is in TN
+
+===== SECTION 6: helpers + source checks =====
+  chomp frame: 1000 ms (full cycle 2000 ms)
+  => PASS D1 chomp (#57): fixed 1000 ms frame = 2 s open/close cycle at any speed
+  => PASS F1 strip: "Entering Georgia" gone while in FL, maneuver text kept — "Take exit 296B to merge onto I-75 N toward Valdosta"
+  => PASS F1 strip: unchanged once actually in GA
+  => PASS F1 strip: clause-free text unchanged
+  => PASS F1 strip: unknown state → unchanged (never guess)
+  => PASS B1 marker offsets: silver 180 (front-view art), gold 0 (top-down art #57), all others 0
+  => PASS B2 Google nav marker registered for redraws (icon pipeline fix)
+  => PASS C1 dash windshield fraction is 0.58
+  => PASS B1 both rotation formulas include the per-make offset (import + 2 uses)
+  => PASS G1 alert dock: renderAlertDock used + alertDock style present
+  => PASS ARCH Google-first: googleFirstCandidates + fallbackResolve + picker outcomes wired
+  => PASS H2 weigh dataset: 36 stations incl. White Springs FL (I-75) + Mount Juliet TN (I-40, NTAD point)
+
+SUITE54 RESULT: 3 FAILURE(S)
+
+suite exit: 1

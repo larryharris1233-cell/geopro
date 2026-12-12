@@ -1,0 +1,3 @@
+STATUS: IN_PROGRESS
+STATUS: FINISHED
+FINAL_JSON: {"id": "74e37026-6e0d-49d3-8c18-7646e1d293dd", "status": "FINISHED", "artifacts": {"buildUrl": "https://expo.dev/artifacts/eas/BEaXWTPoWmH7HgnkklWVDbDCJug0bItnsDpHdyywW6k.apk", "applicationArchiveUrl": "https://expo.dev/artifacts/eas/BEaXWTPoWmH7HgnkklWVDbDCJug0bItnsDpHdyywW6k.apk"}, "expirationDate": "2027-02-21T03:12:02.303Z", "error": null}

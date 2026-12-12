@@ -1,0 +1,4 @@
+22:29:31 status: IN_PROGRESS | url: None
+22:46:04 status: IN_PROGRESS | url: None
+22:50:05 status: FINISHED | url: https://expo.dev/artifacts/eas/Pm144Z93xQ-5uQCjARQ_DZ9hzz0Dm3VJcomTXDSkfrM.apk
+FINAL: {"id": "c4298566-840f-479a-927e-e8c25849893d", "status": "FINISHED", "platform": "ANDROID", "createdAt": "2026-11-21T22:29:03.175Z", "artifacts": {"buildUrl": "https://expo.dev/artifacts/eas/Pm144Z93xQ-5uQCjARQ_DZ9hzz0Dm3VJcomTXDSkfrM.apk"}}

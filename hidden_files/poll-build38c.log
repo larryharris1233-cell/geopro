@@ -1,0 +1,3 @@
+STATUS: IN_PROGRESS
+STATUS: ERRORED
+FINAL_JSON: {"id": "bffd4a6a-68fb-4ffb-8fcf-d9b3fc55c7f1", "status": "ERRORED", "artifacts": {}, "expirationDate": "2027-02-21T18:48:31.545Z", "error": {"errorCode": "EAS_BUILD_UNKNOWN_GRADLE_ERROR", "message": "Gradle build failed with unknown error. See logs for the \"Run gradlew\" phase for more information."}}

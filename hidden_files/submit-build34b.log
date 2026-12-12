@@ -1,0 +1,49 @@
+Environment variables with visibility "Plain text" and "Sensitive" loaded from the "production" environment on EAS: GOOGLE_MAPS_API_KEY, MAPILLARY_TOKEN.
+
+
+
+✔ Using remote Android credentials (Expo server)
+✔ Using Keystore from configuration: Build Credentials qUp5bQqwsT (default)
+
+Compressing project files and uploading to EAS Build. Learn more: https://expo.fyi/eas-build-archive
+- Compressing project files
+- Uploading to EAS Build (0 / 11.3 MB)
+✔ Uploaded to EAS 6s
+- Computing project fingerprint
+⌛️ Computing the project fingerprint is taking longer than expected...
+⏩ To skip this step, set the environment variable: EAS_SKIP_AUTO_FINGERPRINT=1
+✔ Computed project fingerprint
+
+See logs: https://expo.dev/accounts/haulpro-larry/projects/geopro/builds/cbb0466c-728b-4393-b8f6-64f2604042ee
+
+Waiting for build to complete. You can press Ctrl+C to exit.
+- Waiting for build to complete.
+✔ Build finished
+
+  ▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄
+  █ ▄▄▄▄▄ █▄▄▄ ▀▀▄█▄ █▀ ▄ ███▄███ ▄▄▄▄▄ █
+  █ █   █ ██▄▀ █  ██▀ ▄▄ █▄▀  █▄█ █   █ █
+  █ █▄▄▄█ ██▀▄ ▄▀▀█▀▄█▄▄▀█▀█▄ █ █ █▄▄▄█ █
+  █▄▄▄▄▄▄▄█ ▀▄█ ▀ ▀ █ ▀ █ ▀▄▀▄█▄█▄▄▄▄▄▄▄█
+  █ ▄▀▄ ▀▄█▀ ▀█▄██ ▄▄▀  ██  ▀  ██▄▀▀██▀▄█
+  █ ▄▄██▀▄ ▀▀ █▄██▄▀▀▄▀▄▄▀▄▀██▄█▄▄▄▄▄ ▄▄█
+  █ ▀ ▄██▄  ▀▀█▀▀▀▀█▀ ▄▄█▀ █▀▀▀ █▄▄▀ ▀ ▄█
+  █▄██▀▄█▄█▀ ██▀█   ██ ▀█ █▄▄█▄█▀▄▀▄█▀▄ █
+  █▀▀ █▄ ▄ ▄   ▄▄  █▀▄▀ ▀ ▄█▄▀ ▄▀▄██ ▄▄▄█
+  █▄█▄▀ ▄▄▄█▄ ▀▄▀ ▄▀██▄▀█▀ ▀▀ ▄█▀█▄▀▀██ █
+  ██▄▄▀▄▀▄██▄▀▄ ██▀ ▄▄ █▀ ▀▄█▄ ▄ ▄▀  ▀ ▄█
+  █▀▄▀ ▀█▄▀▄ ▀ █▄█  ▀ ▀▀█▄ █▄▄▄▀█  ▄▀▀▀ █
+  █ █▄ ▄▀▄▄███ ▄▀▄ █▀▄█ ██ ▄██▀ █▄▄▀█▀▀▄█
+  █ ▄ ██ ▄█▄█▄██▄▀▄▀█   █ ▀ ▄█ █▄█ ▀  ▄ █
+  █▄█▄█▄▄▄█▀█ ▄▄▄ ▀ ▀▀▀▀█▄█▄ ▄█ ▄▄▄ █  ██
+  █ ▄▄▄▄▄ ██▄    ▀ ██  ▄▄▀ █▀██ █▄█  ▄▀▄█
+  █ █   █ █ ▀█▀▀██ ▀   █▀▀ ▄█▄ ▄  ▄▄ ██▄█
+  █ █▄▄▄█ █▀██ ▄█▄▄█ ██ ▄█▄ █▄ ██▀▄ █ ▀ █
+  █▄▄▄▄▄▄▄█▄▄█▄██▄▄██▄█▄██▄████▄▄▄██▄██▄█
+
+
+🤖 Open this link on your Android devices (or scan the QR code) to install the app:
+https://expo.dev/accounts/haulpro-larry/projects/geopro/builds/cbb0466c-728b-4393-b8f6-64f2604042ee
+
+
+EXIT: 0
