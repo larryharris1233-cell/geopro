@@ -1,0 +1,18 @@
+  tile 34.0,-101.0 attempt 0 via https://overpass-api.de/api/interpreter: HTTP Error 502: Bad Gateway
+  tile 34.0,-101.0 attempt 0 via https://overpass.kumi.systems/api/interpreter: Expecting value: line 1 column 1 (char 0)
+  tile 34.0,-101.0 attempt 1 via https://overpass-api.de/api/interpreter: HTTP Error 429: Too Many Requests
+  tile 34.0,-101.0 attempt 1 via https://overpass.kumi.systems/api/interpreter: Remote end closed connection without response
+tile 1/60 34.0,-101.0: 321 elements, total 321
+  tile 34.0,-95.0 attempt 0 via https://overpass-api.de/api/interpreter: HTTP Error 429: Too Many Requests
+  tile 34.0,-95.0 attempt 0 via https://overpass.kumi.systems/api/interpreter: Expecting value: line 1 column 1 (char 0)
+  tile 34.0,-95.0 attempt 1 via https://overpass-api.de/api/interpreter: HTTP Error 502: Bad Gateway
+  tile 34.0,-95.0 attempt 1 via https://overpass.kumi.systems/api/interpreter: Expecting value: line 1 column 1 (char 0)
+tile 2/60 34.0,-95.0: 442 elements, total 763
+tile 3/60 29.0,-125.0: 0 elements, total 763
+tile 4/60 29.0,-119.0: 94 elements, total 857
+tile 5/60 29.0,-113.0: 111 elements, total 968
+tile 6/60 29.0,-107.0: 147 elements, total 1115
+  tile 29.0,-101.0 attempt 0 via https://overpass-api.de/api/interpreter: HTTP Error 502: Bad Gateway
+  tile 29.0,-101.0 attempt 0 via https://overpass.kumi.systems/api/interpreter: Expecting value: line 1 column 1 (char 0)
+  tile 29.0,-101.0 attempt 1 via https://overpass-api.de/api/interpreter: HTTP Error 504: Gateway Timeout
+  tile 29.0,-101.0 attempt 1 via https://overpass.kumi.systems/api/interpreter: Remote end closed connection without response

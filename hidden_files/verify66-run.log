@@ -1,0 +1,71 @@
+status: IN_PROGRESS
+status: IN_PROGRESS
+status: IN_PROGRESS
+status: IN_PROGRESS
+status: IN_PROGRESS
+status: IN_PROGRESS
+status: IN_PROGRESS
+status: IN_PROGRESS
+status: IN_PROGRESS
+status: IN_PROGRESS
+status: IN_PROGRESS
+status: IN_PROGRESS
+status: IN_PROGRESS
+status: IN_PROGRESS
+status: IN_PROGRESS
+status: IN_PROGRESS
+status: IN_PROGRESS
+status: IN_PROGRESS
+status: IN_PROGRESS
+status: IN_PROGRESS
+status: IN_PROGRESS
+status: IN_PROGRESS
+status: IN_PROGRESS
+status: IN_PROGRESS
+status: IN_PROGRESS
+status: IN_PROGRESS
+status: IN_PROGRESS
+status: FINISHED
+build createdAt: 2026-12-15T02:13:36.191Z
+build completedAt: 2026-12-15T02:36:27.488Z
+build gitCommitHash: None
+build id: c10a4df9-0ce6-4a65-97e2-aa45b37f0ab7
+apk url: https://expo.dev/artifacts/eas/wnhgBBQZxnXoS4poz_o7FkXd2rLP-r3EE68sDMmzxY4.apk
+range GET status: 206 first bytes: b'PK'
+apk bytes: 166580709
+hereApiKey length: 43 (expect 43, non-empty)
+googleGeocodeKey length: 39 (expect 39, non-empty)
+firestoreApiKey length: 39 (expect 39, non-empty)
+bundle contains 'Tap to reload voices': True
+bundle contains 'Repeat the last direction out loud': True
+bundle contains 'stopCard shared': True
+bundle contains 'Tobo': True
+bundle contains 'geopro.firstLaunchEpoch.v1': True
+bundle contains 'First launch of build': True
+bundle contains 'The next weigh station ahead is OPEN': True
+bundle contains 'Pin this spot': True
+bundle contains 'ts-cat-3144': True
+bundle contains 'Command Panel': True
+bundle contains 'Patty': True
+cycle builds (Dec 7 2026 - Jan 7 2027): 20
+  cycle 1: 2026-12-09T15:12:23.904Z FINISHED 93ec7cea-65b9-4e3b-bc10-205a4aa3cddc
+  cycle 2: 2026-12-10T03:27:56.899Z FINISHED 418cbd43-e180-4b00-8087-e2588ff8293e
+  cycle 3: 2026-12-10T16:21:27.276Z FINISHED 769c87f3-a771-4bea-ad15-df7f8395bc85
+  cycle 4: 2026-12-10T18:01:55.730Z FINISHED 9b86b3cd-778e-4f6e-bce3-a9ffd9b7d5a1
+  cycle 5: 2026-12-11T13:10:42.799Z FINISHED 0e4a6eaf-f227-4e7c-8bd8-c98390449d1f
+  cycle 6: 2026-12-11T18:46:26.862Z FINISHED 652585a1-e55d-4a00-86f6-09322aca713b
+  cycle 7: 2026-12-11T21:51:40.152Z ERRORED b387d65e-45e7-4da7-8bfe-fbc764f3f7f4
+  cycle 8: 2026-12-11T21:54:03.636Z ERRORED 2e650173-193e-45a0-9d82-cbc1283a7a09
+  cycle 9: 2026-12-11T22:06:10.365Z FINISHED 9402252d-4e6f-46b9-8806-108a453472d4
+  cycle 10: 2026-12-11T22:09:39.117Z FINISHED 68bc40e7-dc62-49a1-b471-e1cf29a76ede
+  cycle 11: 2026-12-12T01:12:36.955Z FINISHED 5edc35e1-0779-4616-946e-a48e6c45aec0
+  cycle 12: 2026-12-12T17:33:59.828Z FINISHED 0e4c817c-cfa2-420b-954c-404182a9d84e
+  cycle 13: 2026-12-12T20:11:37.207Z FINISHED f0044a53-dd19-4a08-bc75-525df3dc40e2
+  cycle 14: 2026-12-13T01:12:32.537Z FINISHED 79de2eb7-3db6-4065-8303-4daf0413e252
+  cycle 15: 2026-12-13T18:01:52.505Z FINISHED 47fa9f16-a5aa-4da7-9884-5ebfc1a8e60e
+  cycle 16: 2026-12-14T19:42:14.870Z FINISHED 19617689-c783-49ac-92cf-1aca22c87849
+  cycle 17: 2026-12-14T20:58:09.466Z FINISHED 0a7d1537-e6cf-46eb-b54c-98a34430d6e6
+  cycle 18: 2026-12-14T21:33:54.796Z FINISHED 27393fbc-763a-4d0f-ac6c-b78b9dc9c13e
+  cycle 19: 2026-12-14T23:31:28.049Z FINISHED 31619f5d-ad5d-4c6e-b15f-764e090b1ede
+  cycle 20: 2026-12-15T02:13:36.191Z FINISHED c10a4df9-0ce6-4a65-97e2-aa45b37f0ab7 <-- THIS BUILD (#65)
+VERIFY OK

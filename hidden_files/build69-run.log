@@ -1,0 +1,75 @@
+eas exit: 0
+STDOUT: [
+  {
+    "id": "eb337483-9548-460a-9492-ee6150c62561",
+    "status": "FINISHED",
+    "platform": "ANDROID",
+    "artifacts": {
+      "buildUrl": "https://expo.dev/artifacts/eas/zUZ4eeuTMnz1-qHR9aBw4zqR8BwooxvX8ogbuVQjSYI.apk",
+      "applicationArchiveUrl": "https://expo.dev/artifacts/eas/zUZ4eeuTMnz1-qHR9aBw4zqR8BwooxvX8ogbuVQjSYI.apk"
+    },
+    "fingerprint": {
+      "id": "01a27aa7-4da0-755d-a86c-97c3212d4ac4",
+      "hash": "6a3a1d49c754bd9944aa6ec2e04035e14d51ee6d"
+    },
+    "initiatingActor": {
+      "id": "65e6cad2-5adb-4a3b-bfcb-7d07aa383b0e",
+      "displayName": "haulpro"
+    },
+    "logFileUrls": [
+      "https://storage.googleapis.com/eas-workflows-production/logs/0f7777aa-21ec-4bb0-bede-868385a8859f/eb337483-9548-460a-9492-ee6150c62561/2026-12-15T17%3A01%3A57Z-079d6021-982e-4529-8a44-b84243068ae2.txt?X-Goog-Algorithm=GOOG4-RSA-SHA256&X-Goog-Credential=www-production%40exponentjs.iam.gserviceaccount.com%2F20261215%2Fauto%2Fstorage%2Fgoog4_request&X-Goog-Date=20261215T172142Z&X-Goog-Expires=900&X-Goog-SignedHeaders=host&X-Goog-Signature=925acf0a4b66b00cd75ff8a4035bb5d5fda4a7ad252d45834f85d41be6b4676f6218136afe630720bf9925ebe1c30459c6b8bdb8b5b96e5f99a1ec18fbaa71e6581d450b8a2a647e9d87453177c698b3224f2819fad00c4bafd2abbbab75f3c51bafdfb4aa4a3ac8a0b0a32a5fcc53f6d2154ef383b40f56761966818a0773778072c70a36abb9643e6aeaeaf925e059b92cb37f811771cfb3c165a6cf3169548f697c810038e9a042c90785578309338975c8a57a0c0dbd8a6a085aa63fd4142c4ec3a80ebb5a9ed5b79de5d908255db9c3bf2cd2418998b6409e8ff6aa5aa492c5d9238223dfce784dff75f7bc420fdd557816eb694a21fd96787e1f69bb61"
+    ],
+    "app": {
+      "id": "0f7777aa-21ec-4bb0-bede-868385a8859f",
+      "name": "geopro",
+      "slug": "geopro",
+      "ownerAccount": {
+        "id": "c4ade33d-6f9c-4e55-9813-8f3eb4871782",
+        "name": "haulpro-larry"
+      }
+    },
+    "distribution": "INTERNAL",
+    "buildProfile": "preview",
+    "appIdentifier": "com.geopro.app",
+    "sdkVersion": "57.0.0",
+    "appVersion": "1.0.0",
+    "appBuildVersion": "1",
+    "gitCommitHash": "42e43bf7d8d561e1ebbff9d3aade7f2794d2f832",
+    "gitCommitMessage": "Build #68 checklist: EAS 8d8cfb53 FINISHED, APK 167,750,353 bytes verified 206/PK + full-download size match + zip integrity; items 6 (voice/TTS) and 7 (chrome pop-ups) root-caused in code and deliberately queued as their own pass (#69), not folded into this build",
+    "priority": "HIGH",
+    "createdAt": "2026-12-15T17:01:54.363Z",
+    "updatedAt": "2026-12-15T17:26:03.664Z",
+    "completedAt": "2026-12-15T17:26:03.467Z",
+    "expirationDate": "2027-03-15T17:01:54.458Z",
+    "isForIosSimulator": false,
+    "metrics": {
+      "buildWaitTime": 2914,
+      "buildQueueTime": 4635,
+      "buildDuration": 1441555
+    }
+  }
+]
+
+STDERR tail: Resolved "preview" environment for the build. Learn more: https://docs.expo.dev/eas/environment-variables/#setting-the-environment-for-your-builds
+Environment variables with visibility "Plain text" and "Sensitive" loaded from the "preview" environment on EAS: EXPO_PUBLIC_FIRESTORE_API_KEY, GOOGLE_MAPS_API_KEY, MAPILLARY_TOKEN.
+
+
+
+✔ Using remote Android credentials (Expo server)
+✔ Using Keystore from configuration: Build Credentials qUp5bQqwsT (default)
+
+Compressing project files and uploading to EAS Build. Learn more: https://expo.fyi/eas-build-archive
+- Compressing project files
+- Uploading to EAS Build (0 / 23.2 MB)
+✔ Uploaded to EAS 10s
+- Computing project fingerprint
+⌛️ Computing the project fingerprint is taking longer than expected...
+⏩ To skip this step, set the environment variable: EAS_SKIP_AUTO_FINGERPRINT=1
+✔ Computed project fingerprint
+
+See logs: https://expo.dev/accounts/haulpro-larry/projects/geopro/builds/eb337483-9548-460a-9492-ee6150c62561
+
+Waiting for build to complete. You can press Ctrl+C to exit.
+- Waiting for build to complete.
+✔ Build finished
+

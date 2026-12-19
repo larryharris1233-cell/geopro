@@ -1,0 +1,38 @@
+status: IN_PROGRESS
+status: IN_PROGRESS
+status: IN_PROGRESS
+status: IN_PROGRESS
+status: IN_PROGRESS
+status: IN_PROGRESS
+status: IN_PROGRESS
+status: IN_PROGRESS
+status: IN_PROGRESS
+status: IN_PROGRESS
+status: IN_PROGRESS
+status: IN_PROGRESS
+status: IN_PROGRESS
+status: IN_PROGRESS
+status: IN_PROGRESS
+status: FINISHED
+build id: 47fa9f16-a5aa-4da7-9884-5ebfc1a8e60e
+apk url: https://expo.dev/artifacts/eas/GxPzRBQOD_U1srRehMqcx2KP_Vd8w2lm7JISci_n5ic.apk
+range GET status: 206 first bytes: b'PK'
+apk bytes: 166223433
+hereApiKey length: 43 (expect 43, non-empty)
+googleGeocodeKey length: 39 (expect 39, non-empty)
+firestoreApiKey length: 39 (expect 39, non-empty)
+bundle contains 'Command Panel': True
+bundle contains 'Almost All Map': True
+bundle contains 'Stealth Lime': True
+bundle contains 'Desert Sunset': True
+bundle contains 'Cozad': True
+bundle contains 'caseys-catscale-': True
+bundle contains 'OpenTopoMap': True
+bundle contains 'Terrain': True
+bundle contains 'Patty': True
+APK contains assets/images/icon.png bytes: None
+Traceback (most recent call last):
+  File "/home/hatch/workspace/trucker-app/geopro/hidden_files/verify_build62.py", line 149, in <module>
+    assert hit, f"LOGO CHECK FAILED: {local}"
+           ^^^
+AssertionError: LOGO CHECK FAILED: assets/images/icon.png

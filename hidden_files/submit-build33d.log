@@ -1,0 +1,17 @@
+Environment variables with visibility "Plain text" and "Sensitive" loaded from the "production" environment on EAS: GOOGLE_MAPS_API_KEY, MAPILLARY_TOKEN.
+
+
+
+✔ Using remote Android credentials (Expo server)
+✔ Using Keystore from configuration: Build Credentials qUp5bQqwsT (default)
+
+Compressing project files and uploading to EAS Build. Learn more: https://expo.fyi/eas-build-archive
+- Compressing project files
+- Uploading to EAS Build (0 / 11.3 MB)
+✔ Uploaded to EAS 5s
+- Computing project fingerprint
+✔ Computed project fingerprint
+
+See logs: https://expo.dev/accounts/haulpro-larry/projects/geopro/builds/e43bddd8-9031-4571-940b-bc6f400f6d96
+
+EXIT: 0

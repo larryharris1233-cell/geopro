@@ -1,0 +1,24 @@
+status: FINISHED
+build createdAt: 2026-12-15T05:41:26.809Z
+build completedAt: 2026-12-15T06:04:21.204Z
+build gitCommitHash: None
+build id: f9e0d6ca-b7a8-4714-a4d7-a1c956466ac9
+apk url: https://expo.dev/artifacts/eas/JBre9eevATPTdUICYoeBgrT2e2RFSgZfrPVsdAmXnaA.apk
+range GET status: 206 first bytes: b'PK'
+apk bytes: 167748217
+hereApiKey length: 43 (expect 43, non-empty)
+googleGeocodeKey length: 39 (expect 39, non-empty)
+firestoreApiKey length: 39 (expect 39, non-empty)
+bundle contains 'OPEN STREET VIEW': True
+bundle contains 'Report diesel price': True
+bundle contains 'Never route me here': True
+bundle contains 'RIGHT LANE': True
+bundle contains 'last reported': True
+bundle contains 'Welcome to': True
+bundle contains 'Traffic camera': True
+bundle contains '95.652214': False
+Traceback (most recent call last):
+  File "/home/hatch/workspace/trucker-app/geopro/hidden_files/verify_build67.py", line 137, in <module>
+    assert found, f"BUNDLE CHECK FAILED: {needle}"
+           ^^^^^
+AssertionError: BUNDLE CHECK FAILED: 95.652214

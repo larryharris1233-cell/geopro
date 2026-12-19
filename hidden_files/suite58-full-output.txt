@@ -1,0 +1,169 @@
+fresh apk url obtained: True
+apk bytes: 165707776
+keys loaded: google 39 here 43
+
+===== SECTION 1+2: pin-exact cases (resolveAddressDetailed) =====
+case 1a: "19744 McCurdy Rd, Hughesville, MO 65334"
+  PIN 38.78814, -93.25426 | 19744 McCurdy Rd, Hughesville, MO 65334
+  => PASS case 1a — dist=0.056 mi
+case 1b: "19744 McCurdy Rd, Hughesville, MO"
+  PIN 38.78814, -93.25426 | 19744 McCurdy Rd, Hughesville, MO 65334
+  => PASS case 1b — dist=0.056 mi
+case 1c: "19744 mccurdy rd hughesville mo"
+  PIN 38.78814, -93.25426 | 19744 McCurdy Rd, Hughesville, MO 65334
+  => PASS case 1c — dist=0.056 mi
+case 2a: "904 Edwards Dr, Lebanon, IN 46052"
+  PIN 40.02299, -86.49819 | 904 Edwards Dr, Lebanon, IN 46052
+  => PASS case 2a — dist=0.038 mi
+case 2b: "904 Edwards Dr, Lebanon, IN"
+  PIN 40.02299, -86.49819 | 904 Edwards Dr, Lebanon, IN 46052
+  => PASS case 2b — dist=0.038 mi
+case 2c: "904 edwards dr lebanon in"
+  PIN 40.02299, -86.49819 | 904 Edwards Dr, Lebanon, IN 46052
+  => PASS case 2c — dist=0.038 mi
+case 3a: "Performance Food Group, 401 Maddox Simpson Pkwy, Lebanon, TN 37090"
+  PIN 36.17632, -86.28577 | 401 Maddox-Simpson Pkwy, Lebanon, TN 37090
+  => PASS case 3a — dist=0.092 mi
+case 3b: "Performance Food Group, 401 Maddox Simpson Pkwy, Lebanon, TN"
+  PIN 36.17632, -86.28577 | 401 Maddox-Simpson Pkwy, Lebanon, TN 37090
+  => PASS case 3b — dist=0.092 mi
+case 3c: "401 maddox simpson pkwy lebanon tn"
+  PIN 36.17569, -86.28723 | 401 Maddox Simpson Pkwy, Lebanon, TN 37090-5347
+  => PASS case 3c — dist=0.000 mi
+case 4a: "TravelCenters of America, 14197 S US Highway 441, Lake City, FL 32024"
+  PIN 29.99399, -82.59653 | 14197 US-441, Lake City, FL 32024 | facility: TravelCenters of America
+  => FAIL case 4a — dist=0.178 mi
+case 4b: "TravelCenters of America, 14197 S US Highway 441, Lake City, FL"
+  PIN 29.99399, -82.59653 | 14197 US-441, Lake City, FL 32024 | facility: TravelCenters of America
+  => FAIL case 4b — dist=0.178 mi
+case 4c: "14197 s us highway 441 lake city fl"
+  PIN 29.99482, -82.59663 | 14197 US-441, Lake City, FL 32024
+  => FAIL case 4c — dist=0.141 mi
+case 5a: "3120 W 10th St, Sedalia, MO 65301"
+  PIN 38.70426, -93.26712 | 3120 W 10th St, Sedalia, MO 65301
+  => PASS case 5a — dist=0.007 mi
+case 5b: "3120 W 10th St, Sedalia, MO"
+  PIN 38.70426, -93.26712 | 3120 W 10th St, Sedalia, MO 65301
+  => PASS case 5b — dist=0.007 mi
+case 5c: "3120 w 10th st sedalia mo"
+  PIN 38.70426, -93.26712 | 3120 W 10th St, Sedalia, MO 65301
+  => PASS case 5c — dist=0.007 mi
+case 6a: "1625 Olive St, St Louis, MO 63103"
+  PIN 38.63135, -90.20410 | 1625 Olive St, St. Louis, MO 63103
+  => PASS case 6a — dist=0.001 mi
+case 6b: "1625 Olive St, St Louis, MO"
+  PIN 38.63135, -90.20410 | 1625 Olive St, St. Louis, MO 63103
+  => PASS case 6b — dist=0.001 mi
+case 6c: "1625 olive st st louis mo"
+  PIN 38.63135, -90.20410 | 1625 Olive St, St. Louis, MO 63103
+  => PASS case 6c — dist=0.001 mi
+case 7a: "1600 Amphitheatre Pkwy, Mountain View, CA 94043"
+  PIN 37.42249, -122.08560 | Google Building 41, 1600 Amphitheatre Pkwy, Mountain View, CA 94043
+  => PASS case 7a — dist=0.048 mi
+case 7b: "1600 Amphitheatre Pkwy, Mountain View, CA"
+  PIN 37.42249, -122.08560 | Google Building 41, 1600 Amphitheatre Pkwy, Mountain View, CA 94043
+  => PASS case 7b — dist=0.048 mi
+case 7c: "1600 amphitheatre pkwy mountain view ca"
+  PIN 37.42249, -122.08560 | Google Building 41, 1600 Amphitheatre Pkwy, Mountain View, CA 94043
+  => PASS case 7c — dist=0.048 mi
+case 8a: "873 SE 10 Rd, Knob Noster, MO 65336"
+  PIN 38.75228, -93.57895 | 873 SE 10 Rd, Knob Noster, MO 65336
+  => PASS case 8a — dist=0.030 mi
+case 8b: "873 SE 10 Rd, Knob Noster, MO"
+  PIN 38.75228, -93.57895 | 873 SE 10 Rd, Knob Noster, MO 65336
+  => PASS case 8b — dist=0.030 mi
+case 8c: "873 se 10 rd knob noster mo"
+  PIN 38.75228, -93.57895 | 873 SE 10 Rd, Knob Noster, MO 65336
+  => PASS case 8c — dist=0.030 mi
+case 9a: "511 E Main St, Lincoln, MO 65338"
+  PIN 38.39092, -93.32729 | 511 E Main St, Lincoln, MO 65338
+  => PASS case 9a — dist=0.013 mi
+case 9b: "511 E Main St, Lincoln, MO"
+  PIN 38.39092, -93.32729 | 511 E Main St, Lincoln, MO 65338
+  => PASS case 9b — dist=0.013 mi
+case 9c: "511 e main st lincoln mo"
+  PIN 38.39092, -93.32729 | 511 E Main St, Lincoln, MO 65338
+  => PASS case 9c — dist=0.013 mi
+case 10a: "330 W Broadway St, Bolivar, MO 65613"
+  PIN 37.61339, -93.41371 | 330 W Broadway St, Bolivar, MO 65613
+  => PASS case 10a — dist=0.004 mi
+case 10b: "330 W Broadway St, Bolivar, MO"
+  PIN 37.61339, -93.41371 | 330 W Broadway St, Bolivar, MO 65613
+  => PASS case 10b — dist=0.004 mi
+case 10c: "330 w broadway st bolivar mo"
+  PIN 37.61339, -93.41371 | 330 W Broadway St, Bolivar, MO 65613
+  => PASS case 10c — dist=0.004 mi
+case 11a: "601 W Buchanan St, California, MO 65018"
+  PIN 38.62701, -92.57403 | 601 W Buchanan St, California, MO 65018
+  => PASS case 11a — dist=0.067 mi
+case 11b: "601 W Buchanan St, California, MO"
+  PIN 38.62701, -92.57403 | 601 W Buchanan St, California, MO 65018
+  => PASS case 11b — dist=0.067 mi
+case 11c: "601 w buchanan st california mo"
+  PIN 38.62701, -92.57403 | 601 W Buchanan St, California, MO 65018
+  => PASS case 11c — dist=0.067 mi
+
+===== SECTION 3: F2 family + EFG (typed exactly) =====
+F2-1: "825 Maddox Simpson Parkway Lebanon Indiana"
+  PICKER (1):
+    [0] 36.18361, -86.27543 | 825 Maddox-Simpson Pkwy, Lebanon, TN 37090
+  => PASS F2-1 wrong-state query → picker containing the Lebanon, TN candidate (a silent IN pin = FAIL)
+  => PASS F2-1b the TN candidate offered is the real 825 point — dist=0.005 mi
+F2-2 / EFG-2: "825 Maddox Simpson Pkwy Lebanon TN"
+  PIN 36.18361, -86.27543 | 825 Maddox-Simpson Pkwy, Lebanon, TN 37090
+  => PASS F2-2 pins the real 825 in Lebanon, TN
+F2-3: "401 Maddox Simpson Pkwy Lebanon TN"
+  PIN 36.17569, -86.28723 | 401 Maddox Simpson Pkwy, Lebanon, TN 37090-5347
+  => PASS F2-3 pins PFG 401 in Lebanon, TN
+F2-4: "Performance Food Group 401 Maddox Simpson Pkwy Lebanon TN" (comma-less facility prefix)
+  PIN 36.17632, -86.28577 | 401 Maddox-Simpson Pkwy, Lebanon, TN 37090
+  => PASS F2-4 pins the PFG point (<=0.15 mi, facility attach tolerance)
+F2-5: "Maddox Simpson Parkway Lebanon" (no number, no state)
+  PICKER (3):
+    [0] 36.17297, -86.29908 | Maddox-Simpson Parkway, Lebanon, TN 37090 | approx: street
+    [1] 36.17371, -86.30063 | Maddox-Simpson Parkway, Lebanon, TN 37090 | approx: street
+    [2] 36.17717, -86.28441 | Maddox Simpson Pkwy, Lebanon, TN 37090 | approx: street
+  => PASS F2-5 no-state street query → picker containing the TN candidate (silent pin = FAIL)
+EFG-1: "EFG Lebanon TN" (facility name only — must never pin Indiana)
+  => PASS EFG-1 never an Indiana pin — not found: not found
+
+===== SECTION 4: negative — no city-centroid pin for a street query =====
+NEG-1: "99999 Maddox Simpson Pkwy, Lebanon, IN"
+  PICKER (3):
+    [0] 36.17297, -86.29908 | Maddox-Simpson Parkway, Lebanon, TN 37090 | approx: street
+    [1] 36.17717, -86.28441 | Maddox Simpson Pkwy, Lebanon, TN 37090 | approx: street
+    [2] 36.17371, -86.30063 | Maddox-Simpson Parkway, Lebanon, TN 37090 | approx: street
+  => PASS NEG-1 no approx=city pin (picker / street-grade / not-found are honest)
+
+===== SECTION 5: picker ordering (GPS state first) =====
+ORD-1: "100 N Main St, Springfield" with gpsState=MO
+  PICKER (3):
+    [0] 36.51680, -86.88385 | 100 N Main St, Springfield, TN 37172-2113
+    [1] 37.41350, -102.61641 | 100 N Main St, Springfield, CO 81073-1120
+    [2] 45.37938, -68.21765 | 100 Main ST, Springfield, ME 04487
+  => PASS ORD-1 picker spans >=2 states, MO candidate first when present — states in order: TN, CO, ME
+ORD-2: "Maddox Simpson Parkway Lebanon" with gpsState=TN
+  PICKER (3):
+    [0] 36.17297, -86.29908 | Maddox-Simpson Parkway, Lebanon, TN 37090 | approx: street
+    [1] 36.17371, -86.30063 | Maddox-Simpson Parkway, Lebanon, TN 37090 | approx: street
+    [2] 36.17717, -86.28441 | Maddox Simpson Pkwy, Lebanon, TN 37090 | approx: street
+  => PASS ORD-2 TN candidate ordered first when the driver is in TN
+
+===== SECTION 6: helpers + source checks =====
+  chomp frame: 1000 ms (full cycle 2000 ms)
+  => PASS D1 chomp (#57): fixed 1000 ms frame = 2 s open/close cycle at any speed
+  => PASS F1 strip: "Entering Georgia" gone while in FL, maneuver text kept — "Take exit 296B to merge onto I-75 N toward Valdosta"
+  => PASS F1 strip: unchanged once actually in GA
+  => PASS F1 strip: clause-free text unchanged
+  => PASS F1 strip: unknown state → unchanged (never guess)
+  => PASS B1 marker offsets: silver 180 (front-view art), gold 0 (top-down art #57), all others 0
+  => PASS B2 Google nav marker registered for redraws (icon pipeline fix)
+  => PASS C1 dash windshield fraction is 0.58
+  => PASS B1 both rotation formulas include the per-make offset (import + 2 uses)
+  => PASS G1 alert dock: renderAlertDock used + alertDock style present
+  => PASS ARCH Google-first: googleFirstCandidates + fallbackResolve + picker outcomes wired
+  => PASS H2 weigh dataset: 36 stations incl. White Springs FL (I-75) + Mount Juliet TN (I-40, NTAD point)
+
+SUITE54 RESULT: 3 FAILURE(S)
+
+suite exit: 1

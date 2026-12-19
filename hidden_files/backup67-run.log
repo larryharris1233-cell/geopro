@@ -1,0 +1,17 @@
+local HEAD: f9d9278 tree: 8fa1004
+tree entries: 543
+blobs uploaded (were missing): 44
+  chunk 1: tree 0a3ee3a
+  chunk 2: tree 7598046
+  chunk 3: tree 8858f6a
+  chunk 4: tree c2d4847
+  chunk 5: tree bb0eada
+  chunk 6: tree 94f03ad
+  chunk 7: tree 8fa1004
+remote tree: 8fa1004 | match local: True
+commit: 02a5a87
+old master: 2749a59
+force-update status: 200
+readback master: 02a5a87 | == snapshot commit: True
+remote commit tree: 8fa1004 | == local tree: True
+BACKUP OK

@@ -1,0 +1,479 @@
+truck tile 29.0,-77.0 …
+truck tile 29.0,-77.0: 0 elements
+truck tile 34.0,-119.0 …
+truck tile 34.0,-119.0: 150 elements
+truck tile 34.0,-71.0 …
+    attempt 0 via https://overpass-api.de/api/interpreter: HTTP Error 502: Bad Gateway
+    attempt 1 via https://overpass.kumi.systems/api/interpreter: Expecting value: line 1 column 1 (char 0)
+    attempt 2 via https://overpass.private.coffee/api/interpreter: Expecting value: line 1 column 1 (char 0)
+truck tile 34.0,-71.0: 0 elements
+truck tile 39.0,-125.0 …
+truck tile 39.0,-125.0: 73 elements
+truck tile 39.0,-113.0 …
+    attempt 0 via https://overpass-api.de/api/interpreter: HTTP Error 502: Bad Gateway
+truck tile 39.0,-113.0: 135 elements
+truck tile 39.0,-107.0 …
+truck tile 39.0,-107.0: 113 elements
+truck tile 39.0,-101.0 …
+truck tile 39.0,-101.0: 212 elements
+truck tile 39.0,-95.0 …
+    attempt 0 via https://overpass-api.de/api/interpreter: HTTP Error 502: Bad Gateway
+    attempt 1 via https://overpass.kumi.systems/api/interpreter: Expecting value: line 1 column 1 (char 0)
+    attempt 2 via https://overpass.private.coffee/api/interpreter: Expecting value: line 1 column 1 (char 0)
+truck tile 39.0,-95.0: 356 elements
+truck tile 39.0,-89.0 …
+truck tile 39.0,-89.0: 770 elements
+truck tile 24.0,-107.0 …
+truck tile 24.0,-107.0: 10 elements
+truck tile 24.0,-83.0 …
+truck tile 24.0,-83.0: 124 elements
+truck tile 44.0,-125.0 …
+truck tile 44.0,-125.0: 127 elements
+truck tile 44.0,-113.0 …
+truck tile 44.0,-113.0: 28 elements
+truck tile 44.0,-107.0 …
+truck tile 44.0,-107.0: 35 elements
+truck tile 44.0,-95.0 …
+    attempt 0 via https://overpass-api.de/api/interpreter: HTTP Error 502: Bad Gateway
+    attempt 1 via https://overpass.kumi.systems/api/interpreter: Expecting value: line 1 column 1 (char 0)
+    attempt 2 via https://overpass.private.coffee/api/interpreter: <urlopen error timed out>
+    attempt 3 via https://overpass-api.de/api/interpreter: HTTP Error 502: Bad Gateway
+truck tile 44.0,-95.0 FAILED: HTTP Error 502: Bad Gateway
+truck tile 44.0,-89.0 …
+    attempt 0 via https://overpass-api.de/api/interpreter: HTTP Error 502: Bad Gateway
+    attempt 1 via https://overpass.kumi.systems/api/interpreter: Expecting value: line 1 column 1 (char 0)
+    attempt 2 via https://overpass.private.coffee/api/interpreter: <urlopen error timed out>
+truck tile 44.0,-95.0 …
+truck tile 44.0,-95.0: 80 elements
+truck tile 44.0,-89.0 …
+    attempt 0 via https://overpass-api.de/api/interpreter: HTTP Error 502: Bad Gateway
+    attempt 1 via https://overpass.kumi.systems/api/interpreter: Expecting value: line 1 column 1 (char 0)
+    attempt 2 via https://overpass.private.coffee/api/interpreter: The read operation timed out
+truck tile 44.0,-89.0: 25 elements
+truck tile 44.0,-83.0 …
+    attempt 0 via https://overpass-api.de/api/interpreter: HTTP Error 502: Bad Gateway
+    attempt 1 via https://overpass.kumi.systems/api/interpreter: Expecting value: line 1 column 1 (char 0)
+    attempt 2 via https://overpass.private.coffee/api/interpreter: Expecting value: line 1 column 1 (char 0)
+    attempt 3 via https://overpass-api.de/api/interpreter: HTTP Error 502: Bad Gateway
+truck tile 44.0,-83.0 FAILED: HTTP Error 502: Bad Gateway
+truck tile 44.0,-77.0 …
+truck tile 44.0,-77.0: 432 elements
+truck tile 49.0,-119.0 …
+truck tile 49.0,-119.0: 14 elements
+truck tile 49.0,-113.0 …
+truck tile 49.0,-113.0: 8 elements
+truck tile 49.0,-107.0 …
+    attempt 0 via https://overpass-api.de/api/interpreter: HTTP Error 502: Bad Gateway
+truck tile 49.0,-107.0: 2 elements
+truck tile 49.0,-101.0 …
+truck tile 49.0,-101.0: 46 elements
+truck tile 49.0,-95.0 …
+    attempt 0 via https://overpass-api.de/api/interpreter: HTTP Error 502: Bad Gateway
+    attempt 1 via https://overpass.kumi.systems/api/interpreter: Expecting value: line 1 column 1 (char 0)
+    attempt 2 via https://overpass.private.coffee/api/interpreter: Expecting value: line 1 column 1 (char 0)
+truck tile 49.0,-95.0: 4 elements
+truck tile 49.0,-89.0 …
+    attempt 0 via https://overpass-api.de/api/interpreter: HTTP Error 502: Bad Gateway
+    attempt 1 via https://overpass.kumi.systems/api/interpreter: Expecting value: line 1 column 1 (char 0)
+    attempt 2 via https://overpass.private.coffee/api/interpreter: Expecting value: line 1 column 1 (char 0)
+    attempt 3 via https://overpass-api.de/api/interpreter: HTTP Error 502: Bad Gateway
+truck tile 49.0,-89.0 FAILED: HTTP Error 502: Bad Gateway
+truck tile 49.0,-83.0 …
+truck tile 49.0,-83.0: 5 elements
+truck tile 49.0,-77.0 …
+truck tile 49.0,-77.0: 2 elements
+truck tile 49.0,-71.0 …
+    attempt 0 via https://overpass-api.de/api/interpreter: HTTP Error 502: Bad Gateway
+    attempt 1 via https://overpass.kumi.systems/api/interpreter: Expecting value: line 1 column 1 (char 0)
+    attempt 2 via https://overpass.private.coffee/api/interpreter: Expecting value: line 1 column 1 (char 0)
+truck tile 49.0,-71.0: 5 elements
+rest tile 24.0,-125.0 …
+rest tile 24.0,-125.0: 0 elements
+rest tile 24.0,-119.0 …
+rest tile 24.0,-119.0: 0 elements
+rest tile 24.0,-113.0 …
+rest tile 24.0,-113.0: 3 elements
+rest tile 24.0,-107.0 …
+rest tile 24.0,-107.0: 33 elements
+rest tile 24.0,-101.0 …
+rest tile 24.0,-101.0: 41 elements
+rest tile 24.0,-95.0 …
+    attempt 0 via https://overpass-api.de/api/interpreter: HTTP Error 502: Bad Gateway
+    attempt 1 via https://overpass.kumi.systems/api/interpreter: Expecting value: line 1 column 1 (char 0)
+    attempt 2 via https://overpass.private.coffee/api/interpreter: Expecting value: line 1 column 1 (char 0)
+    attempt 3 via https://overpass-api.de/api/interpreter: HTTP Error 502: Bad Gateway
+rest tile 24.0,-95.0 FAILED: HTTP Error 502: Bad Gateway
+rest tile 24.0,-89.0 …
+    attempt 0 via https://overpass-api.de/api/interpreter: HTTP Error 502: Bad Gateway
+    attempt 1 via https://overpass.kumi.systems/api/interpreter: Expecting value: line 1 column 1 (char 0)
+    attempt 2 via https://overpass.private.coffee/api/interpreter: Expecting value: line 1 column 1 (char 0)
+rest tile 24.0,-89.0: 0 elements
+rest tile 24.0,-83.0 …
+rest tile 24.0,-83.0: 58 elements
+rest tile 24.0,-77.0 …
+    attempt 0 via https://overpass-api.de/api/interpreter: HTTP Error 502: Bad Gateway
+    attempt 1 via https://overpass.kumi.systems/api/interpreter: Expecting value: line 1 column 1 (char 0)
+    attempt 2 via https://overpass.private.coffee/api/interpreter: Expecting value: line 1 column 1 (char 0)
+rest tile 24.0,-77.0: 0 elements
+rest tile 24.0,-71.0 …
+rest tile 24.0,-71.0: 0 elements
+rest tile 29.0,-125.0 …
+rest tile 29.0,-125.0: 0 elements
+rest tile 29.0,-119.0 …
+rest tile 29.0,-119.0: 219 elements
+rest tile 29.0,-113.0 …
+    attempt 0 via https://overpass-api.de/api/interpreter: HTTP Error 502: Bad Gateway
+    attempt 1 via https://overpass.kumi.systems/api/interpreter: Expecting value: line 1 column 1 (char 0)
+    attempt 2 via https://overpass.private.coffee/api/interpreter: Expecting value: line 1 column 1 (char 0)
+    attempt 3 via https://overpass-api.de/api/interpreter: HTTP Error 502: Bad Gateway
+rest tile 29.0,-113.0 FAILED: HTTP Error 502: Bad Gateway
+rest tile 29.0,-107.0 …
+    attempt 0 via https://overpass-api.de/api/interpreter: HTTP Error 502: Bad Gateway
+    attempt 1 via https://overpass.kumi.systems/api/interpreter: Expecting value: line 1 column 1 (char 0)
+    attempt 2 via https://overpass.private.coffee/api/interpreter: Expecting value: line 1 column 1 (char 0)
+    attempt 3 via https://overpass-api.de/api/interpreter: HTTP Error 502: Bad Gateway
+rest tile 29.0,-107.0 FAILED: HTTP Error 502: Bad Gateway
+rest tile 29.0,-101.0 …
+    attempt 0 via https://overpass-api.de/api/interpreter: HTTP Error 502: Bad Gateway
+    attempt 1 via https://overpass.kumi.systems/api/interpreter: Expecting value: line 1 column 1 (char 0)
+    attempt 2 via https://overpass.private.coffee/api/interpreter: Expecting value: line 1 column 1 (char 0)
+rest tile 29.0,-101.0: 110 elements
+rest tile 29.0,-95.0 …
+rest tile 29.0,-95.0: 43 elements
+rest tile 29.0,-89.0 …
+    attempt 0 via https://overpass-api.de/api/interpreter: HTTP Error 502: Bad Gateway
+    attempt 1 via https://overpass.kumi.systems/api/interpreter: Expecting value: line 1 column 1 (char 0)
+    attempt 2 via https://overpass.private.coffee/api/interpreter: Expecting value: line 1 column 1 (char 0)
+rest tile 29.0,-89.0: 74 elements
+rest tile 29.0,-83.0 …
+rest tile 29.0,-83.0: 47 elements
+rest tile 29.0,-77.0 …
+rest tile 29.0,-77.0: 0 elements
+rest tile 29.0,-71.0 …
+rest tile 29.0,-71.0: 0 elements
+rest tile 34.0,-125.0 …
+    attempt 0 via https://overpass-api.de/api/interpreter: HTTP Error 502: Bad Gateway
+    attempt 1 via https://overpass.kumi.systems/api/interpreter: Expecting value: line 1 column 1 (char 0)
+    attempt 2 via https://overpass.private.coffee/api/interpreter: Expecting value: line 1 column 1 (char 0)
+rest tile 34.0,-125.0: 63 elements
+rest tile 34.0,-119.0 …
+rest tile 34.0,-119.0: 76 elements
+rest tile 34.0,-113.0 …
+rest tile 34.0,-113.0: 66 elements
+rest tile 34.0,-107.0 …
+rest tile 34.0,-107.0: 64 elements
+rest tile 34.0,-101.0 …
+rest tile 34.0,-101.0: 58 elements
+rest tile 34.0,-95.0 …
+rest tile 34.0,-95.0: 89 elements
+rest tile 34.0,-89.0 …
+rest tile 34.0,-89.0: 84 elements
+rest tile 34.0,-83.0 …
+    attempt 0 via https://overpass-api.de/api/interpreter: HTTP Error 502: Bad Gateway
+    attempt 1 via https://overpass.kumi.systems/api/interpreter: Expecting value: line 1 column 1 (char 0)
+    attempt 2 via https://overpass.private.coffee/api/interpreter: Expecting value: line 1 column 1 (char 0)
+rest tile 34.0,-83.0: 129 elements
+rest tile 34.0,-77.0 …
+rest tile 34.0,-77.0: 5 elements
+rest tile 34.0,-71.0 …
+    attempt 0 via https://overpass-api.de/api/interpreter: HTTP Error 502: Bad Gateway
+    attempt 1 via https://overpass.kumi.systems/api/interpreter: Expecting value: line 1 column 1 (char 0)
+    attempt 2 via https://overpass.private.coffee/api/interpreter: Expecting value: line 1 column 1 (char 0)
+rest tile 34.0,-71.0: 0 elements
+rest tile 39.0,-125.0 …
+    attempt 0 via https://overpass-api.de/api/interpreter: HTTP Error 502: Bad Gateway
+    attempt 1 via https://overpass.kumi.systems/api/interpreter: Expecting value: line 1 column 1 (char 0)
+    attempt 2 via https://overpass.private.coffee/api/interpreter: Expecting value: line 1 column 1 (char 0)
+truck tile 44.0,-83.0 …
+truck tile 44.0,-83.0: 117 elements
+truck tile 49.0,-89.0 …
+    attempt 0 via https://overpass-api.de/api/interpreter: HTTP Error 502: Bad Gateway
+    attempt 1 via https://overpass.kumi.systems/api/interpreter: Expecting value: line 1 column 1 (char 0)
+    attempt 2 via https://overpass.private.coffee/api/interpreter: Remote end closed connection without response
+    attempt 3 via https://overpass-api.de/api/interpreter: HTTP Error 502: Bad Gateway
+truck tile 49.0,-89.0 FAILED: HTTP Error 502: Bad Gateway
+rest tile 24.0,-95.0 …
+    attempt 0 via https://overpass-api.de/api/interpreter: HTTP Error 502: Bad Gateway
+    attempt 1 via https://overpass.kumi.systems/api/interpreter: Expecting value: line 1 column 1 (char 0)
+    attempt 2 via https://overpass.private.coffee/api/interpreter: Expecting value: line 1 column 1 (char 0)
+rest tile 24.0,-95.0: 0 elements
+rest tile 29.0,-113.0 …
+    attempt 0 via https://overpass-api.de/api/interpreter: HTTP Error 502: Bad Gateway
+    attempt 1 via https://overpass.kumi.systems/api/interpreter: Expecting value: line 1 column 1 (char 0)
+    attempt 2 via https://overpass.private.coffee/api/interpreter: Expecting value: line 1 column 1 (char 0)
+    attempt 3 via https://overpass-api.de/api/interpreter: HTTP Error 502: Bad Gateway
+rest tile 29.0,-113.0 FAILED: HTTP Error 502: Bad Gateway
+rest tile 29.0,-107.0 …
+rest tile 29.0,-107.0: 81 elements
+rest tile 39.0,-125.0 …
+rest tile 39.0,-125.0: 71 elements
+rest tile 39.0,-119.0 …
+    attempt 0 via https://overpass-api.de/api/interpreter: HTTP Error 502: Bad Gateway
+    attempt 1 via https://overpass.kumi.systems/api/interpreter: Expecting value: line 1 column 1 (char 0)
+    attempt 2 via https://overpass.private.coffee/api/interpreter: Expecting value: line 1 column 1 (char 0)
+    attempt 3 via https://overpass-api.de/api/interpreter: HTTP Error 502: Bad Gateway
+rest tile 39.0,-119.0 FAILED: HTTP Error 502: Bad Gateway
+rest tile 39.0,-113.0 …
+    attempt 0 via https://overpass-api.de/api/interpreter: HTTP Error 502: Bad Gateway
+    attempt 1 via https://overpass.kumi.systems/api/interpreter: Remote end closed connection without response
+    attempt 2 via https://overpass.private.coffee/api/interpreter: Expecting value: line 1 column 1 (char 0)
+rest tile 39.0,-113.0: 68 elements
+rest tile 39.0,-107.0 …
+    attempt 0 via https://overpass-api.de/api/interpreter: HTTP Error 502: Bad Gateway
+    attempt 1 via https://overpass.kumi.systems/api/interpreter: Expecting value: line 1 column 1 (char 0)
+    attempt 2 via https://overpass.private.coffee/api/interpreter: Remote end closed connection without response
+rest tile 39.0,-107.0: 46 elements
+rest tile 39.0,-101.0 …
+rest tile 39.0,-101.0: 67 elements
+rest tile 39.0,-95.0 …
+    attempt 0 via https://overpass-api.de/api/interpreter: HTTP Error 502: Bad Gateway
+    attempt 1 via https://overpass.kumi.systems/api/interpreter: Expecting value: line 1 column 1 (char 0)
+    attempt 2 via https://overpass.private.coffee/api/interpreter: Expecting value: line 1 column 1 (char 0)
+    attempt 3 via https://overpass-api.de/api/interpreter: Remote end closed connection without response
+rest tile 39.0,-95.0 FAILED: Remote end closed connection without response
+rest tile 39.0,-89.0 …
+    attempt 0 via https://overpass-api.de/api/interpreter: Remote end closed connection without response
+    attempt 1 via https://overpass.kumi.systems/api/interpreter: Expecting value: line 1 column 1 (char 0)
+    attempt 2 via https://overpass.private.coffee/api/interpreter: Expecting value: line 1 column 1 (char 0)
+    attempt 3 via https://overpass-api.de/api/interpreter: IncompleteRead(24518 bytes read)
+rest tile 39.0,-89.0 FAILED: IncompleteRead(24518 bytes read)
+rest tile 39.0,-83.0 …
+    attempt 0 via https://overpass-api.de/api/interpreter: HTTP Error 429: Too Many Requests
+    attempt 1 via https://overpass.kumi.systems/api/interpreter: Expecting value: line 1 column 1 (char 0)
+    attempt 2 via https://overpass.private.coffee/api/interpreter: Remote end closed connection without response
+    attempt 3 via https://overpass-api.de/api/interpreter: IncompleteRead(8150 bytes read)
+rest tile 39.0,-83.0 FAILED: IncompleteRead(8150 bytes read)
+rest tile 39.0,-77.0 …
+    attempt 0 via https://overpass-api.de/api/interpreter: IncompleteRead(24518 bytes read)
+rest tile 39.0,-77.0: 195 elements
+rest tile 39.0,-71.0 …
+    attempt 0 via https://overpass-api.de/api/interpreter: HTTP Error 502: Bad Gateway
+    attempt 1 via https://overpass.kumi.systems/api/interpreter: Expecting value: line 1 column 1 (char 0)
+    attempt 2 via https://overpass.private.coffee/api/interpreter: Expecting value: line 1 column 1 (char 0)
+    attempt 3 via https://overpass-api.de/api/interpreter: Remote end closed connection without response
+rest tile 39.0,-71.0 FAILED: Remote end closed connection without response
+rest tile 44.0,-125.0 …
+    attempt 0 via https://overpass-api.de/api/interpreter: HTTP Error 504: Gateway Timeout
+    attempt 1 via https://overpass.kumi.systems/api/interpreter: Expecting value: line 1 column 1 (char 0)
+    attempt 2 via https://overpass.private.coffee/api/interpreter: Expecting value: line 1 column 1 (char 0)
+    attempt 3 via https://overpass-api.de/api/interpreter: HTTP Error 502: Bad Gateway
+rest tile 44.0,-125.0 FAILED: HTTP Error 502: Bad Gateway
+rest tile 44.0,-119.0 …
+    attempt 0 via https://overpass-api.de/api/interpreter: HTTP Error 502: Bad Gateway
+    attempt 1 via https://overpass.kumi.systems/api/interpreter: Expecting value: line 1 column 1 (char 0)
+    attempt 2 via https://overpass.private.coffee/api/interpreter: Remote end closed connection without response
+    attempt 3 via https://overpass-api.de/api/interpreter: HTTP Error 502: Bad Gateway
+rest tile 44.0,-119.0 FAILED: HTTP Error 502: Bad Gateway
+rest tile 44.0,-113.0 …
+rest tile 44.0,-113.0: 55 elements
+rest tile 44.0,-107.0 …
+    attempt 0 via https://overpass-api.de/api/interpreter: HTTP Error 502: Bad Gateway
+    attempt 1 via https://overpass.kumi.systems/api/interpreter: Expecting value: line 1 column 1 (char 0)
+    attempt 2 via https://overpass.private.coffee/api/interpreter: Expecting value: line 1 column 1 (char 0)
+rest tile 44.0,-107.0: 22 elements
+rest tile 44.0,-101.0 …
+    attempt 0 via https://overpass-api.de/api/interpreter: Remote end closed connection without response
+    attempt 1 via https://overpass.kumi.systems/api/interpreter: Expecting value: line 1 column 1 (char 0)
+    attempt 2 via https://overpass.private.coffee/api/interpreter: Expecting value: line 1 column 1 (char 0)
+    attempt 3 via https://overpass-api.de/api/interpreter: HTTP Error 502: Bad Gateway
+rest tile 44.0,-101.0 FAILED: HTTP Error 502: Bad Gateway
+rest tile 44.0,-95.0 …
+    attempt 0 via https://overpass-api.de/api/interpreter: IncompleteRead(8150 bytes read)
+    attempt 1 via https://overpass.kumi.systems/api/interpreter: Expecting value: line 1 column 1 (char 0)
+    attempt 2 via https://overpass.private.coffee/api/interpreter: Expecting value: line 1 column 1 (char 0)
+    attempt 3 via https://overpass-api.de/api/interpreter: HTTP Error 502: Bad Gateway
+rest tile 44.0,-95.0 FAILED: HTTP Error 502: Bad Gateway
+rest tile 44.0,-89.0 …
+    attempt 0 via https://overpass-api.de/api/interpreter: HTTP Error 502: Bad Gateway
+    attempt 1 via https://overpass.kumi.systems/api/interpreter: Expecting value: line 1 column 1 (char 0)
+    attempt 2 via https://overpass.private.coffee/api/interpreter: Remote end closed connection without response
+    attempt 3 via https://overpass-api.de/api/interpreter: HTTP Error 502: Bad Gateway
+rest tile 44.0,-89.0 FAILED: HTTP Error 502: Bad Gateway
+rest tile 44.0,-83.0 …
+    attempt 0 via https://overpass-api.de/api/interpreter: Remote end closed connection without response
+    attempt 1 via https://overpass.kumi.systems/api/interpreter: Expecting value: line 1 column 1 (char 0)
+    attempt 2 via https://overpass.private.coffee/api/interpreter: Expecting value: line 1 column 1 (char 0)
+    attempt 3 via https://overpass-api.de/api/interpreter: Remote end closed connection without response
+rest tile 44.0,-83.0 FAILED: Remote end closed connection without response
+HARD STOP: 4 consecutive failed tiles
+{
+ "hardStop": true,
+ "truckTilesFailed": [
+  "49.0,-89.0"
+ ],
+ "restTilesFailed": [
+  "29.0,-113.0",
+  "39.0,-119.0",
+  "39.0,-95.0",
+  "39.0,-89.0",
+  "39.0,-83.0",
+  "39.0,-71.0",
+  "44.0,-125.0",
+  "44.0,-119.0",
+  "44.0,-101.0",
+  "44.0,-95.0",
+  "44.0,-89.0",
+  "44.0,-83.0"
+ ],
+ "truckElementsFound": 2870,
+ "truckAdded": 656,
+ "truckDupById": 1059,
+ "truckDupByProximity": 633,
+ "truckTotalBefore": 7583,
+ "truckTotalAfter": 8239,
+ "truckAddedByState": {
+  "NY": 88,
+  "IA": 75,
+  "IN": 61,
+  "OH": 59,
+  "NE": 53,
+  "IL": 47,
+  "FL": 31,
+  "WA": 30,
+  "UT": 27,
+  "MI": 24,
+  "CO": 18,
+  "WI": 18,
+  "NH": 14,
+  "WY": 14,
+  "CA": 14,
+  "NV": 11,
+  "KS": 9,
+  "ME": 8,
+  "ID": 8,
+  "MN": 7,
+  "AZ": 7,
+  "VT": 6,
+  "SD": 6,
+  "OR": 4,
+  "KY": 4,
+  "MT": 4,
+  "TX": 3,
+  "MO": 3,
+  "ND": 3
+ },
+ "restElementsFound": 1867,
+ "restRecords": 1743,
+ "restDupProximity": 90,
+ "restByState": {
+  "CA": 255,
+  "TX": 207,
+  "OK": 74,
+  "NM": 72,
+  "FL": 69,
+  "TN": 65,
+  "UT": 55,
+  "NV": 49,
+  "AZ": 48,
+  "NY": 47,
+  "WY": 45,
+  "AL": 42,
+  "CO": 42,
+  "GA": 40,
+  "NC": 40,
+  "SC": 40,
+  "KS": 36,
+  "MT": 34,
+  "NJ": 33,
+  "AR": 29,
+  "VT": 27,
+  "ID": 26,
+  "IL": 26,
+  "NE": 26,
+  "KY": 25,
+  "CT": 24,
+  "MS": 24,
+  "IA": 23,
+  "PA": 23,
+  "SD": 23,
+  "MD": 22,
+  "OR": 22,
+  "VA": 22,
+  "MO": 14,
+  "LA": 13,
+  "MA": 13,
+  "RI": 13,
+  "WV": 13,
+  "OH": 12,
+  "IN": 11,
+  "MN": 6,
+  "ND": 5,
+  "DE": 4,
+  "NH": 4
+ },
+ "restIN": [
+  "Black River Welcome Center (Eastbound) (38.194398,-87.859114)",
+  "Bullitt County Welcome Center (37.946538,-85.6905)",
+  "Nancy Hanks Rest Area (Eastbound) (38.194653,-86.948492)",
+  "Nancy Hanks Rest Area (Westbound) (38.197309,-86.947915)",
+  "Oldham County (Crestwood) Northbound Rest Area (38.337834,-85.516837)",
+  "Oldham County (Crestwood) Southbound Rest Area (38.339567,-85.517732)",
+  "Rest area (38.203486,-85.329527)",
+  "Rest area (38.585115,-85.776752)",
+  "Rest area (38.5861,-85.781128)",
+  "Skeeter Mountain Rest Area (Westbound) (38.231918,-87.988574)",
+  "Skeeter Rest Area (38.231691,-87.990162)"
+ ],
+ "truckAddedInterstateCorridor": [
+  "Petro-Canada \u2014  NY (44.249432,-76.555476)",
+  "Petro-Canada \u2014  NY (44.25871,-76.559413)",
+  "Onroute Napanee \u2014  NY (44.279799,-76.804601)",
+  "Petro-Canada \u2014  NY (44.004293,-79.469145)",
+  "Petro-Canada \u2014  NY (44.045256,-79.477531)",
+  "Petro-Canada \u2014  NY (44.008547,-79.470093)",
+  "Petro-Canada \u2014  NY (44.798385,-76.680579)",
+  "Petro-Canada \u2014  NY (44.240589,-76.513954)",
+  "Petro-Canada \u2014  NY (45.047613,-74.769766)",
+  "Petro-Canada \u2014  NY (44.072567,-79.484084)",
+  "Petro-Canada \u2014  NY (44.040857,-79.451188)",
+  "Truck stop \u2014  IL (42.375545,-88.052854)",
+  "Petro-Canada \u2014  NY (44.067334,-79.427001)",
+  "Petro-Canada \u2014  NY (44.248914,-76.568617)",
+  "Petro-Canada \u2014  NY (44.35256,-79.687905)",
+  "Petro-Canada \u2014  NY (44.015567,-79.395769)",
+  "Petro-Canada \u2014  NY (44.285535,-78.330158)",
+  "Petro-Canada \u2014  MI (42.285706,-83.019142)",
+  "Petro-Canada \u2014 Gore Bay MI (45.914388,-82.464559)",
+  "Greater Chicago Truck Plaza \u2014 Bolingbrook IL (41.682166,-88.066929)",
+  "Mallorytown South Onroute \u2014  NY (44.505506,-75.835453)",
+  "Petro-Canada \u2014  MI (42.274601,-83.050501)",
+  "Flying J \u2014 Sault Ste Marie MI (46.55697,-84.318545)",
+  "Truck stop \u2014  IN (40.792148,-85.82164)",
+  "Petro-Canada \u2014 Barrie NY (44.376471,-79.719716)",
+  "Petro-Canada \u2014  NY (44.609243,-79.436951)",
+  "Petro-Canada \u2014 Belleville NY (44.189573,-77.38546)",
+  "Petro-Canada \u2014 Lakefield NY (44.420258,-78.277784)",
+  "Petro-Canada \u2014 Lindsay NY (44.377795,-78.780907)",
+  "Petro-Canada \u2014 Havelock NY (44.433274,-77.893681)",
+  "Petro Canada \u2014 Orillia NY (44.604409,-79.417125)",
+  "Petro-Canada \u2014  MI (42.229431,-83.102477)",
+  "Petro-Pass Truck Stop \u2014 Barrie NY (44.371519,-79.675314)",
+  "Truck stop \u2014  IN (39.430615,-87.429815)",
+  "Petro-Canada \u2014  MI (46.554506,-84.320238)",
+  "Petro-Canada \u2014 Sault Ste Marie MI (46.522906,-84.270343)",
+  "Truck stop \u2014  OH (39.85999,-84.104072)",
+  "Petro-Canada \u2014 Lindsay NY (44.323553,-78.720944)",
+  "Truck stop \u2014  MI (43.436234,-84.044072)",
+  "Horner Industrial Group \u2014  IN (39.76675,-86.133111)",
+  "Petro-Canada \u2014  NY (44.321513,-78.292471)",
+  "Truck stop \u2014  IL (42.361996,-90.353662)",
+  "Petro-Canada \u2014 Barrie NY (44.3569,-79.646648)",
+  "Petro-Canada \u2014 Northbrook NY (44.741114,-77.164063)",
+  "Truck stop \u2014  MI (43.812096,-84.748349)",
+  "Truck stop \u2014  IN (40.554284,-85.553966)",
+  "Truck stop \u2014  MI (42.29606,-83.879473)",
+  "Truck stop \u2014  IN (40.114803,-85.573873)",
+  "Truck stop \u2014  IN (40.112759,-85.565907)",
+  "Truck stop \u2014  IN (39.820867,-85.916693)",
+  "Truck stop \u2014  IN (41.1411,-84.850789)",
+  "Truck stop \u2014  OH (41.416122,-84.107723)",
+  "Truck stop \u2014  IN (40.554721,-85.54892)",
+  "Truck stop \u2014  IN (40.277178,-85.552298)",
+  "Truck stop \u2014  MI (42.296961,-83.876678)",
+  "Truck stop \u2014  IN (39.610947,-86.480799)",
+  "Truck stop \u2014  OH (41.418288,-84.10468)",
+  "Petro-Canada \u2014 Barrie NY (44.397362,-79.657112)",
+  "Truck stop \u2014  NY (44.759687,-75.482356)",
+  "Truck stop \u2014  NY (45.060749,-74.686048)"
+ ]
+}
