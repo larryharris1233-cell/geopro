@@ -1,0 +1,21 @@
+Environment variables with visibility "Plain text" and "Sensitive" loaded from the "production" environment on EAS: EXPO_PUBLIC_FIRESTORE_API_KEY, GOOGLE_MAPS_API_KEY, MAPILLARY_TOKEN.
+
+
+You've used 76 builds beyond your included credits this billing period ($31.00 in additional usage so far).
+Additional builds continue at pay-as-you-go rates. See usage in billing.: https://expo.dev/accounts/haulpro-larry/settings/billing
+
+✔ Using remote Android credentials (Expo server)
+✔ Using Keystore from configuration: Build Credentials qUp5bQqwsT (default)
+
+Compressing project files and uploading to EAS Build. Learn more: https://expo.fyi/eas-build-archive
+- Compressing project files
+Your project archive is 611 MB. You can reduce its size and the time it takes to upload by excluding files that are unnecessary for the build process in .easignore file. Learn more: https://expo.fyi/eas-build-archive
+- Uploading to EAS Build (0 / 611 MB)
+✔ Uploaded to EAS 2m 36s
+- Computing project fingerprint
+⌛️ Computing the project fingerprint is taking longer than expected...
+⏩ To skip this step, set the environment variable: EAS_SKIP_AUTO_FINGERPRINT=1
+✔ Computed project fingerprint
+
+See logs: https://expo.dev/accounts/haulpro-larry/projects/geopro/builds/1681f463-7c9b-4dc0-963a-52575b1b9088
+

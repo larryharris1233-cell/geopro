@@ -1,0 +1,7713 @@
+{
+ "shadowedEntries": 896,
+ "uniqueTargets": 856,
+ "applied": [
+  {
+   "id": "ts-osm-n10001510549",
+   "name": "Pilot Travel Center",
+   "brand": "Pilot",
+   "chain": "Pilot",
+   "oldChain": "Independent",
+   "element": "way/229317320",
+   "distMi": 0.03
+  },
+  {
+   "id": "ts-osm-n10003168597",
+   "name": "Love's Travel Stop",
+   "brand": "Love's",
+   "chain": "Love's",
+   "oldChain": "Independent",
+   "element": "way/1092228298",
+   "distMi": 0.024
+  },
+  {
+   "id": "ts-osm-n10003836507",
+   "name": "Pilot Travel Center",
+   "brand": "Pilot",
+   "chain": "Pilot",
+   "oldChain": "Independent",
+   "element": "way/1092307982",
+   "distMi": 0.008
+  },
+  {
+   "id": "ts-osm-n10005174672",
+   "name": "Road Ranger",
+   "brand": "Road Ranger",
+   "chain": "Road Ranger",
+   "oldChain": "Independent",
+   "element": "way/264221642",
+   "distMi": 0.027
+  },
+  {
+   "id": "ts-osm-n10232218091",
+   "name": "Pilot Travel Center",
+   "brand": "Pilot",
+   "chain": "Pilot",
+   "oldChain": "Independent",
+   "element": "way/231139675",
+   "distMi": 0.004
+  },
+  {
+   "id": "ts-osm-n10722477884",
+   "name": "Pilot Travel Center",
+   "brand": "Pilot",
+   "chain": "Pilot",
+   "oldChain": "Independent",
+   "element": "way/1322073322",
+   "distMi": 0.03
+  },
+  {
+   "id": "ts-osm-n10879170523",
+   "name": "Pilot Travel Center",
+   "brand": "Pilot",
+   "chain": "Pilot",
+   "oldChain": "Independent",
+   "element": "way/236753597",
+   "distMi": 0.016
+  },
+  {
+   "id": "ts-osm-n10951109206",
+   "name": "Mountain Energy Truck Stop",
+   "brand": "",
+   "chain": "Independent",
+   "oldChain": "Independent",
+   "element": "way/1178715083",
+   "distMi": 0.014
+  },
+  {
+   "id": "ts-osm-n11051805633",
+   "name": "Pilot Travel Center",
+   "brand": "Pilot",
+   "chain": "Pilot",
+   "oldChain": "Independent",
+   "element": "way/219424141",
+   "distMi": 0.038
+  },
+  {
+   "id": "ts-osm-n11328498709",
+   "name": "TA Express",
+   "brand": "TA",
+   "chain": "TA",
+   "oldChain": "Independent",
+   "element": "way/1331894556",
+   "distMi": 0.022
+  },
+  {
+   "id": "ts-osm-n11521892788",
+   "name": "QuikTrip",
+   "brand": "QuikTrip",
+   "chain": "QuikTrip",
+   "oldChain": "Independent",
+   "element": "way/1415401709",
+   "distMi": 0.022
+  },
+  {
+   "id": "ts-osm-n11670166447",
+   "name": "Love's Travel Stop",
+   "brand": "Love's",
+   "chain": "Love's",
+   "oldChain": "Independent",
+   "element": "way/1256810042",
+   "distMi": 0.034
+  },
+  {
+   "id": "ts-osm-n11725784282",
+   "name": "Love's Travel Stop",
+   "brand": "Love's",
+   "chain": "Love's",
+   "oldChain": "Independent",
+   "element": "way/1320811551",
+   "distMi": 0.02
+  },
+  {
+   "id": "ts-osm-n11725788409",
+   "name": "Pilot Travel Center",
+   "brand": "Pilot",
+   "chain": "Pilot",
+   "oldChain": "Independent",
+   "element": "way/1311846413",
+   "distMi": 0.023
+  },
+  {
+   "id": "ts-osm-n11742127336",
+   "name": "TA",
+   "brand": "TA",
+   "chain": "TA",
+   "oldChain": "Independent",
+   "element": "way/229348626",
+   "distMi": 0.052
+  },
+  {
+   "id": "ts-osm-n11919476836",
+   "name": "Road Ranger",
+   "brand": "Road Ranger",
+   "chain": "Road Ranger",
+   "oldChain": "Independent",
+   "element": "way/1328095976",
+   "distMi": 0.011
+  },
+  {
+   "id": "ts-osm-n11992654129",
+   "name": "Valley Fuel Travel Plaza",
+   "brand": "",
+   "chain": "Independent",
+   "oldChain": "Independent",
+   "element": "way/1293726643",
+   "distMi": 0.024
+  },
+  {
+   "id": "ts-osm-n12098381796",
+   "name": "EZ Trip Travel Center",
+   "brand": "EZ Trip",
+   "chain": "EZ Trip",
+   "oldChain": "Independent",
+   "element": "way/53052783",
+   "distMi": 0.015
+  },
+  {
+   "id": "ts-osm-n12098407819",
+   "name": "EZ Trip Travel Center",
+   "brand": "EZ Trip",
+   "chain": "EZ Trip",
+   "oldChain": "Independent",
+   "element": "way/1221636495",
+   "distMi": 0.052
+  },
+  {
+   "id": "ts-osm-n12098421559",
+   "name": "EZ Trip Travel Center",
+   "brand": "EZ Trip",
+   "chain": "EZ Trip",
+   "oldChain": "Independent",
+   "element": "way/61244537",
+   "distMi": 0.078
+  },
+  {
+   "id": "ts-osm-n12098429339",
+   "name": "Mr. Fuel Travel Center",
+   "brand": "Mr. Fuel",
+   "chain": "Mr. Fuel",
+   "oldChain": "Independent",
+   "element": "relation/13711920",
+   "distMi": 0.037
+  },
+  {
+   "id": "ts-osm-n12098430270",
+   "name": "Mr. Fuel Travel Center",
+   "brand": "Mr. Fuel",
+   "chain": "Mr. Fuel",
+   "oldChain": "Independent",
+   "element": "way/1306316121",
+   "distMi": 0.021
+  },
+  {
+   "id": "ts-osm-n12098432256",
+   "name": "Mr. Fuel Travel Center",
+   "brand": "Mr. Fuel",
+   "chain": "Mr. Fuel",
+   "oldChain": "Independent",
+   "element": "way/1306316374",
+   "distMi": 0.001
+  },
+  {
+   "id": "ts-osm-n12098445940",
+   "name": "Mr. Fuel Travel Center",
+   "brand": "Mr. Fuel",
+   "chain": "Mr. Fuel",
+   "oldChain": "Independent",
+   "element": "way/1306320593",
+   "distMi": 0.012
+  },
+  {
+   "id": "ts-osm-n12098450433",
+   "name": "Mr. Fuel Travel Center",
+   "brand": "Mr. Fuel",
+   "chain": "Mr. Fuel",
+   "oldChain": "Independent",
+   "element": "way/236501557",
+   "distMi": 0.019
+  },
+  {
+   "id": "ts-osm-n12098450438",
+   "name": "Mr. Fuel Travel Center",
+   "brand": "Mr. Fuel",
+   "chain": "Mr. Fuel",
+   "oldChain": "Independent",
+   "element": "way/1306320368",
+   "distMi": 0.006
+  },
+  {
+   "id": "ts-osm-n12098458995",
+   "name": "Mr. Fuel Travel Center",
+   "brand": "Mr. Fuel",
+   "chain": "Mr. Fuel",
+   "oldChain": "Independent",
+   "element": "way/1209207511",
+   "distMi": 0.018
+  },
+  {
+   "id": "ts-osm-n12098464807",
+   "name": "Mr. Fuel Travel Center",
+   "brand": "Mr. Fuel",
+   "chain": "Mr. Fuel",
+   "oldChain": "Independent",
+   "element": "way/1079033822",
+   "distMi": 0.063
+  },
+  {
+   "id": "ts-osm-n12098465516",
+   "name": "Xpress Fuel Travel Center",
+   "brand": "",
+   "chain": "Independent",
+   "oldChain": "Independent",
+   "element": "way/1306322635",
+   "distMi": 0.039
+  },
+  {
+   "id": "ts-osm-n12098467220",
+   "name": "Mr. Fuel Travel Center",
+   "brand": "Mr. Fuel",
+   "chain": "Mr. Fuel",
+   "oldChain": "Independent",
+   "element": "way/1306319856",
+   "distMi": 0.027
+  },
+  {
+   "id": "ts-osm-n12099502464",
+   "name": "Pilot Travel Center",
+   "brand": "Pilot",
+   "chain": "Pilot",
+   "oldChain": "Independent",
+   "element": "way/224605075",
+   "distMi": 0.025
+  },
+  {
+   "id": "ts-osm-n12099510006",
+   "name": "Pride Travel Center",
+   "brand": "",
+   "chain": "Independent",
+   "oldChain": "Independent",
+   "element": "way/1306433975",
+   "distMi": 0.049
+  },
+  {
+   "id": "ts-osm-n12099595993",
+   "name": "Pride Travel Center",
+   "brand": "",
+   "chain": "Independent",
+   "oldChain": "Independent",
+   "element": "way/1306446022",
+   "distMi": 0.057
+  },
+  {
+   "id": "ts-osm-n12099598714",
+   "name": "Pride Travel Center",
+   "brand": "",
+   "chain": "Independent",
+   "oldChain": "Independent",
+   "element": "way/1306446630",
+   "distMi": 0.06
+  },
+  {
+   "id": "ts-osm-n12100128935",
+   "name": "Pilot Travel Center",
+   "brand": "Pilot",
+   "chain": "Pilot",
+   "oldChain": "Independent",
+   "element": "way/264987549",
+   "distMi": 0.007
+  },
+  {
+   "id": "ts-osm-n12100180759",
+   "name": "Flying J Travel Center",
+   "brand": "Flying J",
+   "chain": "Flying J",
+   "oldChain": "Independent",
+   "element": "way/547104655",
+   "distMi": 0.025
+  },
+  {
+   "id": "ts-osm-n12100184995",
+   "name": "Flying J Travel Center",
+   "brand": "Flying J",
+   "chain": "Flying J",
+   "oldChain": "Independent",
+   "element": "way/1306511405",
+   "distMi": 0.013
+  },
+  {
+   "id": "ts-osm-n12100186371",
+   "name": "Flying J Travel Center",
+   "brand": "Flying J",
+   "chain": "Flying J",
+   "oldChain": "Independent",
+   "element": "way/224316548",
+   "distMi": 0.038
+  },
+  {
+   "id": "ts-osm-n12100196789",
+   "name": "Pilot Travel Center",
+   "brand": "Pilot",
+   "chain": "Pilot",
+   "oldChain": "Independent",
+   "element": "way/264988863",
+   "distMi": 0.018
+  },
+  {
+   "id": "ts-osm-n12100196805",
+   "name": "Flying J Travel Center",
+   "brand": "Flying J",
+   "chain": "Flying J",
+   "oldChain": "Independent",
+   "element": "way/133764980",
+   "distMi": 0.02
+  },
+  {
+   "id": "ts-osm-n12100211477",
+   "name": "Pilot Travel Center",
+   "brand": "Pilot",
+   "chain": "Pilot",
+   "oldChain": "Independent",
+   "element": "way/1102478977",
+   "distMi": 0.101
+  },
+  {
+   "id": "ts-osm-n12100214866",
+   "name": "Flying J Travel Center",
+   "brand": "Flying J",
+   "chain": "Flying J",
+   "oldChain": "Independent",
+   "element": "way/230489758",
+   "distMi": 0.025
+  },
+  {
+   "id": "ts-osm-n12100285731",
+   "name": "Pilot Travel Center",
+   "brand": "Pilot",
+   "chain": "Pilot",
+   "oldChain": "Independent",
+   "element": "way/1306526819",
+   "distMi": 0.004
+  },
+  {
+   "id": "ts-osm-n12100300417",
+   "name": "Pilot Travel Center",
+   "brand": "Pilot",
+   "chain": "Pilot",
+   "oldChain": "Independent",
+   "element": "way/581208106",
+   "distMi": 0.04
+  },
+  {
+   "id": "ts-osm-n12101361993",
+   "name": "Pilot Travel Center",
+   "brand": "Pilot",
+   "chain": "Pilot",
+   "oldChain": "Independent",
+   "element": "way/229351406",
+   "distMi": 0.017
+  },
+  {
+   "id": "ts-osm-n12101361995",
+   "name": "TA",
+   "brand": "TA",
+   "chain": "TA",
+   "oldChain": "Independent",
+   "element": "way/229347705",
+   "distMi": 0.04
+  },
+  {
+   "id": "ts-osm-n12101361997",
+   "name": "Pilot Travel Center",
+   "brand": "Pilot",
+   "chain": "Pilot",
+   "oldChain": "Independent",
+   "element": "way/229352670",
+   "distMi": 0.006
+  },
+  {
+   "id": "ts-osm-n12101442673",
+   "name": "Pilot Travel Center",
+   "brand": "Pilot",
+   "chain": "Pilot",
+   "oldChain": "Independent",
+   "element": "way/268180333",
+   "distMi": 0.014
+  },
+  {
+   "id": "ts-osm-n12101445819",
+   "name": "Pilot Travel Center",
+   "brand": "Pilot",
+   "chain": "Pilot",
+   "oldChain": "Independent",
+   "element": "way/99619665",
+   "distMi": 0.088
+  },
+  {
+   "id": "ts-osm-n12101453134",
+   "name": "Flying J Travel Center",
+   "brand": "Flying J",
+   "chain": "Flying J",
+   "oldChain": "Independent",
+   "element": "way/53053648",
+   "distMi": 0.078
+  },
+  {
+   "id": "ts-osm-n12101462234",
+   "name": "Pilot Travel Center",
+   "brand": "Pilot",
+   "chain": "Pilot",
+   "oldChain": "Independent",
+   "element": "way/99616256",
+   "distMi": 0.013
+  },
+  {
+   "id": "ts-osm-n12101463257",
+   "name": "Pilot Travel Center",
+   "brand": "Pilot",
+   "chain": "Pilot",
+   "oldChain": "Independent",
+   "element": "way/98572507",
+   "distMi": 0.014
+  },
+  {
+   "id": "ts-osm-n12101468454",
+   "name": "Flying J Travel Center",
+   "brand": "Flying J",
+   "chain": "Flying J",
+   "oldChain": "Independent",
+   "element": "way/1306693187",
+   "distMi": 0.008
+  },
+  {
+   "id": "ts-osm-n12101492180",
+   "name": "Love's Travel Stop",
+   "brand": "Love's",
+   "chain": "Love's",
+   "oldChain": "Independent",
+   "element": "way/907163219",
+   "distMi": 0.005
+  },
+  {
+   "id": "ts-osm-n12101505073",
+   "name": "Flying J Travel Center",
+   "brand": "Flying J",
+   "chain": "Flying J",
+   "oldChain": "Independent",
+   "element": "way/1306692726",
+   "distMi": 0.006
+  },
+  {
+   "id": "ts-osm-n12101716962",
+   "name": "Pilot Travel Center",
+   "brand": "Pilot",
+   "chain": "Pilot",
+   "oldChain": "Independent",
+   "element": "way/1126109964",
+   "distMi": 0.015
+  },
+  {
+   "id": "ts-osm-n12101718059",
+   "name": "Pilot Travel Center",
+   "brand": "Pilot",
+   "chain": "Pilot",
+   "oldChain": "Independent",
+   "element": "way/1306723831",
+   "distMi": 0.026
+  },
+  {
+   "id": "ts-osm-n12101745410",
+   "name": "Pilot Travel Center",
+   "brand": "Pilot",
+   "chain": "Pilot",
+   "oldChain": "Independent",
+   "element": "way/84736443",
+   "distMi": 0.015
+  },
+  {
+   "id": "ts-osm-n12101745430",
+   "name": "Pilot Travel Center",
+   "brand": "Pilot",
+   "chain": "Pilot",
+   "oldChain": "Independent",
+   "element": "way/236429504",
+   "distMi": 0.012
+  },
+  {
+   "id": "ts-osm-n12101756291",
+   "name": "Pilot Travel Center",
+   "brand": "Pilot",
+   "chain": "Pilot",
+   "oldChain": "Independent",
+   "element": "way/236421648",
+   "distMi": 0.04
+  },
+  {
+   "id": "ts-osm-n12101772807",
+   "name": "Flying J Travel Center",
+   "brand": "Flying J",
+   "chain": "Flying J",
+   "oldChain": "Independent",
+   "element": "way/223421230",
+   "distMi": 0.038
+  },
+  {
+   "id": "ts-osm-n12101787515",
+   "name": "Pilot Travel Center",
+   "brand": "Pilot",
+   "chain": "Pilot",
+   "oldChain": "Independent",
+   "element": "way/1306726640",
+   "distMi": 0.019
+  },
+  {
+   "id": "ts-osm-n12101791978",
+   "name": "Flying J Travel Center",
+   "brand": "Flying J",
+   "chain": "Flying J",
+   "oldChain": "Independent",
+   "element": "way/230492226",
+   "distMi": 0.068
+  },
+  {
+   "id": "ts-osm-n12101799258",
+   "name": "Pilot Travel Center",
+   "brand": "Pilot",
+   "chain": "Pilot",
+   "oldChain": "Independent",
+   "element": "way/236423690",
+   "distMi": 0.029
+  },
+  {
+   "id": "ts-osm-n12103686264",
+   "name": "Pilot Travel Center",
+   "brand": "Pilot",
+   "chain": "Pilot",
+   "oldChain": "Independent",
+   "element": "way/226883760",
+   "distMi": 0.002
+  },
+  {
+   "id": "ts-osm-n12103774877",
+   "name": "Pilot Travel Center",
+   "brand": "Pilot",
+   "chain": "Pilot",
+   "oldChain": "Independent",
+   "element": "way/236427140",
+   "distMi": 0.009
+  },
+  {
+   "id": "ts-osm-n12103800015",
+   "name": "Pilot Travel Center",
+   "brand": "Pilot",
+   "chain": "Pilot",
+   "oldChain": "Independent",
+   "element": "way/226887665",
+   "distMi": 0.053
+  },
+  {
+   "id": "ts-osm-n12103811572",
+   "name": "Pilot Travel Center",
+   "brand": "Pilot",
+   "chain": "Pilot",
+   "oldChain": "Independent",
+   "element": "way/236500107",
+   "distMi": 0.004
+  },
+  {
+   "id": "ts-osm-n12103854307",
+   "name": "Pilot Travel Center",
+   "brand": "Pilot",
+   "chain": "Pilot",
+   "oldChain": "Independent",
+   "element": "way/1306985668",
+   "distMi": 0.038
+  },
+  {
+   "id": "ts-osm-n12103895699",
+   "name": "Pilot Travel Center",
+   "brand": "Pilot",
+   "chain": "Pilot",
+   "oldChain": "Independent",
+   "element": "way/1306991928",
+   "distMi": 0.006
+  },
+  {
+   "id": "ts-osm-n12103900629",
+   "name": "Pilot Travel Center",
+   "brand": "Pilot",
+   "chain": "Pilot",
+   "oldChain": "Independent",
+   "element": "way/226929943",
+   "distMi": 0.022
+  },
+  {
+   "id": "ts-osm-n12103901924",
+   "name": "Flying J Travel Center",
+   "brand": "Flying J",
+   "chain": "Flying J",
+   "oldChain": "Independent",
+   "element": "way/219843904",
+   "distMi": 0.054
+  },
+  {
+   "id": "ts-osm-n12103905404",
+   "name": "Pilot Travel Center",
+   "brand": "Pilot",
+   "chain": "Pilot",
+   "oldChain": "Independent",
+   "element": "way/221378544",
+   "distMi": 0.045
+  },
+  {
+   "id": "ts-osm-n12105168789",
+   "name": "Pilot Travel Center",
+   "brand": "Pilot",
+   "chain": "Pilot",
+   "oldChain": "Independent",
+   "element": "way/236474438",
+   "distMi": 0.011
+  },
+  {
+   "id": "ts-osm-n12105225780",
+   "name": "Flying J Travel Center",
+   "brand": "Flying J",
+   "chain": "Flying J",
+   "oldChain": "Independent",
+   "element": "way/230494855",
+   "distMi": 0.051
+  },
+  {
+   "id": "ts-osm-n12105226778",
+   "name": "Pilot Travel Center",
+   "brand": "Pilot",
+   "chain": "Pilot",
+   "oldChain": "Independent",
+   "element": "way/220530875",
+   "distMi": 0.032
+  },
+  {
+   "id": "ts-osm-n12105236834",
+   "name": "Flying J Travel Center",
+   "brand": "Flying J",
+   "chain": "Flying J",
+   "oldChain": "Independent",
+   "element": "way/226826414",
+   "distMi": 0.031
+  },
+  {
+   "id": "ts-osm-n12105240988",
+   "name": "Flying J Travel Center",
+   "brand": "Flying J",
+   "chain": "Flying J",
+   "oldChain": "Independent",
+   "element": "way/230774548",
+   "distMi": 0.076
+  },
+  {
+   "id": "ts-osm-n12105262405",
+   "name": "Pilot Travel Center",
+   "brand": "Pilot",
+   "chain": "Pilot",
+   "oldChain": "Independent",
+   "element": "way/236470824",
+   "distMi": 0.019
+  },
+  {
+   "id": "ts-osm-n12105276545",
+   "name": "Flying J Travel Center",
+   "brand": "Flying J",
+   "chain": "Flying J",
+   "oldChain": "Independent",
+   "element": "way/223480509",
+   "distMi": 0.022
+  },
+  {
+   "id": "ts-osm-n12108427559",
+   "name": "Pilot Travel Center",
+   "brand": "Pilot",
+   "chain": "Pilot",
+   "oldChain": "Independent",
+   "element": "way/359240195",
+   "distMi": 0.05
+  },
+  {
+   "id": "ts-osm-n12108460715",
+   "name": "Pilot Travel Center",
+   "brand": "Pilot",
+   "chain": "Pilot",
+   "oldChain": "Independent",
+   "element": "way/229353195",
+   "distMi": 0.058
+  },
+  {
+   "id": "ts-osm-n12108463837",
+   "name": "Pilot Travel Center",
+   "brand": "Pilot",
+   "chain": "Pilot",
+   "oldChain": "Independent",
+   "element": "way/1307516725",
+   "distMi": 0.03
+  },
+  {
+   "id": "ts-osm-n12108493180",
+   "name": "Pilot Travel Center",
+   "brand": "Pilot",
+   "chain": "Pilot",
+   "oldChain": "Independent",
+   "element": "way/1307520504",
+   "distMi": 0.026
+  },
+  {
+   "id": "ts-osm-n12108498420",
+   "name": "Pilot Travel Center",
+   "brand": "Pilot",
+   "chain": "Pilot",
+   "oldChain": "Independent",
+   "element": "way/1307520865",
+   "distMi": 0.008
+  },
+  {
+   "id": "ts-osm-n12108503967",
+   "name": "Pilot Travel Center",
+   "brand": "Pilot",
+   "chain": "Pilot",
+   "oldChain": "Independent",
+   "element": "way/220036049",
+   "distMi": 0.013
+  },
+  {
+   "id": "ts-osm-n12108506758",
+   "name": "Pilot Travel Center",
+   "brand": "Pilot",
+   "chain": "Pilot",
+   "oldChain": "Independent",
+   "element": "way/192033417",
+   "distMi": 0.008
+  },
+  {
+   "id": "ts-osm-n12108513407",
+   "name": "Pilot Travel Center",
+   "brand": "Pilot",
+   "chain": "Pilot",
+   "oldChain": "Independent",
+   "element": "way/1307524346",
+   "distMi": 0.034
+  },
+  {
+   "id": "ts-osm-n12108528172",
+   "name": "Pilot Travel Center",
+   "brand": "Pilot",
+   "chain": "Pilot",
+   "oldChain": "Independent",
+   "element": "way/1124744226",
+   "distMi": 0.025
+  },
+  {
+   "id": "ts-osm-n12108528178",
+   "name": "Pilot Travel Center",
+   "brand": "Pilot",
+   "chain": "Pilot",
+   "oldChain": "Independent",
+   "element": "way/265142466",
+   "distMi": 0.014
+  },
+  {
+   "id": "ts-osm-n12109842721",
+   "name": "Pilot Travel Center",
+   "brand": "Pilot",
+   "chain": "Pilot",
+   "oldChain": "Independent",
+   "element": "way/265139080",
+   "distMi": 0.036
+  },
+  {
+   "id": "ts-osm-n12123794743",
+   "name": "Pilot Travel Center",
+   "brand": "Pilot",
+   "chain": "Pilot",
+   "oldChain": "Independent",
+   "element": "way/1309237626",
+   "distMi": 0.026
+  },
+  {
+   "id": "ts-osm-n12125420597",
+   "name": "Flying J Travel Center",
+   "brand": "Flying J",
+   "chain": "Flying J",
+   "oldChain": "Independent",
+   "element": "way/230874854",
+   "distMi": 0.055
+  },
+  {
+   "id": "ts-osm-n12125431045",
+   "name": "Pilot Travel Center",
+   "brand": "Pilot",
+   "chain": "Pilot",
+   "oldChain": "Independent",
+   "element": "way/1309481490",
+   "distMi": 0.019
+  },
+  {
+   "id": "ts-osm-n12125439257",
+   "name": "Flying J Travel Center",
+   "brand": "Flying J",
+   "chain": "Flying J",
+   "oldChain": "Independent",
+   "element": "way/710744494",
+   "distMi": 0.028
+  },
+  {
+   "id": "ts-osm-n12125439976",
+   "name": "Pilot",
+   "brand": "Pilot",
+   "chain": "Pilot",
+   "oldChain": "Independent",
+   "element": "node/12125439975",
+   "distMi": 0.031
+  },
+  {
+   "id": "ts-osm-n12125460175",
+   "name": "Pilot Travel Center",
+   "brand": "Pilot",
+   "chain": "Pilot",
+   "oldChain": "Independent",
+   "element": "way/230877339",
+   "distMi": 0.043
+  },
+  {
+   "id": "ts-osm-n12125480933",
+   "name": "Pilot Travel Center",
+   "brand": "Pilot",
+   "chain": "Pilot",
+   "oldChain": "Independent",
+   "element": "way/220906406",
+   "distMi": 0.006
+  },
+  {
+   "id": "ts-osm-n12125481417",
+   "name": "Pilot Travel Center",
+   "brand": "Pilot",
+   "chain": "Pilot",
+   "oldChain": "Independent",
+   "element": "way/229324452",
+   "distMi": 0.016
+  },
+  {
+   "id": "ts-osm-n12126043893",
+   "name": "Flying J Travel Center",
+   "brand": "Flying J",
+   "chain": "Flying J",
+   "oldChain": "Independent",
+   "element": "way/231122015",
+   "distMi": 0.027
+  },
+  {
+   "id": "ts-osm-n12141543853",
+   "name": "Pilot Travel Center",
+   "brand": "Pilot",
+   "chain": "Pilot",
+   "oldChain": "Independent",
+   "element": "way/1311707908",
+   "distMi": 0.019
+  },
+  {
+   "id": "ts-osm-n12141596248",
+   "name": "Love's Travel Stop",
+   "brand": "Love's",
+   "chain": "Love's",
+   "oldChain": "Independent",
+   "element": "way/1325271264",
+   "distMi": 0.01
+  },
+  {
+   "id": "ts-osm-n12141597546",
+   "name": "TA",
+   "brand": "TA",
+   "chain": "TA",
+   "oldChain": "Independent",
+   "element": "way/162342772",
+   "distMi": 0.054
+  },
+  {
+   "id": "ts-osm-n12141610522",
+   "name": "Petro Stopping Centers",
+   "brand": "Petro",
+   "chain": "Petro",
+   "oldChain": "Independent",
+   "element": "way/99633226",
+   "distMi": 0.093
+  },
+  {
+   "id": "ts-osm-n12141610844",
+   "name": "Road Ranger",
+   "brand": "Road Ranger",
+   "chain": "Road Ranger",
+   "oldChain": "Independent",
+   "element": "way/225053949",
+   "distMi": 0.021
+  },
+  {
+   "id": "ts-osm-n12141833947",
+   "name": "Pilot Travel Center",
+   "brand": "Pilot",
+   "chain": "Pilot",
+   "oldChain": "Independent",
+   "element": "way/1311742005",
+   "distMi": 0.017
+  },
+  {
+   "id": "ts-osm-n12141847658",
+   "name": "Flying J Travel Center",
+   "brand": "Flying J",
+   "chain": "Flying J",
+   "oldChain": "Independent",
+   "element": "way/264992750",
+   "distMi": 0.01
+  },
+  {
+   "id": "ts-osm-n12142736512",
+   "name": "Pilot Travel Center",
+   "brand": "Pilot",
+   "chain": "Pilot",
+   "oldChain": "Independent",
+   "element": "way/261983953",
+   "distMi": 0.01
+  },
+  {
+   "id": "ts-osm-n12142828655",
+   "name": "Flying J Travel Center",
+   "brand": "Flying J",
+   "chain": "Flying J",
+   "oldChain": "Independent",
+   "element": "way/223168329",
+   "distMi": 0.029
+  },
+  {
+   "id": "ts-osm-n12142870255",
+   "name": "Flying J Travel Center",
+   "brand": "Flying J",
+   "chain": "Flying J",
+   "oldChain": "Independent",
+   "element": "way/220510343",
+   "distMi": 0.027
+  },
+  {
+   "id": "ts-osm-n12142878348",
+   "name": "Pilot Travel Center",
+   "brand": "Pilot",
+   "chain": "Pilot",
+   "oldChain": "Independent",
+   "element": "way/225342705",
+   "distMi": 0.062
+  },
+  {
+   "id": "ts-osm-n12142891117",
+   "name": "Pilot Travel Center",
+   "brand": "Pilot",
+   "chain": "Pilot",
+   "oldChain": "Independent",
+   "element": "way/1311862534",
+   "distMi": 0.033
+  },
+  {
+   "id": "ts-osm-n12142892223",
+   "name": "Pilot Travel Center",
+   "brand": "Pilot",
+   "chain": "Pilot",
+   "oldChain": "Independent",
+   "element": "way/236145257",
+   "distMi": 0.019
+  },
+  {
+   "id": "ts-osm-n12142892467",
+   "name": "Flying J Travel Center",
+   "brand": "Flying J",
+   "chain": "Flying J",
+   "oldChain": "Independent",
+   "element": "way/1311868095",
+   "distMi": 0.009
+  },
+  {
+   "id": "ts-osm-n12142898721",
+   "name": "Pilot Travel Center",
+   "brand": "Pilot",
+   "chain": "Pilot",
+   "oldChain": "Independent",
+   "element": "way/1311861335",
+   "distMi": 0.017
+  },
+  {
+   "id": "ts-osm-n12142945469",
+   "name": "Flying J Travel Center",
+   "brand": "Flying J",
+   "chain": "Flying J",
+   "oldChain": "Independent",
+   "element": "way/229353579",
+   "distMi": 0.034
+  },
+  {
+   "id": "ts-osm-n12142950168",
+   "name": "Pilot Travel Center",
+   "brand": "Pilot",
+   "chain": "Pilot",
+   "oldChain": "Independent",
+   "element": "way/220262509",
+   "distMi": 0.001
+  },
+  {
+   "id": "ts-osm-n12142968764",
+   "name": "Pilot Travel Center",
+   "brand": "Pilot",
+   "chain": "Pilot",
+   "oldChain": "Independent",
+   "element": "way/1219873487",
+   "distMi": 0.013
+  },
+  {
+   "id": "ts-osm-n12142979383",
+   "name": "Pilot Travel Center",
+   "brand": "Pilot",
+   "chain": "Pilot",
+   "oldChain": "Independent",
+   "element": "way/1311874918",
+   "distMi": 0.009
+  },
+  {
+   "id": "ts-osm-n12142984816",
+   "name": "Pilot Travel Center",
+   "brand": "Pilot",
+   "chain": "Pilot",
+   "oldChain": "Independent",
+   "element": "way/221632283",
+   "distMi": 0.017
+  },
+  {
+   "id": "ts-osm-n12142988660",
+   "name": "Pilot Travel Center",
+   "brand": "Pilot",
+   "chain": "Pilot",
+   "oldChain": "Independent",
+   "element": "way/225807077",
+   "distMi": 0.017
+  },
+  {
+   "id": "ts-osm-n12163315456",
+   "name": "Pilot Travel Center",
+   "brand": "Pilot",
+   "chain": "Pilot",
+   "oldChain": "Independent",
+   "element": "way/1314143115",
+   "distMi": 0.019
+  },
+  {
+   "id": "ts-osm-n12163321397",
+   "name": "Flying J Travel Center",
+   "brand": "Flying J",
+   "chain": "Flying J",
+   "oldChain": "Independent",
+   "element": "way/1314144169",
+   "distMi": 0.006
+  },
+  {
+   "id": "ts-osm-n12163325524",
+   "name": "Pilot Travel Center",
+   "brand": "Pilot",
+   "chain": "Pilot",
+   "oldChain": "Independent",
+   "element": "way/219706897",
+   "distMi": 0.028
+  },
+  {
+   "id": "ts-osm-n12163330173",
+   "name": "Pilot Travel Center",
+   "brand": "Pilot",
+   "chain": "Pilot",
+   "oldChain": "Independent",
+   "element": "way/230776717",
+   "distMi": 0.029
+  },
+  {
+   "id": "ts-osm-n12163337529",
+   "name": "Pilot Travel Center",
+   "brand": "Pilot",
+   "chain": "Pilot",
+   "oldChain": "Independent",
+   "element": "way/1314144420",
+   "distMi": 0.01
+  },
+  {
+   "id": "ts-osm-n12163821109",
+   "name": "Pilot Travel Center",
+   "brand": "Pilot",
+   "chain": "Pilot",
+   "oldChain": "Independent",
+   "element": "way/236144896",
+   "distMi": 0.004
+  },
+  {
+   "id": "ts-osm-n12163821133",
+   "name": "Pilot Travel Center",
+   "brand": "Pilot",
+   "chain": "Pilot",
+   "oldChain": "Independent",
+   "element": "way/220773570",
+   "distMi": 0.032
+  },
+  {
+   "id": "ts-osm-n12163861904",
+   "name": "Flying J Travel Center",
+   "brand": "Flying J",
+   "chain": "Flying J",
+   "oldChain": "Independent",
+   "element": "way/229468360",
+   "distMi": 0.082
+  },
+  {
+   "id": "ts-osm-n12163961646",
+   "name": "Pilot Travel Center",
+   "brand": "Pilot",
+   "chain": "Pilot",
+   "oldChain": "Independent",
+   "element": "way/220636010",
+   "distMi": 0.036
+  },
+  {
+   "id": "ts-osm-n12163968937",
+   "name": "Pilot Travel Center",
+   "brand": "Pilot",
+   "chain": "Pilot",
+   "oldChain": "Independent",
+   "element": "way/223539707",
+   "distMi": 0.01
+  },
+  {
+   "id": "ts-osm-n12164938378",
+   "name": "Flying J Travel Center",
+   "brand": "Flying J",
+   "chain": "Flying J",
+   "oldChain": "Independent",
+   "element": "way/220739937",
+   "distMi": 0.043
+  },
+  {
+   "id": "ts-osm-n12164940289",
+   "name": "Pilot Travel Center",
+   "brand": "Pilot",
+   "chain": "Pilot",
+   "oldChain": "Independent",
+   "element": "way/1314310201",
+   "distMi": 0.017
+  },
+  {
+   "id": "ts-osm-n12164981845",
+   "name": "Pilot Travel Center",
+   "brand": "Pilot",
+   "chain": "Pilot",
+   "oldChain": "Independent",
+   "element": "way/229324848",
+   "distMi": 0.016
+  },
+  {
+   "id": "ts-osm-n12165008306",
+   "name": "Flying J Travel Center",
+   "brand": "Flying J",
+   "chain": "Flying J",
+   "oldChain": "Independent",
+   "element": "way/223444086",
+   "distMi": 0.026
+  },
+  {
+   "id": "ts-osm-n12165981117",
+   "name": "Pilot Travel Center",
+   "brand": "Pilot",
+   "chain": "Pilot",
+   "oldChain": "Independent",
+   "element": "relation/17761413",
+   "distMi": 0.019
+  },
+  {
+   "id": "ts-osm-n12166000623",
+   "name": "Pilot Travel Center",
+   "brand": "Pilot",
+   "chain": "Pilot",
+   "oldChain": "Independent",
+   "element": "way/230874936",
+   "distMi": 0.015
+  },
+  {
+   "id": "ts-osm-n12167539072",
+   "name": "Pilot Travel Center",
+   "brand": "Pilot",
+   "chain": "Pilot",
+   "oldChain": "Independent",
+   "element": "way/236136533",
+   "distMi": 0.017
+  },
+  {
+   "id": "ts-osm-n12167539890",
+   "name": "Flying J Travel Center",
+   "brand": "Flying J",
+   "chain": "Flying J",
+   "oldChain": "Independent",
+   "element": "way/225053079",
+   "distMi": 0.021
+  },
+  {
+   "id": "ts-osm-n12167559484",
+   "name": "Pilot Travel Center",
+   "brand": "Pilot",
+   "chain": "Pilot",
+   "oldChain": "Independent",
+   "element": "way/686308078",
+   "distMi": 0.024
+  },
+  {
+   "id": "ts-osm-n12167588841",
+   "name": "Pilot Travel Center",
+   "brand": "Pilot",
+   "chain": "Pilot",
+   "oldChain": "Independent",
+   "element": "way/261980583",
+   "distMi": 0.015
+  },
+  {
+   "id": "ts-osm-n12167746093",
+   "name": "Pilot Travel Center",
+   "brand": "Pilot",
+   "chain": "Pilot",
+   "oldChain": "Independent",
+   "element": "way/268190140",
+   "distMi": 0.023
+  },
+  {
+   "id": "ts-osm-n12167751665",
+   "name": "Pilot Travel Center",
+   "brand": "Pilot",
+   "chain": "Pilot",
+   "oldChain": "Independent",
+   "element": "way/223487573",
+   "distMi": 0.018
+  },
+  {
+   "id": "ts-osm-n12167755232",
+   "name": "Flying J Travel Center",
+   "brand": "Flying J",
+   "chain": "Flying J",
+   "oldChain": "Independent",
+   "element": "way/230874094",
+   "distMi": 0.047
+  },
+  {
+   "id": "ts-osm-n12167757578",
+   "name": "Pilot Travel Center",
+   "brand": "Pilot",
+   "chain": "Pilot",
+   "oldChain": "Independent",
+   "element": "way/267333698",
+   "distMi": 0.042
+  },
+  {
+   "id": "ts-osm-n12167758089",
+   "name": "Pilot Travel Center",
+   "brand": "Pilot",
+   "chain": "Pilot",
+   "oldChain": "Independent",
+   "element": "way/223478057",
+   "distMi": 0.046
+  },
+  {
+   "id": "ts-osm-n12167761190",
+   "name": "Pilot Travel Center",
+   "brand": "Pilot",
+   "chain": "Pilot",
+   "oldChain": "Independent",
+   "element": "way/267333787",
+   "distMi": 0.007
+  },
+  {
+   "id": "ts-osm-n12167767486",
+   "name": "Pilot Travel Center",
+   "brand": "Pilot",
+   "chain": "Pilot",
+   "oldChain": "Independent",
+   "element": "way/267333743",
+   "distMi": 0.024
+  },
+  {
+   "id": "ts-osm-n12168329260",
+   "name": "Waspy's Truck Stop",
+   "brand": "Waspy's Truck Stop",
+   "chain": "Waspy's Truck Stop",
+   "oldChain": "Independent",
+   "element": "way/1314665292",
+   "distMi": 0.063
+  },
+  {
+   "id": "ts-osm-n12176564432",
+   "name": "Flying J Travel Center",
+   "brand": "Flying J",
+   "chain": "Flying J",
+   "oldChain": "Independent",
+   "element": "way/225057812",
+   "distMi": 0.041
+  },
+  {
+   "id": "ts-osm-n12196776854",
+   "name": "Pilot Travel Center",
+   "brand": "Pilot",
+   "chain": "Pilot",
+   "oldChain": "Independent",
+   "element": "way/236634914",
+   "distMi": 0.023
+  },
+  {
+   "id": "ts-osm-n12196777073",
+   "name": "Flying J Travel Center",
+   "brand": "Flying J",
+   "chain": "Flying J",
+   "oldChain": "Independent",
+   "element": "way/231127720",
+   "distMi": 0.022
+  },
+  {
+   "id": "ts-osm-n12196779450",
+   "name": "Pilot Travel Center",
+   "brand": "Pilot",
+   "chain": "Pilot",
+   "oldChain": "Independent",
+   "element": "way/225353569",
+   "distMi": 0.058
+  },
+  {
+   "id": "ts-osm-n12196787274",
+   "name": "Flying J Travel Center",
+   "brand": "Flying J",
+   "chain": "Flying J",
+   "oldChain": "Independent",
+   "element": "way/231126396",
+   "distMi": 0.044
+  },
+  {
+   "id": "ts-osm-n12196789223",
+   "name": "Pilot Travel Center",
+   "brand": "Pilot",
+   "chain": "Pilot",
+   "oldChain": "Independent",
+   "element": "way/1317853096",
+   "distMi": 0.01
+  },
+  {
+   "id": "ts-osm-n12196885442",
+   "name": "Flying J Travel Center",
+   "brand": "Flying J",
+   "chain": "Flying J",
+   "oldChain": "Independent",
+   "element": "way/230484018",
+   "distMi": 0.017
+  },
+  {
+   "id": "ts-osm-n12196886495",
+   "name": "Pilot Travel Center",
+   "brand": "Pilot",
+   "chain": "Pilot",
+   "oldChain": "Independent",
+   "element": "way/236635041",
+   "distMi": 0.029
+  },
+  {
+   "id": "ts-osm-n12196886778",
+   "name": "Flying J Travel Center",
+   "brand": "Flying J",
+   "chain": "Flying J",
+   "oldChain": "Independent",
+   "element": "way/230484835",
+   "distMi": 0.055
+  },
+  {
+   "id": "ts-osm-n12196889391",
+   "name": "Pilot Travel Center",
+   "brand": "Pilot",
+   "chain": "Pilot",
+   "oldChain": "Independent",
+   "element": "way/268180191",
+   "distMi": 0.013
+  },
+  {
+   "id": "ts-osm-n12196893862",
+   "name": "Pilot Travel Center",
+   "brand": "Pilot",
+   "chain": "Pilot",
+   "oldChain": "Independent",
+   "element": "way/236741010",
+   "distMi": 0.011
+  },
+  {
+   "id": "ts-osm-n12196913271",
+   "name": "Pilot Travel Center",
+   "brand": "Pilot",
+   "chain": "Pilot",
+   "oldChain": "Independent",
+   "element": "way/268184389",
+   "distMi": 0.014
+  },
+  {
+   "id": "ts-osm-n12196913315",
+   "name": "Flying J Travel Center",
+   "brand": "Flying J",
+   "chain": "Flying J",
+   "oldChain": "Independent",
+   "element": "way/230485298",
+   "distMi": 0.044
+  },
+  {
+   "id": "ts-osm-n12196917923",
+   "name": "Pilot Travel Center",
+   "brand": "Pilot",
+   "chain": "Pilot",
+   "oldChain": "Independent",
+   "element": "way/1317876389",
+   "distMi": 0.002
+  },
+  {
+   "id": "ts-osm-n12196922650",
+   "name": "Pilot Travel Center",
+   "brand": "Pilot",
+   "chain": "Pilot",
+   "oldChain": "Independent",
+   "element": "way/911947406",
+   "distMi": 0.03
+  },
+  {
+   "id": "ts-osm-n12196924024",
+   "name": "Pilot Travel Center",
+   "brand": "Pilot",
+   "chain": "Pilot",
+   "oldChain": "Independent",
+   "element": "way/1317873769",
+   "distMi": 0.005
+  },
+  {
+   "id": "ts-osm-n12196935806",
+   "name": "Pilot Travel Center",
+   "brand": "Pilot",
+   "chain": "Pilot",
+   "oldChain": "Independent",
+   "element": "way/1210215211",
+   "distMi": 0.019
+  },
+  {
+   "id": "ts-osm-n12196938260",
+   "name": "Pilot Travel Center",
+   "brand": "Pilot",
+   "chain": "Pilot",
+   "oldChain": "Independent",
+   "element": "way/1116156721",
+   "distMi": 0.043
+  },
+  {
+   "id": "ts-osm-n12196938774",
+   "name": "Flying J Travel Center",
+   "brand": "Flying J",
+   "chain": "Flying J",
+   "oldChain": "Independent",
+   "element": "way/220072524",
+   "distMi": 0.05
+  },
+  {
+   "id": "ts-osm-n12196941378",
+   "name": "Pilot Travel Center",
+   "brand": "Pilot",
+   "chain": "Pilot",
+   "oldChain": "Independent",
+   "element": "way/236145342",
+   "distMi": 0.041
+  },
+  {
+   "id": "ts-osm-n12197860374",
+   "name": "Flying J Travel Center",
+   "brand": "Flying J",
+   "chain": "Flying J",
+   "oldChain": "Independent",
+   "element": "way/220070594",
+   "distMi": 0.051
+  },
+  {
+   "id": "ts-osm-n12197866854",
+   "name": "Pilot Travel Center",
+   "brand": "Pilot",
+   "chain": "Pilot",
+   "oldChain": "Independent",
+   "element": "way/261971684",
+   "distMi": 0.015
+  },
+  {
+   "id": "ts-osm-n12197880513",
+   "name": "Pilot Travel Center",
+   "brand": "Pilot",
+   "chain": "Pilot",
+   "oldChain": "Independent",
+   "element": "way/264996048",
+   "distMi": 0.022
+  },
+  {
+   "id": "ts-osm-n12201391314",
+   "name": "Flying J Travel Center",
+   "brand": "Flying J",
+   "chain": "Flying J",
+   "oldChain": "Independent",
+   "element": "way/229355777",
+   "distMi": 0.029
+  },
+  {
+   "id": "ts-osm-n12201400717",
+   "name": "Pilot Travel Center",
+   "brand": "Pilot",
+   "chain": "Pilot",
+   "oldChain": "Independent",
+   "element": "way/1318372564",
+   "distMi": 0.006
+  },
+  {
+   "id": "ts-osm-n12201410403",
+   "name": "Pilot Travel Center",
+   "brand": "Pilot",
+   "chain": "Pilot",
+   "oldChain": "Independent",
+   "element": "way/1318369815",
+   "distMi": 0.016
+  },
+  {
+   "id": "ts-osm-n12201412313",
+   "name": "Pilot Travel Center",
+   "brand": "Pilot",
+   "chain": "Pilot",
+   "oldChain": "Independent",
+   "element": "way/1318371428",
+   "distMi": 0.018
+  },
+  {
+   "id": "ts-osm-n12201424104",
+   "name": "Flying J Travel Center",
+   "brand": "Flying J",
+   "chain": "Flying J",
+   "oldChain": "Independent",
+   "element": "way/403542849",
+   "distMi": 0.024
+  },
+  {
+   "id": "ts-osm-n12201430396",
+   "name": "Pilot Travel Center",
+   "brand": "Pilot",
+   "chain": "Pilot",
+   "oldChain": "Independent",
+   "element": "way/292983026",
+   "distMi": 0.036
+  },
+  {
+   "id": "ts-osm-n12201853762",
+   "name": "Pilot Travel Center",
+   "brand": "Pilot",
+   "chain": "Pilot",
+   "oldChain": "Independent",
+   "element": "way/291533759",
+   "distMi": 0.027
+  },
+  {
+   "id": "ts-osm-n12201859933",
+   "name": "Flying J Travel Center",
+   "brand": "Flying J",
+   "chain": "Flying J",
+   "oldChain": "Independent",
+   "element": "way/219424140",
+   "distMi": 0.042
+  },
+  {
+   "id": "ts-osm-n12201883802",
+   "name": "Pilot Travel Center",
+   "brand": "Pilot",
+   "chain": "Pilot",
+   "oldChain": "Independent",
+   "element": "way/291653927",
+   "distMi": 0.032
+  },
+  {
+   "id": "ts-osm-n12201896119",
+   "name": "Pilot Travel Center",
+   "brand": "Pilot",
+   "chain": "Pilot",
+   "oldChain": "Independent",
+   "element": "way/1234079333",
+   "distMi": 0.01
+  },
+  {
+   "id": "ts-osm-n12201896121",
+   "name": "Pilot Travel Center",
+   "brand": "Pilot",
+   "chain": "Pilot",
+   "oldChain": "Independent",
+   "element": "way/1257558321",
+   "distMi": 0.024
+  },
+  {
+   "id": "ts-osm-n12222214178",
+   "name": "Pilot Travel Center",
+   "brand": "Pilot",
+   "chain": "Pilot",
+   "oldChain": "Independent",
+   "element": "way/1320726527",
+   "distMi": 0.01
+  },
+  {
+   "id": "ts-osm-n12222290886",
+   "name": "Flying J Travel Center",
+   "brand": "Flying J",
+   "chain": "Flying J",
+   "oldChain": "Independent",
+   "element": "way/229353630",
+   "distMi": 0.003
+  },
+  {
+   "id": "ts-osm-n12222299008",
+   "name": "Flying J Travel Center",
+   "brand": "Flying J",
+   "chain": "Flying J",
+   "oldChain": "Independent",
+   "element": "way/265138668",
+   "distMi": 0.005
+  },
+  {
+   "id": "ts-osm-n12222314919",
+   "name": "Pilot Travel Center",
+   "brand": "Pilot",
+   "chain": "Pilot",
+   "oldChain": "Independent",
+   "element": "way/1306282793",
+   "distMi": 0.022
+  },
+  {
+   "id": "ts-osm-n12222329265",
+   "name": "Pilot Travel Center",
+   "brand": "Pilot",
+   "chain": "Pilot",
+   "oldChain": "Independent",
+   "element": "way/229319779",
+   "distMi": 0.022
+  },
+  {
+   "id": "ts-osm-n12222369331",
+   "name": "Flying J Travel Center",
+   "brand": "Flying J",
+   "chain": "Flying J",
+   "oldChain": "Independent",
+   "element": "way/230775837",
+   "distMi": 0.065
+  },
+  {
+   "id": "ts-osm-n12222372692",
+   "name": "Flying J Travel Center",
+   "brand": "Flying J",
+   "chain": "Flying J",
+   "oldChain": "Independent",
+   "element": "way/1018879843",
+   "distMi": 0.024
+  },
+  {
+   "id": "ts-osm-n12222375214",
+   "name": "Pilot Travel Center",
+   "brand": "Pilot",
+   "chain": "Pilot",
+   "oldChain": "Independent",
+   "element": "way/1096402673",
+   "distMi": 0.026
+  },
+  {
+   "id": "ts-osm-n12234377261",
+   "name": "Flying J Travel Center",
+   "brand": "Flying J",
+   "chain": "Flying J",
+   "oldChain": "Independent",
+   "element": "way/236124657",
+   "distMi": 0.044
+  },
+  {
+   "id": "ts-osm-n12234385026",
+   "name": "Pilot Travel Center",
+   "brand": "Pilot",
+   "chain": "Pilot",
+   "oldChain": "Independent",
+   "element": "way/226934073",
+   "distMi": 0.012
+  },
+  {
+   "id": "ts-osm-n12234391042",
+   "name": "Pilot Travel Center",
+   "brand": "Pilot",
+   "chain": "Pilot",
+   "oldChain": "Independent",
+   "element": "way/1322072228",
+   "distMi": 0.021
+  },
+  {
+   "id": "ts-osm-n12234395737",
+   "name": "Pilot",
+   "brand": "Pilot",
+   "chain": "Pilot",
+   "oldChain": "Independent",
+   "element": "way/226827512",
+   "distMi": 0.002
+  },
+  {
+   "id": "ts-osm-n12234396498",
+   "name": "Flying J Travel Center",
+   "brand": "Flying J",
+   "chain": "Flying J",
+   "oldChain": "Independent",
+   "element": "way/220375980",
+   "distMi": 0.025
+  },
+  {
+   "id": "ts-osm-n12234399834",
+   "name": "Flying J Travel Plaza",
+   "brand": "Flying J",
+   "chain": "Flying J",
+   "oldChain": "Independent",
+   "element": "way/236133456",
+   "distMi": 0.002
+  },
+  {
+   "id": "ts-osm-n12234416391",
+   "name": "Pilot Travel Center",
+   "brand": "Pilot",
+   "chain": "Pilot",
+   "oldChain": "Independent",
+   "element": "way/267159747",
+   "distMi": 0.026
+  },
+  {
+   "id": "ts-osm-n12234417745",
+   "name": "Pilot Travel Center",
+   "brand": "Pilot",
+   "chain": "Pilot",
+   "oldChain": "Independent",
+   "element": "way/267162028",
+   "distMi": 0.023
+  },
+  {
+   "id": "ts-osm-n12234419191",
+   "name": "Pilot Travel Center",
+   "brand": "Pilot",
+   "chain": "Pilot",
+   "oldChain": "Independent",
+   "element": "way/220037943",
+   "distMi": 0.019
+  },
+  {
+   "id": "ts-osm-n12234428909",
+   "name": "Pilot Travel Center",
+   "brand": "Pilot",
+   "chain": "Pilot",
+   "oldChain": "Independent",
+   "element": "way/132733836",
+   "distMi": 0.067
+  },
+  {
+   "id": "ts-osm-n12234432927",
+   "name": "Pilot Travel Center",
+   "brand": "Pilot",
+   "chain": "Pilot",
+   "oldChain": "Independent",
+   "element": "way/263302698",
+   "distMi": 0.007
+  },
+  {
+   "id": "ts-osm-n12234434561",
+   "name": "Flying J Travel Center",
+   "brand": "Flying J",
+   "chain": "Flying J",
+   "oldChain": "Independent",
+   "element": "way/231121233",
+   "distMi": 0.037
+  },
+  {
+   "id": "ts-osm-n12234444043",
+   "name": "Flying J Travel Center",
+   "brand": "Flying J",
+   "chain": "Flying J",
+   "oldChain": "Independent",
+   "element": "way/231120261",
+   "distMi": 0.042
+  },
+  {
+   "id": "ts-osm-n12244378973",
+   "name": "Flying J Travel Center",
+   "brand": "Flying J",
+   "chain": "Flying J",
+   "oldChain": "Independent",
+   "element": "way/231121590",
+   "distMi": 0.054
+  },
+  {
+   "id": "ts-osm-n12244394839",
+   "name": "Pilot Travel Center",
+   "brand": "Pilot",
+   "chain": "Pilot",
+   "oldChain": "Independent",
+   "element": "way/1323210315",
+   "distMi": 0.01
+  },
+  {
+   "id": "ts-osm-n12244406583",
+   "name": "Pilot Travel Center",
+   "brand": "Pilot",
+   "chain": "Pilot",
+   "oldChain": "Independent",
+   "element": "way/220731476",
+   "distMi": 0.005
+  },
+  {
+   "id": "ts-osm-n12244438323",
+   "name": "Pilot Travel Center",
+   "brand": "Pilot",
+   "chain": "Pilot",
+   "oldChain": "Independent",
+   "element": "way/292983578",
+   "distMi": 0.046
+  },
+  {
+   "id": "ts-osm-n12244438325",
+   "name": "Pilot Travel Center",
+   "brand": "Pilot",
+   "chain": "Pilot",
+   "oldChain": "Independent",
+   "element": "way/320429517",
+   "distMi": 0.014
+  },
+  {
+   "id": "ts-osm-n12244506635",
+   "name": "Pilot Travel Center",
+   "brand": "Pilot",
+   "chain": "Pilot",
+   "oldChain": "Independent",
+   "element": "way/225804000",
+   "distMi": 0.005
+  },
+  {
+   "id": "ts-osm-n12244508705",
+   "name": "Pilot Travel Center",
+   "brand": "Pilot",
+   "chain": "Pilot",
+   "oldChain": "Independent",
+   "element": "way/225804797",
+   "distMi": 0.047
+  },
+  {
+   "id": "ts-osm-n12244509194",
+   "name": "Pilot Travel Center",
+   "brand": "Pilot",
+   "chain": "Pilot",
+   "oldChain": "Independent",
+   "element": "way/291659968",
+   "distMi": 0.012
+  },
+  {
+   "id": "ts-osm-n12245905652",
+   "name": "Pilot Travel Center",
+   "brand": "Pilot",
+   "chain": "Pilot",
+   "oldChain": "Independent",
+   "element": "way/236144485",
+   "distMi": 0.01
+  },
+  {
+   "id": "ts-osm-n12245905654",
+   "name": "Pilot Travel Center",
+   "brand": "Pilot",
+   "chain": "Pilot",
+   "oldChain": "Independent",
+   "element": "way/220889017",
+   "distMi": 0.019
+  },
+  {
+   "id": "ts-osm-n12245917288",
+   "name": "Pilot Travel Center",
+   "brand": "Pilot",
+   "chain": "Pilot",
+   "oldChain": "Independent",
+   "element": "way/236635974",
+   "distMi": 0.023
+  },
+  {
+   "id": "ts-osm-n12245938290",
+   "name": "Flying J Travel Center",
+   "brand": "Flying J",
+   "chain": "Flying J",
+   "oldChain": "Independent",
+   "element": "way/219429219",
+   "distMi": 0.007
+  },
+  {
+   "id": "ts-osm-n12245954906",
+   "name": "Pilot Travel Center",
+   "brand": "Pilot",
+   "chain": "Pilot",
+   "oldChain": "Independent",
+   "element": "way/220733376",
+   "distMi": 0.0
+  },
+  {
+   "id": "ts-osm-n12245969969",
+   "name": "Pilot Travel Center",
+   "brand": "Pilot",
+   "chain": "Pilot",
+   "oldChain": "Independent",
+   "element": "way/1323375944",
+   "distMi": 0.039
+  },
+  {
+   "id": "ts-osm-n12245974605",
+   "name": "Pilot Travel Center",
+   "brand": "Pilot",
+   "chain": "Pilot",
+   "oldChain": "Independent",
+   "element": "way/1323376528",
+   "distMi": 0.023
+  },
+  {
+   "id": "ts-osm-n12245977917",
+   "name": "Pilot Travel Center",
+   "brand": "Pilot",
+   "chain": "Pilot",
+   "oldChain": "Independent",
+   "element": "way/1323376819",
+   "distMi": 0.032
+  },
+  {
+   "id": "ts-osm-n12245979018",
+   "name": "Pilot Travel Center",
+   "brand": "Pilot",
+   "chain": "Pilot",
+   "oldChain": "Independent",
+   "element": "way/1323376981",
+   "distMi": 0.02
+  },
+  {
+   "id": "ts-osm-n12246016763",
+   "name": "Pilot Travel Center",
+   "brand": "Pilot",
+   "chain": "Pilot",
+   "oldChain": "Independent",
+   "element": "way/220915819",
+   "distMi": 0.036
+  },
+  {
+   "id": "ts-osm-n12246017425",
+   "name": "Pilot Travel Center",
+   "brand": "Pilot",
+   "chain": "Pilot",
+   "oldChain": "Independent",
+   "element": "way/220514430",
+   "distMi": 0.027
+  },
+  {
+   "id": "ts-osm-n12246017428",
+   "name": "Pilot",
+   "brand": "Pilot",
+   "chain": "Pilot",
+   "oldChain": "Independent",
+   "element": "way/220644703",
+   "distMi": 0.001
+  },
+  {
+   "id": "ts-osm-n12246061065",
+   "name": "Flying J Travel Center",
+   "brand": "Flying J",
+   "chain": "Flying J",
+   "oldChain": "Independent",
+   "element": "way/229625061",
+   "distMi": 0.066
+  },
+  {
+   "id": "ts-osm-n12246062024",
+   "name": "Pilot Travel Center",
+   "brand": "Pilot",
+   "chain": "Pilot",
+   "oldChain": "Independent",
+   "element": "way/229625110",
+   "distMi": 0.036
+  },
+  {
+   "id": "ts-osm-n12246068062",
+   "name": "Flying J Travel Center",
+   "brand": "Flying J",
+   "chain": "Flying J",
+   "oldChain": "Independent",
+   "element": "way/236125438",
+   "distMi": 0.059
+  },
+  {
+   "id": "ts-osm-n12246073731",
+   "name": "Flying J Travel Center",
+   "brand": "Flying J",
+   "chain": "Flying J",
+   "oldChain": "Independent",
+   "element": "way/220794339",
+   "distMi": 0.031
+  },
+  {
+   "id": "ts-osm-n12246076169",
+   "name": "Pilot Travel Center",
+   "brand": "Pilot",
+   "chain": "Pilot",
+   "oldChain": "Independent",
+   "element": "way/265727452",
+   "distMi": 0.04
+  },
+  {
+   "id": "ts-osm-n12247101271",
+   "name": "Pilot Travel Center",
+   "brand": "Pilot",
+   "chain": "Pilot",
+   "oldChain": "Independent",
+   "element": "way/264706874",
+   "distMi": 0.014
+  },
+  {
+   "id": "ts-osm-n12247114364",
+   "name": "Pilot Travel Center",
+   "brand": "Pilot",
+   "chain": "Pilot",
+   "oldChain": "Independent",
+   "element": "way/219822811",
+   "distMi": 0.012
+  },
+  {
+   "id": "ts-osm-n12247116687",
+   "name": "Pilot Travel Center",
+   "brand": "Pilot",
+   "chain": "Pilot",
+   "oldChain": "Independent",
+   "element": "way/267333874",
+   "distMi": 0.027
+  },
+  {
+   "id": "ts-osm-n12247130115",
+   "name": "Pilot Travel Center",
+   "brand": "Pilot",
+   "chain": "Pilot",
+   "oldChain": "Independent",
+   "element": "way/1323498519",
+   "distMi": 0.009
+  },
+  {
+   "id": "ts-osm-n12247130145",
+   "name": "Pilot Travel Center",
+   "brand": "Pilot",
+   "chain": "Pilot",
+   "oldChain": "Independent",
+   "element": "way/264710166",
+   "distMi": 0.032
+  },
+  {
+   "id": "ts-osm-n12247138902",
+   "name": "Flying J Travel Center",
+   "brand": "Flying J",
+   "chain": "Flying J",
+   "oldChain": "Independent",
+   "element": "way/225871953",
+   "distMi": 0.03
+  },
+  {
+   "id": "ts-osm-n12247143993",
+   "name": "Pilot Travel Center",
+   "brand": "Pilot",
+   "chain": "Pilot",
+   "oldChain": "Independent",
+   "element": "way/1323499615",
+   "distMi": 0.014
+  },
+  {
+   "id": "ts-osm-n12247148958",
+   "name": "Pilot Travel Center",
+   "brand": "Pilot",
+   "chain": "Pilot",
+   "oldChain": "Independent",
+   "element": "way/1107563506",
+   "distMi": 0.011
+  },
+  {
+   "id": "ts-osm-n12247149678",
+   "name": "Flying J Travel Center",
+   "brand": "Flying J",
+   "chain": "Flying J",
+   "oldChain": "Independent",
+   "element": "way/220637817",
+   "distMi": 0.037
+  },
+  {
+   "id": "ts-osm-n12247150498",
+   "name": "Pilot Travel Center",
+   "brand": "Pilot",
+   "chain": "Pilot",
+   "oldChain": "Independent",
+   "element": "way/1309969954",
+   "distMi": 0.019
+  },
+  {
+   "id": "ts-osm-n12247150994",
+   "name": "Pilot Travel Center",
+   "brand": "Pilot",
+   "chain": "Pilot",
+   "oldChain": "Independent",
+   "element": "way/220548274",
+   "distMi": 0.031
+  },
+  {
+   "id": "ts-osm-n12247157982",
+   "name": "Pilot Travel Center",
+   "brand": "Pilot",
+   "chain": "Pilot",
+   "oldChain": "Independent",
+   "element": "way/487061375",
+   "distMi": 0.003
+  },
+  {
+   "id": "ts-osm-n12247171679",
+   "name": "Flying J Travel Center",
+   "brand": "Flying J",
+   "chain": "Flying J",
+   "oldChain": "Independent",
+   "element": "way/236120077",
+   "distMi": 0.047
+  },
+  {
+   "id": "ts-osm-n12247186308",
+   "name": "Flying J Travel Center",
+   "brand": "Flying J",
+   "chain": "Flying J",
+   "oldChain": "Independent",
+   "element": "way/1107452401",
+   "distMi": 0.064
+  },
+  {
+   "id": "ts-osm-n12247200214",
+   "name": "Pilot Travel Center",
+   "brand": "Pilot",
+   "chain": "Pilot",
+   "oldChain": "Independent",
+   "element": "way/1323508621",
+   "distMi": 0.007
+  },
+  {
+   "id": "ts-osm-n12247219305",
+   "name": "Pilot Travel Center",
+   "brand": "Pilot",
+   "chain": "Pilot",
+   "oldChain": "Independent",
+   "element": "way/220522190",
+   "distMi": 0.038
+  },
+  {
+   "id": "ts-osm-n12247974196",
+   "name": "Love's Travel Stop",
+   "brand": "Love's",
+   "chain": "Love's",
+   "oldChain": "Independent",
+   "element": "way/1323594164",
+   "distMi": 0.049
+  },
+  {
+   "id": "ts-osm-n12248066469",
+   "name": "Love's Travel Stop",
+   "brand": "Love's",
+   "chain": "Love's",
+   "oldChain": "Independent",
+   "element": "way/1172586865",
+   "distMi": 0.005
+  },
+  {
+   "id": "ts-osm-n12248084961",
+   "name": "Love's Travel Stop",
+   "brand": "Love's",
+   "chain": "Love's",
+   "oldChain": "Independent",
+   "element": "way/1323594357",
+   "distMi": 0.012
+  },
+  {
+   "id": "ts-osm-n12248092002",
+   "name": "Love's Travel Stop",
+   "brand": "Love's",
+   "chain": "Love's",
+   "oldChain": "Independent",
+   "element": "way/1323593920",
+   "distMi": 0.005
+  },
+  {
+   "id": "ts-osm-n12248764507",
+   "name": "Love's Travel Stop",
+   "brand": "Love's",
+   "chain": "Love's",
+   "oldChain": "Independent",
+   "element": "way/1323670574",
+   "distMi": 0.014
+  },
+  {
+   "id": "ts-osm-n12248775507",
+   "name": "Love's Travel Stop",
+   "brand": "Love's",
+   "chain": "Love's",
+   "oldChain": "Independent",
+   "element": "way/226296154",
+   "distMi": 0.008
+  },
+  {
+   "id": "ts-osm-n12248860765",
+   "name": "Love's Travel Stop",
+   "brand": "Love's",
+   "chain": "Love's",
+   "oldChain": "Independent",
+   "element": "way/225718028",
+   "distMi": 0.048
+  },
+  {
+   "id": "ts-osm-n12248878234",
+   "name": "Love's Travel Stop",
+   "brand": "Love's",
+   "chain": "Love's",
+   "oldChain": "Independent",
+   "element": "way/1323684916",
+   "distMi": 0.009
+  },
+  {
+   "id": "ts-osm-n12248905550",
+   "name": "Love's Travel Stop",
+   "brand": "Love's",
+   "chain": "Love's",
+   "oldChain": "Independent",
+   "element": "way/1323685508",
+   "distMi": 0.02
+  },
+  {
+   "id": "ts-osm-n12248905575",
+   "name": "Love's Travel Stop",
+   "brand": "Love's",
+   "chain": "Love's",
+   "oldChain": "Independent",
+   "element": "way/226291982",
+   "distMi": 0.029
+  },
+  {
+   "id": "ts-osm-n12248906221",
+   "name": "Love's Travel Stop",
+   "brand": "Love's",
+   "chain": "Love's",
+   "oldChain": "Independent",
+   "element": "way/1027163794",
+   "distMi": 0.024
+  },
+  {
+   "id": "ts-osm-n12248926086",
+   "name": "Love's Travel Stop",
+   "brand": "Love's",
+   "chain": "Love's",
+   "oldChain": "Independent",
+   "element": "way/1323686606",
+   "distMi": 0.023
+  },
+  {
+   "id": "ts-osm-n12249853975",
+   "name": "Love's Travel Stop",
+   "brand": "Love's",
+   "chain": "Love's",
+   "oldChain": "Independent",
+   "element": "way/915903246",
+   "distMi": 0.051
+  },
+  {
+   "id": "ts-osm-n12249854436",
+   "name": "Love's Travel Stop",
+   "brand": "Love's",
+   "chain": "Love's",
+   "oldChain": "Independent",
+   "element": "way/226181120",
+   "distMi": 0.028
+  },
+  {
+   "id": "ts-osm-n12249854472",
+   "name": "Love's Travel Stop",
+   "brand": "Love's",
+   "chain": "Love's",
+   "oldChain": "Independent",
+   "element": "way/410034821",
+   "distMi": 0.016
+  },
+  {
+   "id": "ts-osm-n12249875116",
+   "name": "Love's Travel Stop",
+   "brand": "Love's",
+   "chain": "Love's",
+   "oldChain": "Independent",
+   "element": "way/1323783780",
+   "distMi": 0.035
+  },
+  {
+   "id": "ts-osm-n12249892107",
+   "name": "Love's Travel Stop",
+   "brand": "Love's",
+   "chain": "Love's",
+   "oldChain": "Independent",
+   "element": "way/1323784308",
+   "distMi": 0.011
+  },
+  {
+   "id": "ts-osm-n12249895588",
+   "name": "Love's Travel Stop",
+   "brand": "Love's",
+   "chain": "Love's",
+   "oldChain": "Independent",
+   "element": "way/1323785949",
+   "distMi": 0.061
+  },
+  {
+   "id": "ts-osm-n12249919326",
+   "name": "Love's Travel Stop",
+   "brand": "Love's",
+   "chain": "Love's",
+   "oldChain": "Independent",
+   "element": "way/1323787423",
+   "distMi": 0.021
+  },
+  {
+   "id": "ts-osm-n12250797499",
+   "name": "Love's Travel Stop",
+   "brand": "Love's",
+   "chain": "Love's",
+   "oldChain": "Independent",
+   "element": "way/1392446773",
+   "distMi": 0.042
+  },
+  {
+   "id": "ts-osm-n12250804272",
+   "name": "Love's Travel Stop",
+   "brand": "Love's",
+   "chain": "Love's",
+   "oldChain": "Independent",
+   "element": "way/1323897096",
+   "distMi": 0.014
+  },
+  {
+   "id": "ts-osm-n12250807028",
+   "name": "Love's Travel Stop",
+   "brand": "Love's",
+   "chain": "Love's",
+   "oldChain": "Independent",
+   "element": "way/220778963",
+   "distMi": 0.019
+  },
+  {
+   "id": "ts-osm-n12250820903",
+   "name": "Love's Travel Stop",
+   "brand": "Love's",
+   "chain": "Love's",
+   "oldChain": "Independent",
+   "element": "way/1323897890",
+   "distMi": 0.01
+  },
+  {
+   "id": "ts-osm-n12250823527",
+   "name": "Love's Travel Stop",
+   "brand": "Love's",
+   "chain": "Love's",
+   "oldChain": "Independent",
+   "element": "way/1110610071",
+   "distMi": 0.025
+  },
+  {
+   "id": "ts-osm-n12250828077",
+   "name": "Love's Travel Stop",
+   "brand": "Love's",
+   "chain": "Love's",
+   "oldChain": "Independent",
+   "element": "way/922944850",
+   "distMi": 0.014
+  },
+  {
+   "id": "ts-osm-n12250837342",
+   "name": "Love's Travel Stop",
+   "brand": "Love's",
+   "chain": "Love's",
+   "oldChain": "Independent",
+   "element": "way/1323900552",
+   "distMi": 0.011
+  },
+  {
+   "id": "ts-osm-n12250837355",
+   "name": "Love's Travel Stop",
+   "brand": "Love's",
+   "chain": "Love's",
+   "oldChain": "Independent",
+   "element": "way/1323901078",
+   "distMi": 0.018
+  },
+  {
+   "id": "ts-osm-n12250841839",
+   "name": "Love's Travel Stop",
+   "brand": "Love's",
+   "chain": "Love's",
+   "oldChain": "Independent",
+   "element": "way/1323902315",
+   "distMi": 0.044
+  },
+  {
+   "id": "ts-osm-n12250841863",
+   "name": "Love's Travel Stop",
+   "brand": "Love's",
+   "chain": "Love's",
+   "oldChain": "Independent",
+   "element": "way/225808569",
+   "distMi": 0.049
+  },
+  {
+   "id": "ts-osm-n12250857141",
+   "name": "Love's Travel Stop",
+   "brand": "Love's",
+   "chain": "Love's",
+   "oldChain": "Independent",
+   "element": "way/225344800",
+   "distMi": 0.01
+  },
+  {
+   "id": "ts-osm-n12250858697",
+   "name": "Love's Travel Stop",
+   "brand": "Love's",
+   "chain": "Love's",
+   "oldChain": "Independent",
+   "element": "way/1323905622",
+   "distMi": 0.03
+  },
+  {
+   "id": "ts-osm-n12250863585",
+   "name": "Love's Travel Stop",
+   "brand": "Love's",
+   "chain": "Love's",
+   "oldChain": "Independent",
+   "element": "way/1323903306",
+   "distMi": 0.03
+  },
+  {
+   "id": "ts-osm-n12250887406",
+   "name": "Love's Travel Stop",
+   "brand": "Love's",
+   "chain": "Love's",
+   "oldChain": "Independent",
+   "element": "way/1272501810",
+   "distMi": 0.004
+  },
+  {
+   "id": "ts-osm-n12250901099",
+   "name": "Love's Travel Stop",
+   "brand": "Love's",
+   "chain": "Love's",
+   "oldChain": "Independent",
+   "element": "way/226296851",
+   "distMi": 0.023
+  },
+  {
+   "id": "ts-osm-n12250906517",
+   "name": "Love's",
+   "brand": "Love's",
+   "chain": "Love's",
+   "oldChain": "Independent",
+   "element": "way/1323907092",
+   "distMi": 0.002
+  },
+  {
+   "id": "ts-osm-n12250917685",
+   "name": "Love's Travel Stop",
+   "brand": "Love's",
+   "chain": "Love's",
+   "oldChain": "Independent",
+   "element": "way/226183424",
+   "distMi": 0.026
+  },
+  {
+   "id": "ts-osm-n12250928473",
+   "name": "Love's Travel Stop",
+   "brand": "Love's",
+   "chain": "Love's",
+   "oldChain": "Independent",
+   "element": "way/1323912912",
+   "distMi": 0.045
+  },
+  {
+   "id": "ts-osm-n12250931454",
+   "name": "Love's Travel Stop",
+   "brand": "Love's",
+   "chain": "Love's",
+   "oldChain": "Independent",
+   "element": "way/1323914655",
+   "distMi": 0.018
+  },
+  {
+   "id": "ts-osm-n12250971371",
+   "name": "Love's Travel Stop",
+   "brand": "Love's",
+   "chain": "Love's",
+   "oldChain": "Independent",
+   "element": "way/1323916114",
+   "distMi": 0.013
+  },
+  {
+   "id": "ts-osm-n12250971551",
+   "name": "Love's Travel Stop",
+   "brand": "Love's",
+   "chain": "Love's",
+   "oldChain": "Independent",
+   "element": "way/1306689877",
+   "distMi": 0.032
+  },
+  {
+   "id": "ts-osm-n12250977928",
+   "name": "Love's Travel Stop",
+   "brand": "Love's",
+   "chain": "Love's",
+   "oldChain": "Independent",
+   "element": "way/1323915756",
+   "distMi": 0.066
+  },
+  {
+   "id": "ts-osm-n12250980656",
+   "name": "Love's Travel Stop",
+   "brand": "Love's",
+   "chain": "Love's",
+   "oldChain": "Independent",
+   "element": "way/984195599",
+   "distMi": 0.022
+  },
+  {
+   "id": "ts-osm-n12250980685",
+   "name": "Love's Travel Stop",
+   "brand": "Love's",
+   "chain": "Love's",
+   "oldChain": "Independent",
+   "element": "way/1323919755",
+   "distMi": 0.01
+  },
+  {
+   "id": "ts-osm-n12250980834",
+   "name": "Love's Travel Stop",
+   "brand": "Love's",
+   "chain": "Love's",
+   "oldChain": "Independent",
+   "element": "way/1323915948",
+   "distMi": 0.034
+  },
+  {
+   "id": "ts-osm-n12250989100",
+   "name": "Love's Travel Stop",
+   "brand": "Love's",
+   "chain": "Love's",
+   "oldChain": "Independent",
+   "element": "way/1323917444",
+   "distMi": 0.002
+  },
+  {
+   "id": "ts-osm-n12250999994",
+   "name": "Love's Travel Stop",
+   "brand": "Love's",
+   "chain": "Love's",
+   "oldChain": "Independent",
+   "element": "way/225729011",
+   "distMi": 0.037
+  },
+  {
+   "id": "ts-osm-n12251002349",
+   "name": "Love's Travel Stop",
+   "brand": "Love's",
+   "chain": "Love's",
+   "oldChain": "Independent",
+   "element": "way/225364113",
+   "distMi": 0.003
+  },
+  {
+   "id": "ts-osm-n12251011932",
+   "name": "Love's Travel Stop",
+   "brand": "Love's",
+   "chain": "Love's",
+   "oldChain": "Independent",
+   "element": "way/1067719938",
+   "distMi": 0.012
+  },
+  {
+   "id": "ts-osm-n12251018163",
+   "name": "Love's Travel Stop",
+   "brand": "Love's",
+   "chain": "Love's",
+   "oldChain": "Independent",
+   "element": "way/1323920005",
+   "distMi": 0.011
+  },
+  {
+   "id": "ts-osm-n12251024021",
+   "name": "Love's Travel Stop",
+   "brand": "Love's",
+   "chain": "Love's",
+   "oldChain": "Independent",
+   "element": "way/923984464",
+   "distMi": 0.011
+  },
+  {
+   "id": "ts-osm-n12251034389",
+   "name": "Love's Travel Stop",
+   "brand": "Love's",
+   "chain": "Love's",
+   "oldChain": "Independent",
+   "element": "way/1212600802",
+   "distMi": 0.089
+  },
+  {
+   "id": "ts-osm-n12251036351",
+   "name": "Love's Travel Stop",
+   "brand": "Love's",
+   "chain": "Love's",
+   "oldChain": "Independent",
+   "element": "way/1323922481",
+   "distMi": 0.031
+  },
+  {
+   "id": "ts-osm-n12251047314",
+   "name": "Love's Travel Stop",
+   "brand": "Love's",
+   "chain": "Love's",
+   "oldChain": "Independent",
+   "element": "way/1323924459",
+   "distMi": 0.04
+  },
+  {
+   "id": "ts-osm-n12251076529",
+   "name": "Love's Travel Stop",
+   "brand": "Love's",
+   "chain": "Love's",
+   "oldChain": "Independent",
+   "element": "way/1323925496",
+   "distMi": 0.011
+  },
+  {
+   "id": "ts-osm-n12251190789",
+   "name": "Love's Travel Stop",
+   "brand": "Love's",
+   "chain": "Love's",
+   "oldChain": "Independent",
+   "element": "way/1271548478",
+   "distMi": 0.06
+  },
+  {
+   "id": "ts-osm-n12251199436",
+   "name": "Love's Travel Stop",
+   "brand": "Love's",
+   "chain": "Love's",
+   "oldChain": "Independent",
+   "element": "way/1225743056",
+   "distMi": 0.009
+  },
+  {
+   "id": "ts-osm-n12251201082",
+   "name": "Love's Travel Stop",
+   "brand": "Love's",
+   "chain": "Love's",
+   "oldChain": "Independent",
+   "element": "way/226609373",
+   "distMi": 0.045
+  },
+  {
+   "id": "ts-osm-n12251202816",
+   "name": "Love's Travel Stop",
+   "brand": "Love's",
+   "chain": "Love's",
+   "oldChain": "Independent",
+   "element": "way/226610532",
+   "distMi": 0.026
+  },
+  {
+   "id": "ts-osm-n12251205396",
+   "name": "Love's Travel Stop",
+   "brand": "Love's",
+   "chain": "Love's",
+   "oldChain": "Independent",
+   "element": "way/1160596401",
+   "distMi": 0.064
+  },
+  {
+   "id": "ts-osm-n12251247363",
+   "name": "Love's Travel Stop",
+   "brand": "Love's",
+   "chain": "Love's",
+   "oldChain": "Independent",
+   "element": "way/1007160891",
+   "distMi": 0.035
+  },
+  {
+   "id": "ts-osm-n12253727775",
+   "name": "Love's Travel Stop",
+   "brand": "Love's",
+   "chain": "Love's",
+   "oldChain": "Independent",
+   "element": "way/1324212897",
+   "distMi": 0.044
+  },
+  {
+   "id": "ts-osm-n12253731987",
+   "name": "Love's Travel Stop",
+   "brand": "Love's",
+   "chain": "Love's",
+   "oldChain": "Independent",
+   "element": "way/1324212624",
+   "distMi": 0.023
+  },
+  {
+   "id": "ts-osm-n12253752258",
+   "name": "Love's Travel Stop",
+   "brand": "Love's",
+   "chain": "Love's",
+   "oldChain": "Independent",
+   "element": "way/225726619",
+   "distMi": 0.013
+  },
+  {
+   "id": "ts-osm-n12253757142",
+   "name": "Love's Travel Stop",
+   "brand": "Love's",
+   "chain": "Love's",
+   "oldChain": "Independent",
+   "element": "way/225721295",
+   "distMi": 0.005
+  },
+  {
+   "id": "ts-osm-n12253790621",
+   "name": "Love's Travel Stop",
+   "brand": "Love's",
+   "chain": "Love's",
+   "oldChain": "Independent",
+   "element": "way/1324217155",
+   "distMi": 0.003
+  },
+  {
+   "id": "ts-osm-n12253796385",
+   "name": "Love's Travel Stop",
+   "brand": "Love's",
+   "chain": "Love's",
+   "oldChain": "Independent",
+   "element": "way/1324216683",
+   "distMi": 0.045
+  },
+  {
+   "id": "ts-osm-n12253807214",
+   "name": "Love's Travel Stop",
+   "brand": "Love's",
+   "chain": "Love's",
+   "oldChain": "Independent",
+   "element": "way/1324216898",
+   "distMi": 0.026
+  },
+  {
+   "id": "ts-osm-n12255252634",
+   "name": "Love's Travel Stop",
+   "brand": "Love's",
+   "chain": "Love's",
+   "oldChain": "Independent",
+   "element": "way/1305766580",
+   "distMi": 0.027
+  },
+  {
+   "id": "ts-osm-n12255253081",
+   "name": "Love's Travel Stop",
+   "brand": "Love's",
+   "chain": "Love's",
+   "oldChain": "Independent",
+   "element": "way/1324384232",
+   "distMi": 0.015
+  },
+  {
+   "id": "ts-osm-n12255255339",
+   "name": "Love's Travel Stop",
+   "brand": "Love's",
+   "chain": "Love's",
+   "oldChain": "Independent",
+   "element": "way/217816135",
+   "distMi": 0.012
+  },
+  {
+   "id": "ts-osm-n12255263344",
+   "name": "Love's Travel Stop",
+   "brand": "Love's",
+   "chain": "Love's",
+   "oldChain": "Independent",
+   "element": "way/1222942840",
+   "distMi": 0.005
+  },
+  {
+   "id": "ts-osm-n12255267732",
+   "name": "Love's",
+   "brand": "Love's",
+   "chain": "Love's",
+   "oldChain": "Independent",
+   "element": "way/245730341",
+   "distMi": 0.001
+  },
+  {
+   "id": "ts-osm-n12255284129",
+   "name": "Love's Travel Stop",
+   "brand": "Love's",
+   "chain": "Love's",
+   "oldChain": "Independent",
+   "element": "way/1229743090",
+   "distMi": 0.016
+  },
+  {
+   "id": "ts-osm-n12255351854",
+   "name": "Love's Travel Stop",
+   "brand": "Love's",
+   "chain": "Love's",
+   "oldChain": "Independent",
+   "element": "way/225722296",
+   "distMi": 0.057
+  },
+  {
+   "id": "ts-osm-n12255374138",
+   "name": "Love's Travel Stop",
+   "brand": "Love's",
+   "chain": "Love's",
+   "oldChain": "Independent",
+   "element": "way/225733959",
+   "distMi": 0.063
+  },
+  {
+   "id": "ts-osm-n12255375886",
+   "name": "Love's Travel Stop",
+   "brand": "Love's",
+   "chain": "Love's",
+   "oldChain": "Independent",
+   "element": "way/1324398292",
+   "distMi": 0.029
+  },
+  {
+   "id": "ts-osm-n12255386715",
+   "name": "Love's Travel Stop",
+   "brand": "Love's",
+   "chain": "Love's",
+   "oldChain": "Independent",
+   "element": "way/1324397128",
+   "distMi": 0.035
+  },
+  {
+   "id": "ts-osm-n12255386800",
+   "name": "Love's Travel Stop",
+   "brand": "Love's",
+   "chain": "Love's",
+   "oldChain": "Independent",
+   "element": "way/1324400204",
+   "distMi": 0.012
+  },
+  {
+   "id": "ts-osm-n12255389112",
+   "name": "Love's Travel Stop",
+   "brand": "Love's",
+   "chain": "Love's",
+   "oldChain": "Independent",
+   "element": "way/225733171",
+   "distMi": 0.018
+  },
+  {
+   "id": "ts-osm-n12255396379",
+   "name": "Love's Travel Stop",
+   "brand": "Love's",
+   "chain": "Love's",
+   "oldChain": "Independent",
+   "element": "way/225724070",
+   "distMi": 0.025
+  },
+  {
+   "id": "ts-osm-n12255405520",
+   "name": "Love's Travel Stop",
+   "brand": "Love's",
+   "chain": "Love's",
+   "oldChain": "Independent",
+   "element": "way/1324401994",
+   "distMi": 0.033
+  },
+  {
+   "id": "ts-osm-n12255852950",
+   "name": "Love's Travel Stop",
+   "brand": "Love's",
+   "chain": "Love's",
+   "oldChain": "Independent",
+   "element": "way/1324450371",
+   "distMi": 0.065
+  },
+  {
+   "id": "ts-osm-n12255852974",
+   "name": "Love's Travel Stop",
+   "brand": "Love's",
+   "chain": "Love's",
+   "oldChain": "Independent",
+   "element": "way/1324450773",
+   "distMi": 0.046
+  },
+  {
+   "id": "ts-osm-n12255891980",
+   "name": "Love's Travel Stop",
+   "brand": "Love's",
+   "chain": "Love's",
+   "oldChain": "Independent",
+   "element": "way/1288212487",
+   "distMi": 0.014
+  },
+  {
+   "id": "ts-osm-n12256307737",
+   "name": "Love's Travel Stop",
+   "brand": "Love's",
+   "chain": "Love's",
+   "oldChain": "Independent",
+   "element": "way/220148906",
+   "distMi": 0.032
+  },
+  {
+   "id": "ts-osm-n12256353705",
+   "name": "Love's Travel Stop",
+   "brand": "Love's",
+   "chain": "Love's",
+   "oldChain": "Independent",
+   "element": "way/1324492315",
+   "distMi": 0.008
+  },
+  {
+   "id": "ts-osm-n12256359707",
+   "name": "Love's Travel Stop",
+   "brand": "Love's",
+   "chain": "Love's",
+   "oldChain": "Independent",
+   "element": "way/1324491649",
+   "distMi": 0.012
+  },
+  {
+   "id": "ts-osm-n12256360332",
+   "name": "Love's Travel Stop",
+   "brand": "Love's",
+   "chain": "Love's",
+   "oldChain": "Independent",
+   "element": "way/1324492139",
+   "distMi": 0.024
+  },
+  {
+   "id": "ts-osm-n12256366613",
+   "name": "Love's Travel Stop",
+   "brand": "Love's",
+   "chain": "Love's",
+   "oldChain": "Independent",
+   "element": "way/223538480",
+   "distMi": 0.016
+  },
+  {
+   "id": "ts-osm-n12256371567",
+   "name": "Love's Travel Stop",
+   "brand": "Love's",
+   "chain": "Love's",
+   "oldChain": "Independent",
+   "element": "way/226327874",
+   "distMi": 0.018
+  },
+  {
+   "id": "ts-osm-n12256378308",
+   "name": "Love's Travel Stop",
+   "brand": "Love's",
+   "chain": "Love's",
+   "oldChain": "Independent",
+   "element": "way/223538943",
+   "distMi": 0.023
+  },
+  {
+   "id": "ts-osm-n12256393851",
+   "name": "Love's Travel Stop",
+   "brand": "Love's",
+   "chain": "Love's",
+   "oldChain": "Independent",
+   "element": "way/1324495746",
+   "distMi": 0.016
+  },
+  {
+   "id": "ts-osm-n12256400370",
+   "name": "Love's Travel Stop",
+   "brand": "Love's",
+   "chain": "Love's",
+   "oldChain": "Independent",
+   "element": "way/218547754",
+   "distMi": 0.052
+  },
+  {
+   "id": "ts-osm-n12257684539",
+   "name": "Love's Travel Stop",
+   "brand": "Love's",
+   "chain": "Love's",
+   "oldChain": "Independent",
+   "element": "way/1324607295",
+   "distMi": 0.039
+  },
+  {
+   "id": "ts-osm-n12257715866",
+   "name": "Love's Travel Stop",
+   "brand": "Love's",
+   "chain": "Love's",
+   "oldChain": "Independent",
+   "element": "way/1324606949",
+   "distMi": 0.04
+  },
+  {
+   "id": "ts-osm-n12257767599",
+   "name": "Love's Travel Stop",
+   "brand": "Love's",
+   "chain": "Love's",
+   "oldChain": "Independent",
+   "element": "way/1324607368",
+   "distMi": 0.059
+  },
+  {
+   "id": "ts-osm-n12257809169",
+   "name": "Love's Travel Stop",
+   "brand": "Love's",
+   "chain": "Love's",
+   "oldChain": "Independent",
+   "element": "way/1324617410",
+   "distMi": 0.007
+  },
+  {
+   "id": "ts-osm-n12257837309",
+   "name": "Love's Travel Stop",
+   "brand": "Love's",
+   "chain": "Love's",
+   "oldChain": "Independent",
+   "element": "way/225342476",
+   "distMi": 0.013
+  },
+  {
+   "id": "ts-osm-n12257837586",
+   "name": "Love's Travel Stop",
+   "brand": "Love's",
+   "chain": "Love's",
+   "oldChain": "Independent",
+   "element": "way/1324617601",
+   "distMi": 0.02
+  },
+  {
+   "id": "ts-osm-n12257837865",
+   "name": "Love's Travel Stop",
+   "brand": "Love's",
+   "chain": "Love's",
+   "oldChain": "Independent",
+   "element": "way/1324616435",
+   "distMi": 0.016
+  },
+  {
+   "id": "ts-osm-n12257844147",
+   "name": "Love's Travel Stop",
+   "brand": "Love's",
+   "chain": "Love's",
+   "oldChain": "Independent",
+   "element": "way/1324617499",
+   "distMi": 0.053
+  },
+  {
+   "id": "ts-osm-n12257847675",
+   "name": "Love's Travel Stop",
+   "brand": "Love's",
+   "chain": "Love's",
+   "oldChain": "Independent",
+   "element": "way/830870288",
+   "distMi": 0.041
+  },
+  {
+   "id": "ts-osm-n12257868253",
+   "name": "Love's Travel Stop",
+   "brand": "Love's",
+   "chain": "Love's",
+   "oldChain": "Independent",
+   "element": "way/1324618299",
+   "distMi": 0.006
+  },
+  {
+   "id": "ts-osm-n12257870854",
+   "name": "Love's Travel Stop",
+   "brand": "Love's",
+   "chain": "Love's",
+   "oldChain": "Independent",
+   "element": "way/1092481607",
+   "distMi": 0.023
+  },
+  {
+   "id": "ts-osm-n12257888062",
+   "name": "Love's Travel Stop",
+   "brand": "Love's",
+   "chain": "Love's",
+   "oldChain": "Independent",
+   "element": "way/1324623284",
+   "distMi": 0.018
+  },
+  {
+   "id": "ts-osm-n12257894281",
+   "name": "Love's Travel Stop",
+   "brand": "Love's",
+   "chain": "Love's",
+   "oldChain": "Independent",
+   "element": "way/1324622351",
+   "distMi": 0.01
+  },
+  {
+   "id": "ts-osm-n12257907334",
+   "name": "Love's Travel Stop",
+   "brand": "Love's",
+   "chain": "Love's",
+   "oldChain": "Independent",
+   "element": "way/1324623793",
+   "distMi": 0.014
+  },
+  {
+   "id": "ts-osm-n12257910291",
+   "name": "Love's Travel Stop",
+   "brand": "Love's",
+   "chain": "Love's",
+   "oldChain": "Independent",
+   "element": "way/225051864",
+   "distMi": 0.03
+  },
+  {
+   "id": "ts-osm-n12259363642",
+   "name": "Love's Travel Stop",
+   "brand": "Love's",
+   "chain": "Love's",
+   "oldChain": "Independent",
+   "element": "way/1324845680",
+   "distMi": 0.025
+  },
+  {
+   "id": "ts-osm-n12259383770",
+   "name": "Love's Travel Stop",
+   "brand": "Love's",
+   "chain": "Love's",
+   "oldChain": "Independent",
+   "element": "way/226611756",
+   "distMi": 0.044
+  },
+  {
+   "id": "ts-osm-n12259400018",
+   "name": "Love's",
+   "brand": "Love's",
+   "chain": "Love's",
+   "oldChain": "Independent",
+   "element": "way/991022644",
+   "distMi": 0.001
+  },
+  {
+   "id": "ts-osm-n12259425738",
+   "name": "Love's Travel Stop",
+   "brand": "Love's",
+   "chain": "Love's",
+   "oldChain": "Independent",
+   "element": "way/219424146",
+   "distMi": 0.026
+  },
+  {
+   "id": "ts-osm-n12259436939",
+   "name": "Love's Travel Stop",
+   "brand": "Love's",
+   "chain": "Love's",
+   "oldChain": "Independent",
+   "element": "way/1109147270",
+   "distMi": 0.03
+  },
+  {
+   "id": "ts-osm-n12260518427",
+   "name": "Love's Travel Stop",
+   "brand": "Love's",
+   "chain": "Love's",
+   "oldChain": "Independent",
+   "element": "way/410045514",
+   "distMi": 0.009
+  },
+  {
+   "id": "ts-osm-n12260537013",
+   "name": "Love's Travel Stop",
+   "brand": "Love's",
+   "chain": "Love's",
+   "oldChain": "Independent",
+   "element": "way/1324937686",
+   "distMi": 0.005
+  },
+  {
+   "id": "ts-osm-n12260537032",
+   "name": "Love's Travel Stop",
+   "brand": "Love's",
+   "chain": "Love's",
+   "oldChain": "Independent",
+   "element": "way/224315867",
+   "distMi": 0.008
+  },
+  {
+   "id": "ts-osm-n12260540741",
+   "name": "Love's Travel Stop",
+   "brand": "Love's",
+   "chain": "Love's",
+   "oldChain": "Independent",
+   "element": "way/1324938669",
+   "distMi": 0.018
+  },
+  {
+   "id": "ts-osm-n12260669571",
+   "name": "Love's Travel Stop",
+   "brand": "Love's",
+   "chain": "Love's",
+   "oldChain": "Independent",
+   "element": "way/225869900",
+   "distMi": 0.034
+  },
+  {
+   "id": "ts-osm-n12260669744",
+   "name": "Love's Travel Stop",
+   "brand": "Love's",
+   "chain": "Love's",
+   "oldChain": "Independent",
+   "element": "way/1324952159",
+   "distMi": 0.041
+  },
+  {
+   "id": "ts-osm-n12260674721",
+   "name": "Love's Travel Stop",
+   "brand": "Love's",
+   "chain": "Love's",
+   "oldChain": "Independent",
+   "element": "way/1182384318",
+   "distMi": 0.034
+  },
+  {
+   "id": "ts-osm-n12260920833",
+   "name": "Love's Travel Stop",
+   "brand": "Love's",
+   "chain": "Love's",
+   "oldChain": "Independent",
+   "element": "way/359243307",
+   "distMi": 0.029
+  },
+  {
+   "id": "ts-osm-n12260931441",
+   "name": "Love's Travel Stop",
+   "brand": "Love's",
+   "chain": "Love's",
+   "oldChain": "Independent",
+   "element": "way/314203813",
+   "distMi": 0.038
+  },
+  {
+   "id": "ts-osm-n12260936198",
+   "name": "Love's Travel Stop",
+   "brand": "Love's",
+   "chain": "Love's",
+   "oldChain": "Independent",
+   "element": "way/681551275",
+   "distMi": 0.013
+  },
+  {
+   "id": "ts-osm-n12261047752",
+   "name": "Love's Travel Stop",
+   "brand": "Love's",
+   "chain": "Love's",
+   "oldChain": "Independent",
+   "element": "way/1236820577",
+   "distMi": 0.025
+  },
+  {
+   "id": "ts-osm-n12261067244",
+   "name": "Love's Travel Stop",
+   "brand": "Love's",
+   "chain": "Love's",
+   "oldChain": "Independent",
+   "element": "way/1194619728",
+   "distMi": 0.05
+  },
+  {
+   "id": "ts-osm-n12262744974",
+   "name": "Love's Travel Stop",
+   "brand": "Love's",
+   "chain": "Love's",
+   "oldChain": "Independent",
+   "element": "way/1159524695",
+   "distMi": 0.034
+  },
+  {
+   "id": "ts-osm-n12262744984",
+   "name": "Love's Travel Stop",
+   "brand": "Love's",
+   "chain": "Love's",
+   "oldChain": "Independent",
+   "element": "way/225048872",
+   "distMi": 0.006
+  },
+  {
+   "id": "ts-osm-n12262758040",
+   "name": "Love's Travel Stop",
+   "brand": "Love's",
+   "chain": "Love's",
+   "oldChain": "Independent",
+   "element": "way/1325260852",
+   "distMi": 0.025
+  },
+  {
+   "id": "ts-osm-n12262759239",
+   "name": "Love's Travel Stop",
+   "brand": "Love's",
+   "chain": "Love's",
+   "oldChain": "Independent",
+   "element": "way/1231401016",
+   "distMi": 0.012
+  },
+  {
+   "id": "ts-osm-n12262759264",
+   "name": "Love's Travel Stop",
+   "brand": "Love's",
+   "chain": "Love's",
+   "oldChain": "Independent",
+   "element": "way/1325266138",
+   "distMi": 0.014
+  },
+  {
+   "id": "ts-osm-n12262766900",
+   "name": "Love's Travel Stop",
+   "brand": "Love's",
+   "chain": "Love's",
+   "oldChain": "Independent",
+   "element": "way/1325270049",
+   "distMi": 0.029
+  },
+  {
+   "id": "ts-osm-n12262780563",
+   "name": "Love's Travel Stop",
+   "brand": "Love's",
+   "chain": "Love's",
+   "oldChain": "Independent",
+   "element": "way/225349692",
+   "distMi": 0.022
+  },
+  {
+   "id": "ts-osm-n12262786257",
+   "name": "Love's Travel Stop",
+   "brand": "Love's",
+   "chain": "Love's",
+   "oldChain": "Independent",
+   "element": "way/220796445",
+   "distMi": 0.017
+  },
+  {
+   "id": "ts-osm-n12262788342",
+   "name": "Love's Travel Stop",
+   "brand": "Love's",
+   "chain": "Love's",
+   "oldChain": "Independent",
+   "element": "way/1325265051",
+   "distMi": 0.014
+  },
+  {
+   "id": "ts-osm-n12262790770",
+   "name": "Love's Travel Stop",
+   "brand": "Love's",
+   "chain": "Love's",
+   "oldChain": "Independent",
+   "element": "way/220796143",
+   "distMi": 0.017
+  },
+  {
+   "id": "ts-osm-n12262791525",
+   "name": "Love's Travel Stop",
+   "brand": "Love's",
+   "chain": "Love's",
+   "oldChain": "Independent",
+   "element": "way/224604560",
+   "distMi": 0.009
+  },
+  {
+   "id": "ts-osm-n12262797269",
+   "name": "Love's Travel Stop",
+   "brand": "Love's",
+   "chain": "Love's",
+   "oldChain": "Independent",
+   "element": "way/1325265929",
+   "distMi": 0.012
+  },
+  {
+   "id": "ts-osm-n12262819376",
+   "name": "Love's Travel Stop",
+   "brand": "Love's",
+   "chain": "Love's",
+   "oldChain": "Independent",
+   "element": "way/1325266816",
+   "distMi": 0.057
+  },
+  {
+   "id": "ts-osm-n12262826215",
+   "name": "Love's Travel Stop",
+   "brand": "Love's",
+   "chain": "Love's",
+   "oldChain": "Independent",
+   "element": "way/408944359",
+   "distMi": 0.013
+  },
+  {
+   "id": "ts-osm-n12262895145",
+   "name": "Love's Travel Stop",
+   "brand": "Love's",
+   "chain": "Love's",
+   "oldChain": "Independent",
+   "element": "way/1290269397",
+   "distMi": 0.031
+  },
+  {
+   "id": "ts-osm-n12262896093",
+   "name": "Love's Travel Stop",
+   "brand": "Love's",
+   "chain": "Love's",
+   "oldChain": "Independent",
+   "element": "way/1325271580",
+   "distMi": 0.029
+  },
+  {
+   "id": "ts-osm-n12262900552",
+   "name": "Love's Travel Stop",
+   "brand": "Love's",
+   "chain": "Love's",
+   "oldChain": "Independent",
+   "element": "way/220390606",
+   "distMi": 0.008
+  },
+  {
+   "id": "ts-osm-n12262902178",
+   "name": "Love's Travel Stop",
+   "brand": "Love's",
+   "chain": "Love's",
+   "oldChain": "Independent",
+   "element": "way/1325272648",
+   "distMi": 0.035
+  },
+  {
+   "id": "ts-osm-n12262911882",
+   "name": "Love's Travel Stop",
+   "brand": "Love's",
+   "chain": "Love's",
+   "oldChain": "Independent",
+   "element": "way/1163017114",
+   "distMi": 0.008
+  },
+  {
+   "id": "ts-osm-n12262920497",
+   "name": "Love's Travel Stop",
+   "brand": "Love's",
+   "chain": "Love's",
+   "oldChain": "Independent",
+   "element": "way/291658742",
+   "distMi": 0.02
+  },
+  {
+   "id": "ts-osm-n12262930827",
+   "name": "Love's Travel Stop",
+   "brand": "Love's",
+   "chain": "Love's",
+   "oldChain": "Independent",
+   "element": "way/358962070",
+   "distMi": 0.03
+  },
+  {
+   "id": "ts-osm-n12262931667",
+   "name": "Love's Travel Stop",
+   "brand": "Love's",
+   "chain": "Love's",
+   "oldChain": "Independent",
+   "element": "way/1325276839",
+   "distMi": 0.016
+  },
+  {
+   "id": "ts-osm-n12262956067",
+   "name": "Love's Travel Stop",
+   "brand": "Love's",
+   "chain": "Love's",
+   "oldChain": "Independent",
+   "element": "way/1325279612",
+   "distMi": 0.017
+  },
+  {
+   "id": "ts-osm-n12262964872",
+   "name": "Love's Travel Stop",
+   "brand": "Love's",
+   "chain": "Love's",
+   "oldChain": "Independent",
+   "element": "way/1164809193",
+   "distMi": 0.019
+  },
+  {
+   "id": "ts-osm-n12262987831",
+   "name": "Love's Travel Stop",
+   "brand": "Love's",
+   "chain": "Love's",
+   "oldChain": "Independent",
+   "element": "way/1259026941",
+   "distMi": 0.045
+  },
+  {
+   "id": "ts-osm-n12262991006",
+   "name": "Love's Travel Stop",
+   "brand": "Love's",
+   "chain": "Love's",
+   "oldChain": "Independent",
+   "element": "way/1090852948",
+   "distMi": 0.004
+  },
+  {
+   "id": "ts-osm-n12262992972",
+   "name": "Love's Travel Stop",
+   "brand": "Love's",
+   "chain": "Love's",
+   "oldChain": "Independent",
+   "element": "way/225870591",
+   "distMi": 0.011
+  },
+  {
+   "id": "ts-osm-n12262992992",
+   "name": "Love's Travel Stop",
+   "brand": "Love's",
+   "chain": "Love's",
+   "oldChain": "Independent",
+   "element": "way/220371105",
+   "distMi": 0.035
+  },
+  {
+   "id": "ts-osm-n12262994810",
+   "name": "Love's Travel Stop",
+   "brand": "Love's",
+   "chain": "Love's",
+   "oldChain": "Independent",
+   "element": "way/1325282421",
+   "distMi": 0.012
+  },
+  {
+   "id": "ts-osm-n12262994851",
+   "name": "Love's Travel Stop",
+   "brand": "Love's",
+   "chain": "Love's",
+   "oldChain": "Independent",
+   "element": "way/408891756",
+   "distMi": 0.016
+  },
+  {
+   "id": "ts-osm-n12263025075",
+   "name": "Love's Travel Stop",
+   "brand": "Love's",
+   "chain": "Love's",
+   "oldChain": "Independent",
+   "element": "way/1325284150",
+   "distMi": 0.048
+  },
+  {
+   "id": "ts-osm-n12263057187",
+   "name": "Love's Travel Stop",
+   "brand": "Love's",
+   "chain": "Love's",
+   "oldChain": "Independent",
+   "element": "way/421296310",
+   "distMi": 0.009
+  },
+  {
+   "id": "ts-osm-n12263057587",
+   "name": "Love's Travel Stop",
+   "brand": "Love's",
+   "chain": "Love's",
+   "oldChain": "Independent",
+   "element": "way/264993830",
+   "distMi": 0.022
+  },
+  {
+   "id": "ts-osm-n12263057780",
+   "name": "Love's Travel Stop",
+   "brand": "Love's",
+   "chain": "Love's",
+   "oldChain": "Independent",
+   "element": "way/53052666",
+   "distMi": 0.013
+  },
+  {
+   "id": "ts-osm-n12263068790",
+   "name": "Love's Travel Stop",
+   "brand": "Love's",
+   "chain": "Love's",
+   "oldChain": "Independent",
+   "element": "way/408906285",
+   "distMi": 0.019
+  },
+  {
+   "id": "ts-osm-n12263073707",
+   "name": "Love's Travel Stop",
+   "brand": "Love's",
+   "chain": "Love's",
+   "oldChain": "Independent",
+   "element": "way/1325286656",
+   "distMi": 0.008
+  },
+  {
+   "id": "ts-osm-n12263080608",
+   "name": "Love's Travel Stop",
+   "brand": "Love's",
+   "chain": "Love's",
+   "oldChain": "Independent",
+   "element": "way/223540173",
+   "distMi": 0.012
+  },
+  {
+   "id": "ts-osm-n12263094909",
+   "name": "Love's Travel Stop",
+   "brand": "Love's",
+   "chain": "Love's",
+   "oldChain": "Independent",
+   "element": "way/223417194",
+   "distMi": 0.019
+  },
+  {
+   "id": "ts-osm-n12263099821",
+   "name": "Love's Travel Stop",
+   "brand": "Love's",
+   "chain": "Love's",
+   "oldChain": "Independent",
+   "element": "way/217560288",
+   "distMi": 0.07
+  },
+  {
+   "id": "ts-osm-n12263109427",
+   "name": "Love's Travel Stop",
+   "brand": "Love's",
+   "chain": "Love's",
+   "oldChain": "Independent",
+   "element": "way/225047272",
+   "distMi": 0.011
+  },
+  {
+   "id": "ts-osm-n12263122796",
+   "name": "Love's Travel Stop",
+   "brand": "Love's",
+   "chain": "Love's",
+   "oldChain": "Independent",
+   "element": "way/1325289576",
+   "distMi": 0.023
+  },
+  {
+   "id": "ts-osm-n12263123776",
+   "name": "Love's Travel Stop",
+   "brand": "Love's",
+   "chain": "Love's",
+   "oldChain": "Independent",
+   "element": "way/1108382011",
+   "distMi": 0.009
+  },
+  {
+   "id": "ts-osm-n12263123790",
+   "name": "Love's Travel Stop",
+   "brand": "Love's",
+   "chain": "Love's",
+   "oldChain": "Independent",
+   "element": "way/1325296531",
+   "distMi": 0.015
+  },
+  {
+   "id": "ts-osm-n12263210291",
+   "name": "Love's Travel Stop",
+   "brand": "Love's",
+   "chain": "Love's",
+   "oldChain": "Independent",
+   "element": "way/1325296129",
+   "distMi": 0.026
+  },
+  {
+   "id": "ts-osm-n12263311456",
+   "name": "Love's Travel Stop",
+   "brand": "Love's",
+   "chain": "Love's",
+   "oldChain": "Independent",
+   "element": "way/1325315061",
+   "distMi": 0.019
+  },
+  {
+   "id": "ts-osm-n12263375706",
+   "name": "Love's Travel Stop",
+   "brand": "Love's",
+   "chain": "Love's",
+   "oldChain": "Independent",
+   "element": "way/226327817",
+   "distMi": 0.015
+  },
+  {
+   "id": "ts-osm-n12287577908",
+   "name": "Road Ranger",
+   "brand": "Road Ranger",
+   "chain": "Road Ranger",
+   "oldChain": "Independent",
+   "element": "way/264237294",
+   "distMi": 0.021
+  },
+  {
+   "id": "ts-osm-n12287584624",
+   "name": "Road Ranger",
+   "brand": "Road Ranger",
+   "chain": "Road Ranger",
+   "oldChain": "Independent",
+   "element": "way/264236589",
+   "distMi": 0.041
+  },
+  {
+   "id": "ts-osm-n12287600505",
+   "name": "Road Ranger",
+   "brand": "Road Ranger",
+   "chain": "Road Ranger",
+   "oldChain": "Independent",
+   "element": "node/11203970627",
+   "distMi": 0.055
+  },
+  {
+   "id": "ts-osm-n12287606511",
+   "name": "Road Ranger",
+   "brand": "Road Ranger",
+   "chain": "Road Ranger",
+   "oldChain": "Independent",
+   "element": "way/1314684439",
+   "distMi": 0.01
+  },
+  {
+   "id": "ts-osm-n12287616727",
+   "name": "Road Ranger",
+   "brand": "Road Ranger",
+   "chain": "Road Ranger",
+   "oldChain": "Independent",
+   "element": "way/265142709",
+   "distMi": 0.033
+  },
+  {
+   "id": "ts-osm-n12287617267",
+   "name": "Road Ranger",
+   "brand": "Road Ranger",
+   "chain": "Road Ranger",
+   "oldChain": "Independent",
+   "element": "way/264001056",
+   "distMi": 0.01
+  },
+  {
+   "id": "ts-osm-n12287617383",
+   "name": "Road Ranger",
+   "brand": "Road Ranger",
+   "chain": "Road Ranger",
+   "oldChain": "Independent",
+   "element": "way/1328089114",
+   "distMi": 0.009
+  },
+  {
+   "id": "ts-osm-n12287624457",
+   "name": "Road Ranger",
+   "brand": "Road Ranger",
+   "chain": "Road Ranger",
+   "oldChain": "Independent",
+   "element": "way/1212935781",
+   "distMi": 0.047
+  },
+  {
+   "id": "ts-osm-n12287628874",
+   "name": "Road Ranger",
+   "brand": "Road Ranger",
+   "chain": "Road Ranger",
+   "oldChain": "Independent",
+   "element": "way/1328092456",
+   "distMi": 0.003
+  },
+  {
+   "id": "ts-osm-n12287629047",
+   "name": "Road Ranger",
+   "brand": "Road Ranger",
+   "chain": "Road Ranger",
+   "oldChain": "Independent",
+   "element": "way/659533375",
+   "distMi": 0.038
+  },
+  {
+   "id": "ts-osm-n12287629779",
+   "name": "Road Ranger",
+   "brand": "Road Ranger",
+   "chain": "Road Ranger",
+   "oldChain": "Independent",
+   "element": "way/1328090876",
+   "distMi": 0.007
+  },
+  {
+   "id": "ts-osm-n12287636933",
+   "name": "Road Ranger",
+   "brand": "Road Ranger",
+   "chain": "Road Ranger",
+   "oldChain": "Independent",
+   "element": "way/264217599",
+   "distMi": 0.009
+  },
+  {
+   "id": "ts-osm-n12287637681",
+   "name": "Road Ranger",
+   "brand": "Road Ranger",
+   "chain": "Road Ranger",
+   "oldChain": "Independent",
+   "element": "way/223480683",
+   "distMi": 0.005
+  },
+  {
+   "id": "ts-osm-n12287639989",
+   "name": "Road Ranger",
+   "brand": "Road Ranger",
+   "chain": "Road Ranger",
+   "oldChain": "Independent",
+   "element": "way/264237431",
+   "distMi": 0.009
+  },
+  {
+   "id": "ts-osm-n12287643271",
+   "name": "Road Ranger",
+   "brand": "Road Ranger",
+   "chain": "Road Ranger",
+   "oldChain": "Independent",
+   "element": "way/264238301",
+   "distMi": 0.017
+  },
+  {
+   "id": "ts-osm-n12287648800",
+   "name": "Road Ranger",
+   "brand": "Road Ranger",
+   "chain": "Road Ranger",
+   "oldChain": "Independent",
+   "element": "way/265138991",
+   "distMi": 0.024
+  },
+  {
+   "id": "ts-osm-n12287650820",
+   "name": "Road Ranger",
+   "brand": "Road Ranger",
+   "chain": "Road Ranger",
+   "oldChain": "Independent",
+   "element": "way/268191605",
+   "distMi": 0.02
+  },
+  {
+   "id": "ts-osm-n12287672146",
+   "name": "Road Ranger",
+   "brand": "Road Ranger",
+   "chain": "Road Ranger",
+   "oldChain": "Independent",
+   "element": "way/1214094788",
+   "distMi": 0.076
+  },
+  {
+   "id": "ts-osm-n12288536210",
+   "name": "TA",
+   "brand": "TA",
+   "chain": "TA",
+   "oldChain": "Independent",
+   "element": "way/99637612",
+   "distMi": 0.065
+  },
+  {
+   "id": "ts-osm-n12297531104",
+   "name": "Petro Stopping Centers",
+   "brand": "Petro",
+   "chain": "Petro",
+   "oldChain": "Independent",
+   "element": "way/219297836",
+   "distMi": 0.091
+  },
+  {
+   "id": "ts-osm-n12297548599",
+   "name": "Petro Stopping Centers",
+   "brand": "Petro",
+   "chain": "Petro",
+   "oldChain": "Independent",
+   "element": "way/218547469",
+   "distMi": 0.028
+  },
+  {
+   "id": "ts-osm-n12297556401",
+   "name": "TA",
+   "brand": "TA",
+   "chain": "TA",
+   "oldChain": "Independent",
+   "element": "way/219298424",
+   "distMi": 0.083
+  },
+  {
+   "id": "ts-osm-n12297579570",
+   "name": "Petro Stopping Centers",
+   "brand": "Petro",
+   "chain": "Petro",
+   "oldChain": "Independent",
+   "element": "way/218547859",
+   "distMi": 0.06
+  },
+  {
+   "id": "ts-osm-n12297661691",
+   "name": "Wild Bison Travel Center",
+   "brand": "",
+   "chain": "Independent",
+   "oldChain": "Independent",
+   "element": "way/408876425",
+   "distMi": 0.056
+  },
+  {
+   "id": "ts-osm-n12297680401",
+   "name": "Love's Travel Stop",
+   "brand": "Love's",
+   "chain": "Love's",
+   "oldChain": "Independent",
+   "element": "way/1329189069",
+   "distMi": 0.015
+  },
+  {
+   "id": "ts-osm-n12297685738",
+   "name": "TA",
+   "brand": "TA",
+   "chain": "TA",
+   "oldChain": "Independent",
+   "element": "way/408874764",
+   "distMi": 0.045
+  },
+  {
+   "id": "ts-osm-n12300339876",
+   "name": "TA",
+   "brand": "TA",
+   "chain": "TA",
+   "oldChain": "Independent",
+   "element": "way/229563560",
+   "distMi": 0.04
+  },
+  {
+   "id": "ts-osm-n12300377143",
+   "name": "TA",
+   "brand": "TA",
+   "chain": "TA",
+   "oldChain": "Independent",
+   "element": "way/229452682",
+   "distMi": 0.056
+  },
+  {
+   "id": "ts-osm-n12300409843",
+   "name": "TA",
+   "brand": "TA",
+   "chain": "TA",
+   "oldChain": "Independent",
+   "element": "way/220524031",
+   "distMi": 0.089
+  },
+  {
+   "id": "ts-osm-n12301100740",
+   "name": "TA",
+   "brand": "TA",
+   "chain": "TA",
+   "oldChain": "Independent",
+   "element": "way/229348474",
+   "distMi": 0.023
+  },
+  {
+   "id": "ts-osm-n12301799677",
+   "name": "TA",
+   "brand": "TA",
+   "chain": "TA",
+   "oldChain": "Independent",
+   "element": "way/229349239",
+   "distMi": 0.028
+  },
+  {
+   "id": "ts-osm-n12301844857",
+   "name": "Mr. Gas",
+   "brand": "",
+   "chain": "Independent",
+   "oldChain": "Independent",
+   "element": "way/1086096109",
+   "distMi": 0.03
+  },
+  {
+   "id": "ts-osm-n12301848256",
+   "name": "TA",
+   "brand": "TA",
+   "chain": "TA",
+   "oldChain": "Independent",
+   "element": "way/226826333",
+   "distMi": 0.046
+  },
+  {
+   "id": "ts-osm-n12301877639",
+   "name": "TA",
+   "brand": "TA",
+   "chain": "TA",
+   "oldChain": "Independent",
+   "element": "way/223165641",
+   "distMi": 0.027
+  },
+  {
+   "id": "ts-osm-n12302379307",
+   "name": "TA",
+   "brand": "TA",
+   "chain": "TA",
+   "oldChain": "Independent",
+   "element": "way/1330050072",
+   "distMi": 0.042
+  },
+  {
+   "id": "ts-osm-n12302382027",
+   "name": "TA",
+   "brand": "TA",
+   "chain": "TA",
+   "oldChain": "Independent",
+   "element": "way/226879876",
+   "distMi": 0.018
+  },
+  {
+   "id": "ts-osm-n12302412780",
+   "name": "Petro Stopping Centers",
+   "brand": "Petro",
+   "chain": "Petro",
+   "oldChain": "Independent",
+   "element": "way/99637614",
+   "distMi": 0.04
+  },
+  {
+   "id": "ts-osm-n12302426587",
+   "name": "Eagles Landing Plaza",
+   "brand": "",
+   "chain": "Independent",
+   "oldChain": "Independent",
+   "element": "way/818872560",
+   "distMi": 0.012
+  },
+  {
+   "id": "ts-osm-n12302429173",
+   "name": "TA",
+   "brand": "TA",
+   "chain": "TA",
+   "oldChain": "Independent",
+   "element": "way/229588524",
+   "distMi": 0.069
+  },
+  {
+   "id": "ts-osm-n12302490013",
+   "name": "TA",
+   "brand": "TA",
+   "chain": "TA",
+   "oldChain": "Independent",
+   "element": "way/27726749",
+   "distMi": 0.064
+  },
+  {
+   "id": "ts-osm-n12302598497",
+   "name": "Petro Stopping Centers",
+   "brand": "Petro",
+   "chain": "Petro",
+   "oldChain": "Independent",
+   "element": "way/217784111",
+   "distMi": 0.046
+  },
+  {
+   "id": "ts-osm-n12302790271",
+   "name": "Petro Stopping Centers",
+   "brand": "Petro",
+   "chain": "Petro",
+   "oldChain": "Independent",
+   "element": "way/220280860",
+   "distMi": 0.042
+  },
+  {
+   "id": "ts-osm-n12302807042",
+   "name": "Petro Stopping Centers",
+   "brand": "Petro",
+   "chain": "Petro",
+   "oldChain": "Independent",
+   "element": "way/220376499",
+   "distMi": 0.049
+  },
+  {
+   "id": "ts-osm-n12302807878",
+   "name": "Petro Stopping Centers",
+   "brand": "Petro",
+   "chain": "Petro",
+   "oldChain": "Independent",
+   "element": "way/220058246",
+   "distMi": 0.025
+  },
+  {
+   "id": "ts-osm-n12302814897",
+   "name": "Petro Stopping Centers",
+   "brand": "Petro",
+   "chain": "Petro",
+   "oldChain": "Independent",
+   "element": "way/219826799",
+   "distMi": 0.008
+  },
+  {
+   "id": "ts-osm-n12302816649",
+   "name": "Petro Stopping Centers",
+   "brand": "Petro",
+   "chain": "Petro",
+   "oldChain": "Independent",
+   "element": "way/99624692",
+   "distMi": 0.054
+  },
+  {
+   "id": "ts-osm-n12302827857",
+   "name": "Petro Stopping Centers",
+   "brand": "Petro",
+   "chain": "Petro",
+   "oldChain": "Independent",
+   "element": "way/219425373",
+   "distMi": 0.072
+  },
+  {
+   "id": "ts-osm-n12302833546",
+   "name": "TA",
+   "brand": "TA",
+   "chain": "TA",
+   "oldChain": "Independent",
+   "element": "way/229305022",
+   "distMi": 0.072
+  },
+  {
+   "id": "ts-osm-n12302834417",
+   "name": "TA",
+   "brand": "TA",
+   "chain": "TA",
+   "oldChain": "Independent",
+   "element": "way/220656419",
+   "distMi": 0.016
+  },
+  {
+   "id": "ts-osm-n12303047806",
+   "name": "TA",
+   "brand": "TA",
+   "chain": "TA",
+   "oldChain": "Independent",
+   "element": "way/229451785",
+   "distMi": 0.048
+  },
+  {
+   "id": "ts-osm-n12303050433",
+   "name": "TA",
+   "brand": "TA",
+   "chain": "TA",
+   "oldChain": "Independent",
+   "element": "way/996019338",
+   "distMi": 0.039
+  },
+  {
+   "id": "ts-osm-n12303051015",
+   "name": "TA",
+   "brand": "TA",
+   "chain": "TA",
+   "oldChain": "Independent",
+   "element": "way/229559675",
+   "distMi": 0.05
+  },
+  {
+   "id": "ts-osm-n12303053901",
+   "name": "TA",
+   "brand": "TA",
+   "chain": "TA",
+   "oldChain": "Independent",
+   "element": "way/229564062",
+   "distMi": 0.07
+  },
+  {
+   "id": "ts-osm-n12303053903",
+   "name": "TA",
+   "brand": "TA",
+   "chain": "TA",
+   "oldChain": "Independent",
+   "element": "way/1329758601",
+   "distMi": 0.016
+  },
+  {
+   "id": "ts-osm-n12303053911",
+   "name": "Petro Stopping Centers",
+   "brand": "Petro",
+   "chain": "Petro",
+   "oldChain": "Independent",
+   "element": "way/219309489",
+   "distMi": 0.048
+  },
+  {
+   "id": "ts-osm-n12303059400",
+   "name": "TA",
+   "brand": "TA",
+   "chain": "TA",
+   "oldChain": "Independent",
+   "element": "way/217817066",
+   "distMi": 0.028
+  },
+  {
+   "id": "ts-osm-n12303082691",
+   "name": "Petro Stopping Centers",
+   "brand": "Petro",
+   "chain": "Petro",
+   "oldChain": "Independent",
+   "element": "way/220382263",
+   "distMi": 0.045
+  },
+  {
+   "id": "ts-osm-n12303095818",
+   "name": "Petro Stopping Centers",
+   "brand": "Petro",
+   "chain": "Petro",
+   "oldChain": "Independent",
+   "element": "way/220259605",
+   "distMi": 0.088
+  },
+  {
+   "id": "ts-osm-n12305182161",
+   "name": "Petro Stopping Centers",
+   "brand": "Petro",
+   "chain": "Petro",
+   "oldChain": "Independent",
+   "element": "way/220278747",
+   "distMi": 0.066
+  },
+  {
+   "id": "ts-osm-n12305182793",
+   "name": "TA",
+   "brand": "TA",
+   "chain": "TA",
+   "oldChain": "Independent",
+   "element": "way/220516644",
+   "distMi": 0.044
+  },
+  {
+   "id": "ts-osm-n12305184794",
+   "name": "TA",
+   "brand": "TA",
+   "chain": "TA",
+   "oldChain": "Independent",
+   "element": "way/99624697",
+   "distMi": 0.124
+  },
+  {
+   "id": "ts-osm-n12305226755",
+   "name": "TA",
+   "brand": "TA",
+   "chain": "TA",
+   "oldChain": "Independent",
+   "element": "way/225722157",
+   "distMi": 0.062
+  },
+  {
+   "id": "ts-osm-n12305226758",
+   "name": "TA",
+   "brand": "TA",
+   "chain": "TA",
+   "oldChain": "Independent",
+   "element": "way/223478773",
+   "distMi": 0.034
+  },
+  {
+   "id": "ts-osm-n12305235955",
+   "name": "TA",
+   "brand": "TA",
+   "chain": "TA",
+   "oldChain": "Independent",
+   "element": "way/1330011854",
+   "distMi": 0.004
+  },
+  {
+   "id": "ts-osm-n12305240493",
+   "name": "TA Express",
+   "brand": "TA",
+   "chain": "TA",
+   "oldChain": "Independent",
+   "element": "way/220530317",
+   "distMi": 0.033
+  },
+  {
+   "id": "ts-osm-n12305242113",
+   "name": "TA",
+   "brand": "TA",
+   "chain": "TA",
+   "oldChain": "Independent",
+   "element": "way/220525828",
+   "distMi": 0.043
+  },
+  {
+   "id": "ts-osm-n12305248799",
+   "name": "Holstein Travel Center",
+   "brand": "",
+   "chain": "Independent",
+   "oldChain": "Independent",
+   "element": "way/891132983",
+   "distMi": 0.025
+  },
+  {
+   "id": "ts-osm-n12305494178",
+   "name": "TA",
+   "brand": "TA",
+   "chain": "TA",
+   "oldChain": "Independent",
+   "element": "way/1330011398",
+   "distMi": 0.012
+  },
+  {
+   "id": "ts-osm-n12305500365",
+   "name": "TA",
+   "brand": "TA",
+   "chain": "TA",
+   "oldChain": "Independent",
+   "element": "way/568530035",
+   "distMi": 0.047
+  },
+  {
+   "id": "ts-osm-n12305509437",
+   "name": "TA",
+   "brand": "TA",
+   "chain": "TA",
+   "oldChain": "Independent",
+   "element": "way/316912701",
+   "distMi": 0.052
+  },
+  {
+   "id": "ts-osm-n12305509460",
+   "name": "TA",
+   "brand": "TA",
+   "chain": "TA",
+   "oldChain": "Independent",
+   "element": "way/226328152",
+   "distMi": 0.036
+  },
+  {
+   "id": "ts-osm-n12305510963",
+   "name": "TA",
+   "brand": "TA",
+   "chain": "TA",
+   "oldChain": "Independent",
+   "element": "way/226931009",
+   "distMi": 0.062
+  },
+  {
+   "id": "ts-osm-n12305517102",
+   "name": "Petro Stopping Centers",
+   "brand": "Petro",
+   "chain": "Petro",
+   "oldChain": "Independent",
+   "element": "way/217562545",
+   "distMi": 0.058
+  },
+  {
+   "id": "ts-osm-n12305517139",
+   "name": "TA",
+   "brand": "TA",
+   "chain": "TA",
+   "oldChain": "Independent",
+   "element": "way/223417575",
+   "distMi": 0.044
+  },
+  {
+   "id": "ts-osm-n12305717285",
+   "name": "Petro Stopping Centers",
+   "brand": "Petro",
+   "chain": "Petro",
+   "oldChain": "Independent",
+   "element": "way/1446069529",
+   "distMi": 0.066
+  },
+  {
+   "id": "ts-osm-n12305717292",
+   "name": "TA",
+   "brand": "TA",
+   "chain": "TA",
+   "oldChain": "Independent",
+   "element": "way/1330049331",
+   "distMi": 0.024
+  },
+  {
+   "id": "ts-osm-n12305717311",
+   "name": "TA",
+   "brand": "TA",
+   "chain": "TA",
+   "oldChain": "Independent",
+   "element": "way/229326479",
+   "distMi": 0.03
+  },
+  {
+   "id": "ts-osm-n12305894065",
+   "name": "TA",
+   "brand": "TA",
+   "chain": "TA",
+   "oldChain": "Independent",
+   "element": "way/1330049885",
+   "distMi": 0.051
+  },
+  {
+   "id": "ts-osm-n12305980202",
+   "name": "TA",
+   "brand": "TA",
+   "chain": "TA",
+   "oldChain": "Independent",
+   "element": "way/226614213",
+   "distMi": 0.037
+  },
+  {
+   "id": "ts-osm-n12307267931",
+   "name": "TA",
+   "brand": "TA",
+   "chain": "TA",
+   "oldChain": "Independent",
+   "element": "way/220796848",
+   "distMi": 0.05
+  },
+  {
+   "id": "ts-osm-n12307284666",
+   "name": "Petro Stopping Centers",
+   "brand": "Petro",
+   "chain": "Petro",
+   "oldChain": "Independent",
+   "element": "way/220263312",
+   "distMi": 0.067
+  },
+  {
+   "id": "ts-osm-n12307305544",
+   "name": "TA",
+   "brand": "TA",
+   "chain": "TA",
+   "oldChain": "Independent",
+   "element": "way/220886402",
+   "distMi": 0.035
+  },
+  {
+   "id": "ts-osm-n12307318830",
+   "name": "TA",
+   "brand": "TA",
+   "chain": "TA",
+   "oldChain": "Independent",
+   "element": "way/229561070",
+   "distMi": 0.005
+  },
+  {
+   "id": "ts-osm-n12307318837",
+   "name": "TA",
+   "brand": "TA",
+   "chain": "TA",
+   "oldChain": "Independent",
+   "element": "way/1330187800",
+   "distMi": 0.016
+  },
+  {
+   "id": "ts-osm-n12307339630",
+   "name": "TA",
+   "brand": "TA",
+   "chain": "TA",
+   "oldChain": "Independent",
+   "element": "way/408875112",
+   "distMi": 0.074
+  },
+  {
+   "id": "ts-osm-n12307349924",
+   "name": "TA",
+   "brand": "TA",
+   "chain": "TA",
+   "oldChain": "Independent",
+   "element": "way/226933934",
+   "distMi": 0.008
+  },
+  {
+   "id": "ts-osm-n12307364449",
+   "name": "Petro Stopping Centers",
+   "brand": "Petro",
+   "chain": "Petro",
+   "oldChain": "Independent",
+   "element": "way/219424144",
+   "distMi": 0.036
+  },
+  {
+   "id": "ts-osm-n12307368626",
+   "name": "Petro Stopping Centers",
+   "brand": "Petro",
+   "chain": "Petro",
+   "oldChain": "Independent",
+   "element": "way/220265884",
+   "distMi": 0.024
+  },
+  {
+   "id": "ts-osm-n12307369222",
+   "name": "TA",
+   "brand": "TA",
+   "chain": "TA",
+   "oldChain": "Independent",
+   "element": "way/223171891",
+   "distMi": 0.051
+  },
+  {
+   "id": "ts-osm-n12307370722",
+   "name": "TA",
+   "brand": "TA",
+   "chain": "TA",
+   "oldChain": "Independent",
+   "element": "way/229302114",
+   "distMi": 0.064
+  },
+  {
+   "id": "ts-osm-n12307383198",
+   "name": "TA",
+   "brand": "TA",
+   "chain": "TA",
+   "oldChain": "Independent",
+   "element": "way/220040773",
+   "distMi": 0.028
+  },
+  {
+   "id": "ts-osm-n12307383441",
+   "name": "Petro Stopping Centers",
+   "brand": "Petro",
+   "chain": "Petro",
+   "oldChain": "Independent",
+   "element": "way/220054963",
+   "distMi": 0.076
+  },
+  {
+   "id": "ts-osm-n12307403354",
+   "name": "TA",
+   "brand": "TA",
+   "chain": "TA",
+   "oldChain": "Independent",
+   "element": "way/226930084",
+   "distMi": 0.032
+  },
+  {
+   "id": "ts-osm-n12307413259",
+   "name": "TA Express",
+   "brand": "TA",
+   "chain": "TA",
+   "oldChain": "Independent",
+   "element": "way/1302097494",
+   "distMi": 0.013
+  },
+  {
+   "id": "ts-osm-n12307416407",
+   "name": "Petro Stopping Centers",
+   "brand": "Petro",
+   "chain": "Petro",
+   "oldChain": "Independent",
+   "element": "way/219705122",
+   "distMi": 0.054
+  },
+  {
+   "id": "ts-osm-n12307508861",
+   "name": "Petro Stopping Centers",
+   "brand": "Petro",
+   "chain": "Petro",
+   "oldChain": "Independent",
+   "element": "way/220034456",
+   "distMi": 0.034
+  },
+  {
+   "id": "ts-osm-n12307571161",
+   "name": "TA",
+   "brand": "TA",
+   "chain": "TA",
+   "oldChain": "Independent",
+   "element": "way/229303315",
+   "distMi": 0.009
+  },
+  {
+   "id": "ts-osm-n12307587898",
+   "name": "Petro Stopping Centers",
+   "brand": "Petro",
+   "chain": "Petro",
+   "oldChain": "Independent",
+   "element": "way/219823640",
+   "distMi": 0.078
+  },
+  {
+   "id": "ts-osm-n12307607107",
+   "name": "Petro Stopping Centers",
+   "brand": "Petro",
+   "chain": "Petro",
+   "oldChain": "Independent",
+   "element": "way/219815828",
+   "distMi": 0.027
+  },
+  {
+   "id": "ts-osm-n12307607118",
+   "name": "Petro Stopping Centers",
+   "brand": "Petro",
+   "chain": "Petro",
+   "oldChain": "Independent",
+   "element": "way/220149157",
+   "distMi": 0.059
+  },
+  {
+   "id": "ts-osm-n12307608092",
+   "name": "TA",
+   "brand": "TA",
+   "chain": "TA",
+   "oldChain": "Independent",
+   "element": "way/229598469",
+   "distMi": 0.033
+  },
+  {
+   "id": "ts-osm-n12307648327",
+   "name": "TA",
+   "brand": "TA",
+   "chain": "TA",
+   "oldChain": "Independent",
+   "element": "way/226935013",
+   "distMi": 0.072
+  },
+  {
+   "id": "ts-osm-n12307673143",
+   "name": "Shell",
+   "brand": "Shell",
+   "chain": "Shell",
+   "oldChain": "Independent",
+   "element": "way/1330225805",
+   "distMi": 0.001
+  },
+  {
+   "id": "ts-osm-n12307682275",
+   "name": "TA",
+   "brand": "TA",
+   "chain": "TA",
+   "oldChain": "Independent",
+   "element": "way/220643756",
+   "distMi": 0.119
+  },
+  {
+   "id": "ts-osm-n12307851614",
+   "name": "TA",
+   "brand": "TA",
+   "chain": "TA",
+   "oldChain": "Independent",
+   "element": "way/221397704",
+   "distMi": 0.046
+  },
+  {
+   "id": "ts-osm-n12307862083",
+   "name": "TA",
+   "brand": "TA",
+   "chain": "TA",
+   "oldChain": "Independent",
+   "element": "way/229319174",
+   "distMi": 0.044
+  },
+  {
+   "id": "ts-osm-n12312719176",
+   "name": "Petro Stopping Centers",
+   "brand": "Petro",
+   "chain": "Petro",
+   "oldChain": "Independent",
+   "element": "way/105348694",
+   "distMi": 0.049
+  },
+  {
+   "id": "ts-osm-n12312744691",
+   "name": "TA",
+   "brand": "TA",
+   "chain": "TA",
+   "oldChain": "Independent",
+   "element": "way/1330741721",
+   "distMi": 0.07
+  },
+  {
+   "id": "ts-osm-n12312746975",
+   "name": "Petro Stopping Centers",
+   "brand": "Petro",
+   "chain": "Petro",
+   "oldChain": "Independent",
+   "element": "way/220148182",
+   "distMi": 0.069
+  },
+  {
+   "id": "ts-osm-n12312750068",
+   "name": "TA",
+   "brand": "TA",
+   "chain": "TA",
+   "oldChain": "Independent",
+   "element": "way/226883622",
+   "distMi": 0.038
+  },
+  {
+   "id": "ts-osm-n12312758428",
+   "name": "Petro Stopping Centers",
+   "brand": "Petro",
+   "chain": "Petro",
+   "oldChain": "Independent",
+   "element": "way/219816644",
+   "distMi": 0.073
+  },
+  {
+   "id": "ts-osm-n12323067023",
+   "name": "TA Express",
+   "brand": "TA",
+   "chain": "TA",
+   "oldChain": "Independent",
+   "element": "way/1331886663",
+   "distMi": 0.01
+  },
+  {
+   "id": "ts-osm-n12323067585",
+   "name": "Petro Stopping Centers",
+   "brand": "Petro",
+   "chain": "Petro",
+   "oldChain": "Independent",
+   "element": "way/218492787",
+   "distMi": 0.077
+  },
+  {
+   "id": "ts-osm-n12323069445",
+   "name": "TA",
+   "brand": "TA",
+   "chain": "TA",
+   "oldChain": "Independent",
+   "element": "way/226825606",
+   "distMi": 0.016
+  },
+  {
+   "id": "ts-osm-n12323069795",
+   "name": "TA",
+   "brand": "TA",
+   "chain": "TA",
+   "oldChain": "Independent",
+   "element": "way/1331883742",
+   "distMi": 0.013
+  },
+  {
+   "id": "ts-osm-n12323085753",
+   "name": "TA",
+   "brand": "TA",
+   "chain": "TA",
+   "oldChain": "Independent",
+   "element": "way/815710167",
+   "distMi": 0.016
+  },
+  {
+   "id": "ts-osm-n12323093888",
+   "name": "TA",
+   "brand": "TA",
+   "chain": "TA",
+   "oldChain": "Independent",
+   "element": "way/1331888828",
+   "distMi": 0.06
+  },
+  {
+   "id": "ts-osm-n12323104007",
+   "name": "TA Express",
+   "brand": "TA",
+   "chain": "TA",
+   "oldChain": "Independent",
+   "element": "way/264709344",
+   "distMi": 0.021
+  },
+  {
+   "id": "ts-osm-n12323108129",
+   "name": "TA Express",
+   "brand": "TA",
+   "chain": "TA",
+   "oldChain": "Independent",
+   "element": "way/1331887152",
+   "distMi": 0.022
+  },
+  {
+   "id": "ts-osm-n12323128356",
+   "name": "TA",
+   "brand": "TA",
+   "chain": "TA",
+   "oldChain": "Independent",
+   "element": "way/221633490",
+   "distMi": 0.045
+  },
+  {
+   "id": "ts-osm-n12323132319",
+   "name": "TA Express",
+   "brand": "TA",
+   "chain": "TA",
+   "oldChain": "Independent",
+   "element": "way/1331889146",
+   "distMi": 0.003
+  },
+  {
+   "id": "ts-osm-n12323138440",
+   "name": "TA Express",
+   "brand": "TA",
+   "chain": "TA",
+   "oldChain": "Independent",
+   "element": "way/1331895231",
+   "distMi": 0.006
+  },
+  {
+   "id": "ts-osm-n12323140235",
+   "name": "Petro Stopping Centers",
+   "brand": "Petro",
+   "chain": "Petro",
+   "oldChain": "Independent",
+   "element": "way/220037109",
+   "distMi": 0.015
+  },
+  {
+   "id": "ts-osm-n12323142809",
+   "name": "TA",
+   "brand": "TA",
+   "chain": "TA",
+   "oldChain": "Independent",
+   "element": "way/220547075",
+   "distMi": 0.056
+  },
+  {
+   "id": "ts-osm-n12323166773",
+   "name": "TA",
+   "brand": "TA",
+   "chain": "TA",
+   "oldChain": "Independent",
+   "element": "way/229303046",
+   "distMi": 0.009
+  },
+  {
+   "id": "ts-osm-n12323166783",
+   "name": "TA Express",
+   "brand": "TA",
+   "chain": "TA",
+   "oldChain": "Independent",
+   "element": "way/1331897427",
+   "distMi": 0.033
+  },
+  {
+   "id": "ts-osm-n12323181645",
+   "name": "TA Express",
+   "brand": "TA",
+   "chain": "TA",
+   "oldChain": "Independent",
+   "element": "way/1082221595",
+   "distMi": 0.024
+  },
+  {
+   "id": "ts-osm-n12323220330",
+   "name": "Petro Stopping Centers",
+   "brand": "Petro",
+   "chain": "Petro",
+   "oldChain": "Independent",
+   "element": "way/1331897825",
+   "distMi": 0.049
+  },
+  {
+   "id": "ts-osm-n12323226901",
+   "name": "TA",
+   "brand": "TA",
+   "chain": "TA",
+   "oldChain": "Independent",
+   "element": "way/223176541",
+   "distMi": 0.045
+  },
+  {
+   "id": "ts-osm-n12323235522",
+   "name": "Petro Stopping Centers",
+   "brand": "Petro",
+   "chain": "Petro",
+   "oldChain": "Independent",
+   "element": "way/219706704",
+   "distMi": 0.029
+  },
+  {
+   "id": "ts-osm-n12323260373",
+   "name": "TA",
+   "brand": "TA",
+   "chain": "TA",
+   "oldChain": "Independent",
+   "element": "way/229591478",
+   "distMi": 0.02
+  },
+  {
+   "id": "ts-osm-n12323261424",
+   "name": "TA",
+   "brand": "TA",
+   "chain": "TA",
+   "oldChain": "Independent",
+   "element": "way/220518701",
+   "distMi": 0.028
+  },
+  {
+   "id": "ts-osm-n12328667696",
+   "name": "Road Ranger",
+   "brand": "Road Ranger",
+   "chain": "Road Ranger",
+   "oldChain": "Independent",
+   "element": "way/1332621018",
+   "distMi": 0.007
+  },
+  {
+   "id": "ts-osm-n12328873099",
+   "name": "Tiffin River",
+   "brand": "",
+   "chain": "Independent",
+   "oldChain": "Independent",
+   "element": "way/596100338",
+   "distMi": 0.008
+  },
+  {
+   "id": "ts-osm-n12328873100",
+   "name": "Indian Meadow",
+   "brand": "",
+   "chain": "Independent",
+   "oldChain": "Independent",
+   "element": "way/596100341",
+   "distMi": 0.066
+  },
+  {
+   "id": "ts-osm-n12328888761",
+   "name": "Commodore Perry Service Plaza",
+   "brand": "",
+   "chain": "Independent",
+   "oldChain": "Independent",
+   "element": "way/1062742865",
+   "distMi": 0.057
+  },
+  {
+   "id": "ts-osm-n12328888762",
+   "name": "Erie Islands Service Plaza",
+   "brand": "",
+   "chain": "Independent",
+   "oldChain": "Independent",
+   "element": "way/1062742815",
+   "distMi": 0.111
+  },
+  {
+   "id": "ts-osm-n12341061087",
+   "name": "Littlefield Express",
+   "brand": "Littlefield Express",
+   "chain": "Littlefield Express",
+   "oldChain": "Independent",
+   "element": "way/1333892505",
+   "distMi": 0.033
+  },
+  {
+   "id": "ts-osm-n12360628897",
+   "name": "QuikTrip",
+   "brand": "QuikTrip",
+   "chain": "QuikTrip",
+   "oldChain": "Independent",
+   "element": "way/1336363914",
+   "distMi": 0.035
+  },
+  {
+   "id": "ts-osm-n12361083729",
+   "name": "Circle K",
+   "brand": "",
+   "chain": "Independent",
+   "oldChain": "Independent",
+   "element": "way/1104771478",
+   "distMi": 0.015
+  },
+  {
+   "id": "ts-osm-n12480381844",
+   "name": "Speedway",
+   "brand": "Speedway",
+   "chain": "Speedway",
+   "oldChain": "Independent",
+   "element": "way/733447422",
+   "distMi": 0.01
+  },
+  {
+   "id": "ts-osm-n12480388108",
+   "name": "BP",
+   "brand": "BP",
+   "chain": "BP",
+   "oldChain": "Independent",
+   "element": "way/225055426",
+   "distMi": 0.048
+  },
+  {
+   "id": "ts-osm-n12480407301",
+   "name": "Speedway",
+   "brand": "",
+   "chain": "Independent",
+   "oldChain": "Independent",
+   "element": "way/1065691969",
+   "distMi": 0.023
+  },
+  {
+   "id": "ts-osm-n12512238914",
+   "name": "JP Travel Center",
+   "brand": "",
+   "chain": "Independent",
+   "oldChain": "Independent",
+   "element": "way/1074933845",
+   "distMi": 0.003
+  },
+  {
+   "id": "ts-osm-n12513818186",
+   "name": "Pilot Express",
+   "brand": "Pilot",
+   "chain": "Pilot",
+   "oldChain": "Independent",
+   "element": "way/1112517706",
+   "distMi": 0.02
+  },
+  {
+   "id": "ts-osm-n12538522601",
+   "name": "A & A Truck Stop",
+   "brand": "",
+   "chain": "Independent",
+   "oldChain": "Independent",
+   "element": "way/1453237490",
+   "distMi": 0.068
+  },
+  {
+   "id": "ts-osm-n12635864706",
+   "name": "Casey's General Store",
+   "brand": "",
+   "chain": "Casey's",
+   "oldChain": "Independent",
+   "element": "way/538391381",
+   "distMi": 0.017
+  },
+  {
+   "id": "ts-osm-n12636167663",
+   "name": "Love's Travel Stop",
+   "brand": "Love's",
+   "chain": "Love's",
+   "oldChain": "Independent",
+   "element": "way/225052360",
+   "distMi": 0.012
+  },
+  {
+   "id": "ts-osm-n12647143182",
+   "name": "Pilot Travel Center",
+   "brand": "Pilot",
+   "chain": "Pilot",
+   "oldChain": "Independent",
+   "element": "way/264002970",
+   "distMi": 0.014
+  },
+  {
+   "id": "ts-osm-n12647484910",
+   "name": "Pilot Travel Center",
+   "brand": "Pilot",
+   "chain": "Pilot",
+   "oldChain": "Independent",
+   "element": "way/1174214531",
+   "distMi": 0.019
+  },
+  {
+   "id": "ts-osm-n12648153887",
+   "name": "Davis Travel Centers - Stony Creek",
+   "brand": "",
+   "chain": "Independent",
+   "oldChain": "Independent",
+   "element": "way/220529762",
+   "distMi": 0.012
+  },
+  {
+   "id": "ts-osm-n12648172923",
+   "name": "Pilot Travel Center",
+   "brand": "Pilot",
+   "chain": "Pilot",
+   "oldChain": "Independent",
+   "element": "way/220910726",
+   "distMi": 0.033
+  },
+  {
+   "id": "ts-osm-n12648276944",
+   "name": "QuikTrip",
+   "brand": "QuikTrip",
+   "chain": "QuikTrip",
+   "oldChain": "Independent",
+   "element": "way/1365814265",
+   "distMi": 0.021
+  },
+  {
+   "id": "ts-osm-n12649820767",
+   "name": "Love's Travel Stop",
+   "brand": "Love's",
+   "chain": "Love's",
+   "oldChain": "Independent",
+   "element": "way/1365973701",
+   "distMi": 0.027
+  },
+  {
+   "id": "ts-osm-n12649854617",
+   "name": "Love's Travel Stop",
+   "brand": "Love's",
+   "chain": "Love's",
+   "oldChain": "Independent",
+   "element": "way/1258801510",
+   "distMi": 0.025
+  },
+  {
+   "id": "ts-osm-n12649872843",
+   "name": "QuikTrip",
+   "brand": "QuikTrip",
+   "chain": "QuikTrip",
+   "oldChain": "Independent",
+   "element": "way/1270894172",
+   "distMi": 0.019
+  },
+  {
+   "id": "ts-osm-n12649893334",
+   "name": "Love's Travel Stop",
+   "brand": "Love's",
+   "chain": "Love's",
+   "oldChain": "Independent",
+   "element": "way/1365984792",
+   "distMi": 0.018
+  },
+  {
+   "id": "ts-osm-n12659998886",
+   "name": "Sapp Brothers Travel Center",
+   "brand": "Sapp Bros.",
+   "chain": "Sapp Bros",
+   "oldChain": "Independent",
+   "element": "way/1367076163",
+   "distMi": 0.035
+  },
+  {
+   "id": "ts-osm-n12660005879",
+   "name": "Sapp Brothers Travel Center",
+   "brand": "Sapp Bros.",
+   "chain": "Sapp Bros",
+   "oldChain": "Independent",
+   "element": "relation/18818249",
+   "distMi": 0.051
+  },
+  {
+   "id": "ts-osm-n12662301361",
+   "name": "Sapp Brothers Travel Center",
+   "brand": "Sapp Bros.",
+   "chain": "Sapp Bros",
+   "oldChain": "Independent",
+   "element": "way/223406461",
+   "distMi": 0.077
+  },
+  {
+   "id": "ts-osm-n12670619666",
+   "name": "Chevron",
+   "brand": "Chevron",
+   "chain": "Chevron",
+   "oldChain": "Independent",
+   "element": "way/999863821",
+   "distMi": 0.134
+  },
+  {
+   "id": "ts-osm-n12670919199",
+   "name": "Colville Fuels Half Sun Travel Plaza",
+   "brand": "",
+   "chain": "Independent",
+   "oldChain": "Independent",
+   "element": "way/1016983683",
+   "distMi": 0.021
+  },
+  {
+   "id": "ts-osm-n12670973193",
+   "name": "Time Out Travel Center",
+   "brand": "",
+   "chain": "Independent",
+   "oldChain": "Independent",
+   "element": "way/1223249071",
+   "distMi": 0.012
+  },
+  {
+   "id": "ts-osm-n12670973196",
+   "name": "Depere Superstore",
+   "brand": "",
+   "chain": "Independent",
+   "oldChain": "Independent",
+   "element": "way/480416228",
+   "distMi": 0.025
+  },
+  {
+   "id": "ts-osm-n12670992240",
+   "name": "Eagle Express Travel Center",
+   "brand": "",
+   "chain": "Independent",
+   "oldChain": "Independent",
+   "element": "way/1368193363",
+   "distMi": 0.038
+  },
+  {
+   "id": "ts-osm-n12672605020",
+   "name": "I-24 Truck Plaza",
+   "brand": "",
+   "chain": "Independent",
+   "oldChain": "Independent",
+   "element": "way/1368338094",
+   "distMi": 0.017
+  },
+  {
+   "id": "ts-osm-n12673139795",
+   "name": "Onvo Travel Plaza",
+   "brand": "Onvo",
+   "chain": "Onvo",
+   "oldChain": "Independent",
+   "element": "way/685954091",
+   "distMi": 0.013
+  },
+  {
+   "id": "ts-osm-n12673247774",
+   "name": "Onvo Travel Plaza",
+   "brand": "Onvo",
+   "chain": "Onvo",
+   "oldChain": "Independent",
+   "element": "way/1368408175",
+   "distMi": 0.005
+  },
+  {
+   "id": "ts-osm-n12673488958",
+   "name": "Checker's Truck Stop",
+   "brand": "",
+   "chain": "Independent",
+   "oldChain": "Independent",
+   "element": "way/497656780",
+   "distMi": 0.02
+  },
+  {
+   "id": "ts-osm-n12676769010",
+   "name": "Love's Travel Stop",
+   "brand": "Love's",
+   "chain": "Love's",
+   "oldChain": "Independent",
+   "element": "way/1368757910",
+   "distMi": 0.024
+  },
+  {
+   "id": "ts-osm-n12676853253",
+   "name": "Eagles",
+   "brand": "",
+   "chain": "Independent",
+   "oldChain": "Independent",
+   "element": "way/1466956182",
+   "distMi": 0.01
+  },
+  {
+   "id": "ts-osm-n12679791540",
+   "name": "Mr. Fuel",
+   "brand": "",
+   "chain": "Independent",
+   "oldChain": "Independent",
+   "element": "way/479425818",
+   "distMi": 0.024
+  },
+  {
+   "id": "ts-osm-n12679809363",
+   "name": "Garden Inn Truck Plaza",
+   "brand": "",
+   "chain": "Independent",
+   "oldChain": "Independent",
+   "element": "way/1225525458",
+   "distMi": 0.021
+  },
+  {
+   "id": "ts-osm-n12680725217",
+   "name": "TA Express",
+   "brand": "TA",
+   "chain": "TA",
+   "oldChain": "Independent",
+   "element": "way/1369154971",
+   "distMi": 0.01
+  },
+  {
+   "id": "ts-osm-n12680847295",
+   "name": "La1 Truck Stop",
+   "brand": "",
+   "chain": "Independent",
+   "oldChain": "Independent",
+   "element": "way/1241283064",
+   "distMi": 0.037
+  },
+  {
+   "id": "ts-osm-n12680852006",
+   "name": "Made To Go Truck Stop",
+   "brand": "",
+   "chain": "Independent",
+   "oldChain": "Independent",
+   "element": "way/1392529896",
+   "distMi": 0.015
+  },
+  {
+   "id": "ts-osm-n12683651121",
+   "name": "London Truck Center",
+   "brand": "",
+   "chain": "Independent",
+   "oldChain": "Independent",
+   "element": "way/1229110407",
+   "distMi": 0.071
+  },
+  {
+   "id": "ts-osm-n12683663823",
+   "name": "Cloverdale Travel Plaza",
+   "brand": "",
+   "chain": "Independent",
+   "oldChain": "Independent",
+   "element": "way/1369516464",
+   "distMi": 0.044
+  },
+  {
+   "id": "ts-osm-n12683684257",
+   "name": "Gallahan Travel Plaza",
+   "brand": "",
+   "chain": "Independent",
+   "oldChain": "Independent",
+   "element": "way/573022433",
+   "distMi": 0.058
+  },
+  {
+   "id": "ts-osm-n12687182395",
+   "name": "United Park",
+   "brand": "",
+   "chain": "Independent",
+   "oldChain": "Independent",
+   "element": "way/99631215",
+   "distMi": 0.007
+  },
+  {
+   "id": "ts-osm-n12846612200",
+   "name": "Hickory Run Truck Plaza",
+   "brand": "",
+   "chain": "Independent",
+   "oldChain": "Independent",
+   "element": "way/620206019",
+   "distMi": 0.028
+  },
+  {
+   "id": "ts-osm-n12846696918",
+   "name": "B&D Auto/Truck Plaza",
+   "brand": "",
+   "chain": "Independent",
+   "oldChain": "Independent",
+   "element": "way/603203991",
+   "distMi": 0.041
+  },
+  {
+   "id": "ts-osm-n12846828495",
+   "name": "Road Ranger",
+   "brand": "Road Ranger",
+   "chain": "Road Ranger",
+   "oldChain": "Independent",
+   "element": "way/1387779903",
+   "distMi": 0.02
+  },
+  {
+   "id": "ts-osm-n12889446185",
+   "name": "Love's Travel Stop",
+   "brand": "Love's",
+   "chain": "Love's",
+   "oldChain": "Independent",
+   "element": "way/598192769",
+   "distMi": 0.017
+  },
+  {
+   "id": "ts-osm-n12889673109",
+   "name": "QuikTrip",
+   "brand": "QuikTrip",
+   "chain": "QuikTrip",
+   "oldChain": "Independent",
+   "element": "way/1263367207",
+   "distMi": 0.033
+  },
+  {
+   "id": "ts-osm-n13005257653",
+   "name": "QuikTrip",
+   "brand": "QuikTrip",
+   "chain": "QuikTrip",
+   "oldChain": "Independent",
+   "element": "way/1415269565",
+   "distMi": 0.014
+  },
+  {
+   "id": "ts-osm-n13005257664",
+   "name": "Love's Travel Stop",
+   "brand": "Love's",
+   "chain": "Love's",
+   "oldChain": "Independent",
+   "element": "way/1488763077",
+   "distMi": 0.009
+  },
+  {
+   "id": "ts-osm-n13005847652",
+   "name": "QuikTrip",
+   "brand": "QuikTrip",
+   "chain": "QuikTrip",
+   "oldChain": "Independent",
+   "element": "way/1211308169",
+   "distMi": 0.015
+  },
+  {
+   "id": "ts-osm-n13005851578",
+   "name": "QuikTrip",
+   "brand": "QuikTrip",
+   "chain": "QuikTrip",
+   "oldChain": "Independent",
+   "element": "way/34847486",
+   "distMi": 0.036
+  },
+  {
+   "id": "ts-osm-n13005859920",
+   "name": "QuikTrip",
+   "brand": "QuikTrip",
+   "chain": "QuikTrip",
+   "oldChain": "Independent",
+   "element": "way/1415327225",
+   "distMi": 0.01
+  },
+  {
+   "id": "ts-osm-n13005901185",
+   "name": "QuikTrip",
+   "brand": "QuikTrip",
+   "chain": "QuikTrip",
+   "oldChain": "Independent",
+   "element": "way/1378339929",
+   "distMi": 0.025
+  },
+  {
+   "id": "ts-osm-n13005905243",
+   "name": "QuikTrip",
+   "brand": "QuikTrip",
+   "chain": "QuikTrip",
+   "oldChain": "Independent",
+   "element": "way/1415333266",
+   "distMi": 0.011
+  },
+  {
+   "id": "ts-osm-n13005914940",
+   "name": "QuikTrip",
+   "brand": "QuikTrip",
+   "chain": "QuikTrip",
+   "oldChain": "Independent",
+   "element": "way/1415334995",
+   "distMi": 0.018
+  },
+  {
+   "id": "ts-osm-n13006310140",
+   "name": "QuikTrip",
+   "brand": "QuikTrip",
+   "chain": "QuikTrip",
+   "oldChain": "Independent",
+   "element": "way/1415387288",
+   "distMi": 0.02
+  },
+  {
+   "id": "ts-osm-n13006320477",
+   "name": "QuikTrip",
+   "brand": "QuikTrip",
+   "chain": "QuikTrip",
+   "oldChain": "Independent",
+   "element": "way/1415390821",
+   "distMi": 0.019
+  },
+  {
+   "id": "ts-osm-n13006327943",
+   "name": "QuikTrip",
+   "brand": "QuikTrip",
+   "chain": "QuikTrip",
+   "oldChain": "Independent",
+   "element": "way/1307173340",
+   "distMi": 0.019
+  },
+  {
+   "id": "ts-osm-n13006338131",
+   "name": "QuikTrip",
+   "brand": "QuikTrip",
+   "chain": "QuikTrip",
+   "oldChain": "Independent",
+   "element": "way/355240655",
+   "distMi": 0.018
+  },
+  {
+   "id": "ts-osm-n13006346179",
+   "name": "QuikTrip",
+   "brand": "QuikTrip",
+   "chain": "QuikTrip",
+   "oldChain": "Independent",
+   "element": "way/1415389630",
+   "distMi": 0.03
+  },
+  {
+   "id": "ts-osm-n13006356802",
+   "name": "QuikTrip",
+   "brand": "QuikTrip",
+   "chain": "QuikTrip",
+   "oldChain": "Independent",
+   "element": "way/1415389194",
+   "distMi": 0.009
+  },
+  {
+   "id": "ts-osm-n13006360383",
+   "name": "QuikTrip",
+   "brand": "QuikTrip",
+   "chain": "QuikTrip",
+   "oldChain": "Independent",
+   "element": "way/1415391069",
+   "distMi": 0.031
+  },
+  {
+   "id": "ts-osm-n13006377810",
+   "name": "QuikTrip",
+   "brand": "QuikTrip",
+   "chain": "QuikTrip",
+   "oldChain": "Independent",
+   "element": "way/1415391905",
+   "distMi": 0.024
+  },
+  {
+   "id": "ts-osm-n13006392075",
+   "name": "QuikTrip",
+   "brand": "QuikTrip",
+   "chain": "QuikTrip",
+   "oldChain": "Independent",
+   "element": "way/1415396877",
+   "distMi": 0.024
+  },
+  {
+   "id": "ts-osm-n13006408251",
+   "name": "QuikTrip",
+   "brand": "QuikTrip",
+   "chain": "QuikTrip",
+   "oldChain": "Independent",
+   "element": "way/1415394667",
+   "distMi": 0.011
+  },
+  {
+   "id": "ts-osm-n13006438824",
+   "name": "QuikTrip",
+   "brand": "QuikTrip",
+   "chain": "QuikTrip",
+   "oldChain": "Independent",
+   "element": "node/9087731394",
+   "distMi": 0.046
+  },
+  {
+   "id": "ts-osm-n13006511006",
+   "name": "QuikTrip",
+   "brand": "QuikTrip",
+   "chain": "QuikTrip",
+   "oldChain": "Independent",
+   "element": "way/1173434926",
+   "distMi": 0.014
+  },
+  {
+   "id": "ts-osm-n13006512041",
+   "name": "QuikTrip",
+   "brand": "QuikTrip",
+   "chain": "QuikTrip",
+   "oldChain": "Independent",
+   "element": "way/1415395896",
+   "distMi": 0.018
+  },
+  {
+   "id": "ts-osm-n13006512582",
+   "name": "QuikTrip",
+   "brand": "QuikTrip",
+   "chain": "QuikTrip",
+   "oldChain": "Independent",
+   "element": "way/1415398772",
+   "distMi": 0.017
+  },
+  {
+   "id": "ts-osm-n13006517772",
+   "name": "QuikTrip",
+   "brand": "QuikTrip",
+   "chain": "QuikTrip",
+   "oldChain": "Independent",
+   "element": "way/549624749",
+   "distMi": 0.031
+  },
+  {
+   "id": "ts-osm-n13006536961",
+   "name": "QuikTrip",
+   "brand": "QuikTrip",
+   "chain": "QuikTrip",
+   "oldChain": "Independent",
+   "element": "way/1415398459",
+   "distMi": 0.034
+  },
+  {
+   "id": "ts-osm-n13006565333",
+   "name": "QuikTrip",
+   "brand": "QuikTrip",
+   "chain": "QuikTrip",
+   "oldChain": "Independent",
+   "element": "way/1389732882",
+   "distMi": 0.021
+  },
+  {
+   "id": "ts-osm-n13006600858",
+   "name": "QuikTrip",
+   "brand": "QuikTrip",
+   "chain": "QuikTrip",
+   "oldChain": "Independent",
+   "element": "way/1415404461",
+   "distMi": 0.014
+  },
+  {
+   "id": "ts-osm-n13006616068",
+   "name": "QuikTrip",
+   "brand": "QuikTrip",
+   "chain": "QuikTrip",
+   "oldChain": "Independent",
+   "element": "way/1096510841",
+   "distMi": 0.004
+  },
+  {
+   "id": "ts-osm-n13006637131",
+   "name": "QuikTrip",
+   "brand": "QuikTrip",
+   "chain": "QuikTrip",
+   "oldChain": "Independent",
+   "element": "way/914292981",
+   "distMi": 0.019
+  },
+  {
+   "id": "ts-osm-n13006664003",
+   "name": "QuikTrip",
+   "brand": "QuikTrip",
+   "chain": "QuikTrip",
+   "oldChain": "Independent",
+   "element": "way/1415410941",
+   "distMi": 0.019
+  },
+  {
+   "id": "ts-osm-n13006668627",
+   "name": "QuikTrip",
+   "brand": "QuikTrip",
+   "chain": "QuikTrip",
+   "oldChain": "Independent",
+   "element": "way/1150876040",
+   "distMi": 0.028
+  },
+  {
+   "id": "ts-osm-n13006680918",
+   "name": "QuikTrip",
+   "brand": "QuikTrip",
+   "chain": "QuikTrip",
+   "oldChain": "Independent",
+   "element": "way/1415414303",
+   "distMi": 0.024
+  },
+  {
+   "id": "ts-osm-n13006699221",
+   "name": "QuikTrip",
+   "brand": "QuikTrip",
+   "chain": "QuikTrip",
+   "oldChain": "Independent",
+   "element": "way/1415417058",
+   "distMi": 0.019
+  },
+  {
+   "id": "ts-osm-n13006704707",
+   "name": "QuikTrip",
+   "brand": "QuikTrip",
+   "chain": "QuikTrip",
+   "oldChain": "Independent",
+   "element": "way/1415416302",
+   "distMi": 0.018
+  },
+  {
+   "id": "ts-osm-n13006705681",
+   "name": "QuikTrip",
+   "brand": "QuikTrip",
+   "chain": "QuikTrip",
+   "oldChain": "Independent",
+   "element": "way/1415418918",
+   "distMi": 0.011
+  },
+  {
+   "id": "ts-osm-n13006711954",
+   "name": "QuikTrip",
+   "brand": "QuikTrip",
+   "chain": "QuikTrip",
+   "oldChain": "Independent",
+   "element": "way/1415419080",
+   "distMi": 0.024
+  },
+  {
+   "id": "ts-osm-n13006721588",
+   "name": "QuikTrip",
+   "brand": "QuikTrip",
+   "chain": "QuikTrip",
+   "oldChain": "Independent",
+   "element": "way/1415419332",
+   "distMi": 0.02
+  },
+  {
+   "id": "ts-osm-n13006722790",
+   "name": "QuikTrip",
+   "brand": "QuikTrip",
+   "chain": "QuikTrip",
+   "oldChain": "Independent",
+   "element": "way/1273545382",
+   "distMi": 0.019
+  },
+  {
+   "id": "ts-osm-n13006728001",
+   "name": "QuikTrip",
+   "brand": "QuikTrip",
+   "chain": "QuikTrip",
+   "oldChain": "Independent",
+   "element": "way/1415419229",
+   "distMi": 0.013
+  },
+  {
+   "id": "ts-osm-n13383065074",
+   "name": "Love's Travel Stop",
+   "brand": "Love's",
+   "chain": "Love's",
+   "oldChain": "Independent",
+   "element": "way/217784975",
+   "distMi": 0.005
+  },
+  {
+   "id": "ts-osm-n13617501700",
+   "name": "QuikTrip",
+   "brand": "QuikTrip",
+   "chain": "QuikTrip",
+   "oldChain": "Independent",
+   "element": "way/1190013478",
+   "distMi": 0.019
+  },
+  {
+   "id": "ts-osm-n14017354955",
+   "name": "Love's Travel Stop",
+   "brand": "Love's",
+   "chain": "Love's",
+   "oldChain": "Independent",
+   "element": "way/1539427965",
+   "distMi": 0.021
+  },
+  {
+   "id": "ts-osm-n14017380532",
+   "name": "Love's Travel Stop",
+   "brand": "Love's",
+   "chain": "Love's",
+   "oldChain": "Independent",
+   "element": "way/1539431535",
+   "distMi": 0.024
+  },
+  {
+   "id": "ts-osm-n14017460432",
+   "name": "Love's Travel Stop",
+   "brand": "Love's",
+   "chain": "Love's",
+   "oldChain": "Independent",
+   "element": "way/1539434558",
+   "distMi": 0.02
+  },
+  {
+   "id": "ts-osm-n14017641599",
+   "name": "Love's Travel Stop",
+   "brand": "Love's",
+   "chain": "Love's",
+   "oldChain": "Independent",
+   "element": "way/225342535",
+   "distMi": 0.019
+  },
+  {
+   "id": "ts-osm-n1417709084",
+   "name": "Pilot Travel Center",
+   "brand": "Pilot",
+   "chain": "Pilot",
+   "oldChain": "Independent",
+   "element": "way/223430141",
+   "distMi": 0.022
+  },
+  {
+   "id": "ts-osm-n1712442855",
+   "name": "Love's Travel Stop",
+   "brand": "Love's",
+   "chain": "Love's",
+   "oldChain": "Independent",
+   "element": "way/220774396",
+   "distMi": 0.03
+  },
+  {
+   "id": "ts-osm-n1923797592",
+   "name": "Love's Travel Stop",
+   "brand": "Love's",
+   "chain": "Love's",
+   "oldChain": "Independent",
+   "element": "way/226293091",
+   "distMi": 0.023
+  },
+  {
+   "id": "ts-osm-n1923797613",
+   "name": "Pilot Travel Center",
+   "brand": "Pilot",
+   "chain": "Pilot",
+   "oldChain": "Independent",
+   "element": "way/226294987",
+   "distMi": 0.071
+  },
+  {
+   "id": "ts-osm-n1923797614",
+   "name": "TA",
+   "brand": "TA",
+   "chain": "TA",
+   "oldChain": "Independent",
+   "element": "way/226293826",
+   "distMi": 0.044
+  },
+  {
+   "id": "ts-osm-n2022526692",
+   "name": "Pilot Travel Center",
+   "brand": "Pilot",
+   "chain": "Pilot",
+   "oldChain": "Independent",
+   "element": "way/221904917",
+   "distMi": 0.011
+  },
+  {
+   "id": "ts-osm-n2395378566",
+   "name": "Pilot Travel Center",
+   "brand": "Pilot",
+   "chain": "Pilot",
+   "oldChain": "Independent",
+   "element": "way/231131450",
+   "distMi": 0.013
+  },
+  {
+   "id": "ts-osm-n2435905948",
+   "name": "Flying J Travel Center",
+   "brand": "Flying J",
+   "chain": "Flying J",
+   "oldChain": "Independent",
+   "element": "way/235552232",
+   "distMi": 0.029
+  },
+  {
+   "id": "ts-osm-n2446467202",
+   "name": "Mr. Fuel Travel Center",
+   "brand": "Mr. Fuel",
+   "chain": "Mr. Fuel",
+   "oldChain": "Independent",
+   "element": "way/236636284",
+   "distMi": 0.016
+  },
+  {
+   "id": "ts-osm-n2665225341",
+   "name": "Pilot Travel Center",
+   "brand": "Pilot",
+   "chain": "Pilot",
+   "oldChain": "Independent",
+   "element": "way/99627758",
+   "distMi": 0.022
+  },
+  {
+   "id": "ts-osm-n2678431909",
+   "name": "Pilot Travel Center",
+   "brand": "Pilot",
+   "chain": "Pilot",
+   "oldChain": "Independent",
+   "element": "way/265142312",
+   "distMi": 0.032
+  },
+  {
+   "id": "ts-osm-n2689211989",
+   "name": "Pilot Travel Center",
+   "brand": "Pilot",
+   "chain": "Pilot",
+   "oldChain": "Independent",
+   "element": "way/99625430",
+   "distMi": 0.019
+  },
+  {
+   "id": "ts-osm-n2696835299",
+   "name": "Road Ranger",
+   "brand": "Road Ranger",
+   "chain": "Road Ranger",
+   "oldChain": "Independent",
+   "element": "way/264006394",
+   "distMi": 0.022
+  },
+  {
+   "id": "ts-osm-n2735363664",
+   "name": "Pilot Travel Center",
+   "brand": "Pilot",
+   "chain": "Pilot",
+   "oldChain": "Independent",
+   "element": "way/268173108",
+   "distMi": 0.013
+  },
+  {
+   "id": "ts-osm-n2780808575",
+   "name": "QuikTrip",
+   "brand": "QuikTrip",
+   "chain": "QuikTrip",
+   "oldChain": "Independent",
+   "element": "way/1415388182",
+   "distMi": 0.023
+  },
+  {
+   "id": "ts-osm-n3367156990",
+   "name": "QuikTrip",
+   "brand": "QuikTrip",
+   "chain": "QuikTrip",
+   "oldChain": "Independent",
+   "element": "way/1415402264",
+   "distMi": 0.024
+  },
+  {
+   "id": "ts-osm-n3639923330",
+   "name": "TA",
+   "brand": "TA",
+   "chain": "TA",
+   "oldChain": "Independent",
+   "element": "way/226615272",
+   "distMi": 0.033
+  },
+  {
+   "id": "ts-osm-n3698264498",
+   "name": "Love's Travel Stop",
+   "brand": "Love's",
+   "chain": "Love's",
+   "oldChain": "Independent",
+   "element": "way/226327844",
+   "distMi": 0.039
+  },
+  {
+   "id": "ts-osm-n3782881642",
+   "name": "TA Express",
+   "brand": "TA",
+   "chain": "TA",
+   "oldChain": "Independent",
+   "element": "way/1331885800",
+   "distMi": 0.01
+  },
+  {
+   "id": "ts-osm-n4169728541",
+   "name": "Pilot Travel Center",
+   "brand": "Pilot",
+   "chain": "Pilot",
+   "oldChain": "Independent",
+   "element": "way/416139200",
+   "distMi": 0.028
+  },
+  {
+   "id": "ts-osm-n462095867",
+   "name": "Pilot Travel Center",
+   "brand": "Pilot",
+   "chain": "Pilot",
+   "oldChain": "Independent",
+   "element": "way/229347254",
+   "distMi": 0.01
+  },
+  {
+   "id": "ts-osm-n462095875",
+   "name": "TA",
+   "brand": "TA",
+   "chain": "TA",
+   "oldChain": "Independent",
+   "element": "way/229346933",
+   "distMi": 0.069
+  },
+  {
+   "id": "ts-osm-n4782125644",
+   "name": "TA",
+   "brand": "TA",
+   "chain": "TA",
+   "oldChain": "Independent",
+   "element": "way/225350674",
+   "distMi": 0.047
+  },
+  {
+   "id": "ts-osm-n5194524301",
+   "name": "Love's Travel Stop",
+   "brand": "Love's",
+   "chain": "Love's",
+   "oldChain": "Independent",
+   "element": "way/225342381",
+   "distMi": 0.015
+  },
+  {
+   "id": "ts-osm-n537936903",
+   "name": "TA",
+   "brand": "TA",
+   "chain": "TA",
+   "oldChain": "Independent",
+   "element": "way/220639785",
+   "distMi": 0.059
+  },
+  {
+   "id": "ts-osm-n5580368131",
+   "name": "TA",
+   "brand": "TA",
+   "chain": "TA",
+   "oldChain": "Independent",
+   "element": "way/217561834",
+   "distMi": 0.016
+  },
+  {
+   "id": "ts-osm-n7046583040",
+   "name": "Flying J Travel Center",
+   "brand": "Flying J",
+   "chain": "Flying J",
+   "oldChain": "Independent",
+   "element": "way/1306985918",
+   "distMi": 0.009
+  },
+  {
+   "id": "ts-osm-n7487753183",
+   "name": "Sapp Brothers Travel Center",
+   "brand": "Sapp Bros.",
+   "chain": "Sapp Bros",
+   "oldChain": "Independent",
+   "element": "way/221643194",
+   "distMi": 0.029
+  },
+  {
+   "id": "ts-osm-n7885183492",
+   "name": "Pilot Travel Center",
+   "brand": "Pilot",
+   "chain": "Pilot",
+   "oldChain": "Independent",
+   "element": "way/845186501",
+   "distMi": 0.029
+  },
+  {
+   "id": "ts-osm-n914015313",
+   "name": "TA",
+   "brand": "TA",
+   "chain": "TA",
+   "oldChain": "Independent",
+   "element": "way/1324232254",
+   "distMi": 0.046
+  },
+  {
+   "id": "ts-osm-n9234651871",
+   "name": "QuikTrip",
+   "brand": "QuikTrip",
+   "chain": "QuikTrip",
+   "oldChain": "Independent",
+   "element": "way/1415401966",
+   "distMi": 0.015
+  },
+  {
+   "id": "ts-osm-n941981022",
+   "name": "Love's Travel Stop",
+   "brand": "Love's",
+   "chain": "Love's",
+   "oldChain": "Independent",
+   "element": "way/225345484",
+   "distMi": 0.022
+  },
+  {
+   "id": "ts-osm-n941981032",
+   "name": "Pilot Travel Center",
+   "brand": "Pilot",
+   "chain": "Pilot",
+   "oldChain": "Independent",
+   "element": "way/225347185",
+   "distMi": 0.026
+  },
+  {
+   "id": "ts-osm-n957789428",
+   "name": "Pilot Travel Center",
+   "brand": "Pilot",
+   "chain": "Pilot",
+   "oldChain": "Independent",
+   "element": "way/235563751",
+   "distMi": 0.051
+  },
+  {
+   "id": "ts-osm-n9951343710",
+   "name": "Gasper's",
+   "brand": "",
+   "chain": "Independent",
+   "oldChain": "Independent",
+   "element": "way/1086050954",
+   "distMi": 0.082
+  },
+  {
+   "id": "ts-osm-n9951343713",
+   "name": "Petro Stopping Centers",
+   "brand": "Petro",
+   "chain": "Petro",
+   "oldChain": "Independent",
+   "element": "way/220039244",
+   "distMi": 0.052
+  },
+  {
+   "id": "ts-osm-n9951354518",
+   "name": "West Land Travel Center",
+   "brand": "",
+   "chain": "Independent",
+   "oldChain": "Independent",
+   "element": "way/1086050955",
+   "distMi": 0.029
+  },
+  {
+   "id": "ts-osm-n9982493725",
+   "name": "TA",
+   "brand": "TA",
+   "chain": "TA",
+   "oldChain": "Independent",
+   "element": "way/1089762177",
+   "distMi": 0.023
+  },
+  {
+   "id": "ts-osm-r14711047",
+   "name": "TA",
+   "brand": "TA",
+   "chain": "TA",
+   "oldChain": "Independent",
+   "element": "way/1330182536",
+   "distMi": 0.015
+  },
+  {
+   "id": "ts-osm-r18239227",
+   "name": "TA",
+   "brand": "TA",
+   "chain": "TA",
+   "oldChain": "Independent",
+   "element": "way/225719361",
+   "distMi": 0.061
+  },
+  {
+   "id": "ts-osm-r18251183",
+   "name": "Petro Stopping Centers",
+   "brand": "Petro",
+   "chain": "Petro",
+   "oldChain": "Independent",
+   "element": "way/217788749",
+   "distMi": 0.077
+  },
+  {
+   "id": "ts-osm-r18802866",
+   "name": "TA",
+   "brand": "TA",
+   "chain": "TA",
+   "oldChain": "Independent",
+   "element": "way/229316895",
+   "distMi": 0.076
+  },
+  {
+   "id": "ts-osm-r18821361",
+   "name": "Sapp Brothers Travel Center",
+   "brand": "Sapp Bros.",
+   "chain": "Sapp Bros",
+   "oldChain": "Independent",
+   "element": "way/221902203",
+   "distMi": 0.001
+  },
+  {
+   "id": "ts-osm-r18821375",
+   "name": "Sapp Brothers Travel Center",
+   "brand": "Sapp Bros.",
+   "chain": "Sapp Bros",
+   "oldChain": "Independent",
+   "element": "way/1367288436",
+   "distMi": 0.018
+  },
+  {
+   "id": "ts-osm-w1014893001",
+   "name": "Flying J Travel Center",
+   "brand": "Flying J",
+   "chain": "Flying J",
+   "oldChain": "Independent",
+   "element": "way/235560175",
+   "distMi": 0.027
+  },
+  {
+   "id": "ts-osm-w1037062453",
+   "name": "Adel Truck Plaza",
+   "brand": "",
+   "chain": "Independent",
+   "oldChain": "Independent",
+   "element": "way/755951080",
+   "distMi": 0.079
+  },
+  {
+   "id": "ts-osm-w1040078566",
+   "name": "Love's Travel Stop",
+   "brand": "Love's",
+   "chain": "Love's",
+   "oldChain": "Independent",
+   "element": "way/1040075162",
+   "distMi": 0.044
+  },
+  {
+   "id": "ts-osm-w1043294377",
+   "name": "Love's Travel Stop",
+   "brand": "Love's",
+   "chain": "Love's",
+   "oldChain": "Independent",
+   "element": "way/1094893181",
+   "distMi": 0.034
+  },
+  {
+   "id": "ts-osm-w1046381382",
+   "name": "Thorntons",
+   "brand": "Thorntons",
+   "chain": "Thorntons",
+   "oldChain": "Independent",
+   "element": "way/1046381366",
+   "distMi": 0.009
+  },
+  {
+   "id": "ts-osm-w1061161518",
+   "name": "Love's Travel Stop",
+   "brand": "Love's",
+   "chain": "Love's",
+   "oldChain": "Independent",
+   "element": "way/1229447020",
+   "distMi": 0.032
+  },
+  {
+   "id": "ts-osm-w1063712857",
+   "name": "Love's Travel Stop",
+   "brand": "Love's",
+   "chain": "Love's",
+   "oldChain": "Independent",
+   "element": "way/408901331",
+   "distMi": 0.027
+  },
+  {
+   "id": "ts-osm-w1064903525",
+   "name": "TA",
+   "brand": "TA",
+   "chain": "TA",
+   "oldChain": "Independent",
+   "element": "way/1329740737",
+   "distMi": 0.025
+  },
+  {
+   "id": "ts-osm-w1071762771",
+   "name": "Love's Travel Stop",
+   "brand": "Love's",
+   "chain": "Love's",
+   "oldChain": "Independent",
+   "element": "way/1095104635",
+   "distMi": 0.042
+  },
+  {
+   "id": "ts-osm-w1075138260",
+   "name": "Love's Travel Stop",
+   "brand": "Love's",
+   "chain": "Love's",
+   "oldChain": "Independent",
+   "element": "way/1323939981",
+   "distMi": 0.016
+  },
+  {
+   "id": "ts-osm-w1075251420",
+   "name": "Love's Travel Stop",
+   "brand": "Love's",
+   "chain": "Love's",
+   "oldChain": "Independent",
+   "element": "way/1049797944",
+   "distMi": 0.009
+  },
+  {
+   "id": "ts-osm-w1076663114",
+   "name": "Flying J Travel Center",
+   "brand": "Flying J",
+   "chain": "Flying J",
+   "oldChain": "Independent",
+   "element": "way/220649254",
+   "distMi": 0.054
+  },
+  {
+   "id": "ts-osm-w1086560671",
+   "name": "Love's Travel Stop",
+   "brand": "Love's",
+   "chain": "Love's",
+   "oldChain": "Independent",
+   "element": "way/1216383856",
+   "distMi": 0.009
+  },
+  {
+   "id": "ts-osm-w1132330668",
+   "name": "Love's Travel Stop",
+   "brand": "Love's",
+   "chain": "Love's",
+   "oldChain": "Independent",
+   "element": "way/1324616850",
+   "distMi": 0.02
+  },
+  {
+   "id": "ts-osm-w1139070431",
+   "name": "Love's Travel Stop",
+   "brand": "Love's",
+   "chain": "Love's",
+   "oldChain": "Independent",
+   "element": "way/1139070420",
+   "distMi": 0.076
+  },
+  {
+   "id": "ts-osm-w1149746501",
+   "name": "OnCue",
+   "brand": "OnCue",
+   "chain": "OnCue",
+   "oldChain": "Independent",
+   "element": "way/1149746474",
+   "distMi": 0.04
+  },
+  {
+   "id": "ts-osm-w1149761607",
+   "name": "Littlefield Express",
+   "brand": "Littlefield Express",
+   "chain": "Littlefield Express",
+   "oldChain": "Independent",
+   "element": "way/1149761615",
+   "distMi": 0.01
+  },
+  {
+   "id": "ts-osm-w1178242776",
+   "name": "TA Express",
+   "brand": "TA",
+   "chain": "TA",
+   "oldChain": "Independent",
+   "element": "way/1330191609",
+   "distMi": 0.01
+  },
+  {
+   "id": "ts-osm-w1186051615",
+   "name": "Petro Stopping Centers",
+   "brand": "Petro",
+   "chain": "Petro",
+   "oldChain": "Independent",
+   "element": "way/1184310536",
+   "distMi": 0.021
+  },
+  {
+   "id": "ts-osm-w1190060832",
+   "name": "Lost Hills Travel Center",
+   "brand": "",
+   "chain": "Independent",
+   "oldChain": "Independent",
+   "element": "way/1392456674",
+   "distMi": 0.018
+  },
+  {
+   "id": "ts-osm-w120496457",
+   "name": "Wyandot Service Area",
+   "brand": "",
+   "chain": "Independent",
+   "oldChain": "Independent",
+   "element": "way/120496446",
+   "distMi": 0.015
+  },
+  {
+   "id": "ts-osm-w120496470",
+   "name": "Blue Heron Service Area",
+   "brand": "",
+   "chain": "Independent",
+   "oldChain": "Independent",
+   "element": "way/120496437",
+   "distMi": 0.016
+  },
+  {
+   "id": "ts-osm-w1217861186",
+   "name": "Love's Travel Stop",
+   "brand": "Love's",
+   "chain": "Love's",
+   "oldChain": "Independent",
+   "element": "way/997417557",
+   "distMi": 0.018
+  },
+  {
+   "id": "ts-osm-w1222609872",
+   "name": "Pilot Travel Center",
+   "brand": "Pilot",
+   "chain": "Pilot",
+   "oldChain": "Independent",
+   "element": "way/268168667",
+   "distMi": 0.028
+  },
+  {
+   "id": "ts-osm-w1238291016",
+   "name": "QuikTrip",
+   "brand": "QuikTrip",
+   "chain": "QuikTrip",
+   "oldChain": "Independent",
+   "element": "way/1330221409",
+   "distMi": 0.016
+  },
+  {
+   "id": "ts-osm-w1242085086",
+   "name": "TA Express",
+   "brand": "TA",
+   "chain": "TA",
+   "oldChain": "Independent",
+   "element": "way/1242398933",
+   "distMi": 0.045
+  },
+  {
+   "id": "ts-osm-w1263385839",
+   "name": "Pilot Travel Center",
+   "brand": "Pilot",
+   "chain": "Pilot",
+   "oldChain": "Independent",
+   "element": "way/414419924",
+   "distMi": 0.029
+  },
+  {
+   "id": "ts-osm-w1263868294",
+   "name": "TA",
+   "brand": "TA",
+   "chain": "TA",
+   "oldChain": "Independent",
+   "element": "way/229469521",
+   "distMi": 0.058
+  },
+  {
+   "id": "ts-osm-w127661093",
+   "name": "Road Ranger",
+   "brand": "Road Ranger",
+   "chain": "Road Ranger",
+   "oldChain": "Independent",
+   "element": "way/127661085",
+   "distMi": 0.062
+  },
+  {
+   "id": "ts-osm-w1279109497",
+   "name": "TA Express",
+   "brand": "TA",
+   "chain": "TA",
+   "oldChain": "Independent",
+   "element": "way/1331898058",
+   "distMi": 0.024
+  },
+  {
+   "id": "ts-osm-w1303575020",
+   "name": "QuikTrip",
+   "brand": "QuikTrip",
+   "chain": "QuikTrip",
+   "oldChain": "Independent",
+   "element": "way/1415399697",
+   "distMi": 0.025
+  },
+  {
+   "id": "ts-osm-w1307669842",
+   "name": "Pilot Travel Center",
+   "brand": "Pilot",
+   "chain": "Pilot",
+   "oldChain": "Independent",
+   "element": "way/1307669845",
+   "distMi": 0.021
+  },
+  {
+   "id": "ts-osm-w1320737090",
+   "name": "Pilot Travel Center",
+   "brand": "Pilot",
+   "chain": "Pilot",
+   "oldChain": "Independent",
+   "element": "way/416115504",
+   "distMi": 0.02
+  },
+  {
+   "id": "ts-osm-w1323940615",
+   "name": "Love's Travel Stop",
+   "brand": "Love's",
+   "chain": "Love's",
+   "oldChain": "Independent",
+   "element": "way/1221401270",
+   "distMi": 0.028
+  },
+  {
+   "id": "ts-osm-w1324453863",
+   "name": "Love's Travel Stop",
+   "brand": "Love's",
+   "chain": "Love's",
+   "oldChain": "Independent",
+   "element": "way/360714712",
+   "distMi": 0.014
+  },
+  {
+   "id": "ts-osm-w1324454486",
+   "name": "Love's Travel Stop",
+   "brand": "Love's",
+   "chain": "Love's",
+   "oldChain": "Independent",
+   "element": "way/1324454488",
+   "distMi": 0.001
+  },
+  {
+   "id": "ts-osm-w1324848871",
+   "name": "Love's Travel Stop",
+   "brand": "Love's",
+   "chain": "Love's",
+   "oldChain": "Independent",
+   "element": "way/225871866",
+   "distMi": 0.036
+  },
+  {
+   "id": "ts-osm-w1324937383",
+   "name": "Love's Travel Stop",
+   "brand": "Love's",
+   "chain": "Love's",
+   "oldChain": "Independent",
+   "element": "way/1201524770",
+   "distMi": 0.036
+  },
+  {
+   "id": "ts-osm-w1324939185",
+   "name": "Love's Travel Stop",
+   "brand": "Love's",
+   "chain": "Love's",
+   "oldChain": "Independent",
+   "element": "way/1324939186",
+   "distMi": 0.036
+  },
+  {
+   "id": "ts-osm-w1328087635",
+   "name": "Road Ranger",
+   "brand": "Road Ranger",
+   "chain": "Road Ranger",
+   "oldChain": "Independent",
+   "element": "way/1005760534",
+   "distMi": 0.025
+  },
+  {
+   "id": "ts-osm-w1328093334",
+   "name": "Road Ranger",
+   "brand": "Road Ranger",
+   "chain": "Road Ranger",
+   "oldChain": "Independent",
+   "element": "way/1092484302",
+   "distMi": 0.033
+  },
+  {
+   "id": "ts-osm-w132864149",
+   "name": "Stamart Travel Center",
+   "brand": "",
+   "chain": "Independent",
+   "oldChain": "Independent",
+   "element": "way/1306321967",
+   "distMi": 0.028
+  },
+  {
+   "id": "ts-osm-w1333272883",
+   "name": "Road Ranger",
+   "brand": "Road Ranger",
+   "chain": "Road Ranger",
+   "oldChain": "Independent",
+   "element": "way/193668985",
+   "distMi": 0.04
+  },
+  {
+   "id": "ts-osm-w1339377615",
+   "name": "QuikTrip",
+   "brand": "QuikTrip",
+   "chain": "QuikTrip",
+   "oldChain": "Independent",
+   "element": "way/1415418352",
+   "distMi": 0.026
+  },
+  {
+   "id": "ts-osm-w1415327418",
+   "name": "QuikTrip",
+   "brand": "QuikTrip",
+   "chain": "QuikTrip",
+   "oldChain": "Independent",
+   "element": "way/1415327414",
+   "distMi": 0.019
+  },
+  {
+   "id": "ts-osm-w1525040504",
+   "name": "Pilot Travel Center",
+   "brand": "Pilot",
+   "chain": "Pilot",
+   "oldChain": "Independent",
+   "element": "way/1216383857",
+   "distMi": 0.014
+  },
+  {
+   "id": "ts-osm-w205877921",
+   "name": "Pilot Travel Center",
+   "brand": "Pilot",
+   "chain": "Pilot",
+   "oldChain": "Independent",
+   "element": "way/236630254",
+   "distMi": 0.056
+  },
+  {
+   "id": "ts-osm-w210507452",
+   "name": "Shoemaker's Truck Station Inc",
+   "brand": "",
+   "chain": "Independent",
+   "oldChain": "Independent",
+   "element": "relation/13639408",
+   "distMi": 0.032
+  },
+  {
+   "id": "ts-osm-w217785329",
+   "name": "Love's Travel Stop",
+   "brand": "Love's",
+   "chain": "Love's",
+   "oldChain": "Independent",
+   "element": "way/217785332",
+   "distMi": 0.012
+  },
+  {
+   "id": "ts-osm-w217815541",
+   "name": "Flying J Travel Center",
+   "brand": "Flying J",
+   "chain": "Flying J",
+   "oldChain": "Independent",
+   "element": "way/217815539",
+   "distMi": 0.038
+  },
+  {
+   "id": "ts-osm-w217815803",
+   "name": "TA",
+   "brand": "TA",
+   "chain": "TA",
+   "oldChain": "Independent",
+   "element": "way/217815802",
+   "distMi": 0.027
+  },
+  {
+   "id": "ts-osm-w217821827",
+   "name": "Petro Stopping Centers",
+   "brand": "Petro",
+   "chain": "Petro",
+   "oldChain": "Independent",
+   "element": "way/217821829",
+   "distMi": 0.083
+  },
+  {
+   "id": "ts-osm-w219681636",
+   "name": "Petro Stopping Centers",
+   "brand": "Petro",
+   "chain": "Petro",
+   "oldChain": "Independent",
+   "element": "way/219681639",
+   "distMi": 0.046
+  },
+  {
+   "id": "ts-osm-w219842527",
+   "name": "Pilot Travel Center",
+   "brand": "Pilot",
+   "chain": "Pilot",
+   "oldChain": "Independent",
+   "element": "way/219842528",
+   "distMi": 0.051
+  },
+  {
+   "id": "ts-osm-w219843498",
+   "name": "TA",
+   "brand": "TA",
+   "chain": "TA",
+   "oldChain": "Independent",
+   "element": "way/219843497",
+   "distMi": 0.063
+  },
+  {
+   "id": "ts-osm-w220071880",
+   "name": "TA",
+   "brand": "TA",
+   "chain": "TA",
+   "oldChain": "Independent",
+   "element": "relation/13640549",
+   "distMi": 0.024
+  },
+  {
+   "id": "ts-osm-w220149952",
+   "name": "Petro Stopping Centers",
+   "brand": "Petro",
+   "chain": "Petro",
+   "oldChain": "Independent",
+   "element": "way/220149953",
+   "distMi": 0.083
+  },
+  {
+   "id": "ts-osm-w220152190",
+   "name": "Flying J Travel Center",
+   "brand": "Flying J",
+   "chain": "Flying J",
+   "oldChain": "Independent",
+   "element": "way/220152188",
+   "distMi": 0.041
+  },
+  {
+   "id": "ts-osm-w220278404",
+   "name": "Petro Stopping Centers",
+   "brand": "Petro",
+   "chain": "Petro",
+   "oldChain": "Independent",
+   "element": "way/220278401",
+   "distMi": 0.043
+  },
+  {
+   "id": "ts-osm-w220383384",
+   "name": "Love's Travel Stop",
+   "brand": "Love's",
+   "chain": "Love's",
+   "oldChain": "Independent",
+   "element": "way/318167707",
+   "distMi": 0.003
+  },
+  {
+   "id": "ts-osm-w220385117",
+   "name": "Love's Travel Stop",
+   "brand": "Love's",
+   "chain": "Love's",
+   "oldChain": "Independent",
+   "element": "way/220385119",
+   "distMi": 0.037
+  },
+  {
+   "id": "ts-osm-w220505476",
+   "name": "Pilot Travel Center",
+   "brand": "Pilot",
+   "chain": "Pilot",
+   "oldChain": "Independent",
+   "element": "way/220505477",
+   "distMi": 0.023
+  },
+  {
+   "id": "ts-osm-w220522673",
+   "name": "Pilot Travel Center",
+   "brand": "Pilot",
+   "chain": "Pilot",
+   "oldChain": "Independent",
+   "element": "way/220522674",
+   "distMi": 0.046
+  },
+  {
+   "id": "ts-osm-w220625100",
+   "name": "TA",
+   "brand": "TA",
+   "chain": "TA",
+   "oldChain": "Independent",
+   "element": "way/220625099",
+   "distMi": 0.029
+  },
+  {
+   "id": "ts-osm-w220625681",
+   "name": "Pilot Travel Center",
+   "brand": "Pilot",
+   "chain": "Pilot",
+   "oldChain": "Independent",
+   "element": "way/220625682",
+   "distMi": 0.006
+  },
+  {
+   "id": "ts-osm-w220626589",
+   "name": "Flying J Travel Center",
+   "brand": "Flying J",
+   "chain": "Flying J",
+   "oldChain": "Independent",
+   "element": "way/220626591",
+   "distMi": 0.016
+  },
+  {
+   "id": "ts-osm-w220632389",
+   "name": "Pilot Travel Center",
+   "brand": "Pilot",
+   "chain": "Pilot",
+   "oldChain": "Independent",
+   "element": "relation/8019147",
+   "distMi": 0.036
+  },
+  {
+   "id": "ts-osm-w220655585",
+   "name": "TA",
+   "brand": "TA",
+   "chain": "TA",
+   "oldChain": "Independent",
+   "element": "way/220655583",
+   "distMi": 0.062
+  },
+  {
+   "id": "ts-osm-w220728677",
+   "name": "Love's Travel Stop",
+   "brand": "Love's",
+   "chain": "Love's",
+   "oldChain": "Independent",
+   "element": "way/220728676",
+   "distMi": 0.016
+  },
+  {
+   "id": "ts-osm-w220783851",
+   "name": "TA",
+   "brand": "TA",
+   "chain": "TA",
+   "oldChain": "Independent",
+   "element": "way/1331892891",
+   "distMi": 0.043
+  },
+  {
+   "id": "ts-osm-w220784789",
+   "name": "Flying J Travel Center",
+   "brand": "Flying J",
+   "chain": "Flying J",
+   "oldChain": "Independent",
+   "element": "way/220784791",
+   "distMi": 0.025
+  },
+  {
+   "id": "ts-osm-w220795020",
+   "name": "Flying J Travel Center",
+   "brand": "Flying J",
+   "chain": "Flying J",
+   "oldChain": "Independent",
+   "element": "way/220795019",
+   "distMi": 0.027
+  },
+  {
+   "id": "ts-osm-w221632753",
+   "name": "Flying J Travel Center",
+   "brand": "Flying J",
+   "chain": "Flying J",
+   "oldChain": "Independent",
+   "element": "way/221632752",
+   "distMi": 0.074
+  },
+  {
+   "id": "ts-osm-w223167195",
+   "name": "TA",
+   "brand": "TA",
+   "chain": "TA",
+   "oldChain": "Independent",
+   "element": "way/223167192",
+   "distMi": 0.04
+  },
+  {
+   "id": "ts-osm-w223312758",
+   "name": "Love's Travel Stop",
+   "brand": "Love's",
+   "chain": "Love's",
+   "oldChain": "Independent",
+   "element": "way/223312757",
+   "distMi": 0.02
+  },
+  {
+   "id": "ts-osm-w223405455",
+   "name": "Pilot Travel Center",
+   "brand": "Pilot",
+   "chain": "Pilot",
+   "oldChain": "Independent",
+   "element": "way/223405457",
+   "distMi": 0.028
+  },
+  {
+   "id": "ts-osm-w223427033",
+   "name": "TA",
+   "brand": "TA",
+   "chain": "TA",
+   "oldChain": "Independent",
+   "element": "way/199432471",
+   "distMi": 0.057
+  },
+  {
+   "id": "ts-osm-w223429286",
+   "name": "Flying J Travel Center",
+   "brand": "Flying J",
+   "chain": "Flying J",
+   "oldChain": "Independent",
+   "element": "way/223429285",
+   "distMi": 0.033
+  },
+  {
+   "id": "ts-osm-w223467961",
+   "name": "Flying J Travel Center",
+   "brand": "Flying J",
+   "chain": "Flying J",
+   "oldChain": "Independent",
+   "element": "way/223467962",
+   "distMi": 0.041
+  },
+  {
+   "id": "ts-osm-w224604419",
+   "name": "Love's Travel Stop",
+   "brand": "Love's",
+   "chain": "Love's",
+   "oldChain": "Independent",
+   "element": "way/224604420",
+   "distMi": 0.011
+  },
+  {
+   "id": "ts-osm-w225047095",
+   "name": "Love's Travel Stop",
+   "brand": "Love's",
+   "chain": "Love's",
+   "oldChain": "Independent",
+   "element": "way/225047096",
+   "distMi": 0.033
+  },
+  {
+   "id": "ts-osm-w225047651",
+   "name": "TA",
+   "brand": "TA",
+   "chain": "TA",
+   "oldChain": "Independent",
+   "element": "way/520589001",
+   "distMi": 0.081
+  },
+  {
+   "id": "ts-osm-w225048184",
+   "name": "Pilot Travel Center",
+   "brand": "Pilot",
+   "chain": "Pilot",
+   "oldChain": "Independent",
+   "element": "way/225048183",
+   "distMi": 0.003
+  },
+  {
+   "id": "ts-osm-w225050447",
+   "name": "Love's Travel Stop",
+   "brand": "Love's",
+   "chain": "Love's",
+   "oldChain": "Independent",
+   "element": "way/225050450",
+   "distMi": 0.03
+  },
+  {
+   "id": "ts-osm-w225050955",
+   "name": "Love's Travel Stop",
+   "brand": "Love's",
+   "chain": "Love's",
+   "oldChain": "Independent",
+   "element": "way/1017057682",
+   "distMi": 0.018
+  },
+  {
+   "id": "ts-osm-w225052784",
+   "name": "Flying J Travel Center",
+   "brand": "Flying J",
+   "chain": "Flying J",
+   "oldChain": "Independent",
+   "element": "way/225052783",
+   "distMi": 0.024
+  },
+  {
+   "id": "ts-osm-w225056801",
+   "name": "Love's Travel Stop",
+   "brand": "Love's",
+   "chain": "Love's",
+   "oldChain": "Independent",
+   "element": "way/225056798",
+   "distMi": 0.01
+  },
+  {
+   "id": "ts-osm-w225345414",
+   "name": "Love's Travel Stop",
+   "brand": "Love's",
+   "chain": "Love's",
+   "oldChain": "Independent",
+   "element": "way/1237285239",
+   "distMi": 0.021
+  },
+  {
+   "id": "ts-osm-w225349159",
+   "name": "Love's Travel Stop",
+   "brand": "Love's",
+   "chain": "Love's",
+   "oldChain": "Independent",
+   "element": "way/225349160",
+   "distMi": 0.013
+  },
+  {
+   "id": "ts-osm-w225353688",
+   "name": "Pilot Travel Center",
+   "brand": "Pilot",
+   "chain": "Pilot",
+   "oldChain": "Independent",
+   "element": "way/225353687",
+   "distMi": 0.013
+  },
+  {
+   "id": "ts-osm-w225361255",
+   "name": "Love's Travel Stop",
+   "brand": "Love's",
+   "chain": "Love's",
+   "oldChain": "Independent",
+   "element": "way/225361257",
+   "distMi": 0.027
+  },
+  {
+   "id": "ts-osm-w225364564",
+   "name": "Pilot Travel Center",
+   "brand": "Pilot",
+   "chain": "Pilot",
+   "oldChain": "Independent",
+   "element": "way/225364561",
+   "distMi": 0.014
+  },
+  {
+   "id": "ts-osm-w225729878",
+   "name": "Love's Travel Stop",
+   "brand": "Love's",
+   "chain": "Love's",
+   "oldChain": "Independent",
+   "element": "way/225729881",
+   "distMi": 0.012
+  },
+  {
+   "id": "ts-osm-w225873120",
+   "name": "Love's Travel Stop",
+   "brand": "Love's",
+   "chain": "Love's",
+   "oldChain": "Independent",
+   "element": "way/225873121",
+   "distMi": 0.025
+  },
+  {
+   "id": "ts-osm-w226294165",
+   "name": "Flying J Travel Center",
+   "brand": "Flying J",
+   "chain": "Flying J",
+   "oldChain": "Independent",
+   "element": "way/226294167",
+   "distMi": 0.042
+  },
+  {
+   "id": "ts-osm-w226328544",
+   "name": "Flying J Travel Center",
+   "brand": "Flying J",
+   "chain": "Flying J",
+   "oldChain": "Independent",
+   "element": "way/226328545",
+   "distMi": 0.033
+  },
+  {
+   "id": "ts-osm-w226610045",
+   "name": "Love's Travel Stop",
+   "brand": "Love's",
+   "chain": "Love's",
+   "oldChain": "Independent",
+   "element": "way/226610046",
+   "distMi": 0.011
+  },
+  {
+   "id": "ts-osm-w226825662",
+   "name": "TA",
+   "brand": "TA",
+   "chain": "TA",
+   "oldChain": "Independent",
+   "element": "way/226825663",
+   "distMi": 0.051
+  },
+  {
+   "id": "ts-osm-w226825891",
+   "name": "TA",
+   "brand": "TA",
+   "chain": "TA",
+   "oldChain": "Independent",
+   "element": "way/226825890",
+   "distMi": 0.008
+  },
+  {
+   "id": "ts-osm-w226882286",
+   "name": "TA",
+   "brand": "TA",
+   "chain": "TA",
+   "oldChain": "Independent",
+   "element": "way/98569442",
+   "distMi": 0.049
+  },
+  {
+   "id": "ts-osm-w226886448",
+   "name": "TA",
+   "brand": "TA",
+   "chain": "TA",
+   "oldChain": "Independent",
+   "element": "way/226886445",
+   "distMi": 0.067
+  },
+  {
+   "id": "ts-osm-w226886625",
+   "name": "TA",
+   "brand": "TA",
+   "chain": "TA",
+   "oldChain": "Independent",
+   "element": "way/226886623",
+   "distMi": 0.032
+  },
+  {
+   "id": "ts-osm-w226931350",
+   "name": "Pilot Travel Center",
+   "brand": "Pilot",
+   "chain": "Pilot",
+   "oldChain": "Independent",
+   "element": "way/226931348",
+   "distMi": 0.011
+  },
+  {
+   "id": "ts-osm-w226934372",
+   "name": "TA",
+   "brand": "TA",
+   "chain": "TA",
+   "oldChain": "Independent",
+   "element": "way/226934371",
+   "distMi": 0.025
+  },
+  {
+   "id": "ts-osm-w229316187",
+   "name": "TA",
+   "brand": "TA",
+   "chain": "TA",
+   "oldChain": "Independent",
+   "element": "way/1330225276",
+   "distMi": 0.046
+  },
+  {
+   "id": "ts-osm-w229319026",
+   "name": "Pilot Travel Center",
+   "brand": "Pilot",
+   "chain": "Pilot",
+   "oldChain": "Independent",
+   "element": "way/229319024",
+   "distMi": 0.017
+  },
+  {
+   "id": "ts-osm-w229321287",
+   "name": "Pilot Travel Center",
+   "brand": "Pilot",
+   "chain": "Pilot",
+   "oldChain": "Independent",
+   "element": "way/229321286",
+   "distMi": 0.011
+  },
+  {
+   "id": "ts-osm-w229325664",
+   "name": "TA",
+   "brand": "TA",
+   "chain": "TA",
+   "oldChain": "Independent",
+   "element": "way/229325665",
+   "distMi": 0.047
+  },
+  {
+   "id": "ts-osm-w229352827",
+   "name": "Pilot Travel Center",
+   "brand": "Pilot",
+   "chain": "Pilot",
+   "oldChain": "Independent",
+   "element": "way/229352825",
+   "distMi": 0.03
+  },
+  {
+   "id": "ts-osm-w229466254",
+   "name": "TA",
+   "brand": "TA",
+   "chain": "TA",
+   "oldChain": "Independent",
+   "element": "way/229466255",
+   "distMi": 0.088
+  },
+  {
+   "id": "ts-osm-w229468801",
+   "name": "Road Ranger",
+   "brand": "Road Ranger",
+   "chain": "Road Ranger",
+   "oldChain": "Independent",
+   "element": "way/229468796",
+   "distMi": 0.022
+  },
+  {
+   "id": "ts-osm-w229558276",
+   "name": "TA",
+   "brand": "TA",
+   "chain": "TA",
+   "oldChain": "Independent",
+   "element": "way/229558278",
+   "distMi": 0.064
+  },
+  {
+   "id": "ts-osm-w229590275",
+   "name": "TA",
+   "brand": "TA",
+   "chain": "TA",
+   "oldChain": "Independent",
+   "element": "way/229590271",
+   "distMi": 0.055
+  },
+  {
+   "id": "ts-osm-w229597576",
+   "name": "TA",
+   "brand": "TA",
+   "chain": "TA",
+   "oldChain": "Independent",
+   "element": "way/229597578",
+   "distMi": 0.04
+  },
+  {
+   "id": "ts-osm-w230362085",
+   "name": "Flying J Travel Center",
+   "brand": "Flying J",
+   "chain": "Flying J",
+   "oldChain": "Independent",
+   "element": "way/230362086",
+   "distMi": 0.045
+  },
+  {
+   "id": "ts-osm-w230493427",
+   "name": "Flying J Travel Center",
+   "brand": "Flying J",
+   "chain": "Flying J",
+   "oldChain": "Independent",
+   "element": "way/230493428",
+   "distMi": 0.042
+  },
+  {
+   "id": "ts-osm-w230498062",
+   "name": "Flying J Travel Center",
+   "brand": "Flying J",
+   "chain": "Flying J",
+   "oldChain": "Independent",
+   "element": "way/230498064",
+   "distMi": 0.04
+  },
+  {
+   "id": "ts-osm-w231113904",
+   "name": "Flying J Travel Center",
+   "brand": "Flying J",
+   "chain": "Flying J",
+   "oldChain": "Independent",
+   "element": "way/231113903",
+   "distMi": 0.026
+  },
+  {
+   "id": "ts-osm-w231124848",
+   "name": "Pilot Travel Center",
+   "brand": "Pilot",
+   "chain": "Pilot",
+   "oldChain": "Independent",
+   "element": "way/231124847",
+   "distMi": 0.007
+  },
+  {
+   "id": "ts-osm-w235551494",
+   "name": "Flying J Travel Center",
+   "brand": "Flying J",
+   "chain": "Flying J",
+   "oldChain": "Independent",
+   "element": "way/235551495",
+   "distMi": 0.047
+  },
+  {
+   "id": "ts-osm-w245730339",
+   "name": "Canaan Truck Stop",
+   "brand": "",
+   "chain": "Independent",
+   "oldChain": "Independent",
+   "element": "node/8427713413",
+   "distMi": 0.039
+  },
+  {
+   "id": "ts-osm-w261979990",
+   "name": "Pilot Travel Center",
+   "brand": "Pilot",
+   "chain": "Pilot",
+   "oldChain": "Independent",
+   "element": "way/261979992",
+   "distMi": 0.016
+  },
+  {
+   "id": "ts-osm-w263998055",
+   "name": "Pilot Travel Center",
+   "brand": "Pilot",
+   "chain": "Pilot",
+   "oldChain": "Independent",
+   "element": "way/263998057",
+   "distMi": 0.024
+  },
+  {
+   "id": "ts-osm-w264209943",
+   "name": "Pilot Travel Center",
+   "brand": "Pilot",
+   "chain": "Pilot",
+   "oldChain": "Independent",
+   "element": "way/264209939",
+   "distMi": 0.051
+  },
+  {
+   "id": "ts-osm-w265139316",
+   "name": "Pilot Travel Center",
+   "brand": "Pilot",
+   "chain": "Pilot",
+   "oldChain": "Independent",
+   "element": "way/265139315",
+   "distMi": 0.034
+  },
+  {
+   "id": "ts-osm-w267158949",
+   "name": "Pilot Travel Center",
+   "brand": "Pilot",
+   "chain": "Pilot",
+   "oldChain": "Independent",
+   "element": "way/267158950",
+   "distMi": 0.032
+  },
+  {
+   "id": "ts-osm-w267162805",
+   "name": "Pilot Travel Center",
+   "brand": "Pilot",
+   "chain": "Pilot",
+   "oldChain": "Independent",
+   "element": "way/267162804",
+   "distMi": 0.032
+  },
+  {
+   "id": "ts-osm-w267162876",
+   "name": "Pilot Travel Center",
+   "brand": "Pilot",
+   "chain": "Pilot",
+   "oldChain": "Independent",
+   "element": "way/267162877",
+   "distMi": 0.008
+  },
+  {
+   "id": "ts-osm-w274466845",
+   "name": "Petro Stopping Centers",
+   "brand": "Petro",
+   "chain": "Petro",
+   "oldChain": "Independent",
+   "element": "way/314354407",
+   "distMi": 0.025
+  },
+  {
+   "id": "ts-osm-w320248152",
+   "name": "Middle Ridge Service Plaza",
+   "brand": "",
+   "chain": "Independent",
+   "oldChain": "Independent",
+   "element": "way/320248141",
+   "distMi": 0.023
+  },
+  {
+   "id": "ts-osm-w320248154",
+   "name": "Vermilion Valley Service Plaza",
+   "brand": "",
+   "chain": "Independent",
+   "oldChain": "Independent",
+   "element": "way/320248143",
+   "distMi": 0.02
+  },
+  {
+   "id": "ts-osm-w361182465",
+   "name": "Pilot Travel Center",
+   "brand": "Pilot",
+   "chain": "Pilot",
+   "oldChain": "Independent",
+   "element": "way/1323506895",
+   "distMi": 0.004
+  },
+  {
+   "id": "ts-osm-w387276214",
+   "name": "EZ Trip Travel Center",
+   "brand": "EZ Trip",
+   "chain": "EZ Trip",
+   "oldChain": "Independent",
+   "element": "way/387276197",
+   "distMi": 0.013
+  },
+  {
+   "id": "ts-osm-w397897518",
+   "name": "TA",
+   "brand": "TA",
+   "chain": "TA",
+   "oldChain": "Independent",
+   "element": "way/397897508",
+   "distMi": 0.051
+  },
+  {
+   "id": "ts-osm-w434707376",
+   "name": "TA Express",
+   "brand": "TA",
+   "chain": "TA",
+   "oldChain": "Independent",
+   "element": "way/735383051",
+   "distMi": 0.029
+  },
+  {
+   "id": "ts-osm-w455059676",
+   "name": "Pilot Travel Center",
+   "brand": "Pilot",
+   "chain": "Pilot",
+   "oldChain": "Independent",
+   "element": "way/1306441488",
+   "distMi": 0.058
+  },
+  {
+   "id": "ts-osm-w479410664",
+   "name": "TA",
+   "brand": "TA",
+   "chain": "TA",
+   "oldChain": "Independent",
+   "element": "way/1331897556",
+   "distMi": 0.035
+  },
+  {
+   "id": "ts-osm-w485562217",
+   "name": "Petro Stopping Centers",
+   "brand": "Petro",
+   "chain": "Petro",
+   "oldChain": "Independent",
+   "element": "way/220068652",
+   "distMi": 0.104
+  },
+  {
+   "id": "ts-osm-w520499023",
+   "name": "Flying J Travel Center",
+   "brand": "Flying J",
+   "chain": "Flying J",
+   "oldChain": "Independent",
+   "element": "way/1153975087",
+   "distMi": 0.012
+  },
+  {
+   "id": "ts-osm-w534674815",
+   "name": "TA Express",
+   "brand": "TA",
+   "chain": "TA",
+   "oldChain": "Independent",
+   "element": "way/1331885999",
+   "distMi": 0.052
+  },
+  {
+   "id": "ts-osm-w540550309",
+   "name": "QuikTrip",
+   "brand": "QuikTrip",
+   "chain": "QuikTrip",
+   "oldChain": "Independent",
+   "element": "way/1206294806",
+   "distMi": 0.018
+  },
+  {
+   "id": "ts-osm-w557804580",
+   "name": "Love's Travel Stop",
+   "brand": "Love's",
+   "chain": "Love's",
+   "oldChain": "Independent",
+   "element": "way/408903859",
+   "distMi": 0.012
+  },
+  {
+   "id": "ts-osm-w561192549",
+   "name": "Love's Travel Stop",
+   "brand": "Love's",
+   "chain": "Love's",
+   "oldChain": "Independent",
+   "element": "way/410058965",
+   "distMi": 0.017
+  },
+  {
+   "id": "ts-osm-w564897741",
+   "name": "Flying J Travel Center",
+   "brand": "Flying J",
+   "chain": "Flying J",
+   "oldChain": "Independent",
+   "element": "way/220650046",
+   "distMi": 0.042
+  },
+  {
+   "id": "ts-osm-w570761397",
+   "name": "Coffee Cub Travel Plaza - TA Express",
+   "brand": "",
+   "chain": "Independent",
+   "oldChain": "Independent",
+   "element": "way/863881515",
+   "distMi": 0.024
+  },
+  {
+   "id": "ts-osm-w594832071",
+   "name": "Love's Travel Stop",
+   "brand": "Love's",
+   "chain": "Love's",
+   "oldChain": "Independent",
+   "element": "way/594832084",
+   "distMi": 0.014
+  },
+  {
+   "id": "ts-osm-w600865826",
+   "name": "Love's Travel Stop",
+   "brand": "Love's",
+   "chain": "Love's",
+   "oldChain": "Independent",
+   "element": "way/620924307",
+   "distMi": 0.005
+  },
+  {
+   "id": "ts-osm-w606612181",
+   "name": "QuikTrip",
+   "brand": "QuikTrip",
+   "chain": "QuikTrip",
+   "oldChain": "Independent",
+   "element": "way/1415400043",
+   "distMi": 0.015
+  },
+  {
+   "id": "ts-osm-w624780443",
+   "name": "Pilot Travel Center",
+   "brand": "Pilot",
+   "chain": "Pilot",
+   "oldChain": "Independent",
+   "element": "node/10294709195",
+   "distMi": 0.022
+  },
+  {
+   "id": "ts-osm-w627248349",
+   "name": "TA Express",
+   "brand": "TA",
+   "chain": "TA",
+   "oldChain": "Independent",
+   "element": "way/627248347",
+   "distMi": 0.033
+  },
+  {
+   "id": "ts-osm-w669010294",
+   "name": "Love's Travel Stop",
+   "brand": "Love's",
+   "chain": "Love's",
+   "oldChain": "Independent",
+   "element": "way/669010287",
+   "distMi": 0.02
+  },
+  {
+   "id": "ts-osm-w674563810",
+   "name": "TA",
+   "brand": "TA",
+   "chain": "TA",
+   "oldChain": "Independent",
+   "element": "way/1331889007",
+   "distMi": 0.027
+  },
+  {
+   "id": "ts-osm-w720545987",
+   "name": "Pilot Travel Center",
+   "brand": "Pilot",
+   "chain": "Pilot",
+   "oldChain": "Independent",
+   "element": "way/1306443752",
+   "distMi": 0.045
+  },
+  {
+   "id": "ts-osm-w768675940",
+   "name": "Pilot Travel Center",
+   "brand": "Pilot",
+   "chain": "Pilot",
+   "oldChain": "Independent",
+   "element": "relation/15938085",
+   "distMi": 0.057
+  },
+  {
+   "id": "ts-osm-w769221607",
+   "name": "Love's Travel Stop",
+   "brand": "Love's",
+   "chain": "Love's",
+   "oldChain": "Independent",
+   "element": "way/408947488",
+   "distMi": 0.016
+  },
+  {
+   "id": "ts-osm-w780038652",
+   "name": "Pilot Travel Center",
+   "brand": "Pilot",
+   "chain": "Pilot",
+   "oldChain": "Independent",
+   "element": "way/225361842",
+   "distMi": 0.05
+  },
+  {
+   "id": "ts-osm-w781067027",
+   "name": "Mr. Fuel Travel Center",
+   "brand": "Mr. Fuel",
+   "chain": "Mr. Fuel",
+   "oldChain": "Independent",
+   "element": "way/1306315134",
+   "distMi": 0.006
+  },
+  {
+   "id": "ts-osm-w783526677",
+   "name": "Pilot Travel Center",
+   "brand": "Pilot",
+   "chain": "Pilot",
+   "oldChain": "Independent",
+   "element": "way/1311873774",
+   "distMi": 0.039
+  },
+  {
+   "id": "ts-osm-w803520356",
+   "name": "Pilot Travel Center",
+   "brand": "Pilot",
+   "chain": "Pilot",
+   "oldChain": "Independent",
+   "element": "way/221388081",
+   "distMi": 0.008
+  },
+  {
+   "id": "ts-osm-w840194261",
+   "name": "Busy Bee Truck Stop",
+   "brand": "",
+   "chain": "Independent",
+   "oldChain": "Independent",
+   "element": "way/1162357238",
+   "distMi": 0.021
+  },
+  {
+   "id": "ts-osm-w856570786",
+   "name": "Pilot Travel Center",
+   "brand": "Pilot",
+   "chain": "Pilot",
+   "oldChain": "Independent",
+   "element": "way/1318371006",
+   "distMi": 0.004
+  },
+  {
+   "id": "ts-osm-w871555030",
+   "name": "QuikTrip",
+   "brand": "QuikTrip",
+   "chain": "QuikTrip",
+   "oldChain": "Independent",
+   "element": "way/1415416390",
+   "distMi": 0.018
+  },
+  {
+   "id": "ts-osm-w878463516",
+   "name": "Love's Travel Stop",
+   "brand": "Love's",
+   "chain": "Love's",
+   "oldChain": "Independent",
+   "element": "way/226296279",
+   "distMi": 0.028
+  },
+  {
+   "id": "ts-osm-w885291279",
+   "name": "Love's Travel Stop",
+   "brand": "Love's",
+   "chain": "Love's",
+   "oldChain": "Independent",
+   "element": "way/264992862",
+   "distMi": 0.014
+  },
+  {
+   "id": "ts-osm-w885439786",
+   "name": "Stamart Travel Center",
+   "brand": "",
+   "chain": "Independent",
+   "oldChain": "Independent",
+   "element": "way/1053039684",
+   "distMi": 0.021
+  },
+  {
+   "id": "ts-osm-w966631264",
+   "name": "Maverik",
+   "brand": "Maverik",
+   "chain": "Maverik",
+   "oldChain": "Independent",
+   "element": "relation/8860975",
+   "distMi": 0.023
+  },
+  {
+   "id": "ts-osm-w990216181",
+   "name": "Love's Travel Stop",
+   "brand": "Love's",
+   "chain": "Love's",
+   "oldChain": "Independent",
+   "element": "way/1323669829",
+   "distMi": 0.009
+  }
+ ],
+ "skipped": [],
+ "joplinGenericRemoved": 1,
+ "totalRecordsAfter": 8132
+}

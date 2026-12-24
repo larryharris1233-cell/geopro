@@ -1,0 +1,23 @@
+poll 0 IN_PROGRESS
+poll 1 IN_PROGRESS
+poll 2 IN_PROGRESS
+poll 3 IN_PROGRESS
+poll 4 IN_PROGRESS
+poll 5 IN_PROGRESS
+poll 6 IN_PROGRESS
+poll 7 IN_PROGRESS
+poll 8 IN_PROGRESS
+poll 9 IN_PROGRESS
+poll 10 IN_PROGRESS
+poll 11 IN_PROGRESS
+poll 12 IN_PROGRESS
+poll 13 IN_PROGRESS
+poll 14 IN_PROGRESS
+poll 15 IN_PROGRESS
+poll 16 IN_PROGRESS
+poll 17 IN_PROGRESS
+poll 18 IN_PROGRESS
+poll 19 IN_PROGRESS
+poll 20 IN_PROGRESS
+poll 21 FINISHED
+FINAL: {"id": "4526c470-311c-40de-8241-b5eefd744f3d", "status": "FINISHED", "platform": "ANDROID", "artifacts": {"buildUrl": "https://expo.dev/artifacts/eas/QDDaRhOUWIVTgiwxp-KLUfiNl3FbMsiKRbBMjh_Bn0o.apk", "applicationArchiveUrl": "https://expo.dev/artifacts/eas/QDDaRhOUWIVTgiwxp-KLUfiNl3FbMsiKRbBMjh_Bn0o.apk"}, "fingerprint": {"id": "01a27aa7-4da0-755d-a86c-97c3212d4ac4", "hash": "6a3a1d49c754bd9944aa6ec2e04035e14d51ee6d"}, "initiatingActor": {"id": "65e6cad2-5adb-4a3b-bfcb-7d07aa383b0e", "displayName": "haulpro"}, "logFileUrls": ["https://storage.googleapis.com/eas-workflows-production/logs/0f7777aa-21ec-4bb0-bede-868385a8859f/4526c470-311c-40de-8241-b5eefd744f3d/2026-12-15T20%3A09%3A22Z-d7abff56-1dfa-428e-a567-f756e0f63308.txt?X-Goog-Algorithm=GOOG4-RSA-SHA256&X-Goog-Credential=www-production%40exponentjs.iam.gserviceaccount.com%2F20261215%2Fauto%2Fstorage%2Fgoog4_request&X-Goog-Date=20261215T203222Z&X-Goog-Expires=900&X-Goog-SignedHeaders=host&X-Goog-Signature=6b6b7562b2c73639a09cb826b78afc89989fa468e050cb90ceb102fafe1ea153c630a10f95fd67931ffd0fbb056b5d569a0f641bbb839ec5f1dbb5e1b024c6f9e9f0e6d6c3a6b3b0e2444409d85fa61d004e0746195af4941c3c11f9c6cd2fd6f5f344dacc0b09b28e6d39528b110b91e6c2eb52901dc5983f3f5161d207abde864b8bb681552db50404eb2c082a5693fb9d239f28ffed709527590da01689af03ea531aed085c54ce6a504ef0fa64b866fc59b0696e248d6f4abdc3a937a6331738c01fc9869fd21a37a781b2441f5c1659503143d10ee72d0d1baf882e614b450a6785f79eb36185f1cf168e91b6e752dc3a26c11b32bcaca5b484c4aee542"], "app": {"id

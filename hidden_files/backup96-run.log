@@ -1,0 +1,153 @@
+local HEAD: 681eaa5 tree: 384431f
+tree entries: 5060
+remote master: 6c4bdf1 remote blobs: 4085
+blobs to upload: 16
+  uploaded app/(tabs)/map.tsx
+  uploaded assets/markers-nav/turn-arrow96-l.png
+  uploaded assets/markers-nav/turn-arrow96-l@2x.png
+  uploaded assets/markers-nav/turn-arrow96-l@3x.png
+  uploaded assets/markers-nav/turn-arrow96-r.png
+  uploaded assets/markers-nav/turn-arrow96-r@2x.png
+  uploaded assets/markers-nav/turn-arrow96-r@3x.png
+  uploaded components/GoogleMapDisplay.tsx
+  uploaded constants/firstLaunch.ts
+  uploaded constants/navOptions.ts
+  uploaded hidden_files/backup95-run.log
+  uploaded hidden_files/backup95-run1.log
+  uploaded hidden_files/backup95_fast.py
+  uploaded hidden_files/backup96_fast.py
+  uploaded hidden_files/gen_arrow96.py
+  uploaded hidden_files/run_suite95_full.py
+all blobs present
+  chunk 1: tree 1152443
+  chunk 2: tree 1f41f74
+  chunk 3: tree c543108
+  chunk 4: tree 1adb8b9
+  chunk 5: tree f36eb30
+  chunk 6: tree 42d6edd
+  chunk 7: tree f93799f
+  chunk 8: tree 0c2fdd4
+  chunk 9: tree c7a5a12
+  chunk 10: tree 3d6b2c2
+  chunk 11: tree 42447dd
+  chunk 12: tree 22479b1
+  chunk 13: tree 13b330e
+  chunk 14: tree 9d7124d
+  chunk 15: tree a8332a8
+  chunk 16: tree 7450bec
+  chunk 17: tree 5a64ae8
+  chunk 18: tree 4414fc7
+  chunk 19: tree 23c95fb
+  chunk 20: tree b06da15
+  chunk 21: tree c3a1de6
+  chunk 22: tree e0b5c25
+  chunk 23: tree d69b7d1
+  chunk 24: tree 85e4c30
+  chunk 25: tree bbc1d4f
+  chunk 26: tree efee672
+  chunk 27: tree 3daa5d3
+  chunk 28: tree 002af69
+  chunk 29: tree 4649407
+  chunk 30: tree dda3019
+  chunk 31: tree 97d0324
+  chunk 32: tree c600145
+  chunk 33: tree 5beb29f
+  chunk 34: tree 69c2981
+  chunk 35: tree c9f5ca2
+  chunk 36: tree de72de2
+  chunk 37: tree 8a90c5c
+  chunk 38: tree 0d6fd08
+  chunk 39: tree d682edc
+  chunk 40: tree 9875c05
+  chunk 41: tree 62f98c9
+  chunk 42: tree f91075f
+  chunk 43: tree 7684877
+  chunk 44: tree d16a9c7
+  chunk 45: tree 4c725c6
+  chunk 46: tree cf0f985
+  chunk 47: tree 8eea52f
+  chunk 48: tree 7549a53
+  chunk 49: tree 6a401aa
+  chunk 50: tree d95fa35
+  chunk 51: tree 5e1744b
+  chunk 52: tree f600175
+  chunk 53: tree 787eecb
+  chunk 54: tree 7ee15a1
+  chunk 55: tree 3da8032
+  chunk 56: tree 650ca45
+  chunk 57: tree 88e4821
+  chunk 58: tree 1167fd9
+  chunk 59: tree fa12be6
+  chunk 60: tree 9aaa198
+  chunk 61: tree e1cb9b8
+  chunk 62: tree dff55a8
+  chunk 63: tree e3a547f
+  chunk 64: tree c02fb70
+  chunk 65: tree 074ce17
+  chunk 66: tree a19ee39
+  chunk 67: tree 9b7f08b
+  chunk 68: tree d05051b
+  chunk 69: tree fffd4fa
+  chunk 70: tree a3bde1c
+  chunk 71: tree dcae743
+  chunk 72: tree 5e40503
+  chunk 73: tree a5904e2
+  chunk 74: tree e315c63
+  chunk 75: tree ccadb64
+  chunk 76: tree d0903fa
+  chunk 77: tree 6dac4cf
+  chunk 78: tree e25a960
+  chunk 79: tree 3d701ff
+  chunk 80: tree bf45214
+  chunk 81: tree f0971a2
+  chunk 82: tree 9d1f7d7
+  chunk 83: tree f9d0c08
+  chunk 84: tree 1d21d8c
+  chunk 85: tree 322613d
+  chunk 86: tree 10845e5
+  chunk 87: tree 30fef98
+  chunk 88: tree 049093d
+  chunk 89: tree dffe061
+  chunk 90: tree 7eb5aa3
+  chunk 91: tree b2d7dfe
+  chunk 92: tree cccfaf1
+  chunk 93: tree 3225a1e
+  chunk 94: tree bccc3da
+  chunk 95: tree e7acfb4
+  chunk 96: tree 0071893
+  chunk 97: tree 0a97033
+  chunk 98: tree c284832
+  chunk 99: tree 07856b8
+  chunk 100: tree 5397b4b
+  chunk 101: tree b5c6dc6
+  chunk 102: tree ff945c9
+  chunk 103: tree efe4d34
+  chunk 104: tree 5b84232
+  chunk 105: tree 1950e76
+  chunk 106: tree b904e6f
+  chunk 107: tree 8255643
+  chunk 108: tree b44a4fb
+  chunk 109: tree 4befe86
+  chunk 110: tree adce64e
+  chunk 111: tree 745d523
+  chunk 112: tree 4b63312
+  chunk 113: tree 06e0250
+  chunk 114: tree 67f5c3f
+  chunk 115: tree 4f1a890
+  chunk 116: tree dd6484b
+  chunk 117: tree b66df70
+  chunk 118: tree df136f8
+  chunk 119: tree eeb5777
+  chunk 120: tree 11c4470
+  chunk 121: tree ffc38d9
+  chunk 122: tree c5efa7d
+  chunk 123: tree 7495448
+  chunk 124: tree f2dc9f5
+  chunk 125: tree b847312
+  chunk 126: tree 0794306
+  chunk 127: tree 384431f
+remote tree: 384431f | match local: True
+commit: 6e49358
+master before: 6c4bdf1
+master updated: 6c4bdf1 -> 6e49358
+READBACK master: 6e49358 | == snapshot commit: True | remote tree == local tree: True

@@ -1,0 +1,193 @@
+tile 7/60 29.0,-101.0: 529 elements, total 1644
+tile 8/60 29.0,-95.0: 291 elements, total 1934
+tile 9/60 29.0,-89.0: 341 elements, total 2275
+tile 10/60 29.0,-83.0: 235 elements, total 2510
+  tile 29.0,-77.0 attempt 0 via https://overpass-api.de/api/interpreter: HTTP Error 502: Bad Gateway
+  tile 29.0,-77.0 attempt 0 via https://overpass.kumi.systems/api/interpreter: Expecting value: line 1 column 1 (char 0)
+  tile 29.0,-77.0 attempt 1 via https://overpass-api.de/api/interpreter: HTTP Error 502: Bad Gateway
+  tile 29.0,-77.0 attempt 1 via https://overpass.kumi.systems/api/interpreter: Expecting value: line 1 column 1 (char 0)
+  tile 29.0,-77.0 attempt 2 via https://overpass-api.de/api/interpreter: HTTP Error 502: Bad Gateway
+  tile 29.0,-77.0 attempt 2 via https://overpass.kumi.systems/api/interpreter: Remote end closed connection without response
+tile 29.0,-77.0 FAILED, continuing: tile 29.0,-77.0 failed: Remote end closed connection without response
+tile 12/60 29.0,-71.0: 0 elements, total 2510
+tile 13/60 34.0,-125.0: 121 elements, total 2631
+  tile 34.0,-119.0 attempt 0 via https://overpass-api.de/api/interpreter: HTTP Error 502: Bad Gateway
+  tile 34.0,-119.0 attempt 0 via https://overpass.kumi.systems/api/interpreter: Expecting value: line 1 column 1 (char 0)
+  tile 34.0,-119.0 attempt 1 via https://overpass-api.de/api/interpreter: HTTP Error 502: Bad Gateway
+  tile 34.0,-119.0 attempt 1 via https://overpass.kumi.systems/api/interpreter: Expecting value: line 1 column 1 (char 0)
+  tile 34.0,-119.0 attempt 2 via https://overpass-api.de/api/interpreter: HTTP Error 502: Bad Gateway
+  tile 34.0,-119.0 attempt 2 via https://overpass.kumi.systems/api/interpreter: Expecting value: line 1 column 1 (char 0)
+tile 34.0,-119.0 FAILED, continuing: tile 34.0,-119.0 failed: Expecting value: line 1 column 1 (char 0)
+  tile 34.0,-113.0 attempt 0 via https://overpass-api.de/api/interpreter: HTTP Error 502: Bad Gateway
+  tile 34.0,-113.0 attempt 0 via https://overpass.kumi.systems/api/interpreter: Expecting value: line 1 column 1 (char 0)
+tile 15/60 34.0,-113.0: 85 elements, total 2716
+tile 16/60 34.0,-107.0: 167 elements, total 2883
+tile 17/60 34.0,-89.0: 491 elements, total 3374
+tile 18/60 34.0,-83.0: 396 elements, total 3770
+  tile 34.0,-77.0 attempt 0 via https://overpass-api.de/api/interpreter: HTTP Error 502: Bad Gateway
+  tile 34.0,-77.0 attempt 0 via https://overpass.kumi.systems/api/interpreter: Remote end closed connection without response
+tile 19/60 34.0,-77.0: 18 elements, total 3788
+  tile 34.0,-71.0 attempt 0 via https://overpass-api.de/api/interpreter: HTTP Error 502: Bad Gateway
+  tile 34.0,-71.0 attempt 0 via https://overpass.kumi.systems/api/interpreter: <urlopen error Remote end closed connection without response>
+  tile 34.0,-71.0 attempt 1 via https://overpass-api.de/api/interpreter: <urlopen error Remote end closed connection without response>
+  tile 34.0,-71.0 attempt 1 via https://overpass.kumi.systems/api/interpreter: <urlopen error Remote end closed connection without response>
+  tile 34.0,-71.0 attempt 2 via https://overpass-api.de/api/interpreter: Remote end closed connection without response
+  tile 34.0,-71.0 attempt 2 via https://overpass.kumi.systems/api/interpreter: Expecting value: line 1 column 1 (char 0)
+tile 34.0,-71.0 FAILED, continuing: tile 34.0,-71.0 failed: Expecting value: line 1 column 1 (char 0)
+  tile 39.0,-125.0 attempt 0 via https://overpass-api.de/api/interpreter: IncompleteRead(8150 bytes read)
+  tile 39.0,-125.0 attempt 0 via https://overpass.kumi.systems/api/interpreter: Expecting value: line 1 column 1 (char 0)
+  tile 39.0,-125.0 attempt 1 via https://overpass-api.de/api/interpreter: IncompleteRead(8150 bytes read)
+  tile 39.0,-125.0 attempt 1 via https://overpass.kumi.systems/api/interpreter: Expecting value: line 1 column 1 (char 0)
+  tile 39.0,-125.0 attempt 2 via https://overpass-api.de/api/interpreter: IncompleteRead(8150 bytes read)
+  tile 39.0,-125.0 attempt 2 via https://overpass.kumi.systems/api/interpreter: Expecting value: line 1 column 1 (char 0)
+tile 39.0,-125.0 FAILED, continuing: tile 39.0,-125.0 failed: Expecting value: line 1 column 1 (char 0)
+  tile 39.0,-119.0 attempt 0 via https://overpass-api.de/api/interpreter: HTTP Error 502: Bad Gateway
+  tile 39.0,-119.0 attempt 0 via https://overpass.kumi.systems/api/interpreter: Expecting value: line 1 column 1 (char 0)
+tile 22/60 39.0,-119.0: 69 elements, total 3857
+  tile 39.0,-113.0 attempt 0 via https://overpass-api.de/api/interpreter: HTTP Error 502: Bad Gateway
+  tile 39.0,-113.0 attempt 0 via https://overpass.kumi.systems/api/interpreter: Remote end closed connection without response
+  tile 39.0,-113.0 attempt 1 via https://overpass-api.de/api/interpreter: HTTP Error 502: Bad Gateway
+  tile 39.0,-113.0 attempt 1 via https://overpass.kumi.systems/api/interpreter: Expecting value: line 1 column 1 (char 0)
+  tile 39.0,-113.0 attempt 2 via https://overpass-api.de/api/interpreter: HTTP Error 502: Bad Gateway
+  tile 39.0,-113.0 attempt 2 via https://overpass.kumi.systems/api/interpreter: Expecting value: line 1 column 1 (char 0)
+tile 39.0,-113.0 FAILED, continuing: tile 39.0,-113.0 failed: Expecting value: line 1 column 1 (char 0)
+  tile 39.0,-107.0 attempt 0 via https://overpass-api.de/api/interpreter: IncompleteRead(24518 bytes read)
+  tile 39.0,-107.0 attempt 0 via https://overpass.kumi.systems/api/interpreter: Remote end closed connection without response
+  tile 39.0,-107.0 attempt 1 via https://overpass-api.de/api/interpreter: HTTP Error 502: Bad Gateway
+  tile 39.0,-107.0 attempt 1 via https://overpass.kumi.systems/api/interpreter: Expecting value: line 1 column 1 (char 0)
+  tile 39.0,-107.0 attempt 2 via https://overpass-api.de/api/interpreter: IncompleteRead(24518 bytes read)
+  tile 39.0,-107.0 attempt 2 via https://overpass.kumi.systems/api/interpreter: Remote end closed connection without response
+tile 39.0,-107.0 FAILED, continuing: tile 39.0,-107.0 failed: Remote end closed connection without response
+  tile 39.0,-101.0 attempt 0 via https://overpass-api.de/api/interpreter: HTTP Error 502: Bad Gateway
+  tile 39.0,-101.0 attempt 0 via https://overpass.kumi.systems/api/interpreter: Remote end closed connection without response
+  tile 39.0,-101.0 attempt 1 via https://overpass-api.de/api/interpreter: Remote end closed connection without response
+  tile 39.0,-101.0 attempt 1 via https://overpass.kumi.systems/api/interpreter: Expecting value: line 1 column 1 (char 0)
+  tile 39.0,-101.0 attempt 2 via https://overpass-api.de/api/interpreter: Remote end closed connection without response
+  tile 39.0,-101.0 attempt 2 via https://overpass.kumi.systems/api/interpreter: Expecting value: line 1 column 1 (char 0)
+tile 39.0,-101.0 FAILED, continuing: tile 39.0,-101.0 failed: Expecting value: line 1 column 1 (char 0)
+  tile 39.0,-95.0 attempt 0 via https://overpass-api.de/api/interpreter: IncompleteRead(89990 bytes read)
+  tile 39.0,-95.0 attempt 0 via https://overpass.kumi.systems/api/interpreter: Expecting value: line 1 column 1 (char 0)
+  tile 39.0,-95.0 attempt 1 via https://overpass-api.de/api/interpreter: HTTP Error 502: Bad Gateway
+  tile 39.0,-95.0 attempt 1 via https://overpass.kumi.systems/api/interpreter: Expecting value: line 1 column 1 (char 0)
+  tile 39.0,-95.0 attempt 2 via https://overpass-api.de/api/interpreter: IncompleteRead(89990 bytes read)
+  tile 39.0,-95.0 attempt 2 via https://overpass.kumi.systems/api/interpreter: Expecting value: line 1 column 1 (char 0)
+tile 39.0,-95.0 FAILED, continuing: tile 39.0,-95.0 failed: Expecting value: line 1 column 1 (char 0)
+  tile 39.0,-89.0 attempt 0 via https://overpass-api.de/api/interpreter: IncompleteRead(163678 bytes read)
+  tile 39.0,-89.0 attempt 0 via https://overpass.kumi.systems/api/interpreter: Expecting value: line 1 column 1 (char 0)
+  tile 39.0,-89.0 attempt 1 via https://overpass-api.de/api/interpreter: IncompleteRead(196446 bytes read)
+  tile 39.0,-89.0 attempt 1 via https://overpass.kumi.systems/api/interpreter: Expecting value: line 1 column 1 (char 0)
+  tile 39.0,-89.0 attempt 2 via https://overpass-api.de/api/interpreter: IncompleteRead(196446 bytes read)
+  tile 39.0,-89.0 attempt 2 via https://overpass.kumi.systems/api/interpreter: Expecting value: line 1 column 1 (char 0)
+tile 39.0,-89.0 FAILED, continuing: tile 39.0,-89.0 failed: Expecting value: line 1 column 1 (char 0)
+  tile 39.0,-83.0 attempt 0 via https://overpass-api.de/api/interpreter: HTTP Error 502: Bad Gateway
+  tile 39.0,-83.0 attempt 0 via https://overpass.kumi.systems/api/interpreter: Expecting value: line 1 column 1 (char 0)
+tile 28/60 39.0,-83.0: 818 elements, total 4675
+tile 29/60 39.0,-77.0: 303 elements, total 4978
+  tile 39.0,-71.0 attempt 0 via https://overpass-api.de/api/interpreter: HTTP Error 502: Bad Gateway
+  tile 39.0,-71.0 attempt 0 via https://overpass.kumi.systems/api/interpreter: Expecting value: line 1 column 1 (char 0)
+tile 30/60 39.0,-71.0: 16 elements, total 4994
+  tile 24.0,-107.0 attempt 0 via https://overpass-api.de/api/interpreter: HTTP Error 429: Too Many Requests
+  tile 24.0,-107.0 attempt 0 via https://overpass.kumi.systems/api/interpreter: Expecting value: line 1 column 1 (char 0)
+  tile 24.0,-107.0 attempt 1 via https://overpass-api.de/api/interpreter: Remote end closed connection without response
+  tile 24.0,-107.0 attempt 1 via https://overpass.kumi.systems/api/interpreter: Remote end closed connection without response
+  tile 24.0,-107.0 attempt 2 via https://overpass-api.de/api/interpreter: HTTP Error 502: Bad Gateway
+  tile 24.0,-107.0 attempt 2 via https://overpass.kumi.systems/api/interpreter: Expecting value: line 1 column 1 (char 0)
+tile 24.0,-107.0 FAILED, continuing: tile 24.0,-107.0 failed: Expecting value: line 1 column 1 (char 0)
+  tile 24.0,-101.0 attempt 0 via https://overpass-api.de/api/interpreter: HTTP Error 502: Bad Gateway
+  tile 24.0,-101.0 attempt 0 via https://overpass.kumi.systems/api/interpreter: Expecting value: line 1 column 1 (char 0)
+  tile 24.0,-101.0 attempt 1 via https://overpass-api.de/api/interpreter: HTTP Error 502: Bad Gateway
+  tile 24.0,-101.0 attempt 1 via https://overpass.kumi.systems/api/interpreter: Expecting value: line 1 column 1 (char 0)
+tile 35/60 24.0,-101.0: 180 elements, total 5187
+tile 36/60 24.0,-95.0: 0 elements, total 5187
+tile 37/60 24.0,-89.0: 0 elements, total 5187
+  tile 24.0,-83.0 attempt 0 via https://overpass-api.de/api/interpreter: IncompleteRead(24518 bytes read)
+  tile 24.0,-83.0 attempt 0 via https://overpass.kumi.systems/api/interpreter: Expecting value: line 1 column 1 (char 0)
+  tile 24.0,-83.0 attempt 1 via https://overpass-api.de/api/interpreter: IncompleteRead(24518 bytes read)
+  tile 24.0,-83.0 attempt 1 via https://overpass.kumi.systems/api/interpreter: Expecting value: line 1 column 1 (char 0)
+  tile 24.0,-83.0 attempt 2 via https://overpass-api.de/api/interpreter: Remote end closed connection without response
+  tile 24.0,-83.0 attempt 2 via https://overpass.kumi.systems/api/interpreter: Expecting value: line 1 column 1 (char 0)
+tile 24.0,-83.0 FAILED, continuing: tile 24.0,-83.0 failed: Expecting value: line 1 column 1 (char 0)
+tile 39/60 24.0,-77.0: 0 elements, total 5187
+tile 40/60 24.0,-71.0: 0 elements, total 5187
+  tile 44.0,-125.0 attempt 0 via https://overpass-api.de/api/interpreter: Remote end closed connection without response
+  tile 44.0,-125.0 attempt 0 via https://overpass.kumi.systems/api/interpreter: Expecting value: line 1 column 1 (char 0)
+  tile 44.0,-125.0 attempt 1 via https://overpass-api.de/api/interpreter: IncompleteRead(24518 bytes read)
+  tile 44.0,-125.0 attempt 1 via https://overpass.kumi.systems/api/interpreter: Expecting value: line 1 column 1 (char 0)
+  tile 44.0,-125.0 attempt 2 via https://overpass-api.de/api/interpreter: HTTP Error 502: Bad Gateway
+  tile 44.0,-125.0 attempt 2 via https://overpass.kumi.systems/api/interpreter: Expecting value: line 1 column 1 (char 0)
+tile 44.0,-125.0 FAILED, continuing: tile 44.0,-125.0 failed: Expecting value: line 1 column 1 (char 0)
+tile 42/60 44.0,-119.0: 55 elements, total 5242
+  tile 44.0,-113.0 attempt 0 via https://overpass-api.de/api/interpreter: Remote end closed connection without response
+  tile 44.0,-113.0 attempt 0 via https://overpass.kumi.systems/api/interpreter: Expecting value: line 1 column 1 (char 0)
+  tile 44.0,-113.0 attempt 1 via https://overpass-api.de/api/interpreter: Remote end closed connection without response
+  tile 44.0,-113.0 attempt 1 via https://overpass.kumi.systems/api/interpreter: Expecting value: line 1 column 1 (char 0)
+  tile 44.0,-113.0 attempt 2 via https://overpass-api.de/api/interpreter: HTTP Error 502: Bad Gateway
+  tile 44.0,-113.0 attempt 2 via https://overpass.kumi.systems/api/interpreter: Expecting value: line 1 column 1 (char 0)
+tile 44.0,-113.0 FAILED, continuing: tile 44.0,-113.0 failed: Expecting value: line 1 column 1 (char 0)
+  tile 44.0,-107.0 attempt 0 via https://overpass-api.de/api/interpreter: Remote end closed connection without response
+  tile 44.0,-107.0 attempt 0 via https://overpass.kumi.systems/api/interpreter: Expecting value: line 1 column 1 (char 0)
+  tile 44.0,-107.0 attempt 1 via https://overpass-api.de/api/interpreter: HTTP Error 502: Bad Gateway
+  tile 44.0,-107.0 attempt 1 via https://overpass.kumi.systems/api/interpreter: Expecting value: line 1 column 1 (char 0)
+  tile 44.0,-107.0 attempt 2 via https://overpass-api.de/api/interpreter: Remote end closed connection without response
+  tile 44.0,-107.0 attempt 2 via https://overpass.kumi.systems/api/interpreter: Expecting value: line 1 column 1 (char 0)
+tile 44.0,-107.0 FAILED, continuing: tile 44.0,-107.0 failed: Expecting value: line 1 column 1 (char 0)
+  tile 44.0,-101.0 attempt 0 via https://overpass-api.de/api/interpreter: Remote end closed connection without response
+  tile 44.0,-101.0 attempt 0 via https://overpass.kumi.systems/api/interpreter: Remote end closed connection without response
+  tile 44.0,-101.0 attempt 1 via https://overpass-api.de/api/interpreter: HTTP Error 502: Bad Gateway
+  tile 44.0,-101.0 attempt 1 via https://overpass.kumi.systems/api/interpreter: Remote end closed connection without response
+tile 45/60 44.0,-101.0: 48 elements, total 5290
+  tile 44.0,-95.0 attempt 0 via https://overpass-api.de/api/interpreter: IncompleteRead(8150 bytes read)
+  tile 44.0,-95.0 attempt 0 via https://overpass.kumi.systems/api/interpreter: Expecting value: line 1 column 1 (char 0)
+  tile 44.0,-95.0 attempt 1 via https://overpass-api.de/api/interpreter: IncompleteRead(8150 bytes read)
+  tile 44.0,-95.0 attempt 1 via https://overpass.kumi.systems/api/interpreter: Remote end closed connection without response
+  tile 44.0,-95.0 attempt 2 via https://overpass-api.de/api/interpreter: HTTP Error 502: Bad Gateway
+  tile 44.0,-95.0 attempt 2 via https://overpass.kumi.systems/api/interpreter: Expecting value: line 1 column 1 (char 0)
+tile 44.0,-95.0 FAILED, continuing: tile 44.0,-95.0 failed: Expecting value: line 1 column 1 (char 0)
+  tile 44.0,-89.0 attempt 0 via https://overpass-api.de/api/interpreter: Remote end closed connection without response
+  tile 44.0,-89.0 attempt 0 via https://overpass.kumi.systems/api/interpreter: Expecting value: line 1 column 1 (char 0)
+  tile 44.0,-89.0 attempt 1 via https://overpass-api.de/api/interpreter: HTTP Error 502: Bad Gateway
+  tile 44.0,-89.0 attempt 1 via https://overpass.kumi.systems/api/interpreter: Remote end closed connection without response
+  tile 44.0,-89.0 attempt 2 via https://overpass-api.de/api/interpreter: HTTP Error 502: Bad Gateway
+  tile 44.0,-89.0 attempt 2 via https://overpass.kumi.systems/api/interpreter: Expecting value: line 1 column 1 (char 0)
+tile 44.0,-89.0 FAILED, continuing: tile 44.0,-89.0 failed: Expecting value: line 1 column 1 (char 0)
+  tile 44.0,-83.0 attempt 0 via https://overpass-api.de/api/interpreter: HTTP Error 502: Bad Gateway
+  tile 44.0,-83.0 attempt 0 via https://overpass.kumi.systems/api/interpreter: Expecting value: line 1 column 1 (char 0)
+  tile 44.0,-83.0 attempt 1 via https://overpass-api.de/api/interpreter: HTTP Error 502: Bad Gateway
+  tile 44.0,-83.0 attempt 1 via https://overpass.kumi.systems/api/interpreter: Expecting value: line 1 column 1 (char 0)
+  tile 44.0,-83.0 attempt 2 via https://overpass-api.de/api/interpreter: IncompleteRead(24518 bytes read)
+  tile 44.0,-83.0 attempt 2 via https://overpass.kumi.systems/api/interpreter: Expecting value: line 1 column 1 (char 0)
+tile 44.0,-83.0 FAILED, continuing: tile 44.0,-83.0 failed: Expecting value: line 1 column 1 (char 0)
+  tile 44.0,-77.0 attempt 0 via https://overpass-api.de/api/interpreter: IncompleteRead(139094 bytes read)
+  tile 44.0,-77.0 attempt 0 via https://overpass.kumi.systems/api/interpreter: Expecting value: line 1 column 1 (char 0)
+  tile 44.0,-77.0 attempt 1 via https://overpass-api.de/api/interpreter: IncompleteRead(122726 bytes read)
+  tile 44.0,-77.0 attempt 1 via https://overpass.kumi.systems/api/interpreter: Remote end closed connection without response
+  tile 44.0,-77.0 attempt 2 via https://overpass-api.de/api/interpreter: HTTP Error 502: Bad Gateway
+  tile 44.0,-77.0 attempt 2 via https://overpass.kumi.systems/api/interpreter: Expecting value: line 1 column 1 (char 0)
+tile 44.0,-77.0 FAILED, continuing: tile 44.0,-77.0 failed: Expecting value: line 1 column 1 (char 0)
+  tile 44.0,-71.0 attempt 0 via https://overpass-api.de/api/interpreter: HTTP Error 502: Bad Gateway
+  tile 44.0,-71.0 attempt 0 via https://overpass.kumi.systems/api/interpreter: Expecting value: line 1 column 1 (char 0)
+tile 50/60 44.0,-71.0: 73 elements, total 5363
+tile 51/60 49.0,-125.0: 209 elements, total 5572
+  tile 49.0,-119.0 attempt 0 via https://overpass-api.de/api/interpreter: Remote end closed connection without response
+  tile 49.0,-119.0 attempt 0 via https://overpass.kumi.systems/api/interpreter: Expecting value: line 1 column 1 (char 0)
+  tile 49.0,-119.0 attempt 1 via https://overpass-api.de/api/interpreter: HTTP Error 502: Bad Gateway
+  tile 49.0,-119.0 attempt 1 via https://overpass.kumi.systems/api/interpreter: Expecting value: line 1 column 1 (char 0)
+  tile 49.0,-119.0 attempt 2 via https://overpass-api.de/api/interpreter: Remote end closed connection without response
+  tile 49.0,-119.0 attempt 2 via https://overpass.kumi.systems/api/interpreter: Expecting value: line 1 column 1 (char 0)
+tile 49.0,-119.0 FAILED, continuing: tile 49.0,-119.0 failed: Expecting value: line 1 column 1 (char 0)
+  tile 49.0,-113.0 attempt 0 via https://overpass-api.de/api/interpreter: Remote end closed connection without response
+  tile 49.0,-113.0 attempt 0 via https://overpass.kumi.systems/api/interpreter: Expecting value: line 1 column 1 (char 0)
+  tile 49.0,-113.0 attempt 1 via https://overpass-api.de/api/interpreter: Remote end closed connection without response
+  tile 49.0,-113.0 attempt 1 via https://overpass.kumi.systems/api/interpreter: Expecting value: line 1 column 1 (char 0)
+  tile 49.0,-113.0 attempt 2 via https://overpass-api.de/api/interpreter: HTTP Error 502: Bad Gateway
+  tile 49.0,-113.0 attempt 2 via https://overpass.kumi.systems/api/interpreter: Expecting value: line 1 column 1 (char 0)
+tile 49.0,-113.0 FAILED, continuing: tile 49.0,-113.0 failed: Expecting value: line 1 column 1 (char 0)
+  tile 49.0,-107.0 attempt 0 via https://overpass-api.de/api/interpreter: Remote end closed connection without response
+  tile 49.0,-107.0 attempt 0 via https://overpass.kumi.systems/api/interpreter: Expecting value: line 1 column 1 (char 0)
+  tile 49.0,-107.0 attempt 1 via https://overpass-api.de/api/interpreter: HTTP Error 502: Bad Gateway
+  tile 49.0,-107.0 attempt 1 via https://overpass.kumi.systems/api/interpreter: Remote end closed connection without response
+  tile 49.0,-107.0 attempt 2 via https://overpass-api.de/api/interpreter: HTTP Error 502: Bad Gateway
+  tile 49.0,-107.0 attempt 2 via https://overpass.kumi.systems/api/interpreter: Expecting value: line 1 column 1 (char 0)
+tile 49.0,-107.0 FAILED, continuing: tile 49.0,-107.0 failed: Expecting value: line 1 column 1 (char 0)
+  tile 49.0,-101.0 attempt 0 via https://overpass-api.de/api/interpreter: IncompleteRead(8150 bytes read)
+  tile 49.0,-101.0 attempt 0 via https://overpass.kumi.systems/api/interpreter: Remote end closed connection without response

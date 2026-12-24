@@ -1,0 +1,3194 @@
+{
+ "baked": {
+  "GOOGLE_NAV_MARKER_IMAGES:cascadia": [
+   "cascadia-lights.png",
+   "cascadia-lights@2x.png",
+   "cascadia-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_IMAGES:volvo-red": [
+   "volvo-red-lights.png",
+   "volvo-red-lights@2x.png",
+   "volvo-red-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_IMAGES:teal-flatbed": [
+   "teal-flatbed-lights.png",
+   "teal-flatbed-lights@2x.png",
+   "teal-flatbed-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_IMAGES:log-truck": [
+   "log-truck-lights.png",
+   "log-truck-lights@2x.png",
+   "log-truck-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_IMAGES:green-tanker": [
+   "green-tanker-lights.png",
+   "green-tanker-lights@2x.png",
+   "green-tanker-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_IMAGES:car-hauler": [
+   "car-hauler-lights.png",
+   "car-hauler-lights@2x.png",
+   "car-hauler-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_IMAGES:rv": [
+   "rv-lights.png",
+   "rv-lights@2x.png",
+   "rv-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_IMAGES:purple-bulk": [
+   "purple-bulk-lights.png",
+   "purple-bulk-lights@2x.png",
+   "purple-bulk-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_IMAGES:blue-doubles": [
+   "blue-doubles-lights.png",
+   "blue-doubles-lights@2x.png",
+   "blue-doubles-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_IMAGES:volvo-bw": [
+   "volvo-bw-lights.png",
+   "volvo-bw-lights@2x.png",
+   "volvo-bw-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_IMAGES:ram-hotshot": [
+   "ram-hotshot-lights.png",
+   "ram-hotshot-lights@2x.png",
+   "ram-hotshot-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_IMAGES:pete-livestock": [
+   "pete-livestock-lights.png",
+   "pete-livestock-lights@2x.png",
+   "pete-livestock-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_IMAGES:pete-grain": [
+   "pete-grain-lights.png",
+   "pete-grain-lights@2x.png",
+   "pete-grain-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_IMAGES:volvo-van": [
+   "volvo-van-lights.png",
+   "volvo-van-lights@2x.png",
+   "volvo-van-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_IMAGES:tour-bus": [
+   "tour-bus-lights.png",
+   "tour-bus-lights@2x.png",
+   "tour-bus-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_IMAGES:dump-truck": [
+   "dump-truck-lights.png",
+   "dump-truck-lights@2x.png",
+   "dump-truck-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_IMAGES:wrecker": [
+   "wrecker-lights.png",
+   "wrecker-lights@2x.png",
+   "wrecker-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_SMOKE_IMAGES:cascadia": [
+   "cascadia-smoke-lights.png",
+   "cascadia-smoke-lights@2x.png",
+   "cascadia-smoke-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_SMOKE_IMAGES:volvo-red": [
+   "volvo-red-smoke-lights.png",
+   "volvo-red-smoke-lights@2x.png",
+   "volvo-red-smoke-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_SMOKE_IMAGES:teal-flatbed": [
+   "teal-flatbed-smoke-lights.png",
+   "teal-flatbed-smoke-lights@2x.png",
+   "teal-flatbed-smoke-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_SMOKE_IMAGES:log-truck": [
+   "log-truck-smoke-lights.png",
+   "log-truck-smoke-lights@2x.png",
+   "log-truck-smoke-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_SMOKE_IMAGES:green-tanker": [
+   "green-tanker-smoke-lights.png",
+   "green-tanker-smoke-lights@2x.png",
+   "green-tanker-smoke-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_SMOKE_IMAGES:car-hauler": [
+   "car-hauler-smoke-lights.png",
+   "car-hauler-smoke-lights@2x.png",
+   "car-hauler-smoke-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_SMOKE_IMAGES:purple-bulk": [
+   "purple-bulk-smoke-lights.png",
+   "purple-bulk-smoke-lights@2x.png",
+   "purple-bulk-smoke-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_SMOKE_IMAGES:blue-doubles": [
+   "blue-doubles-smoke-lights.png",
+   "blue-doubles-smoke-lights@2x.png",
+   "blue-doubles-smoke-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_SMOKE_IMAGES:volvo-bw": [
+   "volvo-bw-smoke-lights.png",
+   "volvo-bw-smoke-lights@2x.png",
+   "volvo-bw-smoke-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_SMOKE_IMAGES:pete-livestock": [
+   "pete-livestock-smoke-lights.png",
+   "pete-livestock-smoke-lights@2x.png",
+   "pete-livestock-smoke-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_SMOKE_IMAGES:pete-grain": [
+   "pete-grain-smoke-lights.png",
+   "pete-grain-smoke-lights@2x.png",
+   "pete-grain-smoke-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_SMOKE_IMAGES:wrecker": [
+   "wrecker-smoke-lights.png",
+   "wrecker-smoke-lights@2x.png",
+   "wrecker-smoke-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_CAB_IMAGES:cascadia": [
+   "cascadia-cab-lights.png",
+   "cascadia-cab-lights@2x.png",
+   "cascadia-cab-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_CAB_IMAGES:volvo-red": [
+   "volvo-red-cab-lights.png",
+   "volvo-red-cab-lights@2x.png",
+   "volvo-red-cab-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_CAB_IMAGES:teal-flatbed": [
+   "teal-flatbed-cab-lights.png",
+   "teal-flatbed-cab-lights@2x.png",
+   "teal-flatbed-cab-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_CAB_IMAGES:log-truck": [
+   "log-truck-cab-lights.png",
+   "log-truck-cab-lights@2x.png",
+   "log-truck-cab-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_CAB_IMAGES:green-tanker": [
+   "green-tanker-cab-lights.png",
+   "green-tanker-cab-lights@2x.png",
+   "green-tanker-cab-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_CAB_IMAGES:car-hauler": [
+   "car-hauler-cab-lights.png",
+   "car-hauler-cab-lights@2x.png",
+   "car-hauler-cab-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_CAB_IMAGES:purple-bulk": [
+   "purple-bulk-cab-lights.png",
+   "purple-bulk-cab-lights@2x.png",
+   "purple-bulk-cab-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_CAB_IMAGES:blue-doubles": [
+   "blue-doubles-cab-lights.png",
+   "blue-doubles-cab-lights@2x.png",
+   "blue-doubles-cab-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_CAB_IMAGES:volvo-bw": [
+   "volvo-bw-cab-lights.png",
+   "volvo-bw-cab-lights@2x.png",
+   "volvo-bw-cab-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_CAB_IMAGES:ram-hotshot": [
+   "ram-hotshot-cab-lights.png",
+   "ram-hotshot-cab-lights@2x.png",
+   "ram-hotshot-cab-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_CAB_IMAGES:pete-livestock": [
+   "pete-livestock-cab-lights.png",
+   "pete-livestock-cab-lights@2x.png",
+   "pete-livestock-cab-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_CAB_IMAGES:pete-grain": [
+   "pete-grain-cab-lights.png",
+   "pete-grain-cab-lights@2x.png",
+   "pete-grain-cab-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_CAB_IMAGES:volvo-van": [
+   "volvo-van-cab-lights.png",
+   "volvo-van-cab-lights@2x.png",
+   "volvo-van-cab-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_TRAILER_IMAGES:cascadia": [
+   "cascadia-trailer-lights.png",
+   "cascadia-trailer-lights@2x.png",
+   "cascadia-trailer-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_TRAILER_IMAGES:volvo-red": [
+   "volvo-red-trailer-lights.png",
+   "volvo-red-trailer-lights@2x.png",
+   "volvo-red-trailer-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_TRAILER_IMAGES:teal-flatbed": [
+   "teal-flatbed-trailer-lights.png",
+   "teal-flatbed-trailer-lights@2x.png",
+   "teal-flatbed-trailer-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_TRAILER_IMAGES:log-truck": [
+   "log-truck-trailer-lights.png",
+   "log-truck-trailer-lights@2x.png",
+   "log-truck-trailer-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_TRAILER_IMAGES:green-tanker": [
+   "green-tanker-trailer-lights.png",
+   "green-tanker-trailer-lights@2x.png",
+   "green-tanker-trailer-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_TRAILER_IMAGES:car-hauler": [
+   "car-hauler-trailer-lights.png",
+   "car-hauler-trailer-lights@2x.png",
+   "car-hauler-trailer-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_TRAILER_IMAGES:purple-bulk": [
+   "purple-bulk-trailer-lights.png",
+   "purple-bulk-trailer-lights@2x.png",
+   "purple-bulk-trailer-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_TRAILER_IMAGES:blue-doubles": [
+   "blue-doubles-trailer-lights.png",
+   "blue-doubles-trailer-lights@2x.png",
+   "blue-doubles-trailer-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_TRAILER_IMAGES:volvo-bw": [
+   "volvo-bw-trailer-lights.png",
+   "volvo-bw-trailer-lights@2x.png",
+   "volvo-bw-trailer-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_TRAILER_IMAGES:ram-hotshot": [
+   "ram-hotshot-trailer-lights.png",
+   "ram-hotshot-trailer-lights@2x.png",
+   "ram-hotshot-trailer-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_TRAILER_IMAGES:pete-livestock": [
+   "pete-livestock-trailer-lights.png",
+   "pete-livestock-trailer-lights@2x.png",
+   "pete-livestock-trailer-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_TRAILER_IMAGES:pete-grain": [
+   "pete-grain-trailer-lights.png",
+   "pete-grain-trailer-lights@2x.png",
+   "pete-grain-trailer-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_TRAILER_IMAGES:volvo-van": [
+   "volvo-van-trailer-lights.png",
+   "volvo-van-trailer-lights@2x.png",
+   "volvo-van-trailer-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_CAB_SMOKE_IMAGES:cascadia": [
+   "cascadia-cab-smoke-lights.png",
+   "cascadia-cab-smoke-lights@2x.png",
+   "cascadia-cab-smoke-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_CAB_SMOKE_IMAGES:volvo-red": [
+   "volvo-red-cab-smoke-lights.png",
+   "volvo-red-cab-smoke-lights@2x.png",
+   "volvo-red-cab-smoke-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_CAB_SMOKE_IMAGES:teal-flatbed": [
+   "teal-flatbed-cab-smoke-lights.png",
+   "teal-flatbed-cab-smoke-lights@2x.png",
+   "teal-flatbed-cab-smoke-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_CAB_SMOKE_IMAGES:log-truck": [
+   "log-truck-cab-smoke-lights.png",
+   "log-truck-cab-smoke-lights@2x.png",
+   "log-truck-cab-smoke-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_CAB_SMOKE_IMAGES:green-tanker": [
+   "green-tanker-cab-smoke-lights.png",
+   "green-tanker-cab-smoke-lights@2x.png",
+   "green-tanker-cab-smoke-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_CAB_SMOKE_IMAGES:car-hauler": [
+   "car-hauler-cab-smoke-lights.png",
+   "car-hauler-cab-smoke-lights@2x.png",
+   "car-hauler-cab-smoke-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_CAB_SMOKE_IMAGES:purple-bulk": [
+   "purple-bulk-cab-smoke-lights.png",
+   "purple-bulk-cab-smoke-lights@2x.png",
+   "purple-bulk-cab-smoke-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_CAB_SMOKE_IMAGES:blue-doubles": [
+   "blue-doubles-cab-smoke-lights.png",
+   "blue-doubles-cab-smoke-lights@2x.png",
+   "blue-doubles-cab-smoke-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_CAB_SMOKE_IMAGES:volvo-bw": [
+   "volvo-bw-cab-smoke-lights.png",
+   "volvo-bw-cab-smoke-lights@2x.png",
+   "volvo-bw-cab-smoke-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_CAB_SMOKE_IMAGES:pete-livestock": [
+   "pete-livestock-cab-smoke-lights.png",
+   "pete-livestock-cab-smoke-lights@2x.png",
+   "pete-livestock-cab-smoke-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_CAB_SMOKE_IMAGES:pete-grain": [
+   "pete-grain-cab-smoke-lights.png",
+   "pete-grain-cab-smoke-lights@2x.png",
+   "pete-grain-cab-smoke-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_IMAGES_SMALL:cascadia": [
+   "cascadia-small-lights.png",
+   "cascadia-small-lights@2x.png",
+   "cascadia-small-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_IMAGES_SMALL:volvo-red": [
+   "volvo-red-small-lights.png",
+   "volvo-red-small-lights@2x.png",
+   "volvo-red-small-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_IMAGES_SMALL:teal-flatbed": [
+   "teal-flatbed-small-lights.png",
+   "teal-flatbed-small-lights@2x.png",
+   "teal-flatbed-small-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_IMAGES_SMALL:log-truck": [
+   "log-truck-small-lights.png",
+   "log-truck-small-lights@2x.png",
+   "log-truck-small-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_IMAGES_SMALL:green-tanker": [
+   "green-tanker-small-lights.png",
+   "green-tanker-small-lights@2x.png",
+   "green-tanker-small-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_IMAGES_SMALL:car-hauler": [
+   "car-hauler-small-lights.png",
+   "car-hauler-small-lights@2x.png",
+   "car-hauler-small-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_IMAGES_SMALL:rv": [
+   "rv-small-lights.png",
+   "rv-small-lights@2x.png",
+   "rv-small-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_IMAGES_SMALL:purple-bulk": [
+   "purple-bulk-small-lights.png",
+   "purple-bulk-small-lights@2x.png",
+   "purple-bulk-small-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_IMAGES_SMALL:blue-doubles": [
+   "blue-doubles-small-lights.png",
+   "blue-doubles-small-lights@2x.png",
+   "blue-doubles-small-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_IMAGES_SMALL:volvo-bw": [
+   "volvo-bw-small-lights.png",
+   "volvo-bw-small-lights@2x.png",
+   "volvo-bw-small-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_IMAGES_SMALL:ram-hotshot": [
+   "ram-hotshot-small-lights.png",
+   "ram-hotshot-small-lights@2x.png",
+   "ram-hotshot-small-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_IMAGES_SMALL:pete-livestock": [
+   "pete-livestock-small-lights.png",
+   "pete-livestock-small-lights@2x.png",
+   "pete-livestock-small-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_IMAGES_SMALL:pete-grain": [
+   "pete-grain-small-lights.png",
+   "pete-grain-small-lights@2x.png",
+   "pete-grain-small-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_IMAGES_SMALL:volvo-van": [
+   "volvo-van-small-lights.png",
+   "volvo-van-small-lights@2x.png",
+   "volvo-van-small-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_IMAGES_SMALL:tour-bus": [
+   "tour-bus-small-lights.png",
+   "tour-bus-small-lights@2x.png",
+   "tour-bus-small-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_IMAGES_SMALL:dump-truck": [
+   "dump-truck-small-lights.png",
+   "dump-truck-small-lights@2x.png",
+   "dump-truck-small-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_IMAGES_SMALL:wrecker": [
+   "wrecker-small-lights.png",
+   "wrecker-small-lights@2x.png",
+   "wrecker-small-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_SMOKE_IMAGES_SMALL:cascadia": [
+   "cascadia-smoke-small-lights.png",
+   "cascadia-smoke-small-lights@2x.png",
+   "cascadia-smoke-small-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_SMOKE_IMAGES_SMALL:volvo-red": [
+   "volvo-red-smoke-small-lights.png",
+   "volvo-red-smoke-small-lights@2x.png",
+   "volvo-red-smoke-small-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_SMOKE_IMAGES_SMALL:teal-flatbed": [
+   "teal-flatbed-smoke-small-lights.png",
+   "teal-flatbed-smoke-small-lights@2x.png",
+   "teal-flatbed-smoke-small-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_SMOKE_IMAGES_SMALL:log-truck": [
+   "log-truck-smoke-small-lights.png",
+   "log-truck-smoke-small-lights@2x.png",
+   "log-truck-smoke-small-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_SMOKE_IMAGES_SMALL:green-tanker": [
+   "green-tanker-smoke-small-lights.png",
+   "green-tanker-smoke-small-lights@2x.png",
+   "green-tanker-smoke-small-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_SMOKE_IMAGES_SMALL:car-hauler": [
+   "car-hauler-smoke-small-lights.png",
+   "car-hauler-smoke-small-lights@2x.png",
+   "car-hauler-smoke-small-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_SMOKE_IMAGES_SMALL:purple-bulk": [
+   "purple-bulk-smoke-small-lights.png",
+   "purple-bulk-smoke-small-lights@2x.png",
+   "purple-bulk-smoke-small-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_SMOKE_IMAGES_SMALL:blue-doubles": [
+   "blue-doubles-smoke-small-lights.png",
+   "blue-doubles-smoke-small-lights@2x.png",
+   "blue-doubles-smoke-small-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_SMOKE_IMAGES_SMALL:volvo-bw": [
+   "volvo-bw-smoke-small-lights.png",
+   "volvo-bw-smoke-small-lights@2x.png",
+   "volvo-bw-smoke-small-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_SMOKE_IMAGES_SMALL:pete-livestock": [
+   "pete-livestock-smoke-small-lights.png",
+   "pete-livestock-smoke-small-lights@2x.png",
+   "pete-livestock-smoke-small-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_SMOKE_IMAGES_SMALL:pete-grain": [
+   "pete-grain-smoke-small-lights.png",
+   "pete-grain-smoke-small-lights@2x.png",
+   "pete-grain-smoke-small-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_SMOKE_IMAGES_SMALL:wrecker": [
+   "wrecker-smoke-small-lights.png",
+   "wrecker-smoke-small-lights@2x.png",
+   "wrecker-smoke-small-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_CAB_IMAGES_SMALL:cascadia": [
+   "cascadia-cab-small-lights.png",
+   "cascadia-cab-small-lights@2x.png",
+   "cascadia-cab-small-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_CAB_IMAGES_SMALL:volvo-red": [
+   "volvo-red-cab-small-lights.png",
+   "volvo-red-cab-small-lights@2x.png",
+   "volvo-red-cab-small-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_CAB_IMAGES_SMALL:teal-flatbed": [
+   "teal-flatbed-cab-small-lights.png",
+   "teal-flatbed-cab-small-lights@2x.png",
+   "teal-flatbed-cab-small-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_CAB_IMAGES_SMALL:log-truck": [
+   "log-truck-cab-small-lights.png",
+   "log-truck-cab-small-lights@2x.png",
+   "log-truck-cab-small-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_CAB_IMAGES_SMALL:green-tanker": [
+   "green-tanker-cab-small-lights.png",
+   "green-tanker-cab-small-lights@2x.png",
+   "green-tanker-cab-small-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_CAB_IMAGES_SMALL:car-hauler": [
+   "car-hauler-cab-small-lights.png",
+   "car-hauler-cab-small-lights@2x.png",
+   "car-hauler-cab-small-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_CAB_IMAGES_SMALL:purple-bulk": [
+   "purple-bulk-cab-small-lights.png",
+   "purple-bulk-cab-small-lights@2x.png",
+   "purple-bulk-cab-small-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_CAB_IMAGES_SMALL:blue-doubles": [
+   "blue-doubles-cab-small-lights.png",
+   "blue-doubles-cab-small-lights@2x.png",
+   "blue-doubles-cab-small-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_CAB_IMAGES_SMALL:volvo-bw": [
+   "volvo-bw-cab-small-lights.png",
+   "volvo-bw-cab-small-lights@2x.png",
+   "volvo-bw-cab-small-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_CAB_IMAGES_SMALL:ram-hotshot": [
+   "ram-hotshot-cab-small-lights.png",
+   "ram-hotshot-cab-small-lights@2x.png",
+   "ram-hotshot-cab-small-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_CAB_IMAGES_SMALL:pete-livestock": [
+   "pete-livestock-cab-small-lights.png",
+   "pete-livestock-cab-small-lights@2x.png",
+   "pete-livestock-cab-small-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_CAB_IMAGES_SMALL:pete-grain": [
+   "pete-grain-cab-small-lights.png",
+   "pete-grain-cab-small-lights@2x.png",
+   "pete-grain-cab-small-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_CAB_IMAGES_SMALL:volvo-van": [
+   "volvo-van-cab-small-lights.png",
+   "volvo-van-cab-small-lights@2x.png",
+   "volvo-van-cab-small-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_TRAILER_IMAGES_SMALL:cascadia": [
+   "cascadia-trailer-small-lights.png",
+   "cascadia-trailer-small-lights@2x.png",
+   "cascadia-trailer-small-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_TRAILER_IMAGES_SMALL:volvo-red": [
+   "volvo-red-trailer-small-lights.png",
+   "volvo-red-trailer-small-lights@2x.png",
+   "volvo-red-trailer-small-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_TRAILER_IMAGES_SMALL:teal-flatbed": [
+   "teal-flatbed-trailer-small-lights.png",
+   "teal-flatbed-trailer-small-lights@2x.png",
+   "teal-flatbed-trailer-small-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_TRAILER_IMAGES_SMALL:log-truck": [
+   "log-truck-trailer-small-lights.png",
+   "log-truck-trailer-small-lights@2x.png",
+   "log-truck-trailer-small-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_TRAILER_IMAGES_SMALL:green-tanker": [
+   "green-tanker-trailer-small-lights.png",
+   "green-tanker-trailer-small-lights@2x.png",
+   "green-tanker-trailer-small-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_TRAILER_IMAGES_SMALL:car-hauler": [
+   "car-hauler-trailer-small-lights.png",
+   "car-hauler-trailer-small-lights@2x.png",
+   "car-hauler-trailer-small-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_TRAILER_IMAGES_SMALL:purple-bulk": [
+   "purple-bulk-trailer-small-lights.png",
+   "purple-bulk-trailer-small-lights@2x.png",
+   "purple-bulk-trailer-small-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_TRAILER_IMAGES_SMALL:blue-doubles": [
+   "blue-doubles-trailer-small-lights.png",
+   "blue-doubles-trailer-small-lights@2x.png",
+   "blue-doubles-trailer-small-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_TRAILER_IMAGES_SMALL:volvo-bw": [
+   "volvo-bw-trailer-small-lights.png",
+   "volvo-bw-trailer-small-lights@2x.png",
+   "volvo-bw-trailer-small-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_TRAILER_IMAGES_SMALL:ram-hotshot": [
+   "ram-hotshot-trailer-small-lights.png",
+   "ram-hotshot-trailer-small-lights@2x.png",
+   "ram-hotshot-trailer-small-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_TRAILER_IMAGES_SMALL:pete-livestock": [
+   "pete-livestock-trailer-small-lights.png",
+   "pete-livestock-trailer-small-lights@2x.png",
+   "pete-livestock-trailer-small-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_TRAILER_IMAGES_SMALL:pete-grain": [
+   "pete-grain-trailer-small-lights.png",
+   "pete-grain-trailer-small-lights@2x.png",
+   "pete-grain-trailer-small-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_TRAILER_IMAGES_SMALL:volvo-van": [
+   "volvo-van-trailer-small-lights.png",
+   "volvo-van-trailer-small-lights@2x.png",
+   "volvo-van-trailer-small-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_CAB_SMOKE_IMAGES_SMALL:cascadia": [
+   "cascadia-cab-smoke-small-lights.png",
+   "cascadia-cab-smoke-small-lights@2x.png",
+   "cascadia-cab-smoke-small-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_CAB_SMOKE_IMAGES_SMALL:volvo-red": [
+   "volvo-red-cab-smoke-small-lights.png",
+   "volvo-red-cab-smoke-small-lights@2x.png",
+   "volvo-red-cab-smoke-small-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_CAB_SMOKE_IMAGES_SMALL:teal-flatbed": [
+   "teal-flatbed-cab-smoke-small-lights.png",
+   "teal-flatbed-cab-smoke-small-lights@2x.png",
+   "teal-flatbed-cab-smoke-small-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_CAB_SMOKE_IMAGES_SMALL:log-truck": [
+   "log-truck-cab-smoke-small-lights.png",
+   "log-truck-cab-smoke-small-lights@2x.png",
+   "log-truck-cab-smoke-small-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_CAB_SMOKE_IMAGES_SMALL:green-tanker": [
+   "green-tanker-cab-smoke-small-lights.png",
+   "green-tanker-cab-smoke-small-lights@2x.png",
+   "green-tanker-cab-smoke-small-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_CAB_SMOKE_IMAGES_SMALL:car-hauler": [
+   "car-hauler-cab-smoke-small-lights.png",
+   "car-hauler-cab-smoke-small-lights@2x.png",
+   "car-hauler-cab-smoke-small-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_CAB_SMOKE_IMAGES_SMALL:purple-bulk": [
+   "purple-bulk-cab-smoke-small-lights.png",
+   "purple-bulk-cab-smoke-small-lights@2x.png",
+   "purple-bulk-cab-smoke-small-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_CAB_SMOKE_IMAGES_SMALL:blue-doubles": [
+   "blue-doubles-cab-smoke-small-lights.png",
+   "blue-doubles-cab-smoke-small-lights@2x.png",
+   "blue-doubles-cab-smoke-small-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_CAB_SMOKE_IMAGES_SMALL:volvo-bw": [
+   "volvo-bw-cab-smoke-small-lights.png",
+   "volvo-bw-cab-smoke-small-lights@2x.png",
+   "volvo-bw-cab-smoke-small-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_CAB_SMOKE_IMAGES_SMALL:pete-livestock": [
+   "pete-livestock-cab-smoke-small-lights.png",
+   "pete-livestock-cab-smoke-small-lights@2x.png",
+   "pete-livestock-cab-smoke-small-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_CAB_SMOKE_IMAGES_SMALL:pete-grain": [
+   "pete-grain-cab-smoke-small-lights.png",
+   "pete-grain-cab-smoke-small-lights@2x.png",
+   "pete-grain-cab-smoke-small-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_IMAGES_BIG:car-hauler": [
+   "car-hauler-big-lights.png",
+   "car-hauler-big-lights@2x.png",
+   "car-hauler-big-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_IMAGES_BIG:blue-doubles": [
+   "blue-doubles-big-lights.png",
+   "blue-doubles-big-lights@2x.png",
+   "blue-doubles-big-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_IMAGES_BIG:volvo-van": [
+   "volvo-van-big-lights.png",
+   "volvo-van-big-lights@2x.png",
+   "volvo-van-big-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_IMAGES_BIG:pete-livestock": [
+   "pete-livestock-big-lights.png",
+   "pete-livestock-big-lights@2x.png",
+   "pete-livestock-big-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_IMAGES_BIG_SMALL:car-hauler": [
+   "car-hauler-big-small-lights.png",
+   "car-hauler-big-small-lights@2x.png",
+   "car-hauler-big-small-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_IMAGES_BIG_SMALL:blue-doubles": [
+   "blue-doubles-big-small-lights.png",
+   "blue-doubles-big-small-lights@2x.png",
+   "blue-doubles-big-small-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_IMAGES_BIG_SMALL:volvo-van": [
+   "volvo-van-big-small-lights.png",
+   "volvo-van-big-small-lights@2x.png",
+   "volvo-van-big-small-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_IMAGES_BIG_SMALL:pete-livestock": [
+   "pete-livestock-big-small-lights.png",
+   "pete-livestock-big-small-lights@2x.png",
+   "pete-livestock-big-small-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_SMOKE_IMAGES_BIG:car-hauler": [
+   "car-hauler-big-smoke-lights.png",
+   "car-hauler-big-smoke-lights@2x.png",
+   "car-hauler-big-smoke-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_SMOKE_IMAGES_BIG:blue-doubles": [
+   "blue-doubles-big-smoke-lights.png",
+   "blue-doubles-big-smoke-lights@2x.png",
+   "blue-doubles-big-smoke-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_SMOKE_IMAGES_BIG:pete-livestock": [
+   "pete-livestock-big-smoke-lights.png",
+   "pete-livestock-big-smoke-lights@2x.png",
+   "pete-livestock-big-smoke-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_SMOKE_IMAGES_BIG_SMALL:car-hauler": [
+   "car-hauler-big-smoke-small-lights.png",
+   "car-hauler-big-smoke-small-lights@2x.png",
+   "car-hauler-big-smoke-small-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_SMOKE_IMAGES_BIG_SMALL:blue-doubles": [
+   "blue-doubles-big-smoke-small-lights.png",
+   "blue-doubles-big-smoke-small-lights@2x.png",
+   "blue-doubles-big-smoke-small-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_SMOKE_IMAGES_BIG_SMALL:pete-livestock": [
+   "pete-livestock-big-smoke-small-lights.png",
+   "pete-livestock-big-smoke-small-lights@2x.png",
+   "pete-livestock-big-smoke-small-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_CAB_IMAGES_BIG:car-hauler": [
+   "car-hauler-big-cab-lights.png",
+   "car-hauler-big-cab-lights@2x.png",
+   "car-hauler-big-cab-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_CAB_IMAGES_BIG:blue-doubles": [
+   "blue-doubles-big-cab-lights.png",
+   "blue-doubles-big-cab-lights@2x.png",
+   "blue-doubles-big-cab-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_CAB_IMAGES_BIG:volvo-van": [
+   "volvo-van-big-cab-lights.png",
+   "volvo-van-big-cab-lights@2x.png",
+   "volvo-van-big-cab-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_CAB_IMAGES_BIG:pete-livestock": [
+   "pete-livestock-big-cab-lights.png",
+   "pete-livestock-big-cab-lights@2x.png",
+   "pete-livestock-big-cab-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_CAB_IMAGES_BIG:volvo-bw": [
+   "volvo-bw-big-cab-lights.png",
+   "volvo-bw-big-cab-lights@2x.png",
+   "volvo-bw-big-cab-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_CAB_IMAGES_BIG_SMALL:car-hauler": [
+   "car-hauler-big-cab-small-lights.png",
+   "car-hauler-big-cab-small-lights@2x.png",
+   "car-hauler-big-cab-small-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_CAB_IMAGES_BIG_SMALL:blue-doubles": [
+   "blue-doubles-big-cab-small-lights.png",
+   "blue-doubles-big-cab-small-lights@2x.png",
+   "blue-doubles-big-cab-small-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_CAB_IMAGES_BIG_SMALL:volvo-van": [
+   "volvo-van-big-cab-small-lights.png",
+   "volvo-van-big-cab-small-lights@2x.png",
+   "volvo-van-big-cab-small-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_CAB_IMAGES_BIG_SMALL:pete-livestock": [
+   "pete-livestock-big-cab-small-lights.png",
+   "pete-livestock-big-cab-small-lights@2x.png",
+   "pete-livestock-big-cab-small-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_CAB_IMAGES_BIG_SMALL:volvo-bw": [
+   "volvo-bw-big-cab-small-lights.png",
+   "volvo-bw-big-cab-small-lights@2x.png",
+   "volvo-bw-big-cab-small-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_TRAILER_IMAGES_BIG:car-hauler": [
+   "car-hauler-big-trailer-lights.png",
+   "car-hauler-big-trailer-lights@2x.png",
+   "car-hauler-big-trailer-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_TRAILER_IMAGES_BIG:blue-doubles": [
+   "blue-doubles-big-trailer-lights.png",
+   "blue-doubles-big-trailer-lights@2x.png",
+   "blue-doubles-big-trailer-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_TRAILER_IMAGES_BIG:volvo-van": [
+   "volvo-van-big-trailer-lights.png",
+   "volvo-van-big-trailer-lights@2x.png",
+   "volvo-van-big-trailer-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_TRAILER_IMAGES_BIG:pete-livestock": [
+   "pete-livestock-big-trailer-lights.png",
+   "pete-livestock-big-trailer-lights@2x.png",
+   "pete-livestock-big-trailer-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_TRAILER_IMAGES_BIG_SMALL:car-hauler": [
+   "car-hauler-big-trailer-small-lights.png",
+   "car-hauler-big-trailer-small-lights@2x.png",
+   "car-hauler-big-trailer-small-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_TRAILER_IMAGES_BIG_SMALL:blue-doubles": [
+   "blue-doubles-big-trailer-small-lights.png",
+   "blue-doubles-big-trailer-small-lights@2x.png",
+   "blue-doubles-big-trailer-small-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_TRAILER_IMAGES_BIG_SMALL:volvo-van": [
+   "volvo-van-big-trailer-small-lights.png",
+   "volvo-van-big-trailer-small-lights@2x.png",
+   "volvo-van-big-trailer-small-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_TRAILER_IMAGES_BIG_SMALL:pete-livestock": [
+   "pete-livestock-big-trailer-small-lights.png",
+   "pete-livestock-big-trailer-small-lights@2x.png",
+   "pete-livestock-big-trailer-small-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_CAB_SMOKE_IMAGES_BIG:car-hauler": [
+   "car-hauler-big-cab-smoke-lights.png",
+   "car-hauler-big-cab-smoke-lights@2x.png",
+   "car-hauler-big-cab-smoke-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_CAB_SMOKE_IMAGES_BIG:blue-doubles": [
+   "blue-doubles-big-cab-smoke-lights.png",
+   "blue-doubles-big-cab-smoke-lights@2x.png",
+   "blue-doubles-big-cab-smoke-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_CAB_SMOKE_IMAGES_BIG:pete-livestock": [
+   "pete-livestock-big-cab-smoke-lights.png",
+   "pete-livestock-big-cab-smoke-lights@2x.png",
+   "pete-livestock-big-cab-smoke-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_CAB_SMOKE_IMAGES_BIG:volvo-bw": [
+   "volvo-bw-big-cab-smoke-lights.png",
+   "volvo-bw-big-cab-smoke-lights@2x.png",
+   "volvo-bw-big-cab-smoke-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_CAB_SMOKE_IMAGES_BIG_SMALL:car-hauler": [
+   "car-hauler-big-cab-smoke-small-lights.png",
+   "car-hauler-big-cab-smoke-small-lights@2x.png",
+   "car-hauler-big-cab-smoke-small-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_CAB_SMOKE_IMAGES_BIG_SMALL:blue-doubles": [
+   "blue-doubles-big-cab-smoke-small-lights.png",
+   "blue-doubles-big-cab-smoke-small-lights@2x.png",
+   "blue-doubles-big-cab-smoke-small-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_CAB_SMOKE_IMAGES_BIG_SMALL:pete-livestock": [
+   "pete-livestock-big-cab-smoke-small-lights.png",
+   "pete-livestock-big-cab-smoke-small-lights@2x.png",
+   "pete-livestock-big-cab-smoke-small-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_CAB_SMOKE_IMAGES_BIG_SMALL:volvo-bw": [
+   "volvo-bw-big-cab-smoke-small-lights.png",
+   "volvo-bw-big-cab-smoke-small-lights@2x.png",
+   "volvo-bw-big-cab-smoke-small-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_TRAILER2_IMAGES:blue-doubles": [
+   "blue-doubles-trailer2-lights.png",
+   "blue-doubles-trailer2-lights@2x.png",
+   "blue-doubles-trailer2-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_TRAILER2_IMAGES_SMALL:blue-doubles": [
+   "blue-doubles-trailer2-small-lights.png",
+   "blue-doubles-trailer2-small-lights@2x.png",
+   "blue-doubles-trailer2-small-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_TRAILER2_IMAGES_BIG:blue-doubles": [
+   "blue-doubles-big-trailer2-lights.png",
+   "blue-doubles-big-trailer2-lights@2x.png",
+   "blue-doubles-big-trailer2-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_TRAILER2_IMAGES_BIG_SMALL:blue-doubles": [
+   "blue-doubles-big-trailer2-small-lights.png",
+   "blue-doubles-big-trailer2-small-lights@2x.png",
+   "blue-doubles-big-trailer2-small-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_IMAGES_TINY:cascadia": [
+   "cascadia-tiny-lights.png",
+   "cascadia-tiny-lights@2x.png",
+   "cascadia-tiny-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_IMAGES_TINY:volvo-red": [
+   "volvo-red-tiny-lights.png",
+   "volvo-red-tiny-lights@2x.png",
+   "volvo-red-tiny-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_IMAGES_TINY:teal-flatbed": [
+   "teal-flatbed-tiny-lights.png",
+   "teal-flatbed-tiny-lights@2x.png",
+   "teal-flatbed-tiny-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_IMAGES_TINY:log-truck": [
+   "log-truck-tiny-lights.png",
+   "log-truck-tiny-lights@2x.png",
+   "log-truck-tiny-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_IMAGES_TINY:green-tanker": [
+   "green-tanker-tiny-lights.png",
+   "green-tanker-tiny-lights@2x.png",
+   "green-tanker-tiny-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_IMAGES_TINY:car-hauler": [
+   "car-hauler-tiny-lights.png",
+   "car-hauler-tiny-lights@2x.png",
+   "car-hauler-tiny-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_IMAGES_TINY:rv": [
+   "rv-tiny-lights.png",
+   "rv-tiny-lights@2x.png",
+   "rv-tiny-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_IMAGES_TINY:purple-bulk": [
+   "purple-bulk-tiny-lights.png",
+   "purple-bulk-tiny-lights@2x.png",
+   "purple-bulk-tiny-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_IMAGES_TINY:blue-doubles": [
+   "blue-doubles-tiny-lights.png",
+   "blue-doubles-tiny-lights@2x.png",
+   "blue-doubles-tiny-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_IMAGES_TINY:volvo-bw": [
+   "volvo-bw-tiny-lights.png",
+   "volvo-bw-tiny-lights@2x.png",
+   "volvo-bw-tiny-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_IMAGES_TINY:ram-hotshot": [
+   "ram-hotshot-tiny-lights.png",
+   "ram-hotshot-tiny-lights@2x.png",
+   "ram-hotshot-tiny-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_IMAGES_TINY:pete-livestock": [
+   "pete-livestock-tiny-lights.png",
+   "pete-livestock-tiny-lights@2x.png",
+   "pete-livestock-tiny-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_IMAGES_TINY:pete-grain": [
+   "pete-grain-tiny-lights.png",
+   "pete-grain-tiny-lights@2x.png",
+   "pete-grain-tiny-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_IMAGES_TINY:volvo-van": [
+   "volvo-van-tiny-lights.png",
+   "volvo-van-tiny-lights@2x.png",
+   "volvo-van-tiny-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_IMAGES_TINY:tour-bus": [
+   "tour-bus-tiny-lights.png",
+   "tour-bus-tiny-lights@2x.png",
+   "tour-bus-tiny-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_IMAGES_TINY:dump-truck": [
+   "dump-truck-tiny-lights.png",
+   "dump-truck-tiny-lights@2x.png",
+   "dump-truck-tiny-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_IMAGES_TINY:wrecker": [
+   "wrecker-tiny-lights.png",
+   "wrecker-tiny-lights@2x.png",
+   "wrecker-tiny-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_SMOKE_IMAGES_TINY:cascadia": [
+   "cascadia-smoke-tiny-lights.png",
+   "cascadia-smoke-tiny-lights@2x.png",
+   "cascadia-smoke-tiny-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_SMOKE_IMAGES_TINY:volvo-red": [
+   "volvo-red-smoke-tiny-lights.png",
+   "volvo-red-smoke-tiny-lights@2x.png",
+   "volvo-red-smoke-tiny-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_SMOKE_IMAGES_TINY:teal-flatbed": [
+   "teal-flatbed-smoke-tiny-lights.png",
+   "teal-flatbed-smoke-tiny-lights@2x.png",
+   "teal-flatbed-smoke-tiny-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_SMOKE_IMAGES_TINY:log-truck": [
+   "log-truck-smoke-tiny-lights.png",
+   "log-truck-smoke-tiny-lights@2x.png",
+   "log-truck-smoke-tiny-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_SMOKE_IMAGES_TINY:green-tanker": [
+   "green-tanker-smoke-tiny-lights.png",
+   "green-tanker-smoke-tiny-lights@2x.png",
+   "green-tanker-smoke-tiny-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_SMOKE_IMAGES_TINY:car-hauler": [
+   "car-hauler-smoke-tiny-lights.png",
+   "car-hauler-smoke-tiny-lights@2x.png",
+   "car-hauler-smoke-tiny-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_SMOKE_IMAGES_TINY:purple-bulk": [
+   "purple-bulk-smoke-tiny-lights.png",
+   "purple-bulk-smoke-tiny-lights@2x.png",
+   "purple-bulk-smoke-tiny-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_SMOKE_IMAGES_TINY:blue-doubles": [
+   "blue-doubles-smoke-tiny-lights.png",
+   "blue-doubles-smoke-tiny-lights@2x.png",
+   "blue-doubles-smoke-tiny-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_SMOKE_IMAGES_TINY:volvo-bw": [
+   "volvo-bw-smoke-tiny-lights.png",
+   "volvo-bw-smoke-tiny-lights@2x.png",
+   "volvo-bw-smoke-tiny-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_SMOKE_IMAGES_TINY:pete-livestock": [
+   "pete-livestock-smoke-tiny-lights.png",
+   "pete-livestock-smoke-tiny-lights@2x.png",
+   "pete-livestock-smoke-tiny-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_SMOKE_IMAGES_TINY:pete-grain": [
+   "pete-grain-smoke-tiny-lights.png",
+   "pete-grain-smoke-tiny-lights@2x.png",
+   "pete-grain-smoke-tiny-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_SMOKE_IMAGES_TINY:wrecker": [
+   "wrecker-smoke-tiny-lights.png",
+   "wrecker-smoke-tiny-lights@2x.png",
+   "wrecker-smoke-tiny-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_CAB_IMAGES_TINY:cascadia": [
+   "cascadia-cab-tiny-lights.png",
+   "cascadia-cab-tiny-lights@2x.png",
+   "cascadia-cab-tiny-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_CAB_IMAGES_TINY:volvo-red": [
+   "volvo-red-cab-tiny-lights.png",
+   "volvo-red-cab-tiny-lights@2x.png",
+   "volvo-red-cab-tiny-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_CAB_IMAGES_TINY:teal-flatbed": [
+   "teal-flatbed-cab-tiny-lights.png",
+   "teal-flatbed-cab-tiny-lights@2x.png",
+   "teal-flatbed-cab-tiny-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_CAB_IMAGES_TINY:log-truck": [
+   "log-truck-cab-tiny-lights.png",
+   "log-truck-cab-tiny-lights@2x.png",
+   "log-truck-cab-tiny-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_CAB_IMAGES_TINY:green-tanker": [
+   "green-tanker-cab-tiny-lights.png",
+   "green-tanker-cab-tiny-lights@2x.png",
+   "green-tanker-cab-tiny-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_CAB_IMAGES_TINY:car-hauler": [
+   "car-hauler-cab-tiny-lights.png",
+   "car-hauler-cab-tiny-lights@2x.png",
+   "car-hauler-cab-tiny-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_CAB_IMAGES_TINY:purple-bulk": [
+   "purple-bulk-cab-tiny-lights.png",
+   "purple-bulk-cab-tiny-lights@2x.png",
+   "purple-bulk-cab-tiny-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_CAB_IMAGES_TINY:blue-doubles": [
+   "blue-doubles-cab-tiny-lights.png",
+   "blue-doubles-cab-tiny-lights@2x.png",
+   "blue-doubles-cab-tiny-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_CAB_IMAGES_TINY:volvo-bw": [
+   "volvo-bw-cab-tiny-lights.png",
+   "volvo-bw-cab-tiny-lights@2x.png",
+   "volvo-bw-cab-tiny-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_CAB_IMAGES_TINY:ram-hotshot": [
+   "ram-hotshot-cab-tiny-lights.png",
+   "ram-hotshot-cab-tiny-lights@2x.png",
+   "ram-hotshot-cab-tiny-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_CAB_IMAGES_TINY:pete-livestock": [
+   "pete-livestock-cab-tiny-lights.png",
+   "pete-livestock-cab-tiny-lights@2x.png",
+   "pete-livestock-cab-tiny-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_CAB_IMAGES_TINY:pete-grain": [
+   "pete-grain-cab-tiny-lights.png",
+   "pete-grain-cab-tiny-lights@2x.png",
+   "pete-grain-cab-tiny-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_CAB_IMAGES_TINY:volvo-van": [
+   "volvo-van-cab-tiny-lights.png",
+   "volvo-van-cab-tiny-lights@2x.png",
+   "volvo-van-cab-tiny-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_TRAILER_IMAGES_TINY:cascadia": [
+   "cascadia-trailer-tiny-lights.png",
+   "cascadia-trailer-tiny-lights@2x.png",
+   "cascadia-trailer-tiny-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_TRAILER_IMAGES_TINY:volvo-red": [
+   "volvo-red-trailer-tiny-lights.png",
+   "volvo-red-trailer-tiny-lights@2x.png",
+   "volvo-red-trailer-tiny-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_TRAILER_IMAGES_TINY:teal-flatbed": [
+   "teal-flatbed-trailer-tiny-lights.png",
+   "teal-flatbed-trailer-tiny-lights@2x.png",
+   "teal-flatbed-trailer-tiny-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_TRAILER_IMAGES_TINY:log-truck": [
+   "log-truck-trailer-tiny-lights.png",
+   "log-truck-trailer-tiny-lights@2x.png",
+   "log-truck-trailer-tiny-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_TRAILER_IMAGES_TINY:green-tanker": [
+   "green-tanker-trailer-tiny-lights.png",
+   "green-tanker-trailer-tiny-lights@2x.png",
+   "green-tanker-trailer-tiny-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_TRAILER_IMAGES_TINY:car-hauler": [
+   "car-hauler-trailer-tiny-lights.png",
+   "car-hauler-trailer-tiny-lights@2x.png",
+   "car-hauler-trailer-tiny-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_TRAILER_IMAGES_TINY:purple-bulk": [
+   "purple-bulk-trailer-tiny-lights.png",
+   "purple-bulk-trailer-tiny-lights@2x.png",
+   "purple-bulk-trailer-tiny-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_TRAILER_IMAGES_TINY:blue-doubles": [
+   "blue-doubles-trailer-tiny-lights.png",
+   "blue-doubles-trailer-tiny-lights@2x.png",
+   "blue-doubles-trailer-tiny-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_TRAILER_IMAGES_TINY:volvo-bw": [
+   "volvo-bw-trailer-tiny-lights.png",
+   "volvo-bw-trailer-tiny-lights@2x.png",
+   "volvo-bw-trailer-tiny-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_TRAILER_IMAGES_TINY:ram-hotshot": [
+   "ram-hotshot-trailer-tiny-lights.png",
+   "ram-hotshot-trailer-tiny-lights@2x.png",
+   "ram-hotshot-trailer-tiny-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_TRAILER_IMAGES_TINY:pete-livestock": [
+   "pete-livestock-trailer-tiny-lights.png",
+   "pete-livestock-trailer-tiny-lights@2x.png",
+   "pete-livestock-trailer-tiny-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_TRAILER_IMAGES_TINY:pete-grain": [
+   "pete-grain-trailer-tiny-lights.png",
+   "pete-grain-trailer-tiny-lights@2x.png",
+   "pete-grain-trailer-tiny-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_TRAILER_IMAGES_TINY:volvo-van": [
+   "volvo-van-trailer-tiny-lights.png",
+   "volvo-van-trailer-tiny-lights@2x.png",
+   "volvo-van-trailer-tiny-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_CAB_SMOKE_IMAGES_TINY:cascadia": [
+   "cascadia-cab-smoke-tiny-lights.png",
+   "cascadia-cab-smoke-tiny-lights@2x.png",
+   "cascadia-cab-smoke-tiny-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_CAB_SMOKE_IMAGES_TINY:volvo-red": [
+   "volvo-red-cab-smoke-tiny-lights.png",
+   "volvo-red-cab-smoke-tiny-lights@2x.png",
+   "volvo-red-cab-smoke-tiny-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_CAB_SMOKE_IMAGES_TINY:teal-flatbed": [
+   "teal-flatbed-cab-smoke-tiny-lights.png",
+   "teal-flatbed-cab-smoke-tiny-lights@2x.png",
+   "teal-flatbed-cab-smoke-tiny-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_CAB_SMOKE_IMAGES_TINY:log-truck": [
+   "log-truck-cab-smoke-tiny-lights.png",
+   "log-truck-cab-smoke-tiny-lights@2x.png",
+   "log-truck-cab-smoke-tiny-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_CAB_SMOKE_IMAGES_TINY:green-tanker": [
+   "green-tanker-cab-smoke-tiny-lights.png",
+   "green-tanker-cab-smoke-tiny-lights@2x.png",
+   "green-tanker-cab-smoke-tiny-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_CAB_SMOKE_IMAGES_TINY:car-hauler": [
+   "car-hauler-cab-smoke-tiny-lights.png",
+   "car-hauler-cab-smoke-tiny-lights@2x.png",
+   "car-hauler-cab-smoke-tiny-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_CAB_SMOKE_IMAGES_TINY:purple-bulk": [
+   "purple-bulk-cab-smoke-tiny-lights.png",
+   "purple-bulk-cab-smoke-tiny-lights@2x.png",
+   "purple-bulk-cab-smoke-tiny-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_CAB_SMOKE_IMAGES_TINY:blue-doubles": [
+   "blue-doubles-cab-smoke-tiny-lights.png",
+   "blue-doubles-cab-smoke-tiny-lights@2x.png",
+   "blue-doubles-cab-smoke-tiny-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_CAB_SMOKE_IMAGES_TINY:volvo-bw": [
+   "volvo-bw-cab-smoke-tiny-lights.png",
+   "volvo-bw-cab-smoke-tiny-lights@2x.png",
+   "volvo-bw-cab-smoke-tiny-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_CAB_SMOKE_IMAGES_TINY:pete-livestock": [
+   "pete-livestock-cab-smoke-tiny-lights.png",
+   "pete-livestock-cab-smoke-tiny-lights@2x.png",
+   "pete-livestock-cab-smoke-tiny-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_CAB_SMOKE_IMAGES_TINY:pete-grain": [
+   "pete-grain-cab-smoke-tiny-lights.png",
+   "pete-grain-cab-smoke-tiny-lights@2x.png",
+   "pete-grain-cab-smoke-tiny-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_TRAILER2_IMAGES_TINY:blue-doubles": [
+   "blue-doubles-trailer2-tiny-lights.png",
+   "blue-doubles-trailer2-tiny-lights@2x.png",
+   "blue-doubles-trailer2-tiny-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_IMAGES_BIG_TINY:car-hauler": [
+   "car-hauler-big-tiny-lights.png",
+   "car-hauler-big-tiny-lights@2x.png",
+   "car-hauler-big-tiny-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_IMAGES_BIG_TINY:blue-doubles": [
+   "blue-doubles-big-tiny-lights.png",
+   "blue-doubles-big-tiny-lights@2x.png",
+   "blue-doubles-big-tiny-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_IMAGES_BIG_TINY:volvo-van": [
+   "volvo-van-big-tiny-lights.png",
+   "volvo-van-big-tiny-lights@2x.png",
+   "volvo-van-big-tiny-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_IMAGES_BIG_TINY:pete-livestock": [
+   "pete-livestock-big-tiny-lights.png",
+   "pete-livestock-big-tiny-lights@2x.png",
+   "pete-livestock-big-tiny-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_SMOKE_IMAGES_BIG_TINY:car-hauler": [
+   "car-hauler-big-smoke-tiny-lights.png",
+   "car-hauler-big-smoke-tiny-lights@2x.png",
+   "car-hauler-big-smoke-tiny-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_SMOKE_IMAGES_BIG_TINY:blue-doubles": [
+   "blue-doubles-big-smoke-tiny-lights.png",
+   "blue-doubles-big-smoke-tiny-lights@2x.png",
+   "blue-doubles-big-smoke-tiny-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_SMOKE_IMAGES_BIG_TINY:pete-livestock": [
+   "pete-livestock-big-smoke-tiny-lights.png",
+   "pete-livestock-big-smoke-tiny-lights@2x.png",
+   "pete-livestock-big-smoke-tiny-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_CAB_IMAGES_BIG_TINY:car-hauler": [
+   "car-hauler-big-cab-tiny-lights.png",
+   "car-hauler-big-cab-tiny-lights@2x.png",
+   "car-hauler-big-cab-tiny-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_CAB_IMAGES_BIG_TINY:blue-doubles": [
+   "blue-doubles-big-cab-tiny-lights.png",
+   "blue-doubles-big-cab-tiny-lights@2x.png",
+   "blue-doubles-big-cab-tiny-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_CAB_IMAGES_BIG_TINY:volvo-van": [
+   "volvo-van-big-cab-tiny-lights.png",
+   "volvo-van-big-cab-tiny-lights@2x.png",
+   "volvo-van-big-cab-tiny-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_CAB_IMAGES_BIG_TINY:pete-livestock": [
+   "pete-livestock-big-cab-tiny-lights.png",
+   "pete-livestock-big-cab-tiny-lights@2x.png",
+   "pete-livestock-big-cab-tiny-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_CAB_IMAGES_BIG_TINY:volvo-bw": [
+   "volvo-bw-big-cab-tiny-lights.png",
+   "volvo-bw-big-cab-tiny-lights@2x.png",
+   "volvo-bw-big-cab-tiny-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_TRAILER_IMAGES_BIG_TINY:car-hauler": [
+   "car-hauler-big-trailer-tiny-lights.png",
+   "car-hauler-big-trailer-tiny-lights@2x.png",
+   "car-hauler-big-trailer-tiny-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_TRAILER_IMAGES_BIG_TINY:blue-doubles": [
+   "blue-doubles-big-trailer-tiny-lights.png",
+   "blue-doubles-big-trailer-tiny-lights@2x.png",
+   "blue-doubles-big-trailer-tiny-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_TRAILER_IMAGES_BIG_TINY:volvo-van": [
+   "volvo-van-big-trailer-tiny-lights.png",
+   "volvo-van-big-trailer-tiny-lights@2x.png",
+   "volvo-van-big-trailer-tiny-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_TRAILER_IMAGES_BIG_TINY:pete-livestock": [
+   "pete-livestock-big-trailer-tiny-lights.png",
+   "pete-livestock-big-trailer-tiny-lights@2x.png",
+   "pete-livestock-big-trailer-tiny-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_CAB_SMOKE_IMAGES_BIG_TINY:car-hauler": [
+   "car-hauler-big-cab-smoke-tiny-lights.png",
+   "car-hauler-big-cab-smoke-tiny-lights@2x.png",
+   "car-hauler-big-cab-smoke-tiny-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_CAB_SMOKE_IMAGES_BIG_TINY:blue-doubles": [
+   "blue-doubles-big-cab-smoke-tiny-lights.png",
+   "blue-doubles-big-cab-smoke-tiny-lights@2x.png",
+   "blue-doubles-big-cab-smoke-tiny-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_CAB_SMOKE_IMAGES_BIG_TINY:pete-livestock": [
+   "pete-livestock-big-cab-smoke-tiny-lights.png",
+   "pete-livestock-big-cab-smoke-tiny-lights@2x.png",
+   "pete-livestock-big-cab-smoke-tiny-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_CAB_SMOKE_IMAGES_BIG_TINY:volvo-bw": [
+   "volvo-bw-big-cab-smoke-tiny-lights.png",
+   "volvo-bw-big-cab-smoke-tiny-lights@2x.png",
+   "volvo-bw-big-cab-smoke-tiny-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_TRAILER2_IMAGES_BIG_TINY:blue-doubles": [
+   "blue-doubles-big-trailer2-tiny-lights.png",
+   "blue-doubles-big-trailer2-tiny-lights@2x.png",
+   "blue-doubles-big-trailer2-tiny-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_BOBTAIL_IMAGES:cascadia": [
+   "bobtail-cascadia-lights.png",
+   "bobtail-cascadia-lights@2x.png",
+   "bobtail-cascadia-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_BOBTAIL_IMAGES:volvo-red": [
+   "bobtail-volvo-red-lights.png",
+   "bobtail-volvo-red-lights@2x.png",
+   "bobtail-volvo-red-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_BOBTAIL_IMAGES:teal-flatbed": [
+   "bobtail-teal-flatbed-lights.png",
+   "bobtail-teal-flatbed-lights@2x.png",
+   "bobtail-teal-flatbed-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_BOBTAIL_IMAGES:log-truck": [
+   "bobtail-log-truck-lights.png",
+   "bobtail-log-truck-lights@2x.png",
+   "bobtail-log-truck-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_BOBTAIL_IMAGES:green-tanker": [
+   "bobtail-green-tanker-lights.png",
+   "bobtail-green-tanker-lights@2x.png",
+   "bobtail-green-tanker-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_BOBTAIL_IMAGES:car-hauler": [
+   "bobtail-car-hauler-lights.png",
+   "bobtail-car-hauler-lights@2x.png",
+   "bobtail-car-hauler-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_BOBTAIL_IMAGES:purple-bulk": [
+   "bobtail-purple-bulk-lights.png",
+   "bobtail-purple-bulk-lights@2x.png",
+   "bobtail-purple-bulk-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_BOBTAIL_IMAGES:blue-doubles": [
+   "bobtail-blue-doubles-lights.png",
+   "bobtail-blue-doubles-lights@2x.png",
+   "bobtail-blue-doubles-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_BOBTAIL_IMAGES:volvo-bw": [
+   "bobtail-volvo-bw-lights.png",
+   "bobtail-volvo-bw-lights@2x.png",
+   "bobtail-volvo-bw-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_BOBTAIL_IMAGES:ram-hotshot": [
+   "bobtail-ram-hotshot-lights.png",
+   "bobtail-ram-hotshot-lights@2x.png",
+   "bobtail-ram-hotshot-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_BOBTAIL_IMAGES:pete-livestock": [
+   "bobtail-pete-livestock-lights.png",
+   "bobtail-pete-livestock-lights@2x.png",
+   "bobtail-pete-livestock-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_BOBTAIL_IMAGES:pete-grain": [
+   "bobtail-pete-grain-lights.png",
+   "bobtail-pete-grain-lights@2x.png",
+   "bobtail-pete-grain-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_BOBTAIL_IMAGES:volvo-van": [
+   "bobtail-volvo-van-lights.png",
+   "bobtail-volvo-van-lights@2x.png",
+   "bobtail-volvo-van-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_BOBTAIL_IMAGES_SMALL:cascadia": [
+   "bobtail-cascadia-small-lights.png",
+   "bobtail-cascadia-small-lights@2x.png",
+   "bobtail-cascadia-small-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_BOBTAIL_IMAGES_SMALL:volvo-red": [
+   "bobtail-volvo-red-small-lights.png",
+   "bobtail-volvo-red-small-lights@2x.png",
+   "bobtail-volvo-red-small-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_BOBTAIL_IMAGES_SMALL:teal-flatbed": [
+   "bobtail-teal-flatbed-small-lights.png",
+   "bobtail-teal-flatbed-small-lights@2x.png",
+   "bobtail-teal-flatbed-small-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_BOBTAIL_IMAGES_SMALL:log-truck": [
+   "bobtail-log-truck-small-lights.png",
+   "bobtail-log-truck-small-lights@2x.png",
+   "bobtail-log-truck-small-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_BOBTAIL_IMAGES_SMALL:green-tanker": [
+   "bobtail-green-tanker-small-lights.png",
+   "bobtail-green-tanker-small-lights@2x.png",
+   "bobtail-green-tanker-small-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_BOBTAIL_IMAGES_SMALL:car-hauler": [
+   "bobtail-car-hauler-small-lights.png",
+   "bobtail-car-hauler-small-lights@2x.png",
+   "bobtail-car-hauler-small-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_BOBTAIL_IMAGES_SMALL:purple-bulk": [
+   "bobtail-purple-bulk-small-lights.png",
+   "bobtail-purple-bulk-small-lights@2x.png",
+   "bobtail-purple-bulk-small-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_BOBTAIL_IMAGES_SMALL:blue-doubles": [
+   "bobtail-blue-doubles-small-lights.png",
+   "bobtail-blue-doubles-small-lights@2x.png",
+   "bobtail-blue-doubles-small-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_BOBTAIL_IMAGES_SMALL:volvo-bw": [
+   "bobtail-volvo-bw-small-lights.png",
+   "bobtail-volvo-bw-small-lights@2x.png",
+   "bobtail-volvo-bw-small-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_BOBTAIL_IMAGES_SMALL:ram-hotshot": [
+   "bobtail-ram-hotshot-small-lights.png",
+   "bobtail-ram-hotshot-small-lights@2x.png",
+   "bobtail-ram-hotshot-small-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_BOBTAIL_IMAGES_SMALL:pete-livestock": [
+   "bobtail-pete-livestock-small-lights.png",
+   "bobtail-pete-livestock-small-lights@2x.png",
+   "bobtail-pete-livestock-small-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_BOBTAIL_IMAGES_SMALL:pete-grain": [
+   "bobtail-pete-grain-small-lights.png",
+   "bobtail-pete-grain-small-lights@2x.png",
+   "bobtail-pete-grain-small-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_BOBTAIL_IMAGES_SMALL:volvo-van": [
+   "bobtail-volvo-van-small-lights.png",
+   "bobtail-volvo-van-small-lights@2x.png",
+   "bobtail-volvo-van-small-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_BOBTAIL_IMAGES_TINY:cascadia": [
+   "bobtail-cascadia-tiny-lights.png",
+   "bobtail-cascadia-tiny-lights@2x.png",
+   "bobtail-cascadia-tiny-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_BOBTAIL_IMAGES_TINY:volvo-red": [
+   "bobtail-volvo-red-tiny-lights.png",
+   "bobtail-volvo-red-tiny-lights@2x.png",
+   "bobtail-volvo-red-tiny-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_BOBTAIL_IMAGES_TINY:teal-flatbed": [
+   "bobtail-teal-flatbed-tiny-lights.png",
+   "bobtail-teal-flatbed-tiny-lights@2x.png",
+   "bobtail-teal-flatbed-tiny-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_BOBTAIL_IMAGES_TINY:log-truck": [
+   "bobtail-log-truck-tiny-lights.png",
+   "bobtail-log-truck-tiny-lights@2x.png",
+   "bobtail-log-truck-tiny-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_BOBTAIL_IMAGES_TINY:green-tanker": [
+   "bobtail-green-tanker-tiny-lights.png",
+   "bobtail-green-tanker-tiny-lights@2x.png",
+   "bobtail-green-tanker-tiny-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_BOBTAIL_IMAGES_TINY:car-hauler": [
+   "bobtail-car-hauler-tiny-lights.png",
+   "bobtail-car-hauler-tiny-lights@2x.png",
+   "bobtail-car-hauler-tiny-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_BOBTAIL_IMAGES_TINY:purple-bulk": [
+   "bobtail-purple-bulk-tiny-lights.png",
+   "bobtail-purple-bulk-tiny-lights@2x.png",
+   "bobtail-purple-bulk-tiny-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_BOBTAIL_IMAGES_TINY:blue-doubles": [
+   "bobtail-blue-doubles-tiny-lights.png",
+   "bobtail-blue-doubles-tiny-lights@2x.png",
+   "bobtail-blue-doubles-tiny-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_BOBTAIL_IMAGES_TINY:volvo-bw": [
+   "bobtail-volvo-bw-tiny-lights.png",
+   "bobtail-volvo-bw-tiny-lights@2x.png",
+   "bobtail-volvo-bw-tiny-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_BOBTAIL_IMAGES_TINY:ram-hotshot": [
+   "bobtail-ram-hotshot-tiny-lights.png",
+   "bobtail-ram-hotshot-tiny-lights@2x.png",
+   "bobtail-ram-hotshot-tiny-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_BOBTAIL_IMAGES_TINY:pete-livestock": [
+   "bobtail-pete-livestock-tiny-lights.png",
+   "bobtail-pete-livestock-tiny-lights@2x.png",
+   "bobtail-pete-livestock-tiny-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_BOBTAIL_IMAGES_TINY:pete-grain": [
+   "bobtail-pete-grain-tiny-lights.png",
+   "bobtail-pete-grain-tiny-lights@2x.png",
+   "bobtail-pete-grain-tiny-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_BOBTAIL_IMAGES_TINY:volvo-van": [
+   "bobtail-volvo-van-tiny-lights.png",
+   "bobtail-volvo-van-tiny-lights@2x.png",
+   "bobtail-volvo-van-tiny-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_BOBTAIL_SMOKE_IMAGES:cascadia": [
+   "bobtail-cascadia-smoke-lights.png",
+   "bobtail-cascadia-smoke-lights@2x.png",
+   "bobtail-cascadia-smoke-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_BOBTAIL_SMOKE_IMAGES:volvo-red": [
+   "bobtail-volvo-red-smoke-lights.png",
+   "bobtail-volvo-red-smoke-lights@2x.png",
+   "bobtail-volvo-red-smoke-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_BOBTAIL_SMOKE_IMAGES:teal-flatbed": [
+   "bobtail-teal-flatbed-smoke-lights.png",
+   "bobtail-teal-flatbed-smoke-lights@2x.png",
+   "bobtail-teal-flatbed-smoke-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_BOBTAIL_SMOKE_IMAGES:log-truck": [
+   "bobtail-log-truck-smoke-lights.png",
+   "bobtail-log-truck-smoke-lights@2x.png",
+   "bobtail-log-truck-smoke-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_BOBTAIL_SMOKE_IMAGES:green-tanker": [
+   "bobtail-green-tanker-smoke-lights.png",
+   "bobtail-green-tanker-smoke-lights@2x.png",
+   "bobtail-green-tanker-smoke-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_BOBTAIL_SMOKE_IMAGES:car-hauler": [
+   "bobtail-car-hauler-smoke-lights.png",
+   "bobtail-car-hauler-smoke-lights@2x.png",
+   "bobtail-car-hauler-smoke-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_BOBTAIL_SMOKE_IMAGES:purple-bulk": [
+   "bobtail-purple-bulk-smoke-lights.png",
+   "bobtail-purple-bulk-smoke-lights@2x.png",
+   "bobtail-purple-bulk-smoke-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_BOBTAIL_SMOKE_IMAGES:blue-doubles": [
+   "bobtail-blue-doubles-smoke-lights.png",
+   "bobtail-blue-doubles-smoke-lights@2x.png",
+   "bobtail-blue-doubles-smoke-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_BOBTAIL_SMOKE_IMAGES:volvo-bw": [
+   "bobtail-volvo-bw-smoke-lights.png",
+   "bobtail-volvo-bw-smoke-lights@2x.png",
+   "bobtail-volvo-bw-smoke-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_BOBTAIL_SMOKE_IMAGES:pete-livestock": [
+   "bobtail-pete-livestock-smoke-lights.png",
+   "bobtail-pete-livestock-smoke-lights@2x.png",
+   "bobtail-pete-livestock-smoke-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_BOBTAIL_SMOKE_IMAGES:pete-grain": [
+   "bobtail-pete-grain-smoke-lights.png",
+   "bobtail-pete-grain-smoke-lights@2x.png",
+   "bobtail-pete-grain-smoke-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_BOBTAIL_SMOKE_IMAGES:volvo-van": [
+   "bobtail-volvo-van-smoke-lights.png",
+   "bobtail-volvo-van-smoke-lights@2x.png",
+   "bobtail-volvo-van-smoke-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_BOBTAIL_SMOKE_IMAGES_SMALL:cascadia": [
+   "bobtail-cascadia-smoke-small-lights.png",
+   "bobtail-cascadia-smoke-small-lights@2x.png",
+   "bobtail-cascadia-smoke-small-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_BOBTAIL_SMOKE_IMAGES_SMALL:volvo-red": [
+   "bobtail-volvo-red-smoke-small-lights.png",
+   "bobtail-volvo-red-smoke-small-lights@2x.png",
+   "bobtail-volvo-red-smoke-small-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_BOBTAIL_SMOKE_IMAGES_SMALL:teal-flatbed": [
+   "bobtail-teal-flatbed-smoke-small-lights.png",
+   "bobtail-teal-flatbed-smoke-small-lights@2x.png",
+   "bobtail-teal-flatbed-smoke-small-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_BOBTAIL_SMOKE_IMAGES_SMALL:log-truck": [
+   "bobtail-log-truck-smoke-small-lights.png",
+   "bobtail-log-truck-smoke-small-lights@2x.png",
+   "bobtail-log-truck-smoke-small-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_BOBTAIL_SMOKE_IMAGES_SMALL:green-tanker": [
+   "bobtail-green-tanker-smoke-small-lights.png",
+   "bobtail-green-tanker-smoke-small-lights@2x.png",
+   "bobtail-green-tanker-smoke-small-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_BOBTAIL_SMOKE_IMAGES_SMALL:car-hauler": [
+   "bobtail-car-hauler-smoke-small-lights.png",
+   "bobtail-car-hauler-smoke-small-lights@2x.png",
+   "bobtail-car-hauler-smoke-small-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_BOBTAIL_SMOKE_IMAGES_SMALL:purple-bulk": [
+   "bobtail-purple-bulk-smoke-small-lights.png",
+   "bobtail-purple-bulk-smoke-small-lights@2x.png",
+   "bobtail-purple-bulk-smoke-small-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_BOBTAIL_SMOKE_IMAGES_SMALL:blue-doubles": [
+   "bobtail-blue-doubles-smoke-small-lights.png",
+   "bobtail-blue-doubles-smoke-small-lights@2x.png",
+   "bobtail-blue-doubles-smoke-small-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_BOBTAIL_SMOKE_IMAGES_SMALL:volvo-bw": [
+   "bobtail-volvo-bw-smoke-small-lights.png",
+   "bobtail-volvo-bw-smoke-small-lights@2x.png",
+   "bobtail-volvo-bw-smoke-small-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_BOBTAIL_SMOKE_IMAGES_SMALL:pete-livestock": [
+   "bobtail-pete-livestock-smoke-small-lights.png",
+   "bobtail-pete-livestock-smoke-small-lights@2x.png",
+   "bobtail-pete-livestock-smoke-small-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_BOBTAIL_SMOKE_IMAGES_SMALL:pete-grain": [
+   "bobtail-pete-grain-smoke-small-lights.png",
+   "bobtail-pete-grain-smoke-small-lights@2x.png",
+   "bobtail-pete-grain-smoke-small-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_BOBTAIL_SMOKE_IMAGES_SMALL:volvo-van": [
+   "bobtail-volvo-van-smoke-small-lights.png",
+   "bobtail-volvo-van-smoke-small-lights@2x.png",
+   "bobtail-volvo-van-smoke-small-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_BOBTAIL_SMOKE_IMAGES_TINY:cascadia": [
+   "bobtail-cascadia-smoke-tiny-lights.png",
+   "bobtail-cascadia-smoke-tiny-lights@2x.png",
+   "bobtail-cascadia-smoke-tiny-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_BOBTAIL_SMOKE_IMAGES_TINY:volvo-red": [
+   "bobtail-volvo-red-smoke-tiny-lights.png",
+   "bobtail-volvo-red-smoke-tiny-lights@2x.png",
+   "bobtail-volvo-red-smoke-tiny-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_BOBTAIL_SMOKE_IMAGES_TINY:teal-flatbed": [
+   "bobtail-teal-flatbed-smoke-tiny-lights.png",
+   "bobtail-teal-flatbed-smoke-tiny-lights@2x.png",
+   "bobtail-teal-flatbed-smoke-tiny-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_BOBTAIL_SMOKE_IMAGES_TINY:log-truck": [
+   "bobtail-log-truck-smoke-tiny-lights.png",
+   "bobtail-log-truck-smoke-tiny-lights@2x.png",
+   "bobtail-log-truck-smoke-tiny-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_BOBTAIL_SMOKE_IMAGES_TINY:green-tanker": [
+   "bobtail-green-tanker-smoke-tiny-lights.png",
+   "bobtail-green-tanker-smoke-tiny-lights@2x.png",
+   "bobtail-green-tanker-smoke-tiny-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_BOBTAIL_SMOKE_IMAGES_TINY:car-hauler": [
+   "bobtail-car-hauler-smoke-tiny-lights.png",
+   "bobtail-car-hauler-smoke-tiny-lights@2x.png",
+   "bobtail-car-hauler-smoke-tiny-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_BOBTAIL_SMOKE_IMAGES_TINY:purple-bulk": [
+   "bobtail-purple-bulk-smoke-tiny-lights.png",
+   "bobtail-purple-bulk-smoke-tiny-lights@2x.png",
+   "bobtail-purple-bulk-smoke-tiny-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_BOBTAIL_SMOKE_IMAGES_TINY:blue-doubles": [
+   "bobtail-blue-doubles-smoke-tiny-lights.png",
+   "bobtail-blue-doubles-smoke-tiny-lights@2x.png",
+   "bobtail-blue-doubles-smoke-tiny-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_BOBTAIL_SMOKE_IMAGES_TINY:volvo-bw": [
+   "bobtail-volvo-bw-smoke-tiny-lights.png",
+   "bobtail-volvo-bw-smoke-tiny-lights@2x.png",
+   "bobtail-volvo-bw-smoke-tiny-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_BOBTAIL_SMOKE_IMAGES_TINY:pete-livestock": [
+   "bobtail-pete-livestock-smoke-tiny-lights.png",
+   "bobtail-pete-livestock-smoke-tiny-lights@2x.png",
+   "bobtail-pete-livestock-smoke-tiny-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_BOBTAIL_SMOKE_IMAGES_TINY:pete-grain": [
+   "bobtail-pete-grain-smoke-tiny-lights.png",
+   "bobtail-pete-grain-smoke-tiny-lights@2x.png",
+   "bobtail-pete-grain-smoke-tiny-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_BOBTAIL_SMOKE_IMAGES_TINY:volvo-van": [
+   "bobtail-volvo-van-smoke-tiny-lights.png",
+   "bobtail-volvo-van-smoke-tiny-lights@2x.png",
+   "bobtail-volvo-van-smoke-tiny-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_BOBTAIL_IMAGES_BIG:car-hauler": [
+   "bobtail-car-hauler-big-lights.png",
+   "bobtail-car-hauler-big-lights@2x.png",
+   "bobtail-car-hauler-big-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_BOBTAIL_IMAGES_BIG:blue-doubles": [
+   "bobtail-blue-doubles-big-lights.png",
+   "bobtail-blue-doubles-big-lights@2x.png",
+   "bobtail-blue-doubles-big-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_BOBTAIL_IMAGES_BIG:volvo-van": [
+   "bobtail-volvo-van-big-lights.png",
+   "bobtail-volvo-van-big-lights@2x.png",
+   "bobtail-volvo-van-big-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_BOBTAIL_IMAGES_BIG:pete-livestock": [
+   "bobtail-pete-livestock-big-lights.png",
+   "bobtail-pete-livestock-big-lights@2x.png",
+   "bobtail-pete-livestock-big-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_BOBTAIL_IMAGES_BIG_SMALL:car-hauler": [
+   "bobtail-car-hauler-big-small-lights.png",
+   "bobtail-car-hauler-big-small-lights@2x.png",
+   "bobtail-car-hauler-big-small-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_BOBTAIL_IMAGES_BIG_SMALL:blue-doubles": [
+   "bobtail-blue-doubles-big-small-lights.png",
+   "bobtail-blue-doubles-big-small-lights@2x.png",
+   "bobtail-blue-doubles-big-small-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_BOBTAIL_IMAGES_BIG_SMALL:volvo-van": [
+   "bobtail-volvo-van-big-small-lights.png",
+   "bobtail-volvo-van-big-small-lights@2x.png",
+   "bobtail-volvo-van-big-small-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_BOBTAIL_IMAGES_BIG_SMALL:pete-livestock": [
+   "bobtail-pete-livestock-big-small-lights.png",
+   "bobtail-pete-livestock-big-small-lights@2x.png",
+   "bobtail-pete-livestock-big-small-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_BOBTAIL_IMAGES_BIG_TINY:car-hauler": [
+   "bobtail-car-hauler-big-tiny-lights.png",
+   "bobtail-car-hauler-big-tiny-lights@2x.png",
+   "bobtail-car-hauler-big-tiny-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_BOBTAIL_IMAGES_BIG_TINY:blue-doubles": [
+   "bobtail-blue-doubles-big-tiny-lights.png",
+   "bobtail-blue-doubles-big-tiny-lights@2x.png",
+   "bobtail-blue-doubles-big-tiny-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_BOBTAIL_IMAGES_BIG_TINY:volvo-van": [
+   "bobtail-volvo-van-big-tiny-lights.png",
+   "bobtail-volvo-van-big-tiny-lights@2x.png",
+   "bobtail-volvo-van-big-tiny-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_BOBTAIL_IMAGES_BIG_TINY:pete-livestock": [
+   "bobtail-pete-livestock-big-tiny-lights.png",
+   "bobtail-pete-livestock-big-tiny-lights@2x.png",
+   "bobtail-pete-livestock-big-tiny-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_BOBTAIL_SMOKE_IMAGES_BIG:car-hauler": [
+   "bobtail-car-hauler-big-smoke-lights.png",
+   "bobtail-car-hauler-big-smoke-lights@2x.png",
+   "bobtail-car-hauler-big-smoke-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_BOBTAIL_SMOKE_IMAGES_BIG:blue-doubles": [
+   "bobtail-blue-doubles-big-smoke-lights.png",
+   "bobtail-blue-doubles-big-smoke-lights@2x.png",
+   "bobtail-blue-doubles-big-smoke-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_BOBTAIL_SMOKE_IMAGES_BIG:pete-livestock": [
+   "bobtail-pete-livestock-big-smoke-lights.png",
+   "bobtail-pete-livestock-big-smoke-lights@2x.png",
+   "bobtail-pete-livestock-big-smoke-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_BOBTAIL_SMOKE_IMAGES_BIG_SMALL:car-hauler": [
+   "bobtail-car-hauler-big-smoke-small-lights.png",
+   "bobtail-car-hauler-big-smoke-small-lights@2x.png",
+   "bobtail-car-hauler-big-smoke-small-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_BOBTAIL_SMOKE_IMAGES_BIG_SMALL:blue-doubles": [
+   "bobtail-blue-doubles-big-smoke-small-lights.png",
+   "bobtail-blue-doubles-big-smoke-small-lights@2x.png",
+   "bobtail-blue-doubles-big-smoke-small-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_BOBTAIL_SMOKE_IMAGES_BIG_SMALL:pete-livestock": [
+   "bobtail-pete-livestock-big-smoke-small-lights.png",
+   "bobtail-pete-livestock-big-smoke-small-lights@2x.png",
+   "bobtail-pete-livestock-big-smoke-small-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_BOBTAIL_SMOKE_IMAGES_BIG_TINY:car-hauler": [
+   "bobtail-car-hauler-big-smoke-tiny-lights.png",
+   "bobtail-car-hauler-big-smoke-tiny-lights@2x.png",
+   "bobtail-car-hauler-big-smoke-tiny-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_BOBTAIL_SMOKE_IMAGES_BIG_TINY:blue-doubles": [
+   "bobtail-blue-doubles-big-smoke-tiny-lights.png",
+   "bobtail-blue-doubles-big-smoke-tiny-lights@2x.png",
+   "bobtail-blue-doubles-big-smoke-tiny-lights@3x.png"
+  ],
+  "GOOGLE_NAV_MARKER_BOBTAIL_SMOKE_IMAGES_BIG_TINY:pete-livestock": [
+   "bobtail-pete-livestock-big-smoke-tiny-lights.png",
+   "bobtail-pete-livestock-big-smoke-tiny-lights@2x.png",
+   "bobtail-pete-livestock-big-smoke-tiny-lights@3x.png"
+  ],
+  "WRECKER_FLASH:wrecker-flash": [
+   "wrecker-flash-lights.png",
+   "wrecker-flash-lights@2x.png",
+   "wrecker-flash-lights@3x.png"
+  ],
+  "WRECKER_FLASH:wrecker-flash-small": [
+   "wrecker-flash-small-lights.png",
+   "wrecker-flash-small-lights@2x.png",
+   "wrecker-flash-small-lights@3x.png"
+  ],
+  "WRECKER_FLASH:wrecker-flash-tiny": [
+   "wrecker-flash-tiny-lights.png",
+   "wrecker-flash-tiny-lights@2x.png",
+   "wrecker-flash-tiny-lights@3x.png"
+  ],
+  "WRECKER_FLASH:wrecker-flash-smoke": [
+   "wrecker-flash-smoke-lights.png",
+   "wrecker-flash-smoke-lights@2x.png",
+   "wrecker-flash-smoke-lights@3x.png"
+  ],
+  "WRECKER_FLASH:wrecker-flash-smoke-small": [
+   "wrecker-flash-smoke-small-lights.png",
+   "wrecker-flash-smoke-small-lights@2x.png",
+   "wrecker-flash-smoke-small-lights@3x.png"
+  ],
+  "WRECKER_FLASH:wrecker-flash-smoke-tiny": [
+   "wrecker-flash-smoke-tiny-lights.png",
+   "wrecker-flash-smoke-tiny-lights@2x.png",
+   "wrecker-flash-smoke-tiny-lights@3x.png"
+  ]
+ },
+ "skipped": [
+  {
+   "record": "GOOGLE_NAV_MARKER_IMAGES",
+   "key": "pacman",
+   "file": "pacman",
+   "why": "pac-man: lightless by design"
+  }
+ ],
+ "sig_files_deleted": [
+  "blue-doubles-big-cab-sigl.png",
+  "blue-doubles-big-cab-sigl@2x.png",
+  "blue-doubles-big-cab-sigl@3x.png",
+  "blue-doubles-big-cab-sigr.png",
+  "blue-doubles-big-cab-sigr@2x.png",
+  "blue-doubles-big-cab-sigr@3x.png",
+  "blue-doubles-big-cab-small-sigl.png",
+  "blue-doubles-big-cab-small-sigl@2x.png",
+  "blue-doubles-big-cab-small-sigl@3x.png",
+  "blue-doubles-big-cab-small-sigr.png",
+  "blue-doubles-big-cab-small-sigr@2x.png",
+  "blue-doubles-big-cab-small-sigr@3x.png",
+  "blue-doubles-big-cab-tiny-sigl.png",
+  "blue-doubles-big-cab-tiny-sigl@2x.png",
+  "blue-doubles-big-cab-tiny-sigl@3x.png",
+  "blue-doubles-big-cab-tiny-sigr.png",
+  "blue-doubles-big-cab-tiny-sigr@2x.png",
+  "blue-doubles-big-cab-tiny-sigr@3x.png",
+  "blue-doubles-big-sigl.png",
+  "blue-doubles-big-sigl@2x.png",
+  "blue-doubles-big-sigl@3x.png",
+  "blue-doubles-big-sigr.png",
+  "blue-doubles-big-sigr@2x.png",
+  "blue-doubles-big-sigr@3x.png",
+  "blue-doubles-big-small-sigl.png",
+  "blue-doubles-big-small-sigl@2x.png",
+  "blue-doubles-big-small-sigl@3x.png",
+  "blue-doubles-big-small-sigr.png",
+  "blue-doubles-big-small-sigr@2x.png",
+  "blue-doubles-big-small-sigr@3x.png",
+  "blue-doubles-big-tiny-sigl.png",
+  "blue-doubles-big-tiny-sigl@2x.png",
+  "blue-doubles-big-tiny-sigl@3x.png",
+  "blue-doubles-big-tiny-sigr.png",
+  "blue-doubles-big-tiny-sigr@2x.png",
+  "blue-doubles-big-tiny-sigr@3x.png",
+  "blue-doubles-big-trailer-sigl.png",
+  "blue-doubles-big-trailer-sigl@2x.png",
+  "blue-doubles-big-trailer-sigl@3x.png",
+  "blue-doubles-big-trailer-sigr.png",
+  "blue-doubles-big-trailer-sigr@2x.png",
+  "blue-doubles-big-trailer-sigr@3x.png",
+  "blue-doubles-big-trailer-small-sigl.png",
+  "blue-doubles-big-trailer-small-sigl@2x.png",
+  "blue-doubles-big-trailer-small-sigl@3x.png",
+  "blue-doubles-big-trailer-small-sigr.png",
+  "blue-doubles-big-trailer-small-sigr@2x.png",
+  "blue-doubles-big-trailer-small-sigr@3x.png",
+  "blue-doubles-big-trailer-tiny-sigl.png",
+  "blue-doubles-big-trailer-tiny-sigl@2x.png",
+  "blue-doubles-big-trailer-tiny-sigl@3x.png",
+  "blue-doubles-big-trailer-tiny-sigr.png",
+  "blue-doubles-big-trailer-tiny-sigr@2x.png",
+  "blue-doubles-big-trailer-tiny-sigr@3x.png",
+  "blue-doubles-big-trailer2-sigl.png",
+  "blue-doubles-big-trailer2-sigl@2x.png",
+  "blue-doubles-big-trailer2-sigl@3x.png",
+  "blue-doubles-big-trailer2-sigr.png",
+  "blue-doubles-big-trailer2-sigr@2x.png",
+  "blue-doubles-big-trailer2-sigr@3x.png",
+  "blue-doubles-big-trailer2-small-sigl.png",
+  "blue-doubles-big-trailer2-small-sigl@2x.png",
+  "blue-doubles-big-trailer2-small-sigl@3x.png",
+  "blue-doubles-big-trailer2-small-sigr.png",
+  "blue-doubles-big-trailer2-small-sigr@2x.png",
+  "blue-doubles-big-trailer2-small-sigr@3x.png",
+  "blue-doubles-big-trailer2-tiny-sigl.png",
+  "blue-doubles-big-trailer2-tiny-sigl@2x.png",
+  "blue-doubles-big-trailer2-tiny-sigl@3x.png",
+  "blue-doubles-big-trailer2-tiny-sigr.png",
+  "blue-doubles-big-trailer2-tiny-sigr@2x.png",
+  "blue-doubles-big-trailer2-tiny-sigr@3x.png",
+  "blue-doubles-cab-sigl.png",
+  "blue-doubles-cab-sigl@2x.png",
+  "blue-doubles-cab-sigl@3x.png",
+  "blue-doubles-cab-sigr.png",
+  "blue-doubles-cab-sigr@2x.png",
+  "blue-doubles-cab-sigr@3x.png",
+  "blue-doubles-cab-small-sigl.png",
+  "blue-doubles-cab-small-sigl@2x.png",
+  "blue-doubles-cab-small-sigl@3x.png",
+  "blue-doubles-cab-small-sigr.png",
+  "blue-doubles-cab-small-sigr@2x.png",
+  "blue-doubles-cab-small-sigr@3x.png",
+  "blue-doubles-cab-tiny-sigl.png",
+  "blue-doubles-cab-tiny-sigl@2x.png",
+  "blue-doubles-cab-tiny-sigl@3x.png",
+  "blue-doubles-cab-tiny-sigr.png",
+  "blue-doubles-cab-tiny-sigr@2x.png",
+  "blue-doubles-cab-tiny-sigr@3x.png",
+  "blue-doubles-sigl.png",
+  "blue-doubles-sigl@2x.png",
+  "blue-doubles-sigl@3x.png",
+  "blue-doubles-sigr.png",
+  "blue-doubles-sigr@2x.png",
+  "blue-doubles-sigr@3x.png",
+  "blue-doubles-small-sigl.png",
+  "blue-doubles-small-sigl@2x.png",
+  "blue-doubles-small-sigl@3x.png",
+  "blue-doubles-small-sigr.png",
+  "blue-doubles-small-sigr@2x.png",
+  "blue-doubles-small-sigr@3x.png",
+  "blue-doubles-tiny-sigl.png",
+  "blue-doubles-tiny-sigl@2x.png",
+  "blue-doubles-tiny-sigl@3x.png",
+  "blue-doubles-tiny-sigr.png",
+  "blue-doubles-tiny-sigr@2x.png",
+  "blue-doubles-tiny-sigr@3x.png",
+  "blue-doubles-trailer-sigl.png",
+  "blue-doubles-trailer-sigl@2x.png",
+  "blue-doubles-trailer-sigl@3x.png",
+  "blue-doubles-trailer-sigr.png",
+  "blue-doubles-trailer-sigr@2x.png",
+  "blue-doubles-trailer-sigr@3x.png",
+  "blue-doubles-trailer-small-sigl.png",
+  "blue-doubles-trailer-small-sigl@2x.png",
+  "blue-doubles-trailer-small-sigl@3x.png",
+  "blue-doubles-trailer-small-sigr.png",
+  "blue-doubles-trailer-small-sigr@2x.png",
+  "blue-doubles-trailer-small-sigr@3x.png",
+  "blue-doubles-trailer-tiny-sigl.png",
+  "blue-doubles-trailer-tiny-sigl@2x.png",
+  "blue-doubles-trailer-tiny-sigl@3x.png",
+  "blue-doubles-trailer-tiny-sigr.png",
+  "blue-doubles-trailer-tiny-sigr@2x.png",
+  "blue-doubles-trailer-tiny-sigr@3x.png",
+  "blue-doubles-trailer2-sigl.png",
+  "blue-doubles-trailer2-sigl@2x.png",
+  "blue-doubles-trailer2-sigl@3x.png",
+  "blue-doubles-trailer2-sigr.png",
+  "blue-doubles-trailer2-sigr@2x.png",
+  "blue-doubles-trailer2-sigr@3x.png",
+  "blue-doubles-trailer2-small-sigl.png",
+  "blue-doubles-trailer2-small-sigl@2x.png",
+  "blue-doubles-trailer2-small-sigl@3x.png",
+  "blue-doubles-trailer2-small-sigr.png",
+  "blue-doubles-trailer2-small-sigr@2x.png",
+  "blue-doubles-trailer2-small-sigr@3x.png",
+  "blue-doubles-trailer2-tiny-sigl.png",
+  "blue-doubles-trailer2-tiny-sigl@2x.png",
+  "blue-doubles-trailer2-tiny-sigl@3x.png",
+  "blue-doubles-trailer2-tiny-sigr.png",
+  "blue-doubles-trailer2-tiny-sigr@2x.png",
+  "blue-doubles-trailer2-tiny-sigr@3x.png",
+  "bobtail-blue-doubles-big-sigl.png",
+  "bobtail-blue-doubles-big-sigl@2x.png",
+  "bobtail-blue-doubles-big-sigl@3x.png",
+  "bobtail-blue-doubles-big-sigr.png",
+  "bobtail-blue-doubles-big-sigr@2x.png",
+  "bobtail-blue-doubles-big-sigr@3x.png",
+  "bobtail-blue-doubles-big-small-sigl.png",
+  "bobtail-blue-doubles-big-small-sigl@2x.png",
+  "bobtail-blue-doubles-big-small-sigl@3x.png",
+  "bobtail-blue-doubles-big-small-sigr.png",
+  "bobtail-blue-doubles-big-small-sigr@2x.png",
+  "bobtail-blue-doubles-big-small-sigr@3x.png",
+  "bobtail-blue-doubles-big-tiny-sigl.png",
+  "bobtail-blue-doubles-big-tiny-sigl@2x.png",
+  "bobtail-blue-doubles-big-tiny-sigl@3x.png",
+  "bobtail-blue-doubles-big-tiny-sigr.png",
+  "bobtail-blue-doubles-big-tiny-sigr@2x.png",
+  "bobtail-blue-doubles-big-tiny-sigr@3x.png",
+  "bobtail-blue-doubles-sigl.png",
+  "bobtail-blue-doubles-sigl@2x.png",
+  "bobtail-blue-doubles-sigl@3x.png",
+  "bobtail-blue-doubles-sigr.png",
+  "bobtail-blue-doubles-sigr@2x.png",
+  "bobtail-blue-doubles-sigr@3x.png",
+  "bobtail-blue-doubles-small-sigl.png",
+  "bobtail-blue-doubles-small-sigl@2x.png",
+  "bobtail-blue-doubles-small-sigl@3x.png",
+  "bobtail-blue-doubles-small-sigr.png",
+  "bobtail-blue-doubles-small-sigr@2x.png",
+  "bobtail-blue-doubles-small-sigr@3x.png",
+  "bobtail-blue-doubles-tiny-sigl.png",
+  "bobtail-blue-doubles-tiny-sigl@2x.png",
+  "bobtail-blue-doubles-tiny-sigl@3x.png",
+  "bobtail-blue-doubles-tiny-sigr.png",
+  "bobtail-blue-doubles-tiny-sigr@2x.png",
+  "bobtail-blue-doubles-tiny-sigr@3x.png",
+  "bobtail-car-hauler-big-sigl.png",
+  "bobtail-car-hauler-big-sigl@2x.png",
+  "bobtail-car-hauler-big-sigl@3x.png",
+  "bobtail-car-hauler-big-sigr.png",
+  "bobtail-car-hauler-big-sigr@2x.png",
+  "bobtail-car-hauler-big-sigr@3x.png",
+  "bobtail-car-hauler-big-small-sigl.png",
+  "bobtail-car-hauler-big-small-sigl@2x.png",
+  "bobtail-car-hauler-big-small-sigl@3x.png",
+  "bobtail-car-hauler-big-small-sigr.png",
+  "bobtail-car-hauler-big-small-sigr@2x.png",
+  "bobtail-car-hauler-big-small-sigr@3x.png",
+  "bobtail-car-hauler-big-tiny-sigl.png",
+  "bobtail-car-hauler-big-tiny-sigl@2x.png",
+  "bobtail-car-hauler-big-tiny-sigl@3x.png",
+  "bobtail-car-hauler-big-tiny-sigr.png",
+  "bobtail-car-hauler-big-tiny-sigr@2x.png",
+  "bobtail-car-hauler-big-tiny-sigr@3x.png",
+  "bobtail-car-hauler-sigl.png",
+  "bobtail-car-hauler-sigl@2x.png",
+  "bobtail-car-hauler-sigl@3x.png",
+  "bobtail-car-hauler-sigr.png",
+  "bobtail-car-hauler-sigr@2x.png",
+  "bobtail-car-hauler-sigr@3x.png",
+  "bobtail-car-hauler-small-sigl.png",
+  "bobtail-car-hauler-small-sigl@2x.png",
+  "bobtail-car-hauler-small-sigl@3x.png",
+  "bobtail-car-hauler-small-sigr.png",
+  "bobtail-car-hauler-small-sigr@2x.png",
+  "bobtail-car-hauler-small-sigr@3x.png",
+  "bobtail-car-hauler-tiny-sigl.png",
+  "bobtail-car-hauler-tiny-sigl@2x.png",
+  "bobtail-car-hauler-tiny-sigl@3x.png",
+  "bobtail-car-hauler-tiny-sigr.png",
+  "bobtail-car-hauler-tiny-sigr@2x.png",
+  "bobtail-car-hauler-tiny-sigr@3x.png",
+  "bobtail-cascadia-sigl.png",
+  "bobtail-cascadia-sigl@2x.png",
+  "bobtail-cascadia-sigl@3x.png",
+  "bobtail-cascadia-sigr.png",
+  "bobtail-cascadia-sigr@2x.png",
+  "bobtail-cascadia-sigr@3x.png",
+  "bobtail-cascadia-small-sigl.png",
+  "bobtail-cascadia-small-sigl@2x.png",
+  "bobtail-cascadia-small-sigl@3x.png",
+  "bobtail-cascadia-small-sigr.png",
+  "bobtail-cascadia-small-sigr@2x.png",
+  "bobtail-cascadia-small-sigr@3x.png",
+  "bobtail-cascadia-tiny-sigl.png",
+  "bobtail-cascadia-tiny-sigl@2x.png",
+  "bobtail-cascadia-tiny-sigl@3x.png",
+  "bobtail-cascadia-tiny-sigr.png",
+  "bobtail-cascadia-tiny-sigr@2x.png",
+  "bobtail-cascadia-tiny-sigr@3x.png",
+  "bobtail-green-tanker-sigl.png",
+  "bobtail-green-tanker-sigl@2x.png",
+  "bobtail-green-tanker-sigl@3x.png",
+  "bobtail-green-tanker-sigr.png",
+  "bobtail-green-tanker-sigr@2x.png",
+  "bobtail-green-tanker-sigr@3x.png",
+  "bobtail-green-tanker-small-sigl.png",
+  "bobtail-green-tanker-small-sigl@2x.png",
+  "bobtail-green-tanker-small-sigl@3x.png",
+  "bobtail-green-tanker-small-sigr.png",
+  "bobtail-green-tanker-small-sigr@2x.png",
+  "bobtail-green-tanker-small-sigr@3x.png",
+  "bobtail-green-tanker-tiny-sigl.png",
+  "bobtail-green-tanker-tiny-sigl@2x.png",
+  "bobtail-green-tanker-tiny-sigl@3x.png",
+  "bobtail-green-tanker-tiny-sigr.png",
+  "bobtail-green-tanker-tiny-sigr@2x.png",
+  "bobtail-green-tanker-tiny-sigr@3x.png",
+  "bobtail-log-truck-sigl.png",
+  "bobtail-log-truck-sigl@2x.png",
+  "bobtail-log-truck-sigl@3x.png",
+  "bobtail-log-truck-sigr.png",
+  "bobtail-log-truck-sigr@2x.png",
+  "bobtail-log-truck-sigr@3x.png",
+  "bobtail-log-truck-small-sigl.png",
+  "bobtail-log-truck-small-sigl@2x.png",
+  "bobtail-log-truck-small-sigl@3x.png",
+  "bobtail-log-truck-small-sigr.png",
+  "bobtail-log-truck-small-sigr@2x.png",
+  "bobtail-log-truck-small-sigr@3x.png",
+  "bobtail-log-truck-tiny-sigl.png",
+  "bobtail-log-truck-tiny-sigl@2x.png",
+  "bobtail-log-truck-tiny-sigl@3x.png",
+  "bobtail-log-truck-tiny-sigr.png",
+  "bobtail-log-truck-tiny-sigr@2x.png",
+  "bobtail-log-truck-tiny-sigr@3x.png",
+  "bobtail-pete-grain-sigl.png",
+  "bobtail-pete-grain-sigl@2x.png",
+  "bobtail-pete-grain-sigl@3x.png",
+  "bobtail-pete-grain-sigr.png",
+  "bobtail-pete-grain-sigr@2x.png",
+  "bobtail-pete-grain-sigr@3x.png",
+  "bobtail-pete-grain-small-sigl.png",
+  "bobtail-pete-grain-small-sigl@2x.png",
+  "bobtail-pete-grain-small-sigl@3x.png",
+  "bobtail-pete-grain-small-sigr.png",
+  "bobtail-pete-grain-small-sigr@2x.png",
+  "bobtail-pete-grain-small-sigr@3x.png",
+  "bobtail-pete-grain-tiny-sigl.png",
+  "bobtail-pete-grain-tiny-sigl@2x.png",
+  "bobtail-pete-grain-tiny-sigl@3x.png",
+  "bobtail-pete-grain-tiny-sigr.png",
+  "bobtail-pete-grain-tiny-sigr@2x.png",
+  "bobtail-pete-grain-tiny-sigr@3x.png",
+  "bobtail-pete-livestock-big-sigl.png",
+  "bobtail-pete-livestock-big-sigl@2x.png",
+  "bobtail-pete-livestock-big-sigl@3x.png",
+  "bobtail-pete-livestock-big-sigr.png",
+  "bobtail-pete-livestock-big-sigr@2x.png",
+  "bobtail-pete-livestock-big-sigr@3x.png",
+  "bobtail-pete-livestock-big-small-sigl.png",
+  "bobtail-pete-livestock-big-small-sigl@2x.png",
+  "bobtail-pete-livestock-big-small-sigl@3x.png",
+  "bobtail-pete-livestock-big-small-sigr.png",
+  "bobtail-pete-livestock-big-small-sigr@2x.png",
+  "bobtail-pete-livestock-big-small-sigr@3x.png",
+  "bobtail-pete-livestock-big-tiny-sigl.png",
+  "bobtail-pete-livestock-big-tiny-sigl@2x.png",
+  "bobtail-pete-livestock-big-tiny-sigl@3x.png",
+  "bobtail-pete-livestock-big-tiny-sigr.png",
+  "bobtail-pete-livestock-big-tiny-sigr@2x.png",
+  "bobtail-pete-livestock-big-tiny-sigr@3x.png",
+  "bobtail-pete-livestock-sigl.png",
+  "bobtail-pete-livestock-sigl@2x.png",
+  "bobtail-pete-livestock-sigl@3x.png",
+  "bobtail-pete-livestock-sigr.png",
+  "bobtail-pete-livestock-sigr@2x.png",
+  "bobtail-pete-livestock-sigr@3x.png",
+  "bobtail-pete-livestock-small-sigl.png",
+  "bobtail-pete-livestock-small-sigl@2x.png",
+  "bobtail-pete-livestock-small-sigl@3x.png",
+  "bobtail-pete-livestock-small-sigr.png",
+  "bobtail-pete-livestock-small-sigr@2x.png",
+  "bobtail-pete-livestock-small-sigr@3x.png",
+  "bobtail-pete-livestock-tiny-sigl.png",
+  "bobtail-pete-livestock-tiny-sigl@2x.png",
+  "bobtail-pete-livestock-tiny-sigl@3x.png",
+  "bobtail-pete-livestock-tiny-sigr.png",
+  "bobtail-pete-livestock-tiny-sigr@2x.png",
+  "bobtail-pete-livestock-tiny-sigr@3x.png",
+  "bobtail-purple-bulk-sigl.png",
+  "bobtail-purple-bulk-sigl@2x.png",
+  "bobtail-purple-bulk-sigl@3x.png",
+  "bobtail-purple-bulk-sigr.png",
+  "bobtail-purple-bulk-sigr@2x.png",
+  "bobtail-purple-bulk-sigr@3x.png",
+  "bobtail-purple-bulk-small-sigl.png",
+  "bobtail-purple-bulk-small-sigl@2x.png",
+  "bobtail-purple-bulk-small-sigl@3x.png",
+  "bobtail-purple-bulk-small-sigr.png",
+  "bobtail-purple-bulk-small-sigr@2x.png",
+  "bobtail-purple-bulk-small-sigr@3x.png",
+  "bobtail-purple-bulk-tiny-sigl.png",
+  "bobtail-purple-bulk-tiny-sigl@2x.png",
+  "bobtail-purple-bulk-tiny-sigl@3x.png",
+  "bobtail-purple-bulk-tiny-sigr.png",
+  "bobtail-purple-bulk-tiny-sigr@2x.png",
+  "bobtail-purple-bulk-tiny-sigr@3x.png",
+  "bobtail-ram-hotshot-sigl.png",
+  "bobtail-ram-hotshot-sigl@2x.png",
+  "bobtail-ram-hotshot-sigl@3x.png",
+  "bobtail-ram-hotshot-sigr.png",
+  "bobtail-ram-hotshot-sigr@2x.png",
+  "bobtail-ram-hotshot-sigr@3x.png",
+  "bobtail-ram-hotshot-small-sigl.png",
+  "bobtail-ram-hotshot-small-sigl@2x.png",
+  "bobtail-ram-hotshot-small-sigl@3x.png",
+  "bobtail-ram-hotshot-small-sigr.png",
+  "bobtail-ram-hotshot-small-sigr@2x.png",
+  "bobtail-ram-hotshot-small-sigr@3x.png",
+  "bobtail-ram-hotshot-tiny-sigl.png",
+  "bobtail-ram-hotshot-tiny-sigl@2x.png",
+  "bobtail-ram-hotshot-tiny-sigl@3x.png",
+  "bobtail-ram-hotshot-tiny-sigr.png",
+  "bobtail-ram-hotshot-tiny-sigr@2x.png",
+  "bobtail-ram-hotshot-tiny-sigr@3x.png",
+  "bobtail-teal-flatbed-sigl.png",
+  "bobtail-teal-flatbed-sigl@2x.png",
+  "bobtail-teal-flatbed-sigl@3x.png",
+  "bobtail-teal-flatbed-sigr.png",
+  "bobtail-teal-flatbed-sigr@2x.png",
+  "bobtail-teal-flatbed-sigr@3x.png",
+  "bobtail-teal-flatbed-small-sigl.png",
+  "bobtail-teal-flatbed-small-sigl@2x.png",
+  "bobtail-teal-flatbed-small-sigl@3x.png",
+  "bobtail-teal-flatbed-small-sigr.png",
+  "bobtail-teal-flatbed-small-sigr@2x.png",
+  "bobtail-teal-flatbed-small-sigr@3x.png",
+  "bobtail-teal-flatbed-tiny-sigl.png",
+  "bobtail-teal-flatbed-tiny-sigl@2x.png",
+  "bobtail-teal-flatbed-tiny-sigl@3x.png",
+  "bobtail-teal-flatbed-tiny-sigr.png",
+  "bobtail-teal-flatbed-tiny-sigr@2x.png",
+  "bobtail-teal-flatbed-tiny-sigr@3x.png",
+  "bobtail-volvo-bw-sigl.png",
+  "bobtail-volvo-bw-sigl@2x.png",
+  "bobtail-volvo-bw-sigl@3x.png",
+  "bobtail-volvo-bw-sigr.png",
+  "bobtail-volvo-bw-sigr@2x.png",
+  "bobtail-volvo-bw-sigr@3x.png",
+  "bobtail-volvo-bw-small-sigl.png",
+  "bobtail-volvo-bw-small-sigl@2x.png",
+  "bobtail-volvo-bw-small-sigl@3x.png",
+  "bobtail-volvo-bw-small-sigr.png",
+  "bobtail-volvo-bw-small-sigr@2x.png",
+  "bobtail-volvo-bw-small-sigr@3x.png",
+  "bobtail-volvo-bw-tiny-sigl.png",
+  "bobtail-volvo-bw-tiny-sigl@2x.png",
+  "bobtail-volvo-bw-tiny-sigl@3x.png",
+  "bobtail-volvo-bw-tiny-sigr.png",
+  "bobtail-volvo-bw-tiny-sigr@2x.png",
+  "bobtail-volvo-bw-tiny-sigr@3x.png",
+  "bobtail-volvo-red-sigl.png",
+  "bobtail-volvo-red-sigl@2x.png",
+  "bobtail-volvo-red-sigl@3x.png",
+  "bobtail-volvo-red-sigr.png",
+  "bobtail-volvo-red-sigr@2x.png",
+  "bobtail-volvo-red-sigr@3x.png",
+  "bobtail-volvo-red-small-sigl.png",
+  "bobtail-volvo-red-small-sigl@2x.png",
+  "bobtail-volvo-red-small-sigl@3x.png",
+  "bobtail-volvo-red-small-sigr.png",
+  "bobtail-volvo-red-small-sigr@2x.png",
+  "bobtail-volvo-red-small-sigr@3x.png",
+  "bobtail-volvo-red-tiny-sigl.png",
+  "bobtail-volvo-red-tiny-sigl@2x.png",
+  "bobtail-volvo-red-tiny-sigl@3x.png",
+  "bobtail-volvo-red-tiny-sigr.png",
+  "bobtail-volvo-red-tiny-sigr@2x.png",
+  "bobtail-volvo-red-tiny-sigr@3x.png",
+  "bobtail-volvo-van-big-sigl.png",
+  "bobtail-volvo-van-big-sigl@2x.png",
+  "bobtail-volvo-van-big-sigl@3x.png",
+  "bobtail-volvo-van-big-sigr.png",
+  "bobtail-volvo-van-big-sigr@2x.png",
+  "bobtail-volvo-van-big-sigr@3x.png",
+  "bobtail-volvo-van-big-small-sigl.png",
+  "bobtail-volvo-van-big-small-sigl@2x.png",
+  "bobtail-volvo-van-big-small-sigl@3x.png",
+  "bobtail-volvo-van-big-small-sigr.png",
+  "bobtail-volvo-van-big-small-sigr@2x.png",
+  "bobtail-volvo-van-big-small-sigr@3x.png",
+  "bobtail-volvo-van-big-tiny-sigl.png",
+  "bobtail-volvo-van-big-tiny-sigl@2x.png",
+  "bobtail-volvo-van-big-tiny-sigl@3x.png",
+  "bobtail-volvo-van-big-tiny-sigr.png",
+  "bobtail-volvo-van-big-tiny-sigr@2x.png",
+  "bobtail-volvo-van-big-tiny-sigr@3x.png",
+  "bobtail-volvo-van-sigl.png",
+  "bobtail-volvo-van-sigl@2x.png",
+  "bobtail-volvo-van-sigl@3x.png",
+  "bobtail-volvo-van-sigr.png",
+  "bobtail-volvo-van-sigr@2x.png",
+  "bobtail-volvo-van-sigr@3x.png",
+  "bobtail-volvo-van-small-sigl.png",
+  "bobtail-volvo-van-small-sigl@2x.png",
+  "bobtail-volvo-van-small-sigl@3x.png",
+  "bobtail-volvo-van-small-sigr.png",
+  "bobtail-volvo-van-small-sigr@2x.png",
+  "bobtail-volvo-van-small-sigr@3x.png",
+  "bobtail-volvo-van-tiny-sigl.png",
+  "bobtail-volvo-van-tiny-sigl@2x.png",
+  "bobtail-volvo-van-tiny-sigl@3x.png",
+  "bobtail-volvo-van-tiny-sigr.png",
+  "bobtail-volvo-van-tiny-sigr@2x.png",
+  "bobtail-volvo-van-tiny-sigr@3x.png",
+  "car-hauler-big-cab-sigl.png",
+  "car-hauler-big-cab-sigl@2x.png",
+  "car-hauler-big-cab-sigl@3x.png",
+  "car-hauler-big-cab-sigr.png",
+  "car-hauler-big-cab-sigr@2x.png",
+  "car-hauler-big-cab-sigr@3x.png",
+  "car-hauler-big-cab-small-sigl.png",
+  "car-hauler-big-cab-small-sigl@2x.png",
+  "car-hauler-big-cab-small-sigl@3x.png",
+  "car-hauler-big-cab-small-sigr.png",
+  "car-hauler-big-cab-small-sigr@2x.png",
+  "car-hauler-big-cab-small-sigr@3x.png",
+  "car-hauler-big-cab-tiny-sigl.png",
+  "car-hauler-big-cab-tiny-sigl@2x.png",
+  "car-hauler-big-cab-tiny-sigl@3x.png",
+  "car-hauler-big-cab-tiny-sigr.png",
+  "car-hauler-big-cab-tiny-sigr@2x.png",
+  "car-hauler-big-cab-tiny-sigr@3x.png",
+  "car-hauler-big-sigl.png",
+  "car-hauler-big-sigl@2x.png",
+  "car-hauler-big-sigl@3x.png",
+  "car-hauler-big-sigr.png",
+  "car-hauler-big-sigr@2x.png",
+  "car-hauler-big-sigr@3x.png",
+  "car-hauler-big-small-sigl.png",
+  "car-hauler-big-small-sigl@2x.png",
+  "car-hauler-big-small-sigl@3x.png",
+  "car-hauler-big-small-sigr.png",
+  "car-hauler-big-small-sigr@2x.png",
+  "car-hauler-big-small-sigr@3x.png",
+  "car-hauler-big-tiny-sigl.png",
+  "car-hauler-big-tiny-sigl@2x.png",
+  "car-hauler-big-tiny-sigl@3x.png",
+  "car-hauler-big-tiny-sigr.png",
+  "car-hauler-big-tiny-sigr@2x.png",
+  "car-hauler-big-tiny-sigr@3x.png",
+  "car-hauler-big-trailer-sigl.png",
+  "car-hauler-big-trailer-sigl@2x.png",
+  "car-hauler-big-trailer-sigl@3x.png",
+  "car-hauler-big-trailer-sigr.png",
+  "car-hauler-big-trailer-sigr@2x.png",
+  "car-hauler-big-trailer-sigr@3x.png",
+  "car-hauler-big-trailer-small-sigl.png",
+  "car-hauler-big-trailer-small-sigl@2x.png",
+  "car-hauler-big-trailer-small-sigl@3x.png",
+  "car-hauler-big-trailer-small-sigr.png",
+  "car-hauler-big-trailer-small-sigr@2x.png",
+  "car-hauler-big-trailer-small-sigr@3x.png",
+  "car-hauler-big-trailer-tiny-sigl.png",
+  "car-hauler-big-trailer-tiny-sigl@2x.png",
+  "car-hauler-big-trailer-tiny-sigl@3x.png",
+  "car-hauler-big-trailer-tiny-sigr.png",
+  "car-hauler-big-trailer-tiny-sigr@2x.png",
+  "car-hauler-big-trailer-tiny-sigr@3x.png",
+  "car-hauler-cab-sigl.png",
+  "car-hauler-cab-sigl@2x.png",
+  "car-hauler-cab-sigl@3x.png",
+  "car-hauler-cab-sigr.png",
+  "car-hauler-cab-sigr@2x.png",
+  "car-hauler-cab-sigr@3x.png",
+  "car-hauler-cab-small-sigl.png",
+  "car-hauler-cab-small-sigl@2x.png",
+  "car-hauler-cab-small-sigl@3x.png",
+  "car-hauler-cab-small-sigr.png",
+  "car-hauler-cab-small-sigr@2x.png",
+  "car-hauler-cab-small-sigr@3x.png",
+  "car-hauler-cab-tiny-sigl.png",
+  "car-hauler-cab-tiny-sigl@2x.png",
+  "car-hauler-cab-tiny-sigl@3x.png",
+  "car-hauler-cab-tiny-sigr.png",
+  "car-hauler-cab-tiny-sigr@2x.png",
+  "car-hauler-cab-tiny-sigr@3x.png",
+  "car-hauler-sigl.png",
+  "car-hauler-sigl@2x.png",
+  "car-hauler-sigl@3x.png",
+  "car-hauler-sigr.png",
+  "car-hauler-sigr@2x.png",
+  "car-hauler-sigr@3x.png",
+  "car-hauler-small-sigl.png",
+  "car-hauler-small-sigl@2x.png",
+  "car-hauler-small-sigl@3x.png",
+  "car-hauler-small-sigr.png",
+  "car-hauler-small-sigr@2x.png",
+  "car-hauler-small-sigr@3x.png",
+  "car-hauler-tiny-sigl.png",
+  "car-hauler-tiny-sigl@2x.png",
+  "car-hauler-tiny-sigl@3x.png",
+  "car-hauler-tiny-sigr.png",
+  "car-hauler-tiny-sigr@2x.png",
+  "car-hauler-tiny-sigr@3x.png",
+  "car-hauler-trailer-sigl.png",
+  "car-hauler-trailer-sigl@2x.png",
+  "car-hauler-trailer-sigl@3x.png",
+  "car-hauler-trailer-sigr.png",
+  "car-hauler-trailer-sigr@2x.png",
+  "car-hauler-trailer-sigr@3x.png",
+  "car-hauler-trailer-small-sigl.png",
+  "car-hauler-trailer-small-sigl@2x.png",
+  "car-hauler-trailer-small-sigl@3x.png",
+  "car-hauler-trailer-small-sigr.png",
+  "car-hauler-trailer-small-sigr@2x.png",
+  "car-hauler-trailer-small-sigr@3x.png",
+  "car-hauler-trailer-tiny-sigl.png",
+  "car-hauler-trailer-tiny-sigl@2x.png",
+  "car-hauler-trailer-tiny-sigl@3x.png",
+  "car-hauler-trailer-tiny-sigr.png",
+  "car-hauler-trailer-tiny-sigr@2x.png",
+  "car-hauler-trailer-tiny-sigr@3x.png",
+  "cascadia-cab-sigl.png",
+  "cascadia-cab-sigl@2x.png",
+  "cascadia-cab-sigl@3x.png",
+  "cascadia-cab-sigr.png",
+  "cascadia-cab-sigr@2x.png",
+  "cascadia-cab-sigr@3x.png",
+  "cascadia-cab-small-sigl.png",
+  "cascadia-cab-small-sigl@2x.png",
+  "cascadia-cab-small-sigl@3x.png",
+  "cascadia-cab-small-sigr.png",
+  "cascadia-cab-small-sigr@2x.png",
+  "cascadia-cab-small-sigr@3x.png",
+  "cascadia-cab-tiny-sigl.png",
+  "cascadia-cab-tiny-sigl@2x.png",
+  "cascadia-cab-tiny-sigl@3x.png",
+  "cascadia-cab-tiny-sigr.png",
+  "cascadia-cab-tiny-sigr@2x.png",
+  "cascadia-cab-tiny-sigr@3x.png",
+  "cascadia-sigl.png",
+  "cascadia-sigl@2x.png",
+  "cascadia-sigl@3x.png",
+  "cascadia-sigr.png",
+  "cascadia-sigr@2x.png",
+  "cascadia-sigr@3x.png",
+  "cascadia-small-sigl.png",
+  "cascadia-small-sigl@2x.png",
+  "cascadia-small-sigl@3x.png",
+  "cascadia-small-sigr.png",
+  "cascadia-small-sigr@2x.png",
+  "cascadia-small-sigr@3x.png",
+  "cascadia-tiny-sigl.png",
+  "cascadia-tiny-sigl@2x.png",
+  "cascadia-tiny-sigl@3x.png",
+  "cascadia-tiny-sigr.png",
+  "cascadia-tiny-sigr@2x.png",
+  "cascadia-tiny-sigr@3x.png",
+  "cascadia-trailer-sigl.png",
+  "cascadia-trailer-sigl@2x.png",
+  "cascadia-trailer-sigl@3x.png",
+  "cascadia-trailer-sigr.png",
+  "cascadia-trailer-sigr@2x.png",
+  "cascadia-trailer-sigr@3x.png",
+  "cascadia-trailer-small-sigl.png",
+  "cascadia-trailer-small-sigl@2x.png",
+  "cascadia-trailer-small-sigl@3x.png",
+  "cascadia-trailer-small-sigr.png",
+  "cascadia-trailer-small-sigr@2x.png",
+  "cascadia-trailer-small-sigr@3x.png",
+  "cascadia-trailer-tiny-sigl.png",
+  "cascadia-trailer-tiny-sigl@2x.png",
+  "cascadia-trailer-tiny-sigl@3x.png",
+  "cascadia-trailer-tiny-sigr.png",
+  "cascadia-trailer-tiny-sigr@2x.png",
+  "cascadia-trailer-tiny-sigr@3x.png",
+  "dump-truck-sigl.png",
+  "dump-truck-sigl@2x.png",
+  "dump-truck-sigl@3x.png",
+  "dump-truck-sigr.png",
+  "dump-truck-sigr@2x.png",
+  "dump-truck-sigr@3x.png",
+  "dump-truck-small-sigl.png",
+  "dump-truck-small-sigl@2x.png",
+  "dump-truck-small-sigl@3x.png",
+  "dump-truck-small-sigr.png",
+  "dump-truck-small-sigr@2x.png",
+  "dump-truck-small-sigr@3x.png",
+  "dump-truck-tiny-sigl.png",
+  "dump-truck-tiny-sigl@2x.png",
+  "dump-truck-tiny-sigl@3x.png",
+  "dump-truck-tiny-sigr.png",
+  "dump-truck-tiny-sigr@2x.png",
+  "dump-truck-tiny-sigr@3x.png",
+  "green-tanker-cab-sigl.png",
+  "green-tanker-cab-sigl@2x.png",
+  "green-tanker-cab-sigl@3x.png",
+  "green-tanker-cab-sigr.png",
+  "green-tanker-cab-sigr@2x.png",
+  "green-tanker-cab-sigr@3x.png",
+  "green-tanker-cab-small-sigl.png",
+  "green-tanker-cab-small-sigl@2x.png",
+  "green-tanker-cab-small-sigl@3x.png",
+  "green-tanker-cab-small-sigr.png",
+  "green-tanker-cab-small-sigr@2x.png",
+  "green-tanker-cab-small-sigr@3x.png",
+  "green-tanker-cab-tiny-sigl.png",
+  "green-tanker-cab-tiny-sigl@2x.png",
+  "green-tanker-cab-tiny-sigl@3x.png",
+  "green-tanker-cab-tiny-sigr.png",
+  "green-tanker-cab-tiny-sigr@2x.png",
+  "green-tanker-cab-tiny-sigr@3x.png",
+  "green-tanker-sigl.png",
+  "green-tanker-sigl@2x.png",
+  "green-tanker-sigl@3x.png",
+  "green-tanker-sigr.png",
+  "green-tanker-sigr@2x.png",
+  "green-tanker-sigr@3x.png",
+  "green-tanker-small-sigl.png",
+  "green-tanker-small-sigl@2x.png",
+  "green-tanker-small-sigl@3x.png",
+  "green-tanker-small-sigr.png",
+  "green-tanker-small-sigr@2x.png",
+  "green-tanker-small-sigr@3x.png",
+  "green-tanker-tiny-sigl.png",
+  "green-tanker-tiny-sigl@2x.png",
+  "green-tanker-tiny-sigl@3x.png",
+  "green-tanker-tiny-sigr.png",
+  "green-tanker-tiny-sigr@2x.png",
+  "green-tanker-tiny-sigr@3x.png",
+  "green-tanker-trailer-sigl.png",
+  "green-tanker-trailer-sigl@2x.png",
+  "green-tanker-trailer-sigl@3x.png",
+  "green-tanker-trailer-sigr.png",
+  "green-tanker-trailer-sigr@2x.png",
+  "green-tanker-trailer-sigr@3x.png",
+  "green-tanker-trailer-small-sigl.png",
+  "green-tanker-trailer-small-sigl@2x.png",
+  "green-tanker-trailer-small-sigl@3x.png",
+  "green-tanker-trailer-small-sigr.png",
+  "green-tanker-trailer-small-sigr@2x.png",
+  "green-tanker-trailer-small-sigr@3x.png",
+  "green-tanker-trailer-tiny-sigl.png",
+  "green-tanker-trailer-tiny-sigl@2x.png",
+  "green-tanker-trailer-tiny-sigl@3x.png",
+  "green-tanker-trailer-tiny-sigr.png",
+  "green-tanker-trailer-tiny-sigr@2x.png",
+  "green-tanker-trailer-tiny-sigr@3x.png",
+  "log-truck-cab-sigl.png",
+  "log-truck-cab-sigl@2x.png",
+  "log-truck-cab-sigl@3x.png",
+  "log-truck-cab-sigr.png",
+  "log-truck-cab-sigr@2x.png",
+  "log-truck-cab-sigr@3x.png",
+  "log-truck-cab-small-sigl.png",
+  "log-truck-cab-small-sigl@2x.png",
+  "log-truck-cab-small-sigl@3x.png",
+  "log-truck-cab-small-sigr.png",
+  "log-truck-cab-small-sigr@2x.png",
+  "log-truck-cab-small-sigr@3x.png",
+  "log-truck-cab-tiny-sigl.png",
+  "log-truck-cab-tiny-sigl@2x.png",
+  "log-truck-cab-tiny-sigl@3x.png",
+  "log-truck-cab-tiny-sigr.png",
+  "log-truck-cab-tiny-sigr@2x.png",
+  "log-truck-cab-tiny-sigr@3x.png",
+  "log-truck-sigl.png",
+  "log-truck-sigl@2x.png",
+  "log-truck-sigl@3x.png",
+  "log-truck-sigr.png",
+  "log-truck-sigr@2x.png",
+  "log-truck-sigr@3x.png",
+  "log-truck-small-sigl.png",
+  "log-truck-small-sigl@2x.png",
+  "log-truck-small-sigl@3x.png",
+  "log-truck-small-sigr.png",
+  "log-truck-small-sigr@2x.png",
+  "log-truck-small-sigr@3x.png",
+  "log-truck-tiny-sigl.png",
+  "log-truck-tiny-sigl@2x.png",
+  "log-truck-tiny-sigl@3x.png",
+  "log-truck-tiny-sigr.png",
+  "log-truck-tiny-sigr@2x.png",
+  "log-truck-tiny-sigr@3x.png",
+  "log-truck-trailer-sigl.png",
+  "log-truck-trailer-sigl@2x.png",
+  "log-truck-trailer-sigl@3x.png",
+  "log-truck-trailer-sigr.png",
+  "log-truck-trailer-sigr@2x.png",
+  "log-truck-trailer-sigr@3x.png",
+  "log-truck-trailer-small-sigl.png",
+  "log-truck-trailer-small-sigl@2x.png",
+  "log-truck-trailer-small-sigl@3x.png",
+  "log-truck-trailer-small-sigr.png",
+  "log-truck-trailer-small-sigr@2x.png",
+  "log-truck-trailer-small-sigr@3x.png",
+  "log-truck-trailer-tiny-sigl.png",
+  "log-truck-trailer-tiny-sigl@2x.png",
+  "log-truck-trailer-tiny-sigl@3x.png",
+  "log-truck-trailer-tiny-sigr.png",
+  "log-truck-trailer-tiny-sigr@2x.png",
+  "log-truck-trailer-tiny-sigr@3x.png",
+  "pete-grain-cab-sigl.png",
+  "pete-grain-cab-sigl@2x.png",
+  "pete-grain-cab-sigl@3x.png",
+  "pete-grain-cab-sigr.png",
+  "pete-grain-cab-sigr@2x.png",
+  "pete-grain-cab-sigr@3x.png",
+  "pete-grain-cab-small-sigl.png",
+  "pete-grain-cab-small-sigl@2x.png",
+  "pete-grain-cab-small-sigl@3x.png",
+  "pete-grain-cab-small-sigr.png",
+  "pete-grain-cab-small-sigr@2x.png",
+  "pete-grain-cab-small-sigr@3x.png",
+  "pete-grain-cab-tiny-sigl.png",
+  "pete-grain-cab-tiny-sigl@2x.png",
+  "pete-grain-cab-tiny-sigl@3x.png",
+  "pete-grain-cab-tiny-sigr.png",
+  "pete-grain-cab-tiny-sigr@2x.png",
+  "pete-grain-cab-tiny-sigr@3x.png",
+  "pete-grain-sigl.png",
+  "pete-grain-sigl@2x.png",
+  "pete-grain-sigl@3x.png",
+  "pete-grain-sigr.png",
+  "pete-grain-sigr@2x.png",
+  "pete-grain-sigr@3x.png",
+  "pete-grain-small-sigl.png",
+  "pete-grain-small-sigl@2x.png",
+  "pete-grain-small-sigl@3x.png",
+  "pete-grain-small-sigr.png",
+  "pete-grain-small-sigr@2x.png",
+  "pete-grain-small-sigr@3x.png",
+  "pete-grain-tiny-sigl.png",
+  "pete-grain-tiny-sigl@2x.png",
+  "pete-grain-tiny-sigl@3x.png",
+  "pete-grain-tiny-sigr.png",
+  "pete-grain-tiny-sigr@2x.png",
+  "pete-grain-tiny-sigr@3x.png",
+  "pete-grain-trailer-sigl.png",
+  "pete-grain-trailer-sigl@2x.png",
+  "pete-grain-trailer-sigl@3x.png",
+  "pete-grain-trailer-sigr.png",
+  "pete-grain-trailer-sigr@2x.png",
+  "pete-grain-trailer-sigr@3x.png",
+  "pete-grain-trailer-small-sigl.png",
+  "pete-grain-trailer-small-sigl@2x.png",
+  "pete-grain-trailer-small-sigl@3x.png",
+  "pete-grain-trailer-small-sigr.png",
+  "pete-grain-trailer-small-sigr@2x.png",
+  "pete-grain-trailer-small-sigr@3x.png",
+  "pete-grain-trailer-tiny-sigl.png",
+  "pete-grain-trailer-tiny-sigl@2x.png",
+  "pete-grain-trailer-tiny-sigl@3x.png",
+  "pete-grain-trailer-tiny-sigr.png",
+  "pete-grain-trailer-tiny-sigr@2x.png",
+  "pete-grain-trailer-tiny-sigr@3x.png",
+  "pete-livestock-big-cab-sigl.png",
+  "pete-livestock-big-cab-sigl@2x.png",
+  "pete-livestock-big-cab-sigl@3x.png",
+  "pete-livestock-big-cab-sigr.png",
+  "pete-livestock-big-cab-sigr@2x.png",
+  "pete-livestock-big-cab-sigr@3x.png",
+  "pete-livestock-big-cab-small-sigl.png",
+  "pete-livestock-big-cab-small-sigl@2x.png",
+  "pete-livestock-big-cab-small-sigl@3x.png",
+  "pete-livestock-big-cab-small-sigr.png",
+  "pete-livestock-big-cab-small-sigr@2x.png",
+  "pete-livestock-big-cab-small-sigr@3x.png",
+  "pete-livestock-big-cab-tiny-sigl.png",
+  "pete-livestock-big-cab-tiny-sigl@2x.png",
+  "pete-livestock-big-cab-tiny-sigl@3x.png",
+  "pete-livestock-big-cab-tiny-sigr.png",
+  "pete-livestock-big-cab-tiny-sigr@2x.png",
+  "pete-livestock-big-cab-tiny-sigr@3x.png",
+  "pete-livestock-big-sigl.png",
+  "pete-livestock-big-sigl@2x.png",
+  "pete-livestock-big-sigl@3x.png",
+  "pete-livestock-big-sigr.png",
+  "pete-livestock-big-sigr@2x.png",
+  "pete-livestock-big-sigr@3x.png",
+  "pete-livestock-big-small-sigl.png",
+  "pete-livestock-big-small-sigl@2x.png",
+  "pete-livestock-big-small-sigl@3x.png",
+  "pete-livestock-big-small-sigr.png",
+  "pete-livestock-big-small-sigr@2x.png",
+  "pete-livestock-big-small-sigr@3x.png",
+  "pete-livestock-big-tiny-sigl.png",
+  "pete-livestock-big-tiny-sigl@2x.png",
+  "pete-livestock-big-tiny-sigl@3x.png",
+  "pete-livestock-big-tiny-sigr.png",
+  "pete-livestock-big-tiny-sigr@2x.png",
+  "pete-livestock-big-tiny-sigr@3x.png",
+  "pete-livestock-big-trailer-sigl.png",
+  "pete-livestock-big-trailer-sigl@2x.png",
+  "pete-livestock-big-trailer-sigl@3x.png",
+  "pete-livestock-big-trailer-sigr.png",
+  "pete-livestock-big-trailer-sigr@2x.png",
+  "pete-livestock-big-trailer-sigr@3x.png",
+  "pete-livestock-big-trailer-small-sigl.png",
+  "pete-livestock-big-trailer-small-sigl@2x.png",
+  "pete-livestock-big-trailer-small-sigl@3x.png",
+  "pete-livestock-big-trailer-small-sigr.png",
+  "pete-livestock-big-trailer-small-sigr@2x.png",
+  "pete-livestock-big-trailer-small-sigr@3x.png",
+  "pete-livestock-big-trailer-tiny-sigl.png",
+  "pete-livestock-big-trailer-tiny-sigl@2x.png",
+  "pete-livestock-big-trailer-tiny-sigl@3x.png",
+  "pete-livestock-big-trailer-tiny-sigr.png",
+  "pete-livestock-big-trailer-tiny-sigr@2x.png",
+  "pete-livestock-big-trailer-tiny-sigr@3x.png",
+  "pete-livestock-cab-sigl.png",
+  "pete-livestock-cab-sigl@2x.png",
+  "pete-livestock-cab-sigl@3x.png",
+  "pete-livestock-cab-sigr.png",
+  "pete-livestock-cab-sigr@2x.png",
+  "pete-livestock-cab-sigr@3x.png",
+  "pete-livestock-cab-small-sigl.png",
+  "pete-livestock-cab-small-sigl@2x.png",
+  "pete-livestock-cab-small-sigl@3x.png",
+  "pete-livestock-cab-small-sigr.png",
+  "pete-livestock-cab-small-sigr@2x.png",
+  "pete-livestock-cab-small-sigr@3x.png",
+  "pete-livestock-cab-tiny-sigl.png",
+  "pete-livestock-cab-tiny-sigl@2x.png",
+  "pete-livestock-cab-tiny-sigl@3x.png",
+  "pete-livestock-cab-tiny-sigr.png",
+  "pete-livestock-cab-tiny-sigr@2x.png",
+  "pete-livestock-cab-tiny-sigr@3x.png",
+  "pete-livestock-sigl.png",
+  "pete-livestock-sigl@2x.png",
+  "pete-livestock-sigl@3x.png",
+  "pete-livestock-sigr.png",
+  "pete-livestock-sigr@2x.png",
+  "pete-livestock-sigr@3x.png",
+  "pete-livestock-small-sigl.png",
+  "pete-livestock-small-sigl@2x.png",
+  "pete-livestock-small-sigl@3x.png",
+  "pete-livestock-small-sigr.png",
+  "pete-livestock-small-sigr@2x.png",
+  "pete-livestock-small-sigr@3x.png",
+  "pete-livestock-tiny-sigl.png",
+  "pete-livestock-tiny-sigl@2x.png",
+  "pete-livestock-tiny-sigl@3x.png",
+  "pete-livestock-tiny-sigr.png",
+  "pete-livestock-tiny-sigr@2x.png",
+  "pete-livestock-tiny-sigr@3x.png",
+  "pete-livestock-trailer-sigl.png",
+  "pete-livestock-trailer-sigl@2x.png",
+  "pete-livestock-trailer-sigl@3x.png",
+  "pete-livestock-trailer-sigr.png",
+  "pete-livestock-trailer-sigr@2x.png",
+  "pete-livestock-trailer-sigr@3x.png",
+  "pete-livestock-trailer-small-sigl.png",
+  "pete-livestock-trailer-small-sigl@2x.png",
+  "pete-livestock-trailer-small-sigl@3x.png",
+  "pete-livestock-trailer-small-sigr.png",
+  "pete-livestock-trailer-small-sigr@2x.png",
+  "pete-livestock-trailer-small-sigr@3x.png",
+  "pete-livestock-trailer-tiny-sigl.png",
+  "pete-livestock-trailer-tiny-sigl@2x.png",
+  "pete-livestock-trailer-tiny-sigl@3x.png",
+  "pete-livestock-trailer-tiny-sigr.png",
+  "pete-livestock-trailer-tiny-sigr@2x.png",
+  "pete-livestock-trailer-tiny-sigr@3x.png",
+  "purple-bulk-cab-sigl.png",
+  "purple-bulk-cab-sigl@2x.png",
+  "purple-bulk-cab-sigl@3x.png",
+  "purple-bulk-cab-sigr.png",
+  "purple-bulk-cab-sigr@2x.png",
+  "purple-bulk-cab-sigr@3x.png",
+  "purple-bulk-cab-small-sigl.png",
+  "purple-bulk-cab-small-sigl@2x.png",
+  "purple-bulk-cab-small-sigl@3x.png",
+  "purple-bulk-cab-small-sigr.png",
+  "purple-bulk-cab-small-sigr@2x.png",
+  "purple-bulk-cab-small-sigr@3x.png",
+  "purple-bulk-cab-tiny-sigl.png",
+  "purple-bulk-cab-tiny-sigl@2x.png",
+  "purple-bulk-cab-tiny-sigl@3x.png",
+  "purple-bulk-cab-tiny-sigr.png",
+  "purple-bulk-cab-tiny-sigr@2x.png",
+  "purple-bulk-cab-tiny-sigr@3x.png",
+  "purple-bulk-sigl.png",
+  "purple-bulk-sigl@2x.png",
+  "purple-bulk-sigl@3x.png",
+  "purple-bulk-sigr.png",
+  "purple-bulk-sigr@2x.png",
+  "purple-bulk-sigr@3x.png",
+  "purple-bulk-small-sigl.png",
+  "purple-bulk-small-sigl@2x.png",
+  "purple-bulk-small-sigl@3x.png",
+  "purple-bulk-small-sigr.png",
+  "purple-bulk-small-sigr@2x.png",
+  "purple-bulk-small-sigr@3x.png",
+  "purple-bulk-tiny-sigl.png",
+  "purple-bulk-tiny-sigl@2x.png",
+  "purple-bulk-tiny-sigl@3x.png",
+  "purple-bulk-tiny-sigr.png",
+  "purple-bulk-tiny-sigr@2x.png",
+  "purple-bulk-tiny-sigr@3x.png",
+  "purple-bulk-trailer-sigl.png",
+  "purple-bulk-trailer-sigl@2x.png",
+  "purple-bulk-trailer-sigl@3x.png",
+  "purple-bulk-trailer-sigr.png",
+  "purple-bulk-trailer-sigr@2x.png",
+  "purple-bulk-trailer-sigr@3x.png",
+  "purple-bulk-trailer-small-sigl.png",
+  "purple-bulk-trailer-small-sigl@2x.png",
+  "purple-bulk-trailer-small-sigl@3x.png",
+  "purple-bulk-trailer-small-sigr.png",
+  "purple-bulk-trailer-small-sigr@2x.png",
+  "purple-bulk-trailer-small-sigr@3x.png",
+  "purple-bulk-trailer-tiny-sigl.png",
+  "purple-bulk-trailer-tiny-sigl@2x.png",
+  "purple-bulk-trailer-tiny-sigl@3x.png",
+  "purple-bulk-trailer-tiny-sigr.png",
+  "purple-bulk-trailer-tiny-sigr@2x.png",
+  "purple-bulk-trailer-tiny-sigr@3x.png",
+  "ram-hotshot-cab-sigl.png",
+  "ram-hotshot-cab-sigl@2x.png",
+  "ram-hotshot-cab-sigl@3x.png",
+  "ram-hotshot-cab-sigr.png",
+  "ram-hotshot-cab-sigr@2x.png",
+  "ram-hotshot-cab-sigr@3x.png",
+  "ram-hotshot-cab-small-sigl.png",
+  "ram-hotshot-cab-small-sigl@2x.png",
+  "ram-hotshot-cab-small-sigl@3x.png",
+  "ram-hotshot-cab-small-sigr.png",
+  "ram-hotshot-cab-small-sigr@2x.png",
+  "ram-hotshot-cab-small-sigr@3x.png",
+  "ram-hotshot-cab-tiny-sigl.png",
+  "ram-hotshot-cab-tiny-sigl@2x.png",
+  "ram-hotshot-cab-tiny-sigl@3x.png",
+  "ram-hotshot-cab-tiny-sigr.png",
+  "ram-hotshot-cab-tiny-sigr@2x.png",
+  "ram-hotshot-cab-tiny-sigr@3x.png",
+  "ram-hotshot-sigl.png",
+  "ram-hotshot-sigl@2x.png",
+  "ram-hotshot-sigl@3x.png",
+  "ram-hotshot-sigr.png",
+  "ram-hotshot-sigr@2x.png",
+  "ram-hotshot-sigr@3x.png",
+  "ram-hotshot-small-sigl.png",
+  "ram-hotshot-small-sigl@2x.png",
+  "ram-hotshot-small-sigl@3x.png",
+  "ram-hotshot-small-sigr.png",
+  "ram-hotshot-small-sigr@2x.png",
+  "ram-hotshot-small-sigr@3x.png",
+  "ram-hotshot-tiny-sigl.png",
+  "ram-hotshot-tiny-sigl@2x.png",
+  "ram-hotshot-tiny-sigl@3x.png",
+  "ram-hotshot-tiny-sigr.png",
+  "ram-hotshot-tiny-sigr@2x.png",
+  "ram-hotshot-tiny-sigr@3x.png",
+  "ram-hotshot-trailer-sigl.png",
+  "ram-hotshot-trailer-sigl@2x.png",
+  "ram-hotshot-trailer-sigl@3x.png",
+  "ram-hotshot-trailer-sigr.png",
+  "ram-hotshot-trailer-sigr@2x.png",
+  "ram-hotshot-trailer-sigr@3x.png",
+  "ram-hotshot-trailer-small-sigl.png",
+  "ram-hotshot-trailer-small-sigl@2x.png",
+  "ram-hotshot-trailer-small-sigl@3x.png",
+  "ram-hotshot-trailer-small-sigr.png",
+  "ram-hotshot-trailer-small-sigr@2x.png",
+  "ram-hotshot-trailer-small-sigr@3x.png",
+  "ram-hotshot-trailer-tiny-sigl.png",
+  "ram-hotshot-trailer-tiny-sigl@2x.png",
+  "ram-hotshot-trailer-tiny-sigl@3x.png",
+  "ram-hotshot-trailer-tiny-sigr.png",
+  "ram-hotshot-trailer-tiny-sigr@2x.png",
+  "ram-hotshot-trailer-tiny-sigr@3x.png",
+  "rv-sigl.png",
+  "rv-sigl@2x.png",
+  "rv-sigl@3x.png",
+  "rv-sigr.png",
+  "rv-sigr@2x.png",
+  "rv-sigr@3x.png",
+  "rv-small-sigl.png",
+  "rv-small-sigl@2x.png",
+  "rv-small-sigl@3x.png",
+  "rv-small-sigr.png",
+  "rv-small-sigr@2x.png",
+  "rv-small-sigr@3x.png",
+  "rv-tiny-sigl.png",
+  "rv-tiny-sigl@2x.png",
+  "rv-tiny-sigl@3x.png",
+  "rv-tiny-sigr.png",
+  "rv-tiny-sigr@2x.png",
+  "rv-tiny-sigr@3x.png",
+  "teal-flatbed-cab-sigl.png",
+  "teal-flatbed-cab-sigl@2x.png",
+  "teal-flatbed-cab-sigl@3x.png",
+  "teal-flatbed-cab-sigr.png",
+  "teal-flatbed-cab-sigr@2x.png",
+  "teal-flatbed-cab-sigr@3x.png",
+  "teal-flatbed-cab-small-sigl.png",
+  "teal-flatbed-cab-small-sigl@2x.png",
+  "teal-flatbed-cab-small-sigl@3x.png",
+  "teal-flatbed-cab-small-sigr.png",
+  "teal-flatbed-cab-small-sigr@2x.png",
+  "teal-flatbed-cab-small-sigr@3x.png",
+  "teal-flatbed-cab-tiny-sigl.png",
+  "teal-flatbed-cab-tiny-sigl@2x.png",
+  "teal-flatbed-cab-tiny-sigl@3x.png",
+  "teal-flatbed-cab-tiny-sigr.png",
+  "teal-flatbed-cab-tiny-sigr@2x.png",
+  "teal-flatbed-cab-tiny-sigr@3x.png",
+  "teal-flatbed-sigl.png",
+  "teal-flatbed-sigl@2x.png",
+  "teal-flatbed-sigl@3x.png",
+  "teal-flatbed-sigr.png",
+  "teal-flatbed-sigr@2x.png",
+  "teal-flatbed-sigr@3x.png",
+  "teal-flatbed-small-sigl.png",
+  "teal-flatbed-small-sigl@2x.png",
+  "teal-flatbed-small-sigl@3x.png",
+  "teal-flatbed-small-sigr.png",
+  "teal-flatbed-small-sigr@2x.png",
+  "teal-flatbed-small-sigr@3x.png",
+  "teal-flatbed-tiny-sigl.png",
+  "teal-flatbed-tiny-sigl@2x.png",
+  "teal-flatbed-tiny-sigl@3x.png",
+  "teal-flatbed-tiny-sigr.png",
+  "teal-flatbed-tiny-sigr@2x.png",
+  "teal-flatbed-tiny-sigr@3x.png",
+  "teal-flatbed-trailer-sigl.png",
+  "teal-flatbed-trailer-sigl@2x.png",
+  "teal-flatbed-trailer-sigl@3x.png",
+  "teal-flatbed-trailer-sigr.png",
+  "teal-flatbed-trailer-sigr@2x.png",
+  "teal-flatbed-trailer-sigr@3x.png",
+  "teal-flatbed-trailer-small-sigl.png",
+  "teal-flatbed-trailer-small-sigl@2x.png",
+  "teal-flatbed-trailer-small-sigl@3x.png",
+  "teal-flatbed-trailer-small-sigr.png",
+  "teal-flatbed-trailer-small-sigr@2x.png",
+  "teal-flatbed-trailer-small-sigr@3x.png",
+  "teal-flatbed-trailer-tiny-sigl.png",
+  "teal-flatbed-trailer-tiny-sigl@2x.png",
+  "teal-flatbed-trailer-tiny-sigl@3x.png",
+  "teal-flatbed-trailer-tiny-sigr.png",
+  "teal-flatbed-trailer-tiny-sigr@2x.png",
+  "teal-flatbed-trailer-tiny-sigr@3x.png",
+  "tour-bus-sigl.png",
+  "tour-bus-sigl@2x.png",
+  "tour-bus-sigl@3x.png",
+  "tour-bus-sigr.png",
+  "tour-bus-sigr@2x.png",
+  "tour-bus-sigr@3x.png",
+  "tour-bus-small-sigl.png",
+  "tour-bus-small-sigl@2x.png",
+  "tour-bus-small-sigl@3x.png",
+  "tour-bus-small-sigr.png",
+  "tour-bus-small-sigr@2x.png",
+  "tour-bus-small-sigr@3x.png",
+  "tour-bus-tiny-sigl.png",
+  "tour-bus-tiny-sigl@2x.png",
+  "tour-bus-tiny-sigl@3x.png",
+  "tour-bus-tiny-sigr.png",
+  "tour-bus-tiny-sigr@2x.png",
+  "tour-bus-tiny-sigr@3x.png",
+  "volvo-bw-big-cab-sigl.png",
+  "volvo-bw-big-cab-sigl@2x.png",
+  "volvo-bw-big-cab-sigl@3x.png",
+  "volvo-bw-big-cab-sigr.png",
+  "volvo-bw-big-cab-sigr@2x.png",
+  "volvo-bw-big-cab-sigr@3x.png",
+  "volvo-bw-big-cab-small-sigl.png",
+  "volvo-bw-big-cab-small-sigl@2x.png",
+  "volvo-bw-big-cab-small-sigl@3x.png",
+  "volvo-bw-big-cab-small-sigr.png",
+  "volvo-bw-big-cab-small-sigr@2x.png",
+  "volvo-bw-big-cab-small-sigr@3x.png",
+  "volvo-bw-big-cab-tiny-sigl.png",
+  "volvo-bw-big-cab-tiny-sigl@2x.png",
+  "volvo-bw-big-cab-tiny-sigl@3x.png",
+  "volvo-bw-big-cab-tiny-sigr.png",
+  "volvo-bw-big-cab-tiny-sigr@2x.png",
+  "volvo-bw-big-cab-tiny-sigr@3x.png",
+  "volvo-bw-cab-sigl.png",
+  "volvo-bw-cab-sigl@2x.png",
+  "volvo-bw-cab-sigl@3x.png",
+  "volvo-bw-cab-sigr.png",
+  "volvo-bw-cab-sigr@2x.png",
+  "volvo-bw-cab-sigr@3x.png",
+  "volvo-bw-cab-small-sigl.png",
+  "volvo-bw-cab-small-sigl@2x.png",
+  "volvo-bw-cab-small-sigl@3x.png",
+  "volvo-bw-cab-small-sigr.png",
+  "volvo-bw-cab-small-sigr@2x.png",
+  "volvo-bw-cab-small-sigr@3x.png",
+  "volvo-bw-cab-tiny-sigl.png",
+  "volvo-bw-cab-tiny-sigl@2x.png",
+  "volvo-bw-cab-tiny-sigl@3x.png",
+  "volvo-bw-cab-tiny-sigr.png",
+  "volvo-bw-cab-tiny-sigr@2x.png",
+  "volvo-bw-cab-tiny-sigr@3x.png",
+  "volvo-bw-sigl.png",
+  "volvo-bw-sigl@2x.png",
+  "volvo-bw-sigl@3x.png",
+  "volvo-bw-sigr.png",
+  "volvo-bw-sigr@2x.png",
+  "volvo-bw-sigr@3x.png",
+  "volvo-bw-small-sigl.png",
+  "volvo-bw-small-sigl@2x.png",
+  "volvo-bw-small-sigl@3x.png",
+  "volvo-bw-small-sigr.png",
+  "volvo-bw-small-sigr@2x.png",
+  "volvo-bw-small-sigr@3x.png",
+  "volvo-bw-tiny-sigl.png",
+  "volvo-bw-tiny-sigl@2x.png",
+  "volvo-bw-tiny-sigl@3x.png",
+  "volvo-bw-tiny-sigr.png",
+  "volvo-bw-tiny-sigr@2x.png",
+  "volvo-bw-tiny-sigr@3x.png",
+  "volvo-bw-trailer-sigl.png",
+  "volvo-bw-trailer-sigl@2x.png",
+  "volvo-bw-trailer-sigl@3x.png",
+  "volvo-bw-trailer-sigr.png",
+  "volvo-bw-trailer-sigr@2x.png",
+  "volvo-bw-trailer-sigr@3x.png",
+  "volvo-bw-trailer-small-sigl.png",
+  "volvo-bw-trailer-small-sigl@2x.png",
+  "volvo-bw-trailer-small-sigl@3x.png",
+  "volvo-bw-trailer-small-sigr.png",
+  "volvo-bw-trailer-small-sigr@2x.png",
+  "volvo-bw-trailer-small-sigr@3x.png",
+  "volvo-bw-trailer-tiny-sigl.png",
+  "volvo-bw-trailer-tiny-sigl@2x.png",
+  "volvo-bw-trailer-tiny-sigl@3x.png",
+  "volvo-bw-trailer-tiny-sigr.png",
+  "volvo-bw-trailer-tiny-sigr@2x.png",
+  "volvo-bw-trailer-tiny-sigr@3x.png",
+  "volvo-red-cab-sigl.png",
+  "volvo-red-cab-sigl@2x.png",
+  "volvo-red-cab-sigl@3x.png",
+  "volvo-red-cab-sigr.png",
+  "volvo-red-cab-sigr@2x.png",
+  "volvo-red-cab-sigr@3x.png",
+  "volvo-red-cab-small-sigl.png",
+  "volvo-red-cab-small-sigl@2x.png",
+  "volvo-red-cab-small-sigl@3x.png",
+  "volvo-red-cab-small-sigr.png",
+  "volvo-red-cab-small-sigr@2x.png",
+  "volvo-red-cab-small-sigr@3x.png",
+  "volvo-red-cab-tiny-sigl.png",
+  "volvo-red-cab-tiny-sigl@2x.png",
+  "volvo-red-cab-tiny-sigl@3x.png",
+  "volvo-red-cab-tiny-sigr.png",
+  "volvo-red-cab-tiny-sigr@2x.png",
+  "volvo-red-cab-tiny-sigr@3x.png",
+  "volvo-red-sigl.png",
+  "volvo-red-sigl@2x.png",
+  "volvo-red-sigl@3x.png",
+  "volvo-red-sigr.png",
+  "volvo-red-sigr@2x.png",
+  "volvo-red-sigr@3x.png",
+  "volvo-red-small-sigl.png",
+  "volvo-red-small-sigl@2x.png",
+  "volvo-red-small-sigl@3x.png",
+  "volvo-red-small-sigr.png",
+  "volvo-red-small-sigr@2x.png",
+  "volvo-red-small-sigr@3x.png",
+  "volvo-red-tiny-sigl.png",
+  "volvo-red-tiny-sigl@2x.png",
+  "volvo-red-tiny-sigl@3x.png",
+  "volvo-red-tiny-sigr.png",
+  "volvo-red-tiny-sigr@2x.png",
+  "volvo-red-tiny-sigr@3x.png",
+  "volvo-red-trailer-sigl.png",
+  "volvo-red-trailer-sigl@2x.png",
+  "volvo-red-trailer-sigl@3x.png",
+  "volvo-red-trailer-sigr.png",
+  "volvo-red-trailer-sigr@2x.png",
+  "volvo-red-trailer-sigr@3x.png",
+  "volvo-red-trailer-small-sigl.png",
+  "volvo-red-trailer-small-sigl@2x.png",
+  "volvo-red-trailer-small-sigl@3x.png",
+  "volvo-red-trailer-small-sigr.png",
+  "volvo-red-trailer-small-sigr@2x.png",
+  "volvo-red-trailer-small-sigr@3x.png",
+  "volvo-red-trailer-tiny-sigl.png",
+  "volvo-red-trailer-tiny-sigl@2x.png",
+  "volvo-red-trailer-tiny-sigl@3x.png",
+  "volvo-red-trailer-tiny-sigr.png",
+  "volvo-red-trailer-tiny-sigr@2x.png",
+  "volvo-red-trailer-tiny-sigr@3x.png",
+  "volvo-van-big-cab-sigl.png",
+  "volvo-van-big-cab-sigl@2x.png",
+  "volvo-van-big-cab-sigl@3x.png",
+  "volvo-van-big-cab-sigr.png",
+  "volvo-van-big-cab-sigr@2x.png",
+  "volvo-van-big-cab-sigr@3x.png",
+  "volvo-van-big-cab-small-sigl.png",
+  "volvo-van-big-cab-small-sigl@2x.png",
+  "volvo-van-big-cab-small-sigl@3x.png",
+  "volvo-van-big-cab-small-sigr.png",
+  "volvo-van-big-cab-small-sigr@2x.png",
+  "volvo-van-big-cab-small-sigr@3x.png",
+  "volvo-van-big-cab-tiny-sigl.png",
+  "volvo-van-big-cab-tiny-sigl@2x.png",
+  "volvo-van-big-cab-tiny-sigl@3x.png",
+  "volvo-van-big-cab-tiny-sigr.png",
+  "volvo-van-big-cab-tiny-sigr@2x.png",
+  "volvo-van-big-cab-tiny-sigr@3x.png",
+  "volvo-van-big-sigl.png",
+  "volvo-van-big-sigl@2x.png",
+  "volvo-van-big-sigl@3x.png",
+  "volvo-van-big-sigr.png",
+  "volvo-van-big-sigr@2x.png",
+  "volvo-van-big-sigr@3x.png",
+  "volvo-van-big-small-sigl.png",
+  "volvo-van-big-small-sigl@2x.png",
+  "volvo-van-big-small-sigl@3x.png",
+  "volvo-van-big-small-sigr.png",
+  "volvo-van-big-small-sigr@2x.png",
+  "volvo-van-big-small-sigr@3x.png",
+  "volvo-van-big-tiny-sigl.png",
+  "volvo-van-big-tiny-sigl@2x.png",
+  "volvo-van-big-tiny-sigl@3x.png",
+  "volvo-van-big-tiny-sigr.png",
+  "volvo-van-big-tiny-sigr@2x.png",
+  "volvo-van-big-tiny-sigr@3x.png",
+  "volvo-van-big-trailer-sigl.png",
+  "volvo-van-big-trailer-sigl@2x.png",
+  "volvo-van-big-trailer-sigl@3x.png",
+  "volvo-van-big-trailer-sigr.png",
+  "volvo-van-big-trailer-sigr@2x.png",
+  "volvo-van-big-trailer-sigr@3x.png",
+  "volvo-van-big-trailer-small-sigl.png",
+  "volvo-van-big-trailer-small-sigl@2x.png",
+  "volvo-van-big-trailer-small-sigl@3x.png",
+  "volvo-van-big-trailer-small-sigr.png",
+  "volvo-van-big-trailer-small-sigr@2x.png",
+  "volvo-van-big-trailer-small-sigr@3x.png",
+  "volvo-van-big-trailer-tiny-sigl.png",
+  "volvo-van-big-trailer-tiny-sigl@2x.png",
+  "volvo-van-big-trailer-tiny-sigl@3x.png",
+  "volvo-van-big-trailer-tiny-sigr.png",
+  "volvo-van-big-trailer-tiny-sigr@2x.png",
+  "volvo-van-big-trailer-tiny-sigr@3x.png",
+  "volvo-van-cab-sigl.png",
+  "volvo-van-cab-sigl@2x.png",
+  "volvo-van-cab-sigl@3x.png",
+  "volvo-van-cab-sigr.png",
+  "volvo-van-cab-sigr@2x.png",
+  "volvo-van-cab-sigr@3x.png",
+  "volvo-van-cab-small-sigl.png",
+  "volvo-van-cab-small-sigl@2x.png",
+  "volvo-van-cab-small-sigl@3x.png",
+  "volvo-van-cab-small-sigr.png",
+  "volvo-van-cab-small-sigr@2x.png",
+  "volvo-van-cab-small-sigr@3x.png",
+  "volvo-van-cab-tiny-sigl.png",
+  "volvo-van-cab-tiny-sigl@2x.png",
+  "volvo-van-cab-tiny-sigl@3x.png",
+  "volvo-van-cab-tiny-sigr.png",
+  "volvo-van-cab-tiny-sigr@2x.png",
+  "volvo-van-cab-tiny-sigr@3x.png",
+  "volvo-van-sigl.png",
+  "volvo-van-sigl@2x.png",
+  "volvo-van-sigl@3x.png",
+  "volvo-van-sigr.png",
+  "volvo-van-sigr@2x.png",
+  "volvo-van-sigr@3x.png",
+  "volvo-van-small-sigl.png",
+  "volvo-van-small-sigl@2x.png",
+  "volvo-van-small-sigl@3x.png",
+  "volvo-van-small-sigr.png",
+  "volvo-van-small-sigr@2x.png",
+  "volvo-van-small-sigr@3x.png",
+  "volvo-van-tiny-sigl.png",
+  "volvo-van-tiny-sigl@2x.png",
+  "volvo-van-tiny-sigl@3x.png",
+  "volvo-van-tiny-sigr.png",
+  "volvo-van-tiny-sigr@2x.png",
+  "volvo-van-tiny-sigr@3x.png",
+  "volvo-van-trailer-sigl.png",
+  "volvo-van-trailer-sigl@2x.png",
+  "volvo-van-trailer-sigl@3x.png",
+  "volvo-van-trailer-sigr.png",
+  "volvo-van-trailer-sigr@2x.png",
+  "volvo-van-trailer-sigr@3x.png",
+  "volvo-van-trailer-small-sigl.png",
+  "volvo-van-trailer-small-sigl@2x.png",
+  "volvo-van-trailer-small-sigl@3x.png",
+  "volvo-van-trailer-small-sigr.png",
+  "volvo-van-trailer-small-sigr@2x.png",
+  "volvo-van-trailer-small-sigr@3x.png",
+  "volvo-van-trailer-tiny-sigl.png",
+  "volvo-van-trailer-tiny-sigl@2x.png",
+  "volvo-van-trailer-tiny-sigl@3x.png",
+  "volvo-van-trailer-tiny-sigr.png",
+  "volvo-van-trailer-tiny-sigr@2x.png",
+  "volvo-van-trailer-tiny-sigr@3x.png",
+  "wrecker-sigl.png",
+  "wrecker-sigl@2x.png",
+  "wrecker-sigl@3x.png",
+  "wrecker-sigr.png",
+  "wrecker-sigr@2x.png",
+  "wrecker-sigr@3x.png",
+  "wrecker-small-sigl.png",
+  "wrecker-small-sigl@2x.png",
+  "wrecker-small-sigl@3x.png",
+  "wrecker-small-sigr.png",
+  "wrecker-small-sigr@2x.png",
+  "wrecker-small-sigr@3x.png",
+  "wrecker-tiny-sigl.png",
+  "wrecker-tiny-sigl@2x.png",
+  "wrecker-tiny-sigl@3x.png",
+  "wrecker-tiny-sigr.png",
+  "wrecker-tiny-sigr@2x.png",
+  "wrecker-tiny-sigr@3x.png"
+ ]
+}

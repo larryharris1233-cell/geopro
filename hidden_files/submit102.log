@@ -1,0 +1,13 @@
+Build #102 EAS submission (eas102.py submit) — Dec 22, 2026 morning CT
+- Using remote Android credentials (Expo server)
+- Using Keystore from configuration: Build Credentials qUp5bQqwsT (default)
+- Project archive 611 MB, uploaded to EAS in 3m 26s
+- Project fingerprint computed
+- Build: https://expo.dev/accounts/haulpro-larry/projects/geopro/builds/2830a434-1e58-4466-9a10-067dfbaef06b
+- Exactly ONE submission (preview profile, android APK, --no-wait)
+- build:list checked first: latest was #101 (821820e6) FINISHED
+- Verified FINISHED via eas build:view --json only; gitCommitHash
+  06eebd1db3b3cb81a7613658a289f32025883537 = local master HEAD
+- APK https://expo.dev/artifacts/eas/ZzaeuS_OtCHkOl9TvSNYcTrPJHaqhF9MdrF44SwS9hY.apk
+  371,418,031 bytes; curl range GET HTTP 206 + PK; baked keys
+  (lengths) google 39 / hereApiKey 43 / hereTrafficKey 43

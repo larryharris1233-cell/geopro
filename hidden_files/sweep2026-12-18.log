@@ -1,0 +1,670 @@
+truck tiles to fetch: 60; rest owed tiles: 19: ['39.0,-71.0', '44.0,-125.0', '44.0,-119.0', '44.0,-101.0', '44.0,-95.0', '44.0,-89.0', '44.0,-83.0', '44.0,-77.0', '44.0,-71.0', '49.0,-125.0', '49.0,-119.0', '49.0,-113.0', '49.0,-107.0', '49.0,-101.0', '49.0,-95.0', '49.0,-89.0', '49.0,-83.0', '49.0,-77.0', '49.0,-71.0']
+truck tile 24.0,-125.0 …
+    attempt 0 via https://overpass-api.de/api/interpreter: HTTP Error 502: Bad Gateway
+    attempt 1 via https://overpass.kumi.systems/api/interpreter: Expecting value: line 1 column 1 (char 0)
+truck tile 24.0,-125.0: 0 elements
+truck tile 24.0,-119.0 …
+truck tile 24.0,-119.0: 0 elements
+truck tile 24.0,-113.0 …
+truck tile 24.0,-113.0: 13 elements
+truck tile 24.0,-107.0 …
+truck tile 24.0,-107.0: 10 elements
+truck tile 24.0,-101.0 …
+truck tile 24.0,-101.0: 179 elements
+truck tile 24.0,-95.0 …
+truck tile 24.0,-95.0: 0 elements
+truck tile 24.0,-89.0 …
+truck tile 24.0,-89.0: 0 elements
+truck tile 24.0,-83.0 …
+truck tile 24.0,-83.0: 124 elements
+truck tile 24.0,-77.0 …
+truck tile 24.0,-77.0: 0 elements
+truck tile 24.0,-71.0 …
+truck tile 24.0,-71.0: 0 elements
+truck tile 29.0,-125.0 …
+    attempt 0 via https://overpass-api.de/api/interpreter: HTTP Error 502: Bad Gateway
+    attempt 1 via https://overpass.kumi.systems/api/interpreter: Expecting value: line 1 column 1 (char 0)
+    attempt 2 via https://overpass.private.coffee/api/interpreter: Expecting value: line 1 column 1 (char 0)
+truck tile 29.0,-125.0: 0 elements
+truck tile 29.0,-119.0 …
+truck tile 29.0,-119.0: 94 elements
+truck tile 29.0,-113.0 …
+    attempt 0 via https://overpass-api.de/api/interpreter: HTTP Error 502: Bad Gateway
+    attempt 1 via https://overpass.kumi.systems/api/interpreter: Expecting value: line 1 column 1 (char 0)
+    attempt 2 via https://overpass.private.coffee/api/interpreter: Remote end closed connection without response
+    attempt 3 via https://overpass-api.de/api/interpreter: IncompleteRead(24518 bytes read)
+truck tile 29.0,-113.0 FAILED: IncompleteRead(24518 bytes read)
+truck tile 29.0,-107.0 …
+    attempt 0 via https://overpass-api.de/api/interpreter: HTTP Error 502: Bad Gateway
+    attempt 1 via https://overpass.kumi.systems/api/interpreter: Remote end closed connection without response
+    attempt 2 via https://overpass.private.coffee/api/interpreter: IncompleteRead(29158 bytes read)
+    attempt 3 via https://overpass-api.de/api/interpreter: IncompleteRead(24518 bytes read)
+truck tile 29.0,-107.0 FAILED: IncompleteRead(24518 bytes read)
+truck tile 29.0,-101.0 …
+    attempt 0 via https://overpass-api.de/api/interpreter: IncompleteRead(130942 bytes read)
+    attempt 1 via https://overpass.kumi.systems/api/interpreter: Expecting value: line 1 column 1 (char 0)
+    attempt 2 via https://overpass.private.coffee/api/interpreter: Expecting value: line 1 column 1 (char 0)
+    attempt 3 via https://overpass-api.de/api/interpreter: HTTP Error 502: Bad Gateway
+truck tile 29.0,-101.0 FAILED: HTTP Error 502: Bad Gateway
+truck tile 29.0,-95.0 …
+    attempt 0 via https://overpass-api.de/api/interpreter: IncompleteRead(40886 bytes read)
+    attempt 1 via https://overpass.kumi.systems/api/interpreter: Remote end closed connection without response
+    attempt 2 via https://overpass.private.coffee/api/interpreter: Expecting value: line 1 column 1 (char 0)
+truck tile 29.0,-95.0: 291 elements
+truck tile 29.0,-89.0 …
+    attempt 0 via https://overpass-api.de/api/interpreter: IncompleteRead(89990 bytes read)
+    attempt 1 via https://overpass.kumi.systems/api/interpreter: Expecting value: line 1 column 1 (char 0)
+    attempt 2 via https://overpass.private.coffee/api/interpreter: Expecting value: line 1 column 1 (char 0)
+truck tile 29.0,-89.0: 341 elements
+truck tile 29.0,-83.0 …
+    attempt 0 via https://overpass-api.de/api/interpreter: HTTP Error 502: Bad Gateway
+    attempt 1 via https://overpass.kumi.systems/api/interpreter: Expecting value: line 1 column 1 (char 0)
+    attempt 2 via https://overpass.private.coffee/api/interpreter: Expecting value: line 1 column 1 (char 0)
+    attempt 3 via https://overpass-api.de/api/interpreter: HTTP Error 502: Bad Gateway
+truck tile 29.0,-83.0 FAILED: HTTP Error 502: Bad Gateway
+truck tile 29.0,-77.0 …
+    attempt 0 via https://overpass-api.de/api/interpreter: HTTP Error 502: Bad Gateway
+    attempt 1 via https://overpass.kumi.systems/api/interpreter: Expecting value: line 1 column 1 (char 0)
+    attempt 2 via https://overpass.private.coffee/api/interpreter: Expecting value: line 1 column 1 (char 0)
+    attempt 3 via https://overpass-api.de/api/interpreter: HTTP Error 502: Bad Gateway
+truck tile 29.0,-77.0 FAILED: HTTP Error 502: Bad Gateway
+truck tile 29.0,-71.0 …
+    attempt 0 via https://overpass-api.de/api/interpreter: Remote end closed connection without response
+    attempt 1 via https://overpass.kumi.systems/api/interpreter: Remote end closed connection without response
+    attempt 2 via https://overpass.private.coffee/api/interpreter: Expecting value: line 1 column 1 (char 0)
+truck tile 29.0,-71.0: 0 elements
+truck tile 34.0,-125.0 …
+    attempt 0 via https://overpass-api.de/api/interpreter: HTTP Error 502: Bad Gateway
+    attempt 1 via https://overpass.kumi.systems/api/interpreter: Expecting value: line 1 column 1 (char 0)
+    attempt 2 via https://overpass.private.coffee/api/interpreter: Expecting value: line 1 column 1 (char 0)
+    attempt 3 via https://overpass-api.de/api/interpreter: HTTP Error 502: Bad Gateway
+truck tile 34.0,-125.0 FAILED: HTTP Error 502: Bad Gateway
+truck tile 34.0,-119.0 …
+    attempt 0 via https://overpass-api.de/api/interpreter: IncompleteRead(40886 bytes read)
+    attempt 1 via https://overpass.kumi.systems/api/interpreter: Expecting value: line 1 column 1 (char 0)
+    attempt 2 via https://overpass.private.coffee/api/interpreter: Expecting value: line 1 column 1 (char 0)
+    attempt 3 via https://overpass-api.de/api/interpreter: IncompleteRead(40886 bytes read)
+truck tile 34.0,-119.0 FAILED: IncompleteRead(40886 bytes read)
+truck tile 34.0,-113.0 …
+truck tiles to fetch: 60; rest owed tiles: 19: ['39.0,-71.0', '44.0,-125.0', '44.0,-119.0', '44.0,-101.0', '44.0,-95.0', '44.0,-89.0', '44.0,-83.0', '44.0,-77.0', '44.0,-71.0', '49.0,-125.0', '49.0,-119.0', '49.0,-113.0', '49.0,-107.0', '49.0,-101.0', '49.0,-95.0', '49.0,-89.0', '49.0,-83.0', '49.0,-77.0', '49.0,-71.0']
+truck tile 29.0,-113.0 …
+truck tile 29.0,-113.0: 111 elements
+truck tile 29.0,-107.0 …
+truck tile 29.0,-107.0: 147 elements
+truck tile 29.0,-101.0 …
+    attempt 0 via https://overpass-api.de/api/interpreter: HTTP Error 502: Bad Gateway
+    attempt 1 via https://overpass.kumi.systems/api/interpreter: Expecting value: line 1 column 1 (char 0)
+    attempt 2 via https://overpass.private.coffee/api/interpreter: Expecting value: line 1 column 1 (char 0)
+truck tile 29.0,-101.0: 529 elements
+truck tile 29.0,-83.0 …
+    attempt 0 via https://overpass-api.de/api/interpreter: HTTP Error 502: Bad Gateway
+    attempt 1 via https://overpass.kumi.systems/api/interpreter: Expecting value: line 1 column 1 (char 0)
+    attempt 2 via https://overpass.private.coffee/api/interpreter: Expecting value: line 1 column 1 (char 0)
+truck tiles to fetch: 60; rest owed tiles: 19: ['39.0,-71.0', '44.0,-125.0', '44.0,-119.0', '44.0,-101.0', '44.0,-95.0', '44.0,-89.0', '44.0,-83.0', '44.0,-77.0', '44.0,-71.0', '49.0,-125.0', '49.0,-119.0', '49.0,-113.0', '49.0,-107.0', '49.0,-101.0', '49.0,-95.0', '49.0,-89.0', '49.0,-83.0', '49.0,-77.0', '49.0,-71.0']
+truck tile 29.0,-83.0 …
+    attempt 0 via https://overpass-api.de/api/interpreter: HTTP Error 502: Bad Gateway
+    attempt 1 via https://overpass.kumi.systems/api/interpreter: Remote end closed connection without response
+    attempt 2 via https://overpass.private.coffee/api/interpreter: Expecting value: line 1 column 1 (char 0)
+truck tile 29.0,-83.0: 235 elements
+truck tile 29.0,-77.0 …
+    attempt 0 via https://overpass-api.de/api/interpreter: HTTP Error 502: Bad Gateway
+    attempt 1 via https://overpass.kumi.systems/api/interpreter: Expecting value: line 1 column 1 (char 0)
+    attempt 2 via https://overpass.private.coffee/api/interpreter: Expecting value: line 1 column 1 (char 0)
+truck tile 29.0,-77.0: 0 elements
+truck tile 34.0,-125.0 …
+truck tile 34.0,-125.0: 122 elements
+truck tile 34.0,-119.0 …
+truck tile 34.0,-119.0: 150 elements
+truck tile 34.0,-113.0 …
+truck tile 34.0,-113.0: 85 elements
+truck tile 34.0,-107.0 …
+truck tile 34.0,-107.0: 167 elements
+truck tile 34.0,-101.0 …
+truck tile 34.0,-101.0: 321 elements
+truck tile 34.0,-95.0 …
+    attempt 0 via https://overpass-api.de/api/interpreter: HTTP Error 502: Bad Gateway
+    attempt 1 via https://overpass.kumi.systems/api/interpreter: Expecting value: line 1 column 1 (char 0)
+    attempt 2 via https://overpass.private.coffee/api/interpreter: Expecting value: line 1 column 1 (char 0)
+truck tile 34.0,-95.0: 443 elements
+truck tile 34.0,-89.0 …
+truck tile 34.0,-89.0: 491 elements
+truck tile 34.0,-83.0 …
+    attempt 0 via https://overpass-api.de/api/interpreter: HTTP Error 502: Bad Gateway
+    attempt 1 via https://overpass.kumi.systems/api/interpreter: Expecting value: line 1 column 1 (char 0)
+    attempt 2 via https://overpass.private.coffee/api/interpreter: Expecting value: line 1 column 1 (char 0)
+    attempt 3 via https://overpass-api.de/api/interpreter: Remote end closed connection without response
+truck tile 34.0,-83.0 FAILED: Remote end closed connection without response
+truck tile 34.0,-77.0 …
+truck tile 34.0,-77.0: 18 elements
+truck tile 34.0,-71.0 …
+truck tile 34.0,-71.0: 0 elements
+truck tile 39.0,-125.0 …
+    attempt 0 via https://overpass-api.de/api/interpreter: Remote end closed connection without response
+    attempt 1 via https://overpass.kumi.systems/api/interpreter: IncompleteRead(12093 bytes read)
+    attempt 2 via https://overpass.private.coffee/api/interpreter: IncompleteRead(13678 bytes read)
+    attempt 3 via https://overpass-api.de/api/interpreter: Remote end closed connection without response
+truck tile 39.0,-125.0 FAILED: Remote end closed connection without response
+truck tile 39.0,-119.0 …
+    attempt 0 via https://overpass-api.de/api/interpreter: HTTP Error 502: Bad Gateway
+    attempt 1 via https://overpass.kumi.systems/api/interpreter: Expecting value: line 1 column 1 (char 0)
+    attempt 2 via https://overpass.private.coffee/api/interpreter: Remote end closed connection without response
+    attempt 3 via https://overpass-api.de/api/interpreter: HTTP Error 502: Bad Gateway
+truck tile 39.0,-119.0 FAILED: HTTP Error 502: Bad Gateway
+truck tile 39.0,-113.0 …
+    attempt 0 via https://overpass-api.de/api/interpreter: HTTP Error 502: Bad Gateway
+    attempt 1 via https://overpass.kumi.systems/api/interpreter: Expecting value: line 1 column 1 (char 0)
+    attempt 2 via https://overpass.private.coffee/api/interpreter: Remote end closed connection without response
+    attempt 3 via https://overpass-api.de/api/interpreter: HTTP Error 502: Bad Gateway
+truck tile 39.0,-113.0 FAILED: HTTP Error 502: Bad Gateway
+truck tile 39.0,-107.0 …
+    attempt 0 via https://overpass-api.de/api/interpreter: Remote end closed connection without response
+    attempt 1 via https://overpass.kumi.systems/api/interpreter: Expecting value: line 1 column 1 (char 0)
+    attempt 2 via https://overpass.private.coffee/api/interpreter: Expecting value: line 1 column 1 (char 0)
+    attempt 3 via https://overpass-api.de/api/interpreter: Remote end closed connection without response
+truck tile 39.0,-107.0 FAILED: Remote end closed connection without response
+HARD STOP (truck): 4 consecutive failed tiles
+rest tile 39.0,-71.0 …
+    attempt 0 via https://overpass-api.de/api/interpreter: HTTP Error 504: Gateway Timeout
+    attempt 1 via https://overpass.kumi.systems/api/interpreter: Remote end closed connection without response
+    attempt 2 via https://overpass.private.coffee/api/interpreter: Expecting value: line 1 column 1 (char 0)
+    attempt 3 via https://overpass-api.de/api/interpreter: Remote end closed connection without response
+rest tile 39.0,-71.0 FAILED: Remote end closed connection without response
+rest tile 44.0,-125.0 …
+    attempt 0 via https://overpass-api.de/api/interpreter: Remote end closed connection without response
+    attempt 1 via https://overpass.kumi.systems/api/interpreter: Expecting value: line 1 column 1 (char 0)
+    attempt 2 via https://overpass.private.coffee/api/interpreter: Expecting value: line 1 column 1 (char 0)
+    attempt 3 via https://overpass-api.de/api/interpreter: Remote end closed connection without response
+rest tile 44.0,-125.0 FAILED: Remote end closed connection without response
+rest tile 44.0,-119.0 …
+    attempt 0 via https://overpass-api.de/api/interpreter: Remote end closed connection without response
+    attempt 1 via https://overpass.kumi.systems/api/interpreter: Expecting value: line 1 column 1 (char 0)
+    attempt 2 via https://overpass.private.coffee/api/interpreter: Expecting value: line 1 column 1 (char 0)
+rest tile 44.0,-119.0: 48 elements
+rest tile 44.0,-101.0 …
+    attempt 0 via https://overpass-api.de/api/interpreter: Remote end closed connection without response
+    attempt 1 via https://overpass.kumi.systems/api/interpreter: Expecting value: line 1 column 1 (char 0)
+    attempt 2 via https://overpass.private.coffee/api/interpreter: Expecting value: line 1 column 1 (char 0)
+truck tiles to fetch: 60; rest owed tiles: 19: ['39.0,-71.0', '44.0,-125.0', '44.0,-119.0', '44.0,-101.0', '44.0,-95.0', '44.0,-89.0', '44.0,-83.0', '44.0,-77.0', '44.0,-71.0', '49.0,-125.0', '49.0,-119.0', '49.0,-113.0', '49.0,-107.0', '49.0,-101.0', '49.0,-95.0', '49.0,-89.0', '49.0,-83.0', '49.0,-77.0', '49.0,-71.0']
+truck tile 34.0,-83.0 …
+truck tile 34.0,-83.0: 396 elements
+truck tile 39.0,-125.0 …
+truck tile 39.0,-125.0: 73 elements
+truck tile 39.0,-119.0 …
+truck tile 39.0,-119.0: 69 elements
+truck tile 39.0,-113.0 …
+truck tile 39.0,-113.0: 136 elements
+truck tile 39.0,-107.0 …
+    attempt 0 via https://overpass-api.de/api/interpreter: HTTP Error 504: Gateway Timeout
+    attempt 1 via https://overpass.kumi.systems/api/interpreter: Expecting value: line 1 column 1 (char 0)
+    attempt 2 via https://overpass.private.coffee/api/interpreter: Expecting value: line 1 column 1 (char 0)
+truck tile 39.0,-107.0: 113 elements
+truck tile 39.0,-101.0 …
+truck tile 39.0,-101.0: 212 elements
+truck tile 39.0,-95.0 …
+    attempt 0 via https://overpass-api.de/api/interpreter: HTTP Error 502: Bad Gateway
+    attempt 1 via https://overpass.kumi.systems/api/interpreter: Expecting value: line 1 column 1 (char 0)
+    attempt 2 via https://overpass.private.coffee/api/interpreter: Expecting value: line 1 column 1 (char 0)
+truck tile 39.0,-95.0: 356 elements
+truck tile 39.0,-89.0 …
+    attempt 0 via https://overpass-api.de/api/interpreter: HTTP Error 502: Bad Gateway
+    attempt 1 via https://overpass.kumi.systems/api/interpreter: Expecting value: line 1 column 1 (char 0)
+    attempt 2 via https://overpass.private.coffee/api/interpreter: Expecting value: line 1 column 1 (char 0)
+    attempt 3 via https://overpass-api.de/api/interpreter: HTTP Error 502: Bad Gateway
+truck tile 39.0,-89.0 FAILED: HTTP Error 502: Bad Gateway
+truck tile 39.0,-83.0 …
+truck tile 39.0,-83.0: 818 elements
+truck tile 39.0,-77.0 …
+truck tile 39.0,-77.0: 303 elements
+truck tile 39.0,-71.0 …
+truck tile 39.0,-71.0: 16 elements
+truck tile 44.0,-125.0 …
+    attempt 0 via https://overpass-api.de/api/interpreter: HTTP Error 502: Bad Gateway
+    attempt 1 via https://overpass.kumi.systems/api/interpreter: Expecting value: line 1 column 1 (char 0)
+    attempt 2 via https://overpass.private.coffee/api/interpreter: Expecting value: line 1 column 1 (char 0)
+    attempt 3 via https://overpass-api.de/api/interpreter: HTTP Error 502: Bad Gateway
+truck tile 44.0,-125.0 FAILED: HTTP Error 502: Bad Gateway
+truck tile 44.0,-119.0 …
+truck tile 44.0,-119.0: 55 elements
+truck tile 44.0,-113.0 …
+    attempt 0 via https://overpass-api.de/api/interpreter: HTTP Error 502: Bad Gateway
+    attempt 1 via https://overpass.kumi.systems/api/interpreter: Expecting value: line 1 column 1 (char 0)
+    attempt 2 via https://overpass.private.coffee/api/interpreter: Expecting value: line 1 column 1 (char 0)
+truck tile 44.0,-113.0: 28 elements
+truck tile 44.0,-107.0 …
+truck tile 44.0,-107.0: 35 elements
+truck tile 44.0,-101.0 …
+    attempt 0 via https://overpass-api.de/api/interpreter: HTTP Error 502: Bad Gateway
+    attempt 1 via https://overpass.kumi.systems/api/interpreter: Expecting value: line 1 column 1 (char 0)
+    attempt 2 via https://overpass.private.coffee/api/interpreter: Expecting value: line 1 column 1 (char 0)
+    attempt 3 via https://overpass-api.de/api/interpreter: HTTP Error 502: Bad Gateway
+truck tile 44.0,-101.0 FAILED: HTTP Error 502: Bad Gateway
+truck tile 44.0,-95.0 …
+truck tile 44.0,-95.0: 80 elements
+truck tile 44.0,-89.0 …
+truck tile 44.0,-89.0: 25 elements
+truck tile 44.0,-83.0 …
+truck tile 44.0,-83.0: 117 elements
+truck tile 44.0,-77.0 …
+truck tile 44.0,-77.0: 432 elements
+truck tile 44.0,-71.0 …
+    attempt 0 via https://overpass-api.de/api/interpreter: HTTP Error 502: Bad Gateway
+    attempt 1 via https://overpass.kumi.systems/api/interpreter: Expecting value: line 1 column 1 (char 0)
+    attempt 2 via https://overpass.private.coffee/api/interpreter: Expecting value: line 1 column 1 (char 0)
+    attempt 3 via https://overpass-api.de/api/interpreter: HTTP Error 502: Bad Gateway
+truck tile 44.0,-71.0 FAILED: HTTP Error 502: Bad Gateway
+truck tile 49.0,-125.0 …
+truck tile 49.0,-125.0: 209 elements
+truck tile 49.0,-119.0 …
+truck tile 49.0,-119.0: 14 elements
+truck tile 49.0,-113.0 …
+truck tile 49.0,-113.0: 8 elements
+truck tile 49.0,-107.0 …
+truck tile 49.0,-107.0: 2 elements
+truck tile 49.0,-101.0 …
+truck tile 49.0,-101.0: 46 elements
+truck tile 49.0,-95.0 …
+truck tile 49.0,-95.0: 4 elements
+truck tile 49.0,-89.0 …
+truck tile 49.0,-89.0: 3 elements
+truck tile 49.0,-83.0 …
+    attempt 0 via https://overpass-api.de/api/interpreter: HTTP Error 502: Bad Gateway
+    attempt 1 via https://overpass.kumi.systems/api/interpreter: Expecting value: line 1 column 1 (char 0)
+    attempt 2 via https://overpass.private.coffee/api/interpreter: Expecting value: line 1 column 1 (char 0)
+truck tile 49.0,-83.0: 5 elements
+truck tile 49.0,-77.0 …
+truck tile 49.0,-77.0: 2 elements
+truck tile 49.0,-71.0 …
+truck tile 49.0,-71.0: 5 elements
+rest tile 39.0,-71.0 …
+    attempt 0 via https://overpass-api.de/api/interpreter: HTTP Error 502: Bad Gateway
+    attempt 1 via https://overpass.kumi.systems/api/interpreter: Expecting value: line 1 column 1 (char 0)
+    attempt 2 via https://overpass.private.coffee/api/interpreter: Expecting value: line 1 column 1 (char 0)
+    attempt 3 via https://overpass-api.de/api/interpreter: HTTP Error 502: Bad Gateway
+rest tile 39.0,-71.0 FAILED: HTTP Error 502: Bad Gateway
+rest tile 44.0,-125.0 …
+rest tile 44.0,-125.0: 88 elements
+rest tile 44.0,-101.0 …
+rest tile 44.0,-101.0: 42 elements
+rest tile 44.0,-95.0 …
+rest tile 44.0,-95.0: 94 elements
+rest tile 44.0,-89.0 …
+rest tile 44.0,-89.0: 44 elements
+rest tile 44.0,-83.0 …
+rest tile 44.0,-83.0: 43 elements
+rest tile 44.0,-77.0 …
+rest tile 44.0,-77.0: 243 elements
+rest tile 44.0,-71.0 …
+    attempt 0 via https://overpass-api.de/api/interpreter: HTTP Error 504: Gateway Timeout
+    attempt 1 via https://overpass.kumi.systems/api/interpreter: Expecting value: line 1 column 1 (char 0)
+    attempt 2 via https://overpass.private.coffee/api/interpreter: Expecting value: line 1 column 1 (char 0)
+    attempt 3 via https://overpass-api.de/api/interpreter: HTTP Error 502: Bad Gateway
+rest tile 44.0,-71.0 FAILED: HTTP Error 502: Bad Gateway
+rest tile 49.0,-125.0 …
+rest tile 49.0,-125.0: 40 elements
+rest tile 49.0,-119.0 …
+rest tile 49.0,-119.0: 34 elements
+rest tile 49.0,-113.0 …
+rest tile 49.0,-113.0: 4 elements
+rest tile 49.0,-107.0 …
+rest tile 49.0,-107.0: 2 elements
+rest tile 49.0,-101.0 …
+rest tile 49.0,-101.0: 4 elements
+rest tile 49.0,-95.0 …
+rest tile 49.0,-95.0: 8 elements
+rest tile 49.0,-89.0 …
+rest tile 49.0,-89.0: 7 elements
+rest tile 49.0,-83.0 …
+    attempt 0 via https://overpass-api.de/api/interpreter: HTTP Error 502: Bad Gateway
+    attempt 1 via https://overpass.kumi.systems/api/interpreter: Expecting value: line 1 column 1 (char 0)
+    attempt 2 via https://overpass.private.coffee/api/interpreter: Expecting value: line 1 column 1 (char 0)
+    attempt 3 via https://overpass-api.de/api/interpreter: HTTP Error 502: Bad Gateway
+rest tile 49.0,-83.0 FAILED: HTTP Error 502: Bad Gateway
+rest tile 49.0,-77.0 …
+rest tile 49.0,-77.0: 2 elements
+rest tile 49.0,-71.0 …
+    attempt 0 via https://overpass-api.de/api/interpreter: HTTP Error 502: Bad Gateway
+rest tile 49.0,-71.0: 20 elements
+truck additions (Dec 18): kept 4, state-corrected 0, dropped non-US 102
+  dropped: Onroute Napanee (44.279799,-76.804601) was 'NY'
+  dropped: Petro-Canada (44.004293,-79.469145) was 'NY'
+  dropped: Petro-Canada (44.045256,-79.477531) was 'NY'
+  dropped: Petro-Canada (44.008547,-79.470093) was 'NY'
+  dropped: Petro-Canada (44.798385,-76.680579) was 'NY'
+  dropped: Petro-Canada (46.874187,-71.09774) was 'ME'
+  dropped: Petro-Canada (44.072567,-79.484084) was 'NY'
+  dropped: Petro-Canada (44.040857,-79.451188) was 'NY'
+  dropped: Petro-Canada (44.067334,-79.427001) was 'NY'
+  dropped: Petro-Canada (44.35256,-79.687905) was 'NY'
+  dropped: Petro-T (45.349804,-71.990159) was 'NH'
+  dropped: Petro Canada (46.887957,-71.173481) was 'ME'
+  dropped: Petro-Canada (44.015567,-79.395769) was 'NY'
+  dropped: Petro-Canada (44.285535,-78.330158) was 'NY'
+  dropped: Petro-Canada (45.914388,-82.464559) was 'MI'
+bundled ids not returned by fresh fetch (in completed tiles): 2661
+    attempt 0 via https://overpass-api.de/api/interpreter: HTTP Error 502: Bad Gateway
+    attempt 1 via https://overpass.kumi.systems/api/interpreter: Expecting value: line 1 column 1 (char 0)
+    attempt 2 via https://overpass.private.coffee/api/interpreter: Expecting value: line 1 column 1 (char 0)
+    attempt 3 via https://overpass-api.de/api/interpreter: HTTP Error 502: Bad Gateway
+id-check chunk failed (relation @0): HTTP Error 502: Bad Gateway
+    attempt 0 via https://overpass-api.de/api/interpreter: HTTP Error 502: Bad Gateway
+    attempt 1 via https://overpass.kumi.systems/api/interpreter: Expecting value: line 1 column 1 (char 0)
+    attempt 2 via https://overpass.private.coffee/api/interpreter: Expecting value: line 1 column 1 (char 0)
+    attempt 0 via https://overpass-api.de/api/interpreter: HTTP Error 502: Bad Gateway
+    attempt 1 via https://overpass.kumi.systems/api/interpreter: Expecting value: line 1 column 1 (char 0)
+truck tiles to fetch: 60; rest owed tiles: 19: ['39.0,-71.0', '44.0,-125.0', '44.0,-119.0', '44.0,-101.0', '44.0,-95.0', '44.0,-89.0', '44.0,-83.0', '44.0,-77.0', '44.0,-71.0', '49.0,-125.0', '49.0,-119.0', '49.0,-113.0', '49.0,-107.0', '49.0,-101.0', '49.0,-95.0', '49.0,-89.0', '49.0,-83.0', '49.0,-77.0', '49.0,-71.0']
+truck tile 39.0,-89.0 …
+truck tile 39.0,-89.0: 770 elements
+truck tile 44.0,-125.0 …
+truck tile 44.0,-125.0: 127 elements
+truck tile 44.0,-101.0 …
+    attempt 0 via https://overpass-api.de/api/interpreter: HTTP Error 502: Bad Gateway
+    attempt 1 via https://overpass.kumi.systems/api/interpreter: Expecting value: line 1 column 1 (char 0)
+    attempt 2 via https://overpass.private.coffee/api/interpreter: Expecting value: line 1 column 1 (char 0)
+    attempt 3 via https://overpass-api.de/api/interpreter: HTTP Error 502: Bad Gateway
+truck tile 44.0,-101.0 FAILED: HTTP Error 502: Bad Gateway
+truck tile 44.0,-71.0 …
+    attempt 0 via https://overpass-api.de/api/interpreter: HTTP Error 502: Bad Gateway
+    attempt 1 via https://overpass.kumi.systems/api/interpreter: Expecting value: line 1 column 1 (char 0)
+    attempt 2 via https://overpass.private.coffee/api/interpreter: Expecting value: line 1 column 1 (char 0)
+truck tile 44.0,-71.0: 73 elements
+rest tile 39.0,-71.0 …
+    attempt 0 via https://overpass-api.de/api/interpreter: HTTP Error 502: Bad Gateway
+    attempt 1 via https://overpass.kumi.systems/api/interpreter: Expecting value: line 1 column 1 (char 0)
+    attempt 2 via https://overpass.private.coffee/api/interpreter: Expecting value: line 1 column 1 (char 0)
+rest tile 39.0,-71.0: 27 elements
+rest tile 44.0,-71.0 …
+rest tile 44.0,-71.0: 157 elements
+rest tile 49.0,-83.0 …
+    attempt 0 via https://overpass-api.de/api/interpreter: HTTP Error 502: Bad Gateway
+    attempt 1 via https://overpass.kumi.systems/api/interpreter: Expecting value: line 1 column 1 (char 0)
+    attempt 2 via https://overpass.private.coffee/api/interpreter: Expecting value: line 1 column 1 (char 0)
+rest tile 49.0,-83.0: 8 elements
+truck additions (Dec 18): kept 5, state-corrected 0, dropped non-US 105
+  dropped: Onroute Napanee (44.279799,-76.804601) was 'NY'
+  dropped: Petro-Canada (44.004293,-79.469145) was 'NY'
+  dropped: Petro-Canada (44.045256,-79.477531) was 'NY'
+  dropped: Petro-Canada (44.008547,-79.470093) was 'NY'
+  dropped: Petro-Canada (44.798385,-76.680579) was 'NY'
+  dropped: Petro-Canada (46.874187,-71.09774) was 'ME'
+  dropped: Petro-Canada (44.072567,-79.484084) was 'NY'
+  dropped: Petro-Canada (44.040857,-79.451188) was 'NY'
+  dropped: Petro-Canada (44.067334,-79.427001) was 'NY'
+  dropped: Petro-Canada (44.35256,-79.687905) was 'NY'
+  dropped: Petro-T (45.349804,-71.990159) was 'NH'
+  dropped: Petro Canada (46.887957,-71.173481) was 'ME'
+  dropped: Petro-Canada (44.015567,-79.395769) was 'NY'
+  dropped: Petro-Canada (44.285535,-78.330158) was 'NY'
+  dropped: Petro-Canada (45.914388,-82.464559) was 'MI'
+bundled ids not returned by fresh fetch (in completed tiles): 2806
+    attempt 0 via https://overpass-api.de/api/interpreter: HTTP Error 502: Bad Gateway
+    attempt 1 via https://overpass.kumi.systems/api/interpreter: Expecting value: line 1 column 1 (char 0)
+    attempt 2 via https://overpass.private.coffee/api/interpreter: Expecting value: line 1 column 1 (char 0)
+    attempt 0 via https://overpass-api.de/api/interpreter: HTTP Error 502: Bad Gateway
+    attempt 1 via https://overpass.kumi.systems/api/interpreter: Expecting value: line 1 column 1 (char 0)
+    attempt 2 via https://overpass.private.coffee/api/interpreter: Expecting value: line 1 column 1 (char 0)
+    attempt 3 via https://overpass-api.de/api/interpreter: HTTP Error 502: Bad Gateway
+id-check chunk failed (node @500): HTTP Error 502: Bad Gateway
+    attempt 0 via https://overpass-api.de/api/interpreter: HTTP Error 504: Gateway Timeout
+    attempt 1 via https://overpass.kumi.systems/api/interpreter: Expecting value: line 1 column 1 (char 0)
+    attempt 2 via https://overpass.private.coffee/api/interpreter: Expecting value: line 1 column 1 (char 0)
+    attempt 0 via https://overpass-api.de/api/interpreter: HTTP Error 502: Bad Gateway
+    attempt 1 via https://overpass.kumi.systems/api/interpreter: Expecting value: line 1 column 1 (char 0)
+rest additions (Dec 18): kept 441, state-corrected 73, dropped non-US 69
+  dropped: Belvédère de Saint-Pascal (47.521947,-69.821371) was 'ME'
+  dropped: Belvédère d'Austin (45.2901,-72.268988) was 'NH'
+  dropped: Halte de Stornoway (45.707097,-71.161972) was 'ME'
+  dropped: Belvédère de Saint-Romain (45.745256,-71.116342) was 'ME'
+  dropped: Halte Turgeon-Gaudreau (45.354435,-71.976238) was 'NH'
+  dropped: Relais de Saint-Évariste (45.910415,-70.982473) was 'ME'
+  dropped: Halte du Bocage (45.957777,-70.934445) was 'ME'
+  dropped: Belvédère de la Vigie (47.436467,-70.478002) was 'ME'
+  dropped: Halte des Belles-Amours (47.052274,-70.39046) was 'ME'
+  dropped: Halte des Monadnocks (47.490257,-69.860359) was 'ME'
+  dropped: Halte de Kamouraska (47.486611,-69.868315) was 'ME'
+  dropped: Halte de l'Île-de-Bellechasse (46.915033,-70.753762) was 'ME'
+  dropped: Halte de Lambton (Relais 4H) (45.81447,-71.094265) was 'ME'
+  dropped: Halte de Sainte-Anne-de-la-Pocatière (47.339158,-70.091436) was 'ME'
+  dropped: Halte des Piliers (47.180029,-70.303749) was 'ME'
+{
+ "date": "2026-12-18",
+ "truckHardStop": false,
+ "restHardStop": false,
+ "truckTilesFailed": [
+  "44.0,-101.0"
+ ],
+ "restTilesFailed": [],
+ "truckElementsFound": 8396,
+ "truckAddedPreFixup": 110,
+ "truckAdded": 6,
+ "truckAddedDroppedNonUS": [
+  "Onroute Napanee (44.279799,-76.804601) was 'NY'",
+  "Petro-Canada (44.004293,-79.469145) was 'NY'",
+  "Petro-Canada (44.045256,-79.477531) was 'NY'",
+  "Petro-Canada (44.008547,-79.470093) was 'NY'",
+  "Petro-Canada (44.798385,-76.680579) was 'NY'",
+  "Petro-Canada (46.874187,-71.09774) was 'ME'",
+  "Petro-Canada (44.072567,-79.484084) was 'NY'",
+  "Petro-Canada (44.040857,-79.451188) was 'NY'",
+  "Petro-Canada (44.067334,-79.427001) was 'NY'",
+  "Petro-Canada (44.35256,-79.687905) was 'NY'",
+  "Petro-T (45.349804,-71.990159) was 'NH'",
+  "Petro Canada (46.887957,-71.173481) was 'ME'",
+  "Petro-Canada (44.015567,-79.395769) was 'NY'",
+  "Petro-Canada (44.285535,-78.330158) was 'NY'",
+  "Petro-Canada (45.914388,-82.464559) was 'MI'",
+  "Petro-T (45.132523,-71.807302) was 'NH'",
+  "Petro-Canada (45.295353,-72.104347) was 'NH'",
+  "Petro-T (45.310088,-72.164812) was 'NH'",
+  "Petro-Canada (46.688855,-71.072535) was 'ME'",
+  "Petro-Canada (46.785457,-71.161451) was 'ME'",
+  "Petro-Canada (48.459922,-123.496814) was 'WA'",
+  "Petro-Canada (45.362445,-71.894494) was 'NH'",
+  "Petro-Canada (44.376471,-79.719716) was 'NY'",
+  "Petro-Canada (44.609243,-79.436951) was 'NY'",
+  "Petro-Canada (44.189573,-77.38546) was 'NY'",
+  "Petro-Canada (44.420258,-78.277784) was 'NY'",
+  "Petro-Canada (44.377795,-78.780907) was 'NY'",
+  "Petro-Canada (44.433274,-77.893681) was 'NY'",
+  "Petro Canada (44.604409,-79.417125) was 'NY'",
+  "Petro-Pass Truck Stop (44.371519,-79.675314) was 'NY'",
+  "Petro-Canada (44.323553,-78.720944) was 'NY'",
+  "Petro-Pass (45.395646,-71.99124) was 'NH'",
+  "Petro-Canada (44.321513,-78.292471) was 'NY'",
+  "Petro-Canada (44.3569,-79.646648) was 'NY'",
+  "Petro-Canada (45.266079,-72.145914) was 'NH'",
+  "Petro-Canada (48.442008,-123.511434) was 'WA'",
+  "Petro-Canada (45.394039,-71.896609) was 'NH'",
+  "Petro-Canada (44.741114,-77.164063) was 'NY'",
+  "Petro-Canada (45.343373,-72.530215) was 'NH'",
+  "Petro-T (45.290572,-72.502815) was 'NH'",
+  "Petro-Canada (44.397362,-79.657112) was 'NY'",
+  "Petro-Canada (46.704045,-71.075629) was 'ME'",
+  "Petro Seven (28.646885,-106.142164) was 'TX'",
+  "Petro-Canada (44.268662,-76.967574) was 'NY'",
+  "Petro-Canada (44.403413,-79.701755) was 'NY'",
+  "Petro-Canada (44.404447,-79.703699) was 'NY'",
+  "Petro-Canada (44.90952,-79.369498) was 'NY'",
+  "Petro-Canada (44.4261,-79.122051) was 'NY'",
+  "Petro-Canada (44.196438,-77.400794) was 'NY'",
+  "Petro Canada (44.067377,-79.427074) was 'NY'",
+  "Petro-Canada (44.115797,-79.559898) was 'NY'",
+  "Petro-Canada (44.356989,-79.646606) was 'NY'",
+  "Petro-Canada (44.262318,-79.345482) was 'NY'",
+  "Petro-Canada (44.106457,-79.601199) was 'NY'",
+  "Petro-Canada (44.159278,-77.389355) was 'NY'",
+  "Petro-Canada (49.091284,-117.751864) was 'WA'",
+  "Petro-Canada (44.331603,-79.69944) was 'NY'",
+  "Petro-Canada (48.533812,-89.650169) was 'MN'",
+  "Truck stop (44.097901,-79.627244) was 'NY'",
+  "Trenton North ONroute (44.110898,-77.66078) was 'NY'",
+  "Trenton South ONroute (44.109602,-77.658429) was 'NY'",
+  "Napanee ONroute (44.280562,-76.803304) was 'NY'",
+  "Odessa ONroute (44.283472,-76.655963) was 'NY'",
+  "Barrie ONroute (44.352355,-79.687739) was 'NY'",
+  "Innisfil ONroute (44.246185,-79.671351) was 'NY'",
+  "Petro-Canada (44.245629,-79.670522) was 'NY'",
+  "Petro-Canada (44.806038,-79.735668) was 'NY'",
+  "Petro-Canada (44.275044,-79.722387) was 'NY'",
+  "Petro-Canada (44.082794,-79.151263) was 'NY'",
+  "Petro-Canada (44.605601,-79.375182) was 'NY'",
+  "Petro-Canada (44.865624,-79.325012) was 'NY'",
+  "Petro-Canada (44.038434,-79.464561) was 'NY'",
+  "Flying J (44.266747,-76.968683) was 'NY'",
+  "Petro-Canada (44.374446,-79.697499) was 'NY'",
+  "Petro-Canada (44.328257,-79.542296) was 'NY'",
+  "Petro-Canada (44.446219,-79.611156) was 'NY'",
+  "Petro-Canada (44.55926,-79.446233) was 'NY'",
+  "Flying J Travel Center (44.266841,-76.968756) was 'NY'",
+  "Petro-Canada (48.402022,-89.614961) was 'MN'",
+  "Petro-Canada (45.084927,-77.862741) was 'NY'",
+  "Petro-Canada (44.979298,-79.314773) was 'NY'",
+  "Petro-Canada (44.707752,-79.643334) was 'NY'",
+  "Petro-Canada (44.100385,-78.943991) was 'NY'",
+  "Petro-Canada (44.03645,-78.61481) was 'NY'",
+  "Petro-Canada (44.079122,-79.782019) was 'NY'",
+  "Petro-Canada (44.139299,-77.383803) was 'NY'",
+  "Petro-Canada (49.095728,-116.506427) was 'ID'",
+  "Petro-Canada (49.029743,-118.455994) was 'WA'",
+  "Petro-Canada (46.814427,-71.150535) was 'ME'",
+  "Petro-Canada (44.410891,-79.689372) was 'NY'",
+  "Petro-Canada (44.005398,-79.676374) was 'NY'",
+  "Petro-Canada (48.993806,-123.815981) was 'WA'",
+  "Petro-T (45.378195,-71.893559) was 'NH'",
+  "Petro-Canada (44.128894,-77.580603) was 'NY'",
+  "Petrom (28.58381,-105.960313) was 'TX'",
+  "Petro-Canada (45.395552,-71.992058) was 'NH'",
+  "Petro-Canada (45.343801,-72.038892) was 'NH'",
+  "Petro-Canada (47.987462,-84.777784) was 'MI'",
+  "Ten Acre Truckstop (44.178981,-77.444036) was 'NY'",
+  "Petro-Canada (46.780278,-71.154252) was 'ME'",
+  "Petro-Canada (44.193955,-79.463527) was 'NY'",
+  "Petro 7 E08973 (28.653329,-106.130255) was 'TX'",
+  "Petro-Canada (46.8924,-71.133521) was 'ME'",
+  "Aire de Service de Memphr\u00e9magog (45.291305,-72.212504) was 'NH'",
+  "Truck stop (49.055113,-118.995467) was 'WA'"
+ ],
+ "truckAddedStateCorrected": 0,
+ "truckDupById": 5184,
+ "truckDupByProximity": 2104,
+ "truckTotalBefore": 8133,
+ "truckTotalAfter": 8139,
+ "truckAddedByState": {
+  "WA": 5,
+  "MO": 1
+ },
+ "manualAdditions": [
+  {
+   "amenities": [
+    "diesel",
+    "parking"
+   ],
+   "chain": "QuikTrip",
+   "city": "Joplin",
+   "exit": "",
+   "id": "ts-manual-quiktrip-joplin-mo",
+   "interstate": "",
+   "latitude": 37.055342,
+   "longitude": -94.423328,
+   "name": "QuikTrip",
+   "phone": "+1 417-626-8690",
+   "state": "MO"
+  }
+ ],
+ "noLongerResolveChecked": 2806,
+ "restElementsFound": 915,
+ "restAddedPreFixup": 510,
+ "restAdded": 441,
+ "restAddedDroppedNonUS": [
+  "Belv\u00e9d\u00e8re de Saint-Pascal (47.521947,-69.821371) was 'ME'",
+  "Belv\u00e9d\u00e8re d'Austin (45.2901,-72.268988) was 'NH'",
+  "Halte de Stornoway (45.707097,-71.161972) was 'ME'",
+  "Belv\u00e9d\u00e8re de Saint-Romain (45.745256,-71.116342) was 'ME'",
+  "Halte Turgeon-Gaudreau (45.354435,-71.976238) was 'NH'",
+  "Relais de Saint-\u00c9variste (45.910415,-70.982473) was 'ME'",
+  "Halte du Bocage (45.957777,-70.934445) was 'ME'",
+  "Belv\u00e9d\u00e8re de la Vigie (47.436467,-70.478002) was 'ME'",
+  "Halte des Belles-Amours (47.052274,-70.39046) was 'ME'",
+  "Halte des Monadnocks (47.490257,-69.860359) was 'ME'",
+  "Halte de Kamouraska (47.486611,-69.868315) was 'ME'",
+  "Halte de l'\u00cele-de-Bellechasse (46.915033,-70.753762) was 'ME'",
+  "Halte de Lambton (Relais 4H) (45.81447,-71.094265) was 'ME'",
+  "Halte de Sainte-Anne-de-la-Pocati\u00e8re (47.339158,-70.091436) was 'ME'",
+  "Halte des Piliers (47.180029,-70.303749) was 'ME'",
+  "Halte de Saint-Marcel (46.913761,-70.102718) was 'ME'",
+  "Halte de Shefford (45.369128,-72.566228) was 'NH'",
+  "Halte du Pont-Couvert (46.182212,-70.714842) was 'ME'",
+  "Halte de Saint-Anselme (46.620434,-70.94519) was 'ME'",
+  "Halte de Saint-Malachie (46.506207,-70.670224) was 'ME'",
+  "Belv\u00e9d\u00e8re de Saint-Joseph-de-Beauce (46.314845,-70.877334) was 'ME'",
+  "Roadside Turnout (48.734911,-92.284207) was 'MN'",
+  "Rest area (44.557153,-76.672966) was 'NY'",
+  "Rest area (47.405122,-70.34383) was 'ME'",
+  "Rest area (49.079916,-122.43481) was 'WA'",
+  "Rest area (49.252749,-91.112651) was 'MN'",
+  "Rest area (46.882011,-70.299403) was 'ME'",
+  "Rest area (45.282064,-72.174787) was 'NH'",
+  "Rest area (45.290081,-72.268912) was 'NH'",
+  "Halte La Guadeloupe (45.969851,-70.943592) was 'ME'",
+  "Halte de Saint-S\u00e9bastien (45.787896,-70.982695) was 'ME'",
+  "Cobble Hill Rest Area (48.708455,-123.607695) was 'WA'",
+  "Rest area (45.077325,-79.78533) was 'NY'",
+  "Rest area (45.076523,-79.784315) was 'NY'",
+  "Cassidy Rest Area (49.068281,-123.878612) was 'WA'",
+  "Malahat Summit Rest Area (48.567562,-123.547375) was 'WA'",
+  "Halte d'Ayer's Cliff (45.172763,-72.052966) was 'NH'",
+  "Rest area (45.958637,-67.248676) was 'ME'",
+  "Halte de l'Eau-Vive (45.12348,-71.860555) was 'NH'",
+  "Rest area (45.951861,-67.27173) was 'ME'",
+  "Halte Memphr\u00e9magog (45.260515,-72.210174) was 'NH'",
+  "Halte de Saint-Fran\u00e7ois-de-l'\u00cele-d'Orl\u00e9ans (47.007559,-70.820322) was 'ME'",
+  "Rest area (49.064478,-120.72561) was 'WA'",
+  "Halte L\u00e9vantine (47.406163,-70.549686) was 'ME'",
+  "Belv\u00e9d\u00e8re des \u00c9boulements (47.473021,-70.330821) was 'ME'",
+  "La Halte des Pointes (47.576707,-70.554107) was 'ME'",
+  "Halte de Saint-Vallier (46.884682,-70.856284) was 'ME'",
+  "Halte de Saint-Malachie (46.50625,-70.669312) was 'ME'",
+  "Halte du Cap-Saint-Ignace (47.031394,-70.469669) was 'ME'",
+  "Halte Sainte-Anne (47.439384,-70.494696) was 'ME'",
+  "Sombrio Rest Area (48.513851,-124.293233) was 'WA'",
+  "Anarchist Mountain Rest Area (49.012097,-119.353658) was 'WA'",
+  "Halte de South Bolton (45.161786,-72.385094) was 'NH'",
+  "Serpent River Rest Stop (46.210568,-82.514073) was 'MI'",
+  "Halte de Nantes (45.642919,-71.042676) was 'ME'",
+  "Halte de Stornoway (village-relais) (45.711289,-71.155943) was 'ME'",
+  "Halte Saint-Pascal (47.531511,-69.820848) was 'ME'",
+  "Halte des Piliers (47.369288,-70.394256) was 'ME'",
+  "Waterfront park (44.186371,-76.751653) was 'NY'",
+  "Breakwater Landing (44.204046,-76.719461) was 'NY'",
+  "Rest area (48.533968,-89.650598) was 'MN'",
+  "Rest area (48.902579,-90.028228) was 'MN'",
+  "Rest area (49.075899,-90.685904) was 'MN'",
+  "Rest area (49.121281,-90.720174) was 'MN'",
+  "Rest area (49.169415,-90.841749) was 'MN'",
+  "Rest area (47.288482,-70.577058) was 'ME'",
+  "Rest area (44.076846,-77.770061) was 'NY'",
+  "Rest area (45.385665,-72.010568) was 'NH'",
+  "Scenic Route Rest Area (45.007707,-76.840279) was 'NY'"
+ ],
+ "restAddedStateCorrected": 73,
+ "restDupById": 0,
+ "restDupByProximity": 6,
+ "restTotalBefore": 2188,
+ "restTotalAfter": 2629,
+ "restAddedByState": {
+  "MN": 72,
+  "WA": 62,
+  "ME": 57,
+  "OR": 47,
+  "WI": 40,
+  "MI": 36,
+  "NY": 24,
+  "ND": 21,
+  "MA": 20,
+  "NH": 17,
+  "VT": 17,
+  "MT": 17,
+  "ID": 8,
+  "SD": 3
+ }
+}
+noLongerInOSM: 63; stillInOSMNotMatchingQuery: 2451

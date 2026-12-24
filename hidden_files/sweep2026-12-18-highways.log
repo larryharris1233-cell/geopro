@@ -1,0 +1,168 @@
+hwy tile 24.0,-119.0 …
+    attempt 0 via https://overpass-api.de/api/interpreter: HTTP Error 502: Bad Gateway
+    attempt 1 via https://overpass.kumi.systems/api/interpreter: Expecting value: line 1 column 1 (char 0)
+    attempt 2 via https://overpass.private.coffee/api/interpreter: Expecting value: line 1 column 1 (char 0)
+hwy tile 24.0,-119.0: 48 ways
+hwy tile 29.0,-107.0 …
+hwy tile 29.0,-107.0: 7199 ways
+hwy tile 39.0,-125.0 …
+    attempt 0 via https://overpass-api.de/api/interpreter: HTTP Error 429: Too Many Requests
+    attempt 1 via https://overpass.kumi.systems/api/interpreter: IncompleteRead(3670602 bytes read)
+    attempt 2 via https://overpass.private.coffee/api/interpreter: Expecting value: line 1 column 1 (char 0)
+hwy tile 39.0,-125.0: 6721 ways
+hwy tile 39.0,-113.0 …
+hwy tile 39.0,-113.0: 9524 ways
+hwy tile 39.0,-107.0 …
+    attempt 0 via https://overpass-api.de/api/interpreter: HTTP Error 502: Bad Gateway
+    attempt 1 via https://overpass.kumi.systems/api/interpreter: Expecting value: line 1 column 1 (char 0)
+    attempt 2 via https://overpass.private.coffee/api/interpreter: Expecting value: line 1 column 1 (char 0)
+hwy tile 39.0,-107.0: 14812 ways
+hwy tile 39.0,-101.0 …
+    attempt 0 via https://overpass-api.de/api/interpreter: HTTP Error 502: Bad Gateway
+    attempt 1 via https://overpass.kumi.systems/api/interpreter: Expecting value: line 1 column 1 (char 0)
+    attempt 2 via https://overpass.private.coffee/api/interpreter: Expecting value: line 1 column 1 (char 0)
+    attempt 3 via https://overpass-api.de/api/interpreter: HTTP Error 502: Bad Gateway
+hwy tile 39.0,-101.0 FAILED: HTTP Error 502: Bad Gateway
+hwy tile 39.0,-77.0 …
+    attempt 0 via https://overpass-api.de/api/interpreter: HTTP Error 502: Bad Gateway
+    attempt 1 via https://overpass.kumi.systems/api/interpreter: Expecting value: line 1 column 1 (char 0)
+    attempt 2 via https://overpass.private.coffee/api/interpreter: HTTP Error 504: Gateway Timeout
+hwy tile 39.0,-77.0: 96963 ways
+hwy tile 44.0,-119.0 …
+hwy tile 44.0,-119.0: 4581 ways
+hwy tile 44.0,-113.0 …
+hwy tile 44.0,-113.0: 3587 ways
+hwy tile 44.0,-107.0 …
+hwy tile 44.0,-107.0: 3460 ways
+hwy tile 44.0,-101.0 …
+hwy tile 44.0,-101.0: 4402 ways
+hwy tile 44.0,-95.0 …
+    attempt 0 via https://overpass-api.de/api/interpreter: IncompleteRead(1314816 bytes read)
+    attempt 1 via https://overpass.kumi.systems/api/interpreter: Expecting value: line 1 column 1 (char 0)
+    attempt 2 via https://overpass.private.coffee/api/interpreter: Expecting value: line 1 column 1 (char 0)
+    attempt 3 via https://overpass-api.de/api/interpreter: HTTP Error 504: Gateway Timeout
+hwy tile 44.0,-95.0 FAILED: HTTP Error 504: Gateway Timeout
+hwy tile 44.0,-89.0 …
+    attempt 0 via https://overpass-api.de/api/interpreter: IncompleteRead(1077248 bytes read)
+    attempt 1 via https://overpass.kumi.systems/api/interpreter: Expecting value: line 1 column 1 (char 0)
+    attempt 2 via https://overpass.private.coffee/api/interpreter: Expecting value: line 1 column 1 (char 0)
+    attempt 3 via https://overpass-api.de/api/interpreter: IncompleteRead(1077248 bytes read)
+hwy tile 44.0,-89.0 FAILED: IncompleteRead(1077248 bytes read)
+hwy tile 44.0,-83.0 …
+    attempt 0 via https://overpass-api.de/api/interpreter: Remote end closed connection without response
+    attempt 1 via https://overpass.kumi.systems/api/interpreter: Expecting value: line 1 column 1 (char 0)
+    attempt 2 via https://overpass.private.coffee/api/interpreter: Expecting value: line 1 column 1 (char 0)
+    attempt 3 via https://overpass-api.de/api/interpreter: HTTP Error 502: Bad Gateway
+hwy tile 44.0,-83.0 FAILED: HTTP Error 502: Bad Gateway
+hwy tile 44.0,-77.0 …
+    attempt 0 via https://overpass-api.de/api/interpreter: HTTP Error 502: Bad Gateway
+    attempt 1 via https://overpass.kumi.systems/api/interpreter: Expecting value: line 1 column 1 (char 0)
+    attempt 2 via https://overpass.private.coffee/api/interpreter: Expecting value: line 1 column 1 (char 0)
+    attempt 3 via https://overpass-api.de/api/interpreter: IncompleteRead(1220608 bytes read)
+hwy tile 44.0,-77.0 FAILED: IncompleteRead(1220608 bytes read)
+HARD STOP: 4 consecutive failed tiles
+indexed segments from 6691739 vertices
+{
+ "tilesFetched": 44,
+ "truckClassCounts": {
+  "unknown": 580,
+  "adjacent": 5974,
+  "off-highway": 597,
+  "near": 982
+ },
+ "offHighwayCount": 597
+}
+hwy tile 39.0,-101.0 …
+hwy tile 39.0,-101.0: 12220 ways
+hwy tile 44.0,-95.0 …
+    attempt 0 via https://overpass-api.de/api/interpreter: HTTP Error 502: Bad Gateway
+    attempt 1 via https://overpass.kumi.systems/api/interpreter: Expecting value: line 1 column 1 (char 0)
+    attempt 2 via https://overpass.private.coffee/api/interpreter: Remote end closed connection without response
+    attempt 3 via https://overpass-api.de/api/interpreter: HTTP Error 502: Bad Gateway
+hwy tile 44.0,-95.0 FAILED: HTTP Error 502: Bad Gateway
+hwy tile 44.0,-89.0 …
+hwy tile 44.0,-89.0: 5203 ways
+hwy tile 44.0,-83.0 …
+hwy tile 44.0,-83.0: 2846 ways
+hwy tile 44.0,-77.0 …
+    attempt 0 via https://overpass-api.de/api/interpreter: HTTP Error 502: Bad Gateway
+    attempt 1 via https://overpass.kumi.systems/api/interpreter: Expecting value: line 1 column 1 (char 0)
+    attempt 2 via https://overpass.private.coffee/api/interpreter: Expecting value: line 1 column 1 (char 0)
+    attempt 3 via https://overpass-api.de/api/interpreter: HTTP Error 502: Bad Gateway
+hwy tile 44.0,-77.0 FAILED: HTTP Error 502: Bad Gateway
+hwy tile 44.0,-71.0 …
+hwy tile 44.0,-71.0: 5352 ways
+hwy tile 49.0,-125.0 …
+    attempt 0 via https://overpass-api.de/api/interpreter: HTTP Error 504: Gateway Timeout
+    attempt 1 via https://overpass.kumi.systems/api/interpreter: IncompleteRead(1888850 bytes read)
+    attempt 2 via https://overpass.private.coffee/api/interpreter: IncompleteRead(1430610 bytes read)
+hwy tile 49.0,-125.0: 5811 ways
+hwy tile 49.0,-119.0 …
+hwy tile 49.0,-119.0: 688 ways
+hwy tile 49.0,-113.0 …
+hwy tile 49.0,-113.0: 335 ways
+hwy tile 49.0,-107.0 …
+    attempt 0 via https://overpass-api.de/api/interpreter: HTTP Error 429: Too Many Requests
+    attempt 1 via https://overpass.kumi.systems/api/interpreter: Remote end closed connection without response
+    attempt 2 via https://overpass.private.coffee/api/interpreter: Expecting value: line 1 column 1 (char 0)
+    attempt 3 via https://overpass-api.de/api/interpreter: HTTP Error 429: Too Many Requests
+hwy tile 49.0,-107.0 FAILED: HTTP Error 429: Too Many Requests
+hwy tile 49.0,-101.0 …
+    attempt 0 via https://overpass-api.de/api/interpreter: HTTP Error 429: Too Many Requests
+    attempt 1 via https://overpass.kumi.systems/api/interpreter: Expecting value: line 1 column 1 (char 0)
+    attempt 2 via https://overpass.private.coffee/api/interpreter: Expecting value: line 1 column 1 (char 0)
+hwy tile 49.0,-101.0: 1521 ways
+hwy tile 49.0,-95.0 …
+    attempt 0 via https://overpass-api.de/api/interpreter: IncompleteRead(32768 bytes read)
+    attempt 1 via https://overpass.kumi.systems/api/interpreter: Expecting value: line 1 column 1 (char 0)
+    attempt 2 via https://overpass.private.coffee/api/interpreter: Expecting value: line 1 column 1 (char 0)
+    attempt 3 via https://overpass-api.de/api/interpreter: IncompleteRead(0 bytes read)
+hwy tile 49.0,-95.0 FAILED: IncompleteRead(0 bytes read)
+hwy tile 49.0,-89.0 …
+hwy tile 49.0,-89.0: 210 ways
+hwy tile 49.0,-83.0 …
+    attempt 0 via https://overpass-api.de/api/interpreter: HTTP Error 502: Bad Gateway
+    attempt 1 via https://overpass.kumi.systems/api/interpreter: Remote end closed connection without response
+    attempt 2 via https://overpass.private.coffee/api/interpreter: IncompleteRead(91298 bytes read)
+hwy tile 49.0,-83.0: 110 ways
+hwy tile 49.0,-77.0 …
+    attempt 0 via https://overpass-api.de/api/interpreter: HTTP Error 502: Bad Gateway
+    attempt 1 via https://overpass.kumi.systems/api/interpreter: Expecting value: line 1 column 1 (char 0)
+    attempt 2 via https://overpass.private.coffee/api/interpreter: Expecting value: line 1 column 1 (char 0)
+hwy tile 49.0,-77.0: 0 ways
+hwy tile 49.0,-71.0 …
+    attempt 0 via https://overpass-api.de/api/interpreter: IncompleteRead(0 bytes read)
+hwy tile 49.0,-71.0: 104 ways
+indexed segments from 7039713 vertices
+hwy tile 44.0,-95.0 …
+    attempt 0 via https://overpass-api.de/api/interpreter: HTTP Error 502: Bad Gateway
+    attempt 1 via https://overpass.kumi.systems/api/interpreter: Remote end closed connection without response
+    attempt 2 via https://overpass.private.coffee/api/interpreter: Remote end closed connection without response
+hwy tile 44.0,-95.0: 18424 ways
+hwy tile 44.0,-77.0 …
+    attempt 0 via https://overpass-api.de/api/interpreter: HTTP Error 502: Bad Gateway
+    attempt 1 via https://overpass.kumi.systems/api/interpreter: Expecting value: line 1 column 1 (char 0)
+    attempt 2 via https://overpass.private.coffee/api/interpreter: Expecting value: line 1 column 1 (char 0)
+    attempt 3 via https://overpass-api.de/api/interpreter: HTTP Error 502: Bad Gateway
+hwy tile 44.0,-77.0 FAILED: HTTP Error 502: Bad Gateway
+hwy tile 49.0,-107.0 …
+    attempt 0 via https://overpass-api.de/api/interpreter: HTTP Error 502: Bad Gateway
+    attempt 1 via https://overpass.kumi.systems/api/interpreter: Expecting value: line 1 column 1 (char 0)
+    attempt 2 via https://overpass.private.coffee/api/interpreter: Expecting value: line 1 column 1 (char 0)
+hwy tile 49.0,-107.0: 95 ways
+hwy tile 49.0,-95.0 …
+    attempt 0 via https://overpass-api.de/api/interpreter: HTTP Error 502: Bad Gateway
+    attempt 1 via https://overpass.kumi.systems/api/interpreter: Expecting value: line 1 column 1 (char 0)
+    attempt 2 via https://overpass.private.coffee/api/interpreter: Expecting value: line 1 column 1 (char 0)
+hwy tile 49.0,-95.0: 360 ways
+indexed segments from 7208484 vertices
+{
+ "tilesFetched": 59,
+ "truckClassCounts": {
+  "unknown": 48,
+  "adjacent": 6518,
+  "off-highway": 464,
+  "near": 1103
+ },
+ "offHighwayCount": 464
+}

@@ -1,0 +1,21 @@
+Environment variables with visibility "Plain text" and "Sensitive" loaded from the "production" environment on EAS: GOOGLE_MAPS_API_KEY, MAPILLARY_TOKEN.
+
+
+You've used 88% of your included build credits this billing period. ██████████████████████████░░░░
+Additional usage beyond your limit will be charged at pay-as-you-go rates. See usage in billing.: https://expo.dev/accounts/haulpro-larry/settings/billing
+
+✔ Using remote Android credentials (Expo server)
+✔ Using Keystore from configuration: Build Credentials qUp5bQqwsT (default)
+
+Compressing project files and uploading to EAS Build. Learn more: https://expo.fyi/eas-build-archive
+- Uploading to EAS Build (0 / 6.7 MB)
+✔ Uploaded to EAS 3s
+- Computing project fingerprint
+✔ Computed project fingerprint
+
+See logs: https://expo.dev/accounts/haulpro-larry/projects/geopro/builds/bffd4a6a-68fb-4ffb-8fcf-d9b3fc55c7f1
+
+
+Using EAS CLI without version control system is not recommended, use this mode only if you know what you are doing.
+
+EXIT: 0

@@ -1,0 +1,471 @@
+{
+ "generated": {
+  "GOOGLE_NAV_MARKER_IMAGES:cascadia": [
+   "cascadia-mid@3x.png",
+   "cascadia-mid@2x.png",
+   "cascadia-mid.png"
+  ],
+  "GOOGLE_NAV_MARKER_IMAGES:volvo-red": [
+   "volvo-red-mid@3x.png",
+   "volvo-red-mid@2x.png",
+   "volvo-red-mid.png"
+  ],
+  "GOOGLE_NAV_MARKER_IMAGES:teal-flatbed": [
+   "teal-flatbed-mid@3x.png",
+   "teal-flatbed-mid@2x.png",
+   "teal-flatbed-mid.png"
+  ],
+  "GOOGLE_NAV_MARKER_IMAGES:log-truck": [
+   "log-truck-mid@3x.png",
+   "log-truck-mid@2x.png",
+   "log-truck-mid.png"
+  ],
+  "GOOGLE_NAV_MARKER_IMAGES:green-tanker": [
+   "green-tanker-mid@3x.png",
+   "green-tanker-mid@2x.png",
+   "green-tanker-mid.png"
+  ],
+  "GOOGLE_NAV_MARKER_IMAGES:car-hauler": [
+   "car-hauler-mid@3x.png",
+   "car-hauler-mid@2x.png",
+   "car-hauler-mid.png"
+  ],
+  "GOOGLE_NAV_MARKER_IMAGES:rv": [
+   "rv-mid@3x.png",
+   "rv-mid@2x.png",
+   "rv-mid.png"
+  ],
+  "GOOGLE_NAV_MARKER_IMAGES:purple-bulk": [
+   "purple-bulk-mid@3x.png",
+   "purple-bulk-mid@2x.png",
+   "purple-bulk-mid.png"
+  ],
+  "GOOGLE_NAV_MARKER_IMAGES:blue-doubles": [
+   "blue-doubles-mid@3x.png",
+   "blue-doubles-mid@2x.png",
+   "blue-doubles-mid.png"
+  ],
+  "GOOGLE_NAV_MARKER_IMAGES:volvo-bw": [
+   "volvo-bw-mid@3x.png",
+   "volvo-bw-mid@2x.png",
+   "volvo-bw-mid.png"
+  ],
+  "GOOGLE_NAV_MARKER_IMAGES:ram-hotshot": [
+   "ram-hotshot-mid@3x.png",
+   "ram-hotshot-mid@2x.png",
+   "ram-hotshot-mid.png"
+  ],
+  "GOOGLE_NAV_MARKER_IMAGES:pete-livestock": [
+   "pete-livestock-mid@3x.png",
+   "pete-livestock-mid@2x.png",
+   "pete-livestock-mid.png"
+  ],
+  "GOOGLE_NAV_MARKER_IMAGES:pete-grain": [
+   "pete-grain-mid@3x.png",
+   "pete-grain-mid@2x.png",
+   "pete-grain-mid.png"
+  ],
+  "GOOGLE_NAV_MARKER_IMAGES:volvo-van": [
+   "volvo-van-mid@3x.png",
+   "volvo-van-mid@2x.png",
+   "volvo-van-mid.png"
+  ],
+  "GOOGLE_NAV_MARKER_IMAGES:tour-bus": [
+   "tour-bus-mid@3x.png",
+   "tour-bus-mid@2x.png",
+   "tour-bus-mid.png"
+  ],
+  "GOOGLE_NAV_MARKER_IMAGES:dump-truck": [
+   "dump-truck-mid@3x.png",
+   "dump-truck-mid@2x.png",
+   "dump-truck-mid.png"
+  ],
+  "GOOGLE_NAV_MARKER_IMAGES:wrecker": [
+   "wrecker-mid@3x.png",
+   "wrecker-mid@2x.png",
+   "wrecker-mid.png"
+  ],
+  "GOOGLE_NAV_MARKER_SMOKE_IMAGES:cascadia": [
+   "cascadia-smoke-mid@3x.png",
+   "cascadia-smoke-mid@2x.png",
+   "cascadia-smoke-mid.png"
+  ],
+  "GOOGLE_NAV_MARKER_SMOKE_IMAGES:volvo-red": [
+   "volvo-red-smoke-mid@3x.png",
+   "volvo-red-smoke-mid@2x.png",
+   "volvo-red-smoke-mid.png"
+  ],
+  "GOOGLE_NAV_MARKER_SMOKE_IMAGES:teal-flatbed": [
+   "teal-flatbed-smoke-mid@3x.png",
+   "teal-flatbed-smoke-mid@2x.png",
+   "teal-flatbed-smoke-mid.png"
+  ],
+  "GOOGLE_NAV_MARKER_SMOKE_IMAGES:log-truck": [
+   "log-truck-smoke-mid@3x.png",
+   "log-truck-smoke-mid@2x.png",
+   "log-truck-smoke-mid.png"
+  ],
+  "GOOGLE_NAV_MARKER_SMOKE_IMAGES:green-tanker": [
+   "green-tanker-smoke-mid@3x.png",
+   "green-tanker-smoke-mid@2x.png",
+   "green-tanker-smoke-mid.png"
+  ],
+  "GOOGLE_NAV_MARKER_SMOKE_IMAGES:car-hauler": [
+   "car-hauler-smoke-mid@3x.png",
+   "car-hauler-smoke-mid@2x.png",
+   "car-hauler-smoke-mid.png"
+  ],
+  "GOOGLE_NAV_MARKER_SMOKE_IMAGES:purple-bulk": [
+   "purple-bulk-smoke-mid@3x.png",
+   "purple-bulk-smoke-mid@2x.png",
+   "purple-bulk-smoke-mid.png"
+  ],
+  "GOOGLE_NAV_MARKER_SMOKE_IMAGES:blue-doubles": [
+   "blue-doubles-smoke-mid@3x.png",
+   "blue-doubles-smoke-mid@2x.png",
+   "blue-doubles-smoke-mid.png"
+  ],
+  "GOOGLE_NAV_MARKER_SMOKE_IMAGES:volvo-bw": [
+   "volvo-bw-smoke-mid@3x.png",
+   "volvo-bw-smoke-mid@2x.png",
+   "volvo-bw-smoke-mid.png"
+  ],
+  "GOOGLE_NAV_MARKER_SMOKE_IMAGES:pete-livestock": [
+   "pete-livestock-smoke-mid@3x.png",
+   "pete-livestock-smoke-mid@2x.png",
+   "pete-livestock-smoke-mid.png"
+  ],
+  "GOOGLE_NAV_MARKER_SMOKE_IMAGES:pete-grain": [
+   "pete-grain-smoke-mid@3x.png",
+   "pete-grain-smoke-mid@2x.png",
+   "pete-grain-smoke-mid.png"
+  ],
+  "GOOGLE_NAV_MARKER_SMOKE_IMAGES:wrecker": [
+   "wrecker-smoke-mid@3x.png",
+   "wrecker-smoke-mid@2x.png",
+   "wrecker-smoke-mid.png"
+  ],
+  "GOOGLE_NAV_MARKER_CAB_IMAGES:cascadia": [
+   "cascadia-cab-mid@3x.png",
+   "cascadia-cab-mid@2x.png",
+   "cascadia-cab-mid.png"
+  ],
+  "GOOGLE_NAV_MARKER_CAB_IMAGES:volvo-red": [
+   "volvo-red-cab-mid@3x.png",
+   "volvo-red-cab-mid@2x.png",
+   "volvo-red-cab-mid.png"
+  ],
+  "GOOGLE_NAV_MARKER_CAB_IMAGES:teal-flatbed": [
+   "teal-flatbed-cab-mid@3x.png",
+   "teal-flatbed-cab-mid@2x.png",
+   "teal-flatbed-cab-mid.png"
+  ],
+  "GOOGLE_NAV_MARKER_CAB_IMAGES:log-truck": [
+   "log-truck-cab-mid@3x.png",
+   "log-truck-cab-mid@2x.png",
+   "log-truck-cab-mid.png"
+  ],
+  "GOOGLE_NAV_MARKER_CAB_IMAGES:green-tanker": [
+   "green-tanker-cab-mid@3x.png",
+   "green-tanker-cab-mid@2x.png",
+   "green-tanker-cab-mid.png"
+  ],
+  "GOOGLE_NAV_MARKER_CAB_IMAGES:car-hauler": [
+   "car-hauler-cab-mid@3x.png",
+   "car-hauler-cab-mid@2x.png",
+   "car-hauler-cab-mid.png"
+  ],
+  "GOOGLE_NAV_MARKER_CAB_IMAGES:purple-bulk": [
+   "purple-bulk-cab-mid@3x.png",
+   "purple-bulk-cab-mid@2x.png",
+   "purple-bulk-cab-mid.png"
+  ],
+  "GOOGLE_NAV_MARKER_CAB_IMAGES:blue-doubles": [
+   "blue-doubles-cab-mid@3x.png",
+   "blue-doubles-cab-mid@2x.png",
+   "blue-doubles-cab-mid.png"
+  ],
+  "GOOGLE_NAV_MARKER_CAB_IMAGES:volvo-bw": [
+   "volvo-bw-cab-mid@3x.png",
+   "volvo-bw-cab-mid@2x.png",
+   "volvo-bw-cab-mid.png"
+  ],
+  "GOOGLE_NAV_MARKER_CAB_IMAGES:ram-hotshot": [
+   "ram-hotshot-cab-mid@3x.png",
+   "ram-hotshot-cab-mid@2x.png",
+   "ram-hotshot-cab-mid.png"
+  ],
+  "GOOGLE_NAV_MARKER_CAB_IMAGES:pete-livestock": [
+   "pete-livestock-cab-mid@3x.png",
+   "pete-livestock-cab-mid@2x.png",
+   "pete-livestock-cab-mid.png"
+  ],
+  "GOOGLE_NAV_MARKER_CAB_IMAGES:pete-grain": [
+   "pete-grain-cab-mid@3x.png",
+   "pete-grain-cab-mid@2x.png",
+   "pete-grain-cab-mid.png"
+  ],
+  "GOOGLE_NAV_MARKER_CAB_IMAGES:volvo-van": [
+   "volvo-van-cab-mid@3x.png",
+   "volvo-van-cab-mid@2x.png",
+   "volvo-van-cab-mid.png"
+  ],
+  "GOOGLE_NAV_MARKER_TRAILER_IMAGES:cascadia": [
+   "cascadia-trailer-mid@3x.png",
+   "cascadia-trailer-mid@2x.png",
+   "cascadia-trailer-mid.png"
+  ],
+  "GOOGLE_NAV_MARKER_TRAILER_IMAGES:volvo-red": [
+   "volvo-red-trailer-mid@3x.png",
+   "volvo-red-trailer-mid@2x.png",
+   "volvo-red-trailer-mid.png"
+  ],
+  "GOOGLE_NAV_MARKER_TRAILER_IMAGES:teal-flatbed": [
+   "teal-flatbed-trailer-mid@3x.png",
+   "teal-flatbed-trailer-mid@2x.png",
+   "teal-flatbed-trailer-mid.png"
+  ],
+  "GOOGLE_NAV_MARKER_TRAILER_IMAGES:log-truck": [
+   "log-truck-trailer-mid@3x.png",
+   "log-truck-trailer-mid@2x.png",
+   "log-truck-trailer-mid.png"
+  ],
+  "GOOGLE_NAV_MARKER_TRAILER_IMAGES:green-tanker": [
+   "green-tanker-trailer-mid@3x.png",
+   "green-tanker-trailer-mid@2x.png",
+   "green-tanker-trailer-mid.png"
+  ],
+  "GOOGLE_NAV_MARKER_TRAILER_IMAGES:car-hauler": [
+   "car-hauler-trailer-mid@3x.png",
+   "car-hauler-trailer-mid@2x.png",
+   "car-hauler-trailer-mid.png"
+  ],
+  "GOOGLE_NAV_MARKER_TRAILER_IMAGES:purple-bulk": [
+   "purple-bulk-trailer-mid@3x.png",
+   "purple-bulk-trailer-mid@2x.png",
+   "purple-bulk-trailer-mid.png"
+  ],
+  "GOOGLE_NAV_MARKER_TRAILER_IMAGES:blue-doubles": [
+   "blue-doubles-trailer-mid@3x.png",
+   "blue-doubles-trailer-mid@2x.png",
+   "blue-doubles-trailer-mid.png"
+  ],
+  "GOOGLE_NAV_MARKER_TRAILER_IMAGES:volvo-bw": [
+   "volvo-bw-trailer-mid@3x.png",
+   "volvo-bw-trailer-mid@2x.png",
+   "volvo-bw-trailer-mid.png"
+  ],
+  "GOOGLE_NAV_MARKER_TRAILER_IMAGES:ram-hotshot": [
+   "ram-hotshot-trailer-mid@3x.png",
+   "ram-hotshot-trailer-mid@2x.png",
+   "ram-hotshot-trailer-mid.png"
+  ],
+  "GOOGLE_NAV_MARKER_TRAILER_IMAGES:pete-livestock": [
+   "pete-livestock-trailer-mid@3x.png",
+   "pete-livestock-trailer-mid@2x.png",
+   "pete-livestock-trailer-mid.png"
+  ],
+  "GOOGLE_NAV_MARKER_TRAILER_IMAGES:pete-grain": [
+   "pete-grain-trailer-mid@3x.png",
+   "pete-grain-trailer-mid@2x.png",
+   "pete-grain-trailer-mid.png"
+  ],
+  "GOOGLE_NAV_MARKER_TRAILER_IMAGES:volvo-van": [
+   "volvo-van-trailer-mid@3x.png",
+   "volvo-van-trailer-mid@2x.png",
+   "volvo-van-trailer-mid.png"
+  ],
+  "GOOGLE_NAV_MARKER_TRAILER2_IMAGES:blue-doubles": [
+   "blue-doubles-trailer2-mid@3x.png",
+   "blue-doubles-trailer2-mid@2x.png",
+   "blue-doubles-trailer2-mid.png"
+  ],
+  "GOOGLE_NAV_MARKER_CAB_SMOKE_IMAGES:cascadia": [
+   "cascadia-cab-smoke-mid@3x.png",
+   "cascadia-cab-smoke-mid@2x.png",
+   "cascadia-cab-smoke-mid.png"
+  ],
+  "GOOGLE_NAV_MARKER_CAB_SMOKE_IMAGES:volvo-red": [
+   "volvo-red-cab-smoke-mid@3x.png",
+   "volvo-red-cab-smoke-mid@2x.png",
+   "volvo-red-cab-smoke-mid.png"
+  ],
+  "GOOGLE_NAV_MARKER_CAB_SMOKE_IMAGES:teal-flatbed": [
+   "teal-flatbed-cab-smoke-mid@3x.png",
+   "teal-flatbed-cab-smoke-mid@2x.png",
+   "teal-flatbed-cab-smoke-mid.png"
+  ],
+  "GOOGLE_NAV_MARKER_CAB_SMOKE_IMAGES:log-truck": [
+   "log-truck-cab-smoke-mid@3x.png",
+   "log-truck-cab-smoke-mid@2x.png",
+   "log-truck-cab-smoke-mid.png"
+  ],
+  "GOOGLE_NAV_MARKER_CAB_SMOKE_IMAGES:green-tanker": [
+   "green-tanker-cab-smoke-mid@3x.png",
+   "green-tanker-cab-smoke-mid@2x.png",
+   "green-tanker-cab-smoke-mid.png"
+  ],
+  "GOOGLE_NAV_MARKER_CAB_SMOKE_IMAGES:car-hauler": [
+   "car-hauler-cab-smoke-mid@3x.png",
+   "car-hauler-cab-smoke-mid@2x.png",
+   "car-hauler-cab-smoke-mid.png"
+  ],
+  "GOOGLE_NAV_MARKER_CAB_SMOKE_IMAGES:purple-bulk": [
+   "purple-bulk-cab-smoke-mid@3x.png",
+   "purple-bulk-cab-smoke-mid@2x.png",
+   "purple-bulk-cab-smoke-mid.png"
+  ],
+  "GOOGLE_NAV_MARKER_CAB_SMOKE_IMAGES:blue-doubles": [
+   "blue-doubles-cab-smoke-mid@3x.png",
+   "blue-doubles-cab-smoke-mid@2x.png",
+   "blue-doubles-cab-smoke-mid.png"
+  ],
+  "GOOGLE_NAV_MARKER_CAB_SMOKE_IMAGES:volvo-bw": [
+   "volvo-bw-cab-smoke-mid@3x.png",
+   "volvo-bw-cab-smoke-mid@2x.png",
+   "volvo-bw-cab-smoke-mid.png"
+  ],
+  "GOOGLE_NAV_MARKER_CAB_SMOKE_IMAGES:pete-livestock": [
+   "pete-livestock-cab-smoke-mid@3x.png",
+   "pete-livestock-cab-smoke-mid@2x.png",
+   "pete-livestock-cab-smoke-mid.png"
+  ],
+  "GOOGLE_NAV_MARKER_CAB_SMOKE_IMAGES:pete-grain": [
+   "pete-grain-cab-smoke-mid@3x.png",
+   "pete-grain-cab-smoke-mid@2x.png",
+   "pete-grain-cab-smoke-mid.png"
+  ],
+  "GOOGLE_NAV_MARKER_BOBTAIL_IMAGES:cascadia": [
+   "bobtail-cascadia-mid@3x.png",
+   "bobtail-cascadia-mid@2x.png",
+   "bobtail-cascadia-mid.png"
+  ],
+  "GOOGLE_NAV_MARKER_BOBTAIL_IMAGES:volvo-red": [
+   "bobtail-volvo-red-mid@3x.png",
+   "bobtail-volvo-red-mid@2x.png",
+   "bobtail-volvo-red-mid.png"
+  ],
+  "GOOGLE_NAV_MARKER_BOBTAIL_IMAGES:teal-flatbed": [
+   "bobtail-teal-flatbed-mid@3x.png",
+   "bobtail-teal-flatbed-mid@2x.png",
+   "bobtail-teal-flatbed-mid.png"
+  ],
+  "GOOGLE_NAV_MARKER_BOBTAIL_IMAGES:log-truck": [
+   "bobtail-log-truck-mid@3x.png",
+   "bobtail-log-truck-mid@2x.png",
+   "bobtail-log-truck-mid.png"
+  ],
+  "GOOGLE_NAV_MARKER_BOBTAIL_IMAGES:green-tanker": [
+   "bobtail-green-tanker-mid@3x.png",
+   "bobtail-green-tanker-mid@2x.png",
+   "bobtail-green-tanker-mid.png"
+  ],
+  "GOOGLE_NAV_MARKER_BOBTAIL_IMAGES:car-hauler": [
+   "bobtail-car-hauler-mid@3x.png",
+   "bobtail-car-hauler-mid@2x.png",
+   "bobtail-car-hauler-mid.png"
+  ],
+  "GOOGLE_NAV_MARKER_BOBTAIL_IMAGES:purple-bulk": [
+   "bobtail-purple-bulk-mid@3x.png",
+   "bobtail-purple-bulk-mid@2x.png",
+   "bobtail-purple-bulk-mid.png"
+  ],
+  "GOOGLE_NAV_MARKER_BOBTAIL_IMAGES:blue-doubles": [
+   "bobtail-blue-doubles-mid@3x.png",
+   "bobtail-blue-doubles-mid@2x.png",
+   "bobtail-blue-doubles-mid.png"
+  ],
+  "GOOGLE_NAV_MARKER_BOBTAIL_IMAGES:volvo-bw": [
+   "bobtail-volvo-bw-mid@3x.png",
+   "bobtail-volvo-bw-mid@2x.png",
+   "bobtail-volvo-bw-mid.png"
+  ],
+  "GOOGLE_NAV_MARKER_BOBTAIL_IMAGES:ram-hotshot": [
+   "bobtail-ram-hotshot-mid@3x.png",
+   "bobtail-ram-hotshot-mid@2x.png",
+   "bobtail-ram-hotshot-mid.png"
+  ],
+  "GOOGLE_NAV_MARKER_BOBTAIL_IMAGES:pete-livestock": [
+   "bobtail-pete-livestock-mid@3x.png",
+   "bobtail-pete-livestock-mid@2x.png",
+   "bobtail-pete-livestock-mid.png"
+  ],
+  "GOOGLE_NAV_MARKER_BOBTAIL_IMAGES:pete-grain": [
+   "bobtail-pete-grain-mid@3x.png",
+   "bobtail-pete-grain-mid@2x.png",
+   "bobtail-pete-grain-mid.png"
+  ],
+  "GOOGLE_NAV_MARKER_BOBTAIL_IMAGES:volvo-van": [
+   "bobtail-volvo-van-mid@3x.png",
+   "bobtail-volvo-van-mid@2x.png",
+   "bobtail-volvo-van-mid.png"
+  ],
+  "GOOGLE_NAV_MARKER_BOBTAIL_SMOKE_IMAGES:cascadia": [
+   "bobtail-cascadia-smoke-mid@3x.png",
+   "bobtail-cascadia-smoke-mid@2x.png",
+   "bobtail-cascadia-smoke-mid.png"
+  ],
+  "GOOGLE_NAV_MARKER_BOBTAIL_SMOKE_IMAGES:volvo-red": [
+   "bobtail-volvo-red-smoke-mid@3x.png",
+   "bobtail-volvo-red-smoke-mid@2x.png",
+   "bobtail-volvo-red-smoke-mid.png"
+  ],
+  "GOOGLE_NAV_MARKER_BOBTAIL_SMOKE_IMAGES:teal-flatbed": [
+   "bobtail-teal-flatbed-smoke-mid@3x.png",
+   "bobtail-teal-flatbed-smoke-mid@2x.png",
+   "bobtail-teal-flatbed-smoke-mid.png"
+  ],
+  "GOOGLE_NAV_MARKER_BOBTAIL_SMOKE_IMAGES:log-truck": [
+   "bobtail-log-truck-smoke-mid@3x.png",
+   "bobtail-log-truck-smoke-mid@2x.png",
+   "bobtail-log-truck-smoke-mid.png"
+  ],
+  "GOOGLE_NAV_MARKER_BOBTAIL_SMOKE_IMAGES:green-tanker": [
+   "bobtail-green-tanker-smoke-mid@3x.png",
+   "bobtail-green-tanker-smoke-mid@2x.png",
+   "bobtail-green-tanker-smoke-mid.png"
+  ],
+  "GOOGLE_NAV_MARKER_BOBTAIL_SMOKE_IMAGES:car-hauler": [
+   "bobtail-car-hauler-smoke-mid@3x.png",
+   "bobtail-car-hauler-smoke-mid@2x.png",
+   "bobtail-car-hauler-smoke-mid.png"
+  ],
+  "GOOGLE_NAV_MARKER_BOBTAIL_SMOKE_IMAGES:purple-bulk": [
+   "bobtail-purple-bulk-smoke-mid@3x.png",
+   "bobtail-purple-bulk-smoke-mid@2x.png",
+   "bobtail-purple-bulk-smoke-mid.png"
+  ],
+  "GOOGLE_NAV_MARKER_BOBTAIL_SMOKE_IMAGES:blue-doubles": [
+   "bobtail-blue-doubles-smoke-mid@3x.png",
+   "bobtail-blue-doubles-smoke-mid@2x.png",
+   "bobtail-blue-doubles-smoke-mid.png"
+  ],
+  "GOOGLE_NAV_MARKER_BOBTAIL_SMOKE_IMAGES:volvo-bw": [
+   "bobtail-volvo-bw-smoke-mid@3x.png",
+   "bobtail-volvo-bw-smoke-mid@2x.png",
+   "bobtail-volvo-bw-smoke-mid.png"
+  ],
+  "GOOGLE_NAV_MARKER_BOBTAIL_SMOKE_IMAGES:pete-livestock": [
+   "bobtail-pete-livestock-smoke-mid@3x.png",
+   "bobtail-pete-livestock-smoke-mid@2x.png",
+   "bobtail-pete-livestock-smoke-mid.png"
+  ],
+  "GOOGLE_NAV_MARKER_BOBTAIL_SMOKE_IMAGES:pete-grain": [
+   "bobtail-pete-grain-smoke-mid@3x.png",
+   "bobtail-pete-grain-smoke-mid@2x.png",
+   "bobtail-pete-grain-smoke-mid.png"
+  ],
+  "GOOGLE_NAV_MARKER_BOBTAIL_SMOKE_IMAGES:volvo-van": [
+   "bobtail-volvo-van-smoke-mid@3x.png",
+   "bobtail-volvo-van-smoke-mid@2x.png",
+   "bobtail-volvo-van-smoke-mid.png"
+  ]
+ },
+ "skipped": [
+  {
+   "record": "GOOGLE_NAV_MARKER_IMAGES",
+   "key": "pacman",
+   "why": "pac-man: no mid by design"
+  }
+ ]
+}

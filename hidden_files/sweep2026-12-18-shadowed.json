@@ -1,0 +1,8962 @@
+[
+ {
+  "element": "way/225722157",
+  "name": "TA",
+  "brand": "TA",
+  "lat": 26.384707,
+  "lon": -98.144274,
+  "shadowedBy": "ts-osm-n12305226755",
+  "distMi": 0.062,
+  "state": "TX"
+ },
+ {
+  "element": "way/225722296",
+  "name": "Love's Travel Stop",
+  "brand": "Love's",
+  "lat": 26.386525,
+  "lon": -98.140399,
+  "shadowedBy": "ts-osm-n12255351854",
+  "distMi": 0.057,
+  "state": "TX"
+ },
+ {
+  "element": "way/225724070",
+  "name": "Love's Travel Stop",
+  "brand": "Love's",
+  "lat": 28.988808,
+  "lon": -96.625496,
+  "shadowedBy": "ts-osm-n12255396379",
+  "distMi": 0.025,
+  "state": "TX"
+ },
+ {
+  "element": "way/225733959",
+  "name": "Love's Travel Stop",
+  "brand": "Love's",
+  "lat": 28.521145,
+  "lon": -98.184617,
+  "shadowedBy": "ts-osm-n12255374138",
+  "distMi": 0.063,
+  "state": "TX"
+ },
+ {
+  "element": "way/229303315",
+  "name": "TA",
+  "brand": "TA",
+  "lat": 27.688271,
+  "lon": -99.464097,
+  "shadowedBy": "ts-osm-n12307571161",
+  "distMi": 0.009,
+  "state": "TX"
+ },
+ {
+  "element": "way/710744494",
+  "name": "Flying J Travel Center",
+  "brand": "Flying J",
+  "lat": 28.336441,
+  "lon": -98.022997,
+  "shadowedBy": "ts-osm-n12125439257",
+  "distMi": 0.028,
+  "state": "TX"
+ },
+ {
+  "element": "way/1324397128",
+  "name": "Love's Travel Stop",
+  "brand": "Love's",
+  "lat": 26.182467,
+  "lon": -98.067994,
+  "shadowedBy": "ts-osm-n12255386715",
+  "distMi": 0.035,
+  "state": "TX"
+ },
+ {
+  "element": "way/1324398292",
+  "name": "Love's Travel Stop",
+  "brand": "Love's",
+  "lat": 25.954551,
+  "lon": -97.418355,
+  "shadowedBy": "ts-osm-n12255375886",
+  "distMi": 0.029,
+  "state": "TX"
+ },
+ {
+  "element": "way/1325296129",
+  "name": "Love's Travel Stop",
+  "brand": "Love's",
+  "lat": 28.415704,
+  "lon": -99.249308,
+  "shadowedBy": "ts-osm-n12263210291",
+  "distMi": 0.026,
+  "state": "TX"
+ },
+ {
+  "element": "way/1325296531",
+  "name": "Love's Travel Stop",
+  "brand": "Love's",
+  "lat": 27.644133,
+  "lon": -99.555598,
+  "shadowedBy": "ts-osm-n12263123790",
+  "distMi": 0.015,
+  "state": "TX"
+ },
+ {
+  "element": "node/7046583039",
+  "name": "Flying J Travel Center",
+  "brand": "Flying J",
+  "lat": 28.375088,
+  "lon": -80.802309,
+  "shadowedBy": "ts-osm-n7046583040",
+  "distMi": 0.056,
+  "state": "FL"
+ },
+ {
+  "element": "way/223429285",
+  "name": "Flying J Travel Center",
+  "brand": "Flying J",
+  "lat": 27.449333,
+  "lon": -80.397553,
+  "shadowedBy": "ts-osm-w223429286",
+  "distMi": 0.033,
+  "state": "FL"
+ },
+ {
+  "element": "way/223430141",
+  "name": "Pilot Travel Center",
+  "brand": "Pilot",
+  "lat": 27.414231,
+  "lon": -80.400002,
+  "shadowedBy": "ts-osm-n1417709084",
+  "distMi": 0.022,
+  "state": "FL"
+ },
+ {
+  "element": "way/226886445",
+  "name": "TA",
+  "brand": "TA",
+  "lat": 27.637193,
+  "lon": -80.511178,
+  "shadowedBy": "ts-osm-w226886448",
+  "distMi": 0.067,
+  "state": "FL"
+ },
+ {
+  "element": "way/226886623",
+  "name": "TA",
+  "brand": "TA",
+  "lat": 28.875617,
+  "lon": -82.094559,
+  "shadowedBy": "ts-osm-w226886625",
+  "distMi": 0.032,
+  "state": "FL"
+ },
+ {
+  "element": "way/226887665",
+  "name": "Pilot Travel Center",
+  "brand": "Pilot",
+  "lat": 28.873935,
+  "lon": -82.095962,
+  "shadowedBy": "ts-osm-n12103800015",
+  "distMi": 0.053,
+  "state": "FL"
+ },
+ {
+  "element": "way/236421648",
+  "name": "Pilot Travel Center",
+  "brand": "Pilot",
+  "lat": 26.655055,
+  "lon": -81.801579,
+  "shadowedBy": "ts-osm-n12101756291",
+  "distMi": 0.04,
+  "state": "FL"
+ },
+ {
+  "element": "way/236423690",
+  "name": "Pilot Travel Center",
+  "brand": "Pilot",
+  "lat": 28.117759,
+  "lon": -81.638475,
+  "shadowedBy": "ts-osm-n12101799258",
+  "distMi": 0.029,
+  "state": "FL"
+ },
+ {
+  "element": "way/236429504",
+  "name": "Pilot Travel Center",
+  "brand": "Pilot",
+  "lat": 26.893844,
+  "lon": -82.009079,
+  "shadowedBy": "ts-osm-n12101745430",
+  "distMi": 0.012,
+  "state": "FL"
+ },
+ {
+  "element": "way/314203813",
+  "name": "Love's Travel Stop",
+  "brand": "Love's",
+  "lat": 26.712971,
+  "lon": -81.814916,
+  "shadowedBy": "ts-osm-n12260931441",
+  "distMi": 0.038,
+  "state": "FL"
+ },
+ {
+  "element": "way/359243307",
+  "name": "Love's Travel Stop",
+  "brand": "Love's",
+  "lat": 27.445697,
+  "lon": -80.397675,
+  "shadowedBy": "ts-osm-n12260920833",
+  "distMi": 0.029,
+  "state": "FL"
+ },
+ {
+  "element": "way/681551275",
+  "name": "Love's Travel Stop",
+  "brand": "Love's",
+  "lat": 26.835213,
+  "lon": -81.132087,
+  "shadowedBy": "ts-osm-n12260936198",
+  "distMi": 0.013,
+  "state": "FL"
+ },
+ {
+  "element": "way/1126109964",
+  "name": "Pilot Travel Center",
+  "brand": "Pilot",
+  "lat": 27.699566,
+  "lon": -80.901406,
+  "shadowedBy": "ts-osm-n12101716962",
+  "distMi": 0.015,
+  "state": "FL"
+ },
+ {
+  "element": "way/1194619728",
+  "name": "Love's Travel Stop",
+  "brand": "Love's",
+  "lat": 28.666799,
+  "lon": -82.146999,
+  "shadowedBy": "ts-osm-n12261067244",
+  "distMi": 0.05,
+  "state": "FL"
+ },
+ {
+  "element": "way/1236820577",
+  "name": "Love's Travel Stop",
+  "brand": "Love's",
+  "lat": 27.873006,
+  "lon": -81.593126,
+  "shadowedBy": "ts-osm-n12261047752",
+  "distMi": 0.025,
+  "state": "FL"
+ },
+ {
+  "element": "way/1306726640",
+  "name": "Pilot Travel Center",
+  "brand": "Pilot",
+  "lat": 26.667018,
+  "lon": -80.71633,
+  "shadowedBy": "ts-osm-n12101787515",
+  "distMi": 0.019,
+  "state": "FL"
+ },
+ {
+  "element": "way/1306985918",
+  "name": "Flying J Travel Center",
+  "brand": "Flying J",
+  "lat": 28.374403,
+  "lon": -80.802132,
+  "shadowedBy": "ts-osm-n7046583040",
+  "distMi": 0.009,
+  "state": "FL"
+ },
+ {
+  "element": "way/1325271580",
+  "name": "Love's Travel Stop",
+  "brand": "Love's",
+  "lat": 28.667728,
+  "lon": -80.872973,
+  "shadowedBy": "ts-osm-n12262896093",
+  "distMi": 0.029,
+  "state": "FL"
+ },
+ {
+  "element": "way/99625430",
+  "name": "Pilot Travel Center",
+  "brand": "Pilot",
+  "lat": 33.903288,
+  "lon": -116.546561,
+  "shadowedBy": "ts-osm-n2689211989",
+  "distMi": 0.019,
+  "state": "CA"
+ },
+ {
+  "element": "way/133764980",
+  "name": "Flying J Travel Center",
+  "brand": "Flying J",
+  "lat": 33.817959,
+  "lon": -116.403768,
+  "shadowedBy": "ts-osm-n12100196805",
+  "distMi": 0.02,
+  "state": "CA"
+ },
+ {
+  "element": "way/223540173",
+  "name": "Love's Travel Stop",
+  "brand": "Love's",
+  "lat": 33.657346,
+  "lon": -114.241401,
+  "shadowedBy": "ts-osm-n12263080608",
+  "distMi": 0.012,
+  "state": "AZ"
+ },
+ {
+  "element": "way/1306446630",
+  "name": "Pride Travel Center",
+  "brand": "",
+  "lat": 33.627109,
+  "lon": -113.768231,
+  "shadowedBy": "ts-osm-n12099598714",
+  "distMi": 0.06,
+  "state": "AZ"
+ },
+ {
+  "element": "node/12247138903",
+  "name": "Flying J",
+  "brand": "Flying J",
+  "lat": 32.277309,
+  "lon": -90.160603,
+  "shadowedBy": "ts-osm-n12247138902",
+  "distMi": 0.05,
+  "state": "MS"
+ },
+ {
+  "element": "way/219815828",
+  "name": "Petro Stopping Centers",
+  "brand": "Petro",
+  "lat": 30.231598,
+  "lon": -92.462217,
+  "shadowedBy": "ts-osm-n12307607107",
+  "distMi": 0.027,
+  "state": "LA"
+ },
+ {
+  "element": "way/219816644",
+  "name": "Petro Stopping Centers",
+  "brand": "Petro",
+  "lat": 30.477526,
+  "lon": -90.459338,
+  "shadowedBy": "ts-osm-n12312758428",
+  "distMi": 0.073,
+  "state": "LA"
+ },
+ {
+  "element": "way/219822811",
+  "name": "Pilot Travel Center",
+  "brand": "Pilot",
+  "lat": 30.477707,
+  "lon": -90.455951,
+  "shadowedBy": "ts-osm-n12247114364",
+  "distMi": 0.012,
+  "state": "LA"
+ },
+ {
+  "element": "way/219823640",
+  "name": "Petro Stopping Centers",
+  "brand": "Petro",
+  "lat": 32.445096,
+  "lon": -93.902439,
+  "shadowedBy": "ts-osm-n12307587898",
+  "distMi": 0.078,
+  "state": "LA"
+ },
+ {
+  "element": "way/220034456",
+  "name": "Petro Stopping Centers",
+  "brand": "Petro",
+  "lat": 32.279515,
+  "lon": -90.19802,
+  "shadowedBy": "ts-osm-n12307508861",
+  "distMi": 0.034,
+  "state": "MS"
+ },
+ {
+  "element": "way/220036049",
+  "name": "Pilot Travel Center",
+  "brand": "Pilot",
+  "lat": 32.273325,
+  "lon": -90.19182,
+  "shadowedBy": "ts-osm-n12108503967",
+  "distMi": 0.013,
+  "state": "MS"
+ },
+ {
+  "element": "way/225869900",
+  "name": "Love's Travel Stop",
+  "brand": "Love's",
+  "lat": 30.25337,
+  "lon": -93.012106,
+  "shadowedBy": "ts-osm-n12260669571",
+  "distMi": 0.034,
+  "state": "LA"
+ },
+ {
+  "element": "way/225870591",
+  "name": "Love's Travel Stop",
+  "brand": "Love's",
+  "lat": 30.445497,
+  "lon": -91.242509,
+  "shadowedBy": "ts-osm-n12262992972",
+  "distMi": 0.011,
+  "state": "LA"
+ },
+ {
+  "element": "way/225871866",
+  "name": "Love's Travel Stop",
+  "brand": "Love's",
+  "lat": 32.279658,
+  "lon": -90.154413,
+  "shadowedBy": "ts-osm-w1324848871",
+  "distMi": 0.036,
+  "state": "MS"
+ },
+ {
+  "element": "way/225871953",
+  "name": "Flying J Travel Center",
+  "brand": "Flying J",
+  "lat": 32.27675,
+  "lon": -90.159956,
+  "shadowedBy": "ts-osm-n12247138902",
+  "distMi": 0.03,
+  "state": "MS"
+ },
+ {
+  "element": "way/229559675",
+  "name": "TA",
+  "brand": "TA",
+  "lat": 30.252029,
+  "lon": -92.03849,
+  "shadowedBy": "ts-osm-n12303051015",
+  "distMi": 0.05,
+  "state": "LA"
+ },
+ {
+  "element": "way/229561070",
+  "name": "TA",
+  "brand": "TA",
+  "lat": 30.286717,
+  "lon": -89.750455,
+  "shadowedBy": "ts-osm-n12307318830",
+  "distMi": 0.005,
+  "state": "LA"
+ },
+ {
+  "element": "way/236753597",
+  "name": "Pilot Travel Center",
+  "brand": "Pilot",
+  "lat": 33.485016,
+  "lon": -89.770112,
+  "shadowedBy": "ts-osm-n10879170523",
+  "distMi": 0.016,
+  "state": "MS"
+ },
+ {
+  "element": "way/264706874",
+  "name": "Pilot Travel Center",
+  "brand": "Pilot",
+  "lat": 30.294322,
+  "lon": -91.913788,
+  "shadowedBy": "ts-osm-n12247101271",
+  "distMi": 0.014,
+  "state": "LA"
+ },
+ {
+  "element": "way/264709344",
+  "name": "TA Express",
+  "brand": "TA",
+  "lat": 30.085301,
+  "lon": -90.44426,
+  "shadowedBy": "ts-osm-n12323104007",
+  "distMi": 0.021,
+  "state": "LA"
+ },
+ {
+  "element": "way/264710166",
+  "name": "Pilot Travel Center",
+  "brand": "Pilot",
+  "lat": 32.508477,
+  "lon": -92.193382,
+  "shadowedBy": "ts-osm-n12247130145",
+  "distMi": 0.032,
+  "state": "LA"
+ },
+ {
+  "element": "way/264993126",
+  "name": "Love's Travel Stop",
+  "brand": "Love's",
+  "lat": 33.463346,
+  "lon": -94.204716,
+  "shadowedBy": "ts-osm-n12250906517",
+  "distMi": 0.046,
+  "state": "TX"
+ },
+ {
+  "element": "way/265727452",
+  "name": "Pilot Travel Center",
+  "brand": "Pilot",
+  "lat": 30.111884,
+  "lon": -93.822091,
+  "shadowedBy": "ts-osm-n12246076169",
+  "distMi": 0.04,
+  "state": "TX"
+ },
+ {
+  "element": "way/408891756",
+  "name": "Love's Travel Stop",
+  "brand": "Love's",
+  "lat": 30.251614,
+  "lon": -92.195251,
+  "shadowedBy": "ts-osm-n12262994851",
+  "distMi": 0.016,
+  "state": "LA"
+ },
+ {
+  "element": "way/735383051",
+  "name": "TA Express",
+  "brand": "TA",
+  "lat": 32.43107,
+  "lon": -94.864518,
+  "shadowedBy": "ts-osm-w434707376",
+  "distMi": 0.029,
+  "state": "TX"
+ },
+ {
+  "element": "way/999863821",
+  "name": "Chevron",
+  "brand": "Chevron",
+  "lat": 29.828957,
+  "lon": -94.804217,
+  "shadowedBy": "ts-osm-n12670619666",
+  "distMi": 0.134,
+  "state": "TX"
+ },
+ {
+  "element": "way/1040075162",
+  "name": "Love's Travel Stop",
+  "brand": "Love's",
+  "lat": 30.846056,
+  "lon": -89.497743,
+  "shadowedBy": "ts-osm-w1040078566",
+  "distMi": 0.044,
+  "state": "MS"
+ },
+ {
+  "element": "way/1090852948",
+  "name": "Love's Travel Stop",
+  "brand": "Love's",
+  "lat": 31.875523,
+  "lon": -89.755582,
+  "shadowedBy": "ts-osm-n12262991006",
+  "distMi": 0.004,
+  "state": "MS"
+ },
+ {
+  "element": "way/1109147270",
+  "name": "Love's Travel Stop",
+  "brand": "Love's",
+  "lat": 33.456931,
+  "lon": -90.630702,
+  "shadowedBy": "ts-osm-n12259436939",
+  "distMi": 0.03,
+  "state": "MS"
+ },
+ {
+  "element": "way/1163017114",
+  "name": "Love's Travel Stop",
+  "brand": "Love's",
+  "lat": 30.418705,
+  "lon": -89.189407,
+  "shadowedBy": "ts-osm-n12262911882",
+  "distMi": 0.008,
+  "state": "MS"
+ },
+ {
+  "element": "way/1164809193",
+  "name": "Love's Travel Stop",
+  "brand": "Love's",
+  "lat": 32.321615,
+  "lon": -89.344186,
+  "shadowedBy": "ts-osm-n12262964872",
+  "distMi": 0.019,
+  "state": "MS"
+ },
+ {
+  "element": "way/1182384318",
+  "name": "Love's Travel Stop",
+  "brand": "Love's",
+  "lat": 30.173495,
+  "lon": -93.588439,
+  "shadowedBy": "ts-osm-n12260674721",
+  "distMi": 0.034,
+  "state": "LA"
+ },
+ {
+  "element": "way/1241283064",
+  "name": "La1 Truck Stop",
+  "brand": "",
+  "lat": 30.422996,
+  "lon": -91.216469,
+  "shadowedBy": "ts-osm-n12680847295",
+  "distMi": 0.037,
+  "state": "LA"
+ },
+ {
+  "element": "way/1259026941",
+  "name": "Love's Travel Stop",
+  "brand": "Love's",
+  "lat": 29.989316,
+  "lon": -94.211591,
+  "shadowedBy": "ts-osm-n12262987831",
+  "distMi": 0.045,
+  "state": "TX"
+ },
+ {
+  "element": "way/1323498519",
+  "name": "Pilot Travel Center",
+  "brand": "Pilot",
+  "lat": 30.781504,
+  "lon": -92.187061,
+  "shadowedBy": "ts-osm-n12247130115",
+  "distMi": 0.009,
+  "state": "LA"
+ },
+ {
+  "element": "way/1323499615",
+  "name": "Pilot Travel Center",
+  "brand": "Pilot",
+  "lat": 30.451762,
+  "lon": -90.957511,
+  "shadowedBy": "ts-osm-n12247143993",
+  "distMi": 0.014,
+  "state": "LA"
+ },
+ {
+  "element": "way/1323907089",
+  "name": "Love's",
+  "brand": "Love's",
+  "lat": 33.462916,
+  "lon": -94.20427,
+  "shadowedBy": "ts-osm-n12250906517",
+  "distMi": 0.046,
+  "state": "TX"
+ },
+ {
+  "element": "way/1323907092",
+  "name": "Love's",
+  "brand": "Love's",
+  "lat": 33.463517,
+  "lon": -94.203913,
+  "shadowedBy": "ts-osm-n12250906517",
+  "distMi": 0.002,
+  "state": "TX"
+ },
+ {
+  "element": "way/1324216898",
+  "name": "Love's Travel Stop",
+  "brand": "Love's",
+  "lat": 31.412027,
+  "lon": -94.718593,
+  "shadowedBy": "ts-osm-n12253807214",
+  "distMi": 0.026,
+  "state": "TX"
+ },
+ {
+  "element": "way/1324217155",
+  "name": "Love's Travel Stop",
+  "brand": "Love's",
+  "lat": 31.328237,
+  "lon": -94.689929,
+  "shadowedBy": "ts-osm-n12253790621",
+  "distMi": 0.003,
+  "state": "TX"
+ },
+ {
+  "element": "way/1324952159",
+  "name": "Love's Travel Stop",
+  "brand": "Love's",
+  "lat": 32.06416,
+  "lon": -93.567731,
+  "shadowedBy": "ts-osm-n12260669744",
+  "distMi": 0.041,
+  "state": "LA"
+ },
+ {
+  "element": "way/1325282421",
+  "name": "Love's Travel Stop",
+  "brand": "Love's",
+  "lat": 30.546976,
+  "lon": -91.963698,
+  "shadowedBy": "ts-osm-n12262994810",
+  "distMi": 0.012,
+  "state": "LA"
+ },
+ {
+  "element": "way/1329740737",
+  "name": "TA",
+  "brand": "TA",
+  "lat": 31.651167,
+  "lon": -94.679454,
+  "shadowedBy": "ts-osm-w1064903525",
+  "distMi": 0.025,
+  "state": "TX"
+ },
+ {
+  "element": "way/1330049331",
+  "name": "TA",
+  "brand": "TA",
+  "lat": 29.777168,
+  "lon": -94.91193,
+  "shadowedBy": "ts-osm-n12305717292",
+  "distMi": 0.024,
+  "state": "TX"
+ },
+ {
+  "element": "way/1330221409",
+  "name": "QuikTrip",
+  "brand": "QuikTrip",
+  "lat": 32.444099,
+  "lon": -93.899071,
+  "shadowedBy": "ts-osm-w1238291016",
+  "distMi": 0.016,
+  "state": "LA"
+ },
+ {
+  "element": "way/1330741721",
+  "name": "TA",
+  "brand": "TA",
+  "lat": 32.571862,
+  "lon": -93.201885,
+  "shadowedBy": "ts-osm-n12312744691",
+  "distMi": 0.07,
+  "state": "LA"
+ },
+ {
+  "element": "way/1331889146",
+  "name": "TA Express",
+  "brand": "TA",
+  "lat": 29.97302,
+  "lon": -90.299478,
+  "shadowedBy": "ts-osm-n12323132319",
+  "distMi": 0.003,
+  "state": "LA"
+ },
+ {
+  "element": "way/1331897427",
+  "name": "TA Express",
+  "brand": "TA",
+  "lat": 32.129337,
+  "lon": -94.33332,
+  "shadowedBy": "ts-osm-n12323166783",
+  "distMi": 0.033,
+  "state": "TX"
+ },
+ {
+  "element": "way/1365973701",
+  "name": "Love's Travel Stop",
+  "brand": "Love's",
+  "lat": 30.477656,
+  "lon": -92.074104,
+  "shadowedBy": "ts-osm-n12649820767",
+  "distMi": 0.027,
+  "state": "LA"
+ },
+ {
+  "element": "way/1392529896",
+  "name": "Made To Go Truck Stop",
+  "brand": "",
+  "lat": 30.552744,
+  "lon": -91.196487,
+  "shadowedBy": "ts-osm-n12680852006",
+  "distMi": 0.015,
+  "state": "LA"
+ },
+ {
+  "element": "way/1415390821",
+  "name": "QuikTrip",
+  "brand": "QuikTrip",
+  "lat": 32.531892,
+  "lon": -93.674392,
+  "shadowedBy": "ts-osm-n13006320477",
+  "distMi": 0.019,
+  "state": "LA"
+ },
+ {
+  "element": "way/1415398772",
+  "name": "QuikTrip",
+  "brand": "QuikTrip",
+  "lat": 30.421022,
+  "lon": -89.135152,
+  "shadowedBy": "ts-osm-n13006512582",
+  "distMi": 0.017,
+  "state": "MS"
+ },
+ {
+  "element": "way/34847486",
+  "name": "QuikTrip",
+  "brand": "QuikTrip",
+  "lat": 33.610933,
+  "lon": -84.29884,
+  "shadowedBy": "ts-osm-n13005851578",
+  "distMi": 0.036,
+  "state": "GA"
+ },
+ {
+  "element": "way/218492787",
+  "name": "Petro Stopping Centers",
+  "brand": "Petro",
+  "lat": 33.280548,
+  "lon": -87.090745,
+  "shadowedBy": "ts-osm-n12323067585",
+  "distMi": 0.077,
+  "state": "AL"
+ },
+ {
+  "element": "way/219842528",
+  "name": "Pilot Travel Center",
+  "brand": "Pilot",
+  "lat": 33.20971,
+  "lon": -84.055847,
+  "shadowedBy": "ts-osm-w219842527",
+  "distMi": 0.051,
+  "state": "GA"
+ },
+ {
+  "element": "way/219843497",
+  "name": "TA",
+  "brand": "TA",
+  "lat": 33.206145,
+  "lon": -84.058699,
+  "shadowedBy": "ts-osm-w219843498",
+  "distMi": 0.063,
+  "state": "GA"
+ },
+ {
+  "element": "way/219843904",
+  "name": "Flying J Travel Center",
+  "brand": "Flying J",
+  "lat": 33.207766,
+  "lon": -84.064872,
+  "shadowedBy": "ts-osm-n12103901924",
+  "distMi": 0.054,
+  "state": "GA"
+ },
+ {
+  "element": "way/220385119",
+  "name": "Love's Travel Stop",
+  "brand": "Love's",
+  "lat": 31.420394,
+  "lon": -87.007313,
+  "shadowedBy": "ts-osm-w220385117",
+  "distMi": 0.037,
+  "state": "AL"
+ },
+ {
+  "element": "way/220390606",
+  "name": "Love's Travel Stop",
+  "brand": "Love's",
+  "lat": 30.65394,
+  "lon": -87.759539,
+  "shadowedBy": "ts-osm-n12262900552",
+  "distMi": 0.008,
+  "state": "AL"
+ },
+ {
+  "element": "way/220530875",
+  "name": "Pilot Travel Center",
+  "brand": "Pilot",
+  "lat": 33.685299,
+  "lon": -84.312732,
+  "shadowedBy": "ts-osm-n12105226778",
+  "distMi": 0.032,
+  "state": "GA"
+ },
+ {
+  "element": "way/221378544",
+  "name": "Pilot Travel Center",
+  "brand": "Pilot",
+  "lat": 33.718712,
+  "lon": -85.030063,
+  "shadowedBy": "ts-osm-n12103905404",
+  "distMi": 0.045,
+  "state": "GA"
+ },
+ {
+  "element": "way/225050450",
+  "name": "Love's Travel Stop",
+  "brand": "Love's",
+  "lat": 33.158665,
+  "lon": -84.871353,
+  "shadowedBy": "ts-osm-w225050447",
+  "distMi": 0.03,
+  "state": "GA"
+ },
+ {
+  "element": "way/225873121",
+  "name": "Love's Travel Stop",
+  "brand": "Love's",
+  "lat": 32.411664,
+  "lon": -88.505527,
+  "shadowedBy": "ts-osm-w225873120",
+  "distMi": 0.025,
+  "state": "MS"
+ },
+ {
+  "element": "way/226614213",
+  "name": "TA",
+  "brand": "TA",
+  "lat": 30.498598,
+  "lon": -88.33353,
+  "shadowedBy": "ts-osm-n12305980202",
+  "distMi": 0.037,
+  "state": "AL"
+ },
+ {
+  "element": "way/226931009",
+  "name": "TA",
+  "brand": "TA",
+  "lat": 33.55153,
+  "lon": -83.475257,
+  "shadowedBy": "ts-osm-n12305510963",
+  "distMi": 0.062,
+  "state": "GA"
+ },
+ {
+  "element": "way/226931348",
+  "name": "Pilot Travel Center",
+  "brand": "Pilot",
+  "lat": 33.56027,
+  "lon": -83.479441,
+  "shadowedBy": "ts-osm-w226931350",
+  "distMi": 0.011,
+  "state": "GA"
+ },
+ {
+  "element": "way/230484018",
+  "name": "Flying J Travel Center",
+  "brand": "Flying J",
+  "lat": 31.191844,
+  "lon": -85.39989,
+  "shadowedBy": "ts-osm-n12196885442",
+  "distMi": 0.017,
+  "state": "AL"
+ },
+ {
+  "element": "way/230484835",
+  "name": "Flying J Travel Center",
+  "brand": "Flying J",
+  "lat": 33.321463,
+  "lon": -87.047446,
+  "shadowedBy": "ts-osm-n12196886778",
+  "distMi": 0.055,
+  "state": "AL"
+ },
+ {
+  "element": "way/230485298",
+  "name": "Flying J Travel Center",
+  "brand": "Flying J",
+  "lat": 32.193986,
+  "lon": -86.420122,
+  "shadowedBy": "ts-osm-n12196913315",
+  "distMi": 0.044,
+  "state": "AL"
+ },
+ {
+  "element": "way/230493428",
+  "name": "Flying J Travel Center",
+  "brand": "Flying J",
+  "lat": 33.546721,
+  "lon": -83.077459,
+  "shadowedBy": "ts-osm-w230493427",
+  "distMi": 0.042,
+  "state": "GA"
+ },
+ {
+  "element": "way/236470824",
+  "name": "Pilot Travel Center",
+  "brand": "Pilot",
+  "lat": 31.581153,
+  "lon": -84.085685,
+  "shadowedBy": "ts-osm-n12105262405",
+  "distMi": 0.019,
+  "state": "GA"
+ },
+ {
+  "element": "way/236741010",
+  "name": "Pilot Travel Center",
+  "brand": "Pilot",
+  "lat": 33.593124,
+  "lon": -86.159443,
+  "shadowedBy": "ts-osm-n12196893862",
+  "distMi": 0.011,
+  "state": "AL"
+ },
+ {
+  "element": "way/291658742",
+  "name": "Love's Travel Stop",
+  "brand": "Love's",
+  "lat": 33.575948,
+  "lon": -86.478705,
+  "shadowedBy": "ts-osm-n12262920497",
+  "distMi": 0.02,
+  "state": "AL"
+ },
+ {
+  "element": "way/318167707",
+  "name": "Love's Travel Stop",
+  "brand": "Love's",
+  "lat": 32.84533,
+  "lon": -86.591901,
+  "shadowedBy": "ts-osm-w220383384",
+  "distMi": 0.003,
+  "state": "AL"
+ },
+ {
+  "element": "way/358962070",
+  "name": "Love's Travel Stop",
+  "brand": "Love's",
+  "lat": 32.404321,
+  "lon": -85.957174,
+  "shadowedBy": "ts-osm-n12262930827",
+  "distMi": 0.03,
+  "state": "AL"
+ },
+ {
+  "element": "way/755951080",
+  "name": "Adel Truck Plaza",
+  "brand": "",
+  "lat": 31.137813,
+  "lon": -83.443834,
+  "shadowedBy": "ts-osm-w1037062453",
+  "distMi": 0.079,
+  "state": "GA"
+ },
+ {
+  "element": "way/1017057682",
+  "name": "Love's Travel Stop",
+  "brand": "Love's",
+  "lat": 31.415235,
+  "lon": -83.502677,
+  "shadowedBy": "ts-osm-w225050955",
+  "distMi": 0.018,
+  "state": "GA"
+ },
+ {
+  "element": "way/1074933845",
+  "name": "JP Travel Center",
+  "brand": "",
+  "lat": 33.259572,
+  "lon": -84.096642,
+  "shadowedBy": "ts-osm-n12512238914",
+  "distMi": 0.003,
+  "state": "GA"
+ },
+ {
+  "element": "way/1079033822",
+  "name": "Mr. Fuel Travel Center",
+  "brand": "Mr. Fuel",
+  "lat": 32.343857,
+  "lon": -88.798562,
+  "shadowedBy": "ts-osm-n12098464807",
+  "distMi": 0.063,
+  "state": "MS"
+ },
+ {
+  "element": "way/1095104635",
+  "name": "Love's Travel Stop",
+  "brand": "Love's",
+  "lat": 33.56169,
+  "lon": -83.495429,
+  "shadowedBy": "ts-osm-w1071762771",
+  "distMi": 0.042,
+  "state": "GA"
+ },
+ {
+  "element": "way/1258801510",
+  "name": "Love's Travel Stop",
+  "brand": "Love's",
+  "lat": 30.923461,
+  "lon": -88.514342,
+  "shadowedBy": "ts-osm-n12649854617",
+  "distMi": 0.025,
+  "state": "MS"
+ },
+ {
+  "element": "way/1273545382",
+  "name": "QuikTrip",
+  "brand": "QuikTrip",
+  "lat": 32.715939,
+  "lon": -83.724448,
+  "shadowedBy": "ts-osm-n13006722790",
+  "distMi": 0.019,
+  "state": "GA"
+ },
+ {
+  "element": "way/1290269397",
+  "name": "Love's Travel Stop",
+  "brand": "Love's",
+  "lat": 30.741139,
+  "lon": -88.111137,
+  "shadowedBy": "ts-osm-n12262895145",
+  "distMi": 0.031,
+  "state": "AL"
+ },
+ {
+  "element": "way/1306985668",
+  "name": "Pilot Travel Center",
+  "brand": "Pilot",
+  "lat": 33.721155,
+  "lon": -84.903882,
+  "shadowedBy": "ts-osm-n12103854307",
+  "distMi": 0.038,
+  "state": "GA"
+ },
+ {
+  "element": "way/1307520865",
+  "name": "Pilot Travel Center",
+  "brand": "Pilot",
+  "lat": 30.438325,
+  "lon": -88.529253,
+  "shadowedBy": "ts-osm-n12108498420",
+  "distMi": 0.008,
+  "state": "MS"
+ },
+ {
+  "element": "way/1311861335",
+  "name": "Pilot Travel Center",
+  "brand": "Pilot",
+  "lat": 30.559172,
+  "lon": -88.205325,
+  "shadowedBy": "ts-osm-n12142898721",
+  "distMi": 0.017,
+  "state": "AL"
+ },
+ {
+  "element": "way/1317873769",
+  "name": "Pilot Travel Center",
+  "brand": "Pilot",
+  "lat": 33.593432,
+  "lon": -86.121279,
+  "shadowedBy": "ts-osm-n12196924024",
+  "distMi": 0.005,
+  "state": "AL"
+ },
+ {
+  "element": "way/1323594164",
+  "name": "Love's Travel Stop",
+  "brand": "Love's",
+  "lat": 33.583757,
+  "lon": -88.657546,
+  "shadowedBy": "ts-osm-n12247974196",
+  "distMi": 0.049,
+  "state": "MS"
+ },
+ {
+  "element": "way/1323594357",
+  "name": "Love's Travel Stop",
+  "brand": "Love's",
+  "lat": 33.5186,
+  "lon": -88.376942,
+  "shadowedBy": "ts-osm-n12248084961",
+  "distMi": 0.012,
+  "state": "MS"
+ },
+ {
+  "element": "way/1325272648",
+  "name": "Love's Travel Stop",
+  "brand": "Love's",
+  "lat": 30.575104,
+  "lon": -87.030281,
+  "shadowedBy": "ts-osm-n12262902178",
+  "distMi": 0.035,
+  "state": "FL"
+ },
+ {
+  "element": "way/1325276839",
+  "name": "Love's Travel Stop",
+  "brand": "Love's",
+  "lat": 32.8784,
+  "lon": -85.147948,
+  "shadowedBy": "ts-osm-n12262931667",
+  "distMi": 0.016,
+  "state": "GA"
+ },
+ {
+  "element": "way/1325279612",
+  "name": "Love's Travel Stop",
+  "brand": "Love's",
+  "lat": 32.866303,
+  "lon": -87.92285,
+  "shadowedBy": "ts-osm-n12262956067",
+  "distMi": 0.017,
+  "state": "AL"
+ },
+ {
+  "element": "way/1330191609",
+  "name": "TA Express",
+  "brand": "TA",
+  "lat": 32.928534,
+  "lon": -85.114469,
+  "shadowedBy": "ts-osm-w1178242776",
+  "distMi": 0.01,
+  "state": "GA"
+ },
+ {
+  "element": "way/1415269565",
+  "name": "QuikTrip",
+  "brand": "QuikTrip",
+  "lat": 30.845419,
+  "lon": -83.333792,
+  "shadowedBy": "ts-osm-n13005257653",
+  "distMi": 0.014,
+  "state": "GA"
+ },
+ {
+  "element": "way/1415389194",
+  "name": "QuikTrip",
+  "brand": "QuikTrip",
+  "lat": 33.730728,
+  "lon": -84.574856,
+  "shadowedBy": "ts-osm-n13006356802",
+  "distMi": 0.009,
+  "state": "GA"
+ },
+ {
+  "element": "way/1415394667",
+  "name": "QuikTrip",
+  "brand": "QuikTrip",
+  "lat": 33.028557,
+  "lon": -83.914532,
+  "shadowedBy": "ts-osm-n13006408251",
+  "distMi": 0.011,
+  "state": "GA"
+ },
+ {
+  "element": "way/1415401966",
+  "name": "QuikTrip",
+  "brand": "QuikTrip",
+  "lat": 33.901998,
+  "lon": -84.245444,
+  "shadowedBy": "ts-osm-n9234651871",
+  "distMi": 0.015,
+  "state": "GA"
+ },
+ {
+  "element": "way/1488763077",
+  "name": "Love's Travel Stop",
+  "brand": "Love's",
+  "lat": 30.773687,
+  "lon": -83.298487,
+  "shadowedBy": "ts-osm-n13005257664",
+  "distMi": 0.009,
+  "state": "GA"
+ },
+ {
+  "element": "relation/17761413",
+  "name": "Pilot Travel Center",
+  "brand": "Pilot",
+  "lat": 30.87279,
+  "lon": -88.046524,
+  "shadowedBy": "ts-osm-n12165981117",
+  "distMi": 0.019,
+  "state": "AL"
+ },
+ {
+  "element": "node/13475488534",
+  "name": "Love's Travel Stop",
+  "brand": "Love's",
+  "lat": 32.773651,
+  "lon": -111.620072,
+  "shadowedBy": "ts-osm-n12305517139",
+  "distMi": 0.15,
+  "state": "AZ"
+ },
+ {
+  "element": "way/218547469",
+  "name": "Petro Stopping Centers",
+  "brand": "Petro",
+  "lat": 32.812152,
+  "lon": -111.668824,
+  "shadowedBy": "ts-osm-n12297548599",
+  "distMi": 0.028,
+  "state": "AZ"
+ },
+ {
+  "element": "way/218547754",
+  "name": "Love's Travel Stop",
+  "brand": "Love's",
+  "lat": 32.807148,
+  "lon": -111.672688,
+  "shadowedBy": "ts-osm-n12256400370",
+  "distMi": 0.052,
+  "state": "AZ"
+ },
+ {
+  "element": "way/220148182",
+  "name": "Petro Stopping Centers",
+  "brand": "Petro",
+  "lat": 32.238579,
+  "lon": -107.992307,
+  "shadowedBy": "ts-osm-n12312746975",
+  "distMi": 0.069,
+  "state": "NM"
+ },
+ {
+  "element": "way/223417575",
+  "name": "TA",
+  "brand": "TA",
+  "lat": 32.772905,
+  "lon": -111.617232,
+  "shadowedBy": "ts-osm-n12305517139",
+  "distMi": 0.044,
+  "state": "AZ"
+ },
+ {
+  "element": "way/223538480",
+  "name": "Love's Travel Stop",
+  "brand": "Love's",
+  "lat": 33.279356,
+  "lon": -111.962283,
+  "shadowedBy": "ts-osm-n12256366613",
+  "distMi": 0.016,
+  "state": "AZ"
+ },
+ {
+  "element": "way/223538943",
+  "name": "Love's Travel Stop",
+  "brand": "Love's",
+  "lat": 32.944358,
+  "lon": -112.733605,
+  "shadowedBy": "ts-osm-n12256378308",
+  "distMi": 0.023,
+  "state": "AZ"
+ },
+ {
+  "element": "way/226825427",
+  "name": "TA",
+  "brand": "TA",
+  "lat": 32.269008,
+  "lon": -109.848377,
+  "shadowedBy": "ts-osm-n12307673143",
+  "distMi": 0.046,
+  "state": "AZ"
+ },
+ {
+  "element": "way/226827512",
+  "name": "Pilot",
+  "brand": "Pilot",
+  "lat": 31.431263,
+  "lon": -110.962188,
+  "shadowedBy": "ts-osm-n12234395737",
+  "distMi": 0.002,
+  "state": "AZ"
+ },
+ {
+  "element": "way/226827513",
+  "name": "Pilot Travel Center",
+  "brand": "Pilot",
+  "lat": 31.431282,
+  "lon": -110.962185,
+  "shadowedBy": "ts-osm-n12234395737",
+  "distMi": 0.003,
+  "state": "AZ"
+ },
+ {
+  "element": "way/226827514",
+  "name": "Pilot",
+  "brand": "Pilot",
+  "lat": 31.430536,
+  "lon": -110.961984,
+  "shadowedBy": "ts-osm-n12234395737",
+  "distMi": 0.05,
+  "state": "AZ"
+ },
+ {
+  "element": "way/231124847",
+  "name": "Pilot Travel Center",
+  "brand": "Pilot",
+  "lat": 32.342175,
+  "lon": -108.68151,
+  "shadowedBy": "ts-osm-w231124848",
+  "distMi": 0.007,
+  "state": "NM"
+ },
+ {
+  "element": "way/355240655",
+  "name": "QuikTrip",
+  "brand": "QuikTrip",
+  "lat": 33.45268,
+  "lon": -112.221791,
+  "shadowedBy": "ts-osm-n13006338131",
+  "distMi": 0.018,
+  "state": "AZ"
+ },
+ {
+  "element": "way/914292981",
+  "name": "QuikTrip",
+  "brand": "QuikTrip",
+  "lat": 33.437859,
+  "lon": -112.188806,
+  "shadowedBy": "ts-osm-n13006637131",
+  "distMi": 0.019,
+  "state": "AZ"
+ },
+ {
+  "element": "way/1306322635",
+  "name": "Xpress Fuel Travel Center",
+  "brand": "",
+  "lat": 32.779377,
+  "lon": -111.618126,
+  "shadowedBy": "ts-osm-n12098465516",
+  "distMi": 0.039,
+  "state": "AZ"
+ },
+ {
+  "element": "way/1306433975",
+  "name": "Pride Travel Center",
+  "brand": "",
+  "lat": 32.812605,
+  "lon": -111.671991,
+  "shadowedBy": "ts-osm-n12099510006",
+  "distMi": 0.049,
+  "state": "AZ"
+ },
+ {
+  "element": "way/1307524346",
+  "name": "Pilot Travel Center",
+  "brand": "Pilot",
+  "lat": 33.414744,
+  "lon": -111.996075,
+  "shadowedBy": "ts-osm-n12108513407",
+  "distMi": 0.034,
+  "state": "AZ"
+ },
+ {
+  "element": "way/1322072228",
+  "name": "Pilot Travel Center",
+  "brand": "Pilot",
+  "lat": 32.125477,
+  "lon": -110.873428,
+  "shadowedBy": "ts-osm-n12234391042",
+  "distMi": 0.021,
+  "state": "AZ"
+ },
+ {
+  "element": "way/1325286653",
+  "name": "Love's",
+  "brand": "Love's",
+  "lat": 31.428718,
+  "lon": -110.962779,
+  "shadowedBy": "ts-osm-n12263073707",
+  "distMi": 0.038,
+  "state": "AZ"
+ },
+ {
+  "element": "way/1325286656",
+  "name": "Love's Travel Stop",
+  "brand": "Love's",
+  "lat": 31.428146,
+  "lon": -110.962641,
+  "shadowedBy": "ts-osm-n12263073707",
+  "distMi": 0.008,
+  "state": "AZ"
+ },
+ {
+  "element": "way/1330225805",
+  "name": "Shell",
+  "brand": "Shell",
+  "lat": 32.268371,
+  "lon": -109.848144,
+  "shadowedBy": "ts-osm-n12307673143",
+  "distMi": 0.001,
+  "state": "AZ"
+ },
+ {
+  "element": "node/11203970627",
+  "name": "Road Ranger",
+  "brand": "Road Ranger",
+  "lat": 31.788194,
+  "lon": -102.478623,
+  "shadowedBy": "ts-osm-n12287600505",
+  "distMi": 0.055,
+  "state": "TX"
+ },
+ {
+  "element": "way/220371105",
+  "name": "Love's Travel Stop",
+  "brand": "Love's",
+  "lat": 31.659374,
+  "lon": -106.237314,
+  "shadowedBy": "ts-osm-n12262992992",
+  "distMi": 0.035,
+  "state": "TX"
+ },
+ {
+  "element": "way/220375980",
+  "name": "Flying J Travel Center",
+  "brand": "Flying J",
+  "lat": 31.662122,
+  "lon": -106.238787,
+  "shadowedBy": "ts-osm-n12234396498",
+  "distMi": 0.025,
+  "state": "TX"
+ },
+ {
+  "element": "way/220376499",
+  "name": "Petro Stopping Centers",
+  "brand": "Petro",
+  "lat": 31.660404,
+  "lon": -106.243164,
+  "shadowedBy": "ts-osm-n12302807042",
+  "distMi": 0.049,
+  "state": "TX"
+ },
+ {
+  "element": "way/226933934",
+  "name": "TA",
+  "brand": "TA",
+  "lat": 32.298333,
+  "lon": -106.811306,
+  "shadowedBy": "ts-osm-n12307349924",
+  "distMi": 0.008,
+  "state": "NM"
+ },
+ {
+  "element": "way/226934073",
+  "name": "Pilot Travel Center",
+  "brand": "Pilot",
+  "lat": 32.296192,
+  "lon": -106.810296,
+  "shadowedBy": "ts-osm-n12234385026",
+  "distMi": 0.012,
+  "state": "NM"
+ },
+ {
+  "element": "way/229355777",
+  "name": "Flying J Travel Center",
+  "brand": "Flying J",
+  "lat": 30.905051,
+  "lon": -102.885537,
+  "shadowedBy": "ts-osm-n12201391314",
+  "distMi": 0.029,
+  "state": "TX"
+ },
+ {
+  "element": "way/236124657",
+  "name": "Flying J Travel Center",
+  "brand": "Flying J",
+  "lat": 31.996245,
+  "lon": -106.579163,
+  "shadowedBy": "ts-osm-n12234377261",
+  "distMi": 0.044,
+  "state": "TX"
+ },
+ {
+  "element": "way/236133456",
+  "name": "Flying J Travel Plaza",
+  "brand": "Flying J",
+  "lat": 31.401125,
+  "lon": -103.485961,
+  "shadowedBy": "ts-osm-n12234399834",
+  "distMi": 0.002,
+  "state": "TX"
+ },
+ {
+  "element": "way/236133457",
+  "name": "Flying J Travel Center",
+  "brand": "Flying J",
+  "lat": 31.401653,
+  "lon": -103.486152,
+  "shadowedBy": "ts-osm-n12234399834",
+  "distMi": 0.04,
+  "state": "TX"
+ },
+ {
+  "element": "way/359444375",
+  "name": "Road Ranger",
+  "brand": "Road Ranger",
+  "lat": 31.789688,
+  "lon": -102.477186,
+  "shadowedBy": "ts-osm-n12287600505",
+  "distMi": 0.102,
+  "state": "TX"
+ },
+ {
+  "element": "way/403542849",
+  "name": "Flying J Travel Center",
+  "brand": "Flying J",
+  "lat": 31.979743,
+  "lon": -102.03375,
+  "shadowedBy": "ts-osm-n12201424104",
+  "distMi": 0.024,
+  "state": "TX"
+ },
+ {
+  "element": "way/421296310",
+  "name": "Love's Travel Stop",
+  "brand": "Love's",
+  "lat": 31.399374,
+  "lon": -103.479891,
+  "shadowedBy": "ts-osm-n12263057187",
+  "distMi": 0.009,
+  "state": "TX"
+ },
+ {
+  "element": "way/1307520504",
+  "name": "Pilot Travel Center",
+  "brand": "Pilot",
+  "lat": 31.587345,
+  "lon": -102.917264,
+  "shadowedBy": "ts-osm-n12108493180",
+  "distMi": 0.026,
+  "state": "TX"
+ },
+ {
+  "element": "way/1311742005",
+  "name": "Pilot Travel Center",
+  "brand": "Pilot",
+  "lat": 31.785081,
+  "lon": -102.477086,
+  "shadowedBy": "ts-osm-n12141833947",
+  "distMi": 0.017,
+  "state": "TX"
+ },
+ {
+  "element": "way/1314310201",
+  "name": "Pilot Travel Center",
+  "brand": "Pilot",
+  "lat": 31.401177,
+  "lon": -103.520546,
+  "shadowedBy": "ts-osm-n12164940289",
+  "distMi": 0.017,
+  "state": "TX"
+ },
+ {
+  "element": "way/1318369815",
+  "name": "Pilot Travel Center",
+  "brand": "Pilot",
+  "lat": 32.30731,
+  "lon": -102.54161,
+  "shadowedBy": "ts-osm-n12201410403",
+  "distMi": 0.016,
+  "state": "TX"
+ },
+ {
+  "element": "way/1318371006",
+  "name": "Pilot Travel Center",
+  "brand": "Pilot",
+  "lat": 31.876635,
+  "lon": -102.422159,
+  "shadowedBy": "ts-osm-w856570786",
+  "distMi": 0.004,
+  "state": "TX"
+ },
+ {
+  "element": "way/1318371428",
+  "name": "Pilot Travel Center",
+  "brand": "Pilot",
+  "lat": 31.968087,
+  "lon": -102.073461,
+  "shadowedBy": "ts-osm-n12201412313",
+  "distMi": 0.018,
+  "state": "TX"
+ },
+ {
+  "element": "way/1318372564",
+  "name": "Pilot Travel Center",
+  "brand": "Pilot",
+  "lat": 31.189856,
+  "lon": -101.449743,
+  "shadowedBy": "ts-osm-n12201400717",
+  "distMi": 0.006,
+  "state": "TX"
+ },
+ {
+  "element": "way/1322073322",
+  "name": "Pilot Travel Center",
+  "brand": "Pilot",
+  "lat": 31.826625,
+  "lon": -103.909347,
+  "shadowedBy": "ts-osm-n10722477884",
+  "distMi": 0.03,
+  "state": "TX"
+ },
+ {
+  "element": "way/1323506895",
+  "name": "Pilot Travel Center",
+  "brand": "Pilot",
+  "lat": 32.388355,
+  "lon": -104.215457,
+  "shadowedBy": "ts-osm-w361182465",
+  "distMi": 0.004,
+  "state": "NM"
+ },
+ {
+  "element": "way/1325284150",
+  "name": "Love's Travel Stop",
+  "brand": "Love's",
+  "lat": 31.948264,
+  "lon": -102.140307,
+  "shadowedBy": "ts-osm-n12263025075",
+  "distMi": 0.048,
+  "state": "TX"
+ },
+ {
+  "element": "way/1328092454",
+  "name": "Road Ranger",
+  "brand": "Road Ranger",
+  "lat": 33.737008,
+  "lon": -101.843281,
+  "shadowedBy": "ts-osm-n12287628874",
+  "distMi": 0.057,
+  "state": "TX"
+ },
+ {
+  "element": "way/1328092456",
+  "name": "Road Ranger",
+  "brand": "Road Ranger",
+  "lat": 33.73621,
+  "lon": -101.84356,
+  "shadowedBy": "ts-osm-n12287628874",
+  "distMi": 0.003,
+  "state": "TX"
+ },
+ {
+  "element": "way/1328092457",
+  "name": "Road Ranger",
+  "brand": "Road Ranger",
+  "lat": 33.736362,
+  "lon": -101.843894,
+  "shadowedBy": "ts-osm-n12287628874",
+  "distMi": 0.025,
+  "state": "TX"
+ },
+ {
+  "element": "way/1332621018",
+  "name": "Road Ranger",
+  "brand": "Road Ranger",
+  "lat": 31.569445,
+  "lon": -102.907129,
+  "shadowedBy": "ts-osm-n12328667696",
+  "distMi": 0.007,
+  "state": "TX"
+ },
+ {
+  "element": "way/193668985",
+  "name": "Road Ranger",
+  "brand": "Road Ranger",
+  "lat": 29.571809,
+  "lon": -98.011717,
+  "shadowedBy": "ts-osm-w1333272883",
+  "distMi": 0.04,
+  "state": "TX"
+ },
+ {
+  "element": "way/220382263",
+  "name": "Petro Stopping Centers",
+  "brand": "Petro",
+  "lat": 32.73912,
+  "lon": -97.764213,
+  "shadowedBy": "ts-osm-n12303082691",
+  "distMi": 0.045,
+  "state": "TX"
+ },
+ {
+  "element": "way/225719361",
+  "name": "TA",
+  "brand": "TA",
+  "lat": 29.796928,
+  "lon": -95.030114,
+  "shadowedBy": "ts-osm-r18239227",
+  "distMi": 0.061,
+  "state": "TX"
+ },
+ {
+  "element": "way/225721295",
+  "name": "Love's Travel Stop",
+  "brand": "Love's",
+  "lat": 32.640825,
+  "lon": -96.838735,
+  "shadowedBy": "ts-osm-n12253757142",
+  "distMi": 0.005,
+  "state": "TX"
+ },
+ {
+  "element": "way/225726619",
+  "name": "Love's Travel Stop",
+  "brand": "Love's",
+  "lat": 32.624316,
+  "lon": -96.693584,
+  "shadowedBy": "ts-osm-n12253752258",
+  "distMi": 0.013,
+  "state": "TX"
+ },
+ {
+  "element": "way/225729881",
+  "name": "Love's Travel Stop",
+  "brand": "Love's",
+  "lat": 33.056369,
+  "lon": -97.484102,
+  "shadowedBy": "ts-osm-w225729878",
+  "distMi": 0.012,
+  "state": "TX"
+ },
+ {
+  "element": "way/225733171",
+  "name": "Love's Travel Stop",
+  "brand": "Love's",
+  "lat": 29.310558,
+  "lon": -98.618257,
+  "shadowedBy": "ts-osm-n12255389112",
+  "distMi": 0.018,
+  "state": "TX"
+ },
+ {
+  "element": "way/229302114",
+  "name": "TA",
+  "brand": "TA",
+  "lat": 32.653073,
+  "lon": -96.752782,
+  "shadowedBy": "ts-osm-n12307370722",
+  "distMi": 0.064,
+  "state": "TX"
+ },
+ {
+  "element": "way/229303046",
+  "name": "TA",
+  "brand": "TA",
+  "lat": 29.049352,
+  "lon": -96.504043,
+  "shadowedBy": "ts-osm-n12323166773",
+  "distMi": 0.009,
+  "state": "TX"
+ },
+ {
+  "element": "way/229305022",
+  "name": "TA",
+  "brand": "TA",
+  "lat": 29.750106,
+  "lon": -98.058794,
+  "shadowedBy": "ts-osm-n12302833546",
+  "distMi": 0.072,
+  "state": "TX"
+ },
+ {
+  "element": "way/229316895",
+  "name": "TA",
+  "brand": "TA",
+  "lat": 32.690757,
+  "lon": -96.245468,
+  "shadowedBy": "ts-osm-r18802866",
+  "distMi": 0.076,
+  "state": "TX"
+ },
+ {
+  "element": "way/230362086",
+  "name": "Flying J Travel Center",
+  "brand": "Flying J",
+  "lat": 32.657254,
+  "lon": -96.752215,
+  "shadowedBy": "ts-osm-w230362085",
+  "distMi": 0.045,
+  "state": "TX"
+ },
+ {
+  "element": "way/236125438",
+  "name": "Flying J Travel Center",
+  "brand": "Flying J",
+  "lat": 29.780195,
+  "lon": -95.95293,
+  "shadowedBy": "ts-osm-n12246068062",
+  "distMi": 0.059,
+  "state": "TX"
+ },
+ {
+  "element": "way/292983026",
+  "name": "Pilot Travel Center",
+  "brand": "Pilot",
+  "lat": 32.641561,
+  "lon": -96.780466,
+  "shadowedBy": "ts-osm-n12201430396",
+  "distMi": 0.036,
+  "state": "TX"
+ },
+ {
+  "element": "way/292983578",
+  "name": "Pilot Travel Center",
+  "brand": "Pilot",
+  "lat": 29.677328,
+  "lon": -98.157017,
+  "shadowedBy": "ts-osm-n12244438323",
+  "distMi": 0.046,
+  "state": "TX"
+ },
+ {
+  "element": "way/320429517",
+  "name": "Pilot Travel Center",
+  "brand": "Pilot",
+  "lat": 29.279652,
+  "lon": -98.669137,
+  "shadowedBy": "ts-osm-n12244438325",
+  "distMi": 0.014,
+  "state": "TX"
+ },
+ {
+  "element": "way/416139200",
+  "name": "Pilot Travel Center",
+  "brand": "Pilot",
+  "lat": 30.034586,
+  "lon": -97.686802,
+  "shadowedBy": "ts-osm-n4169728541",
+  "distMi": 0.028,
+  "state": "TX"
+ },
+ {
+  "element": "way/549624749",
+  "name": "QuikTrip",
+  "brand": "QuikTrip",
+  "lat": 33.230033,
+  "lon": -96.630907,
+  "shadowedBy": "ts-osm-n13006517772",
+  "distMi": 0.031,
+  "state": "TX"
+ },
+ {
+  "element": "way/594832084",
+  "name": "Love's Travel Stop",
+  "brand": "Love's",
+  "lat": 32.508678,
+  "lon": -95.645242,
+  "shadowedBy": "ts-osm-w594832071",
+  "distMi": 0.014,
+  "state": "TX"
+ },
+ {
+  "element": "way/1096510841",
+  "name": "QuikTrip",
+  "brand": "QuikTrip",
+  "lat": 32.729462,
+  "lon": -97.81934,
+  "shadowedBy": "ts-osm-n13006616068",
+  "distMi": 0.004,
+  "state": "TX"
+ },
+ {
+  "element": "way/1173434926",
+  "name": "QuikTrip",
+  "brand": "QuikTrip",
+  "lat": 33.227227,
+  "lon": -97.591754,
+  "shadowedBy": "ts-osm-n13006511006",
+  "distMi": 0.014,
+  "state": "TX"
+ },
+ {
+  "element": "way/1212935781",
+  "name": "Road Ranger",
+  "brand": "Road Ranger",
+  "lat": 31.650672,
+  "lon": -97.098938,
+  "shadowedBy": "ts-osm-n12287624457",
+  "distMi": 0.047,
+  "state": "TX"
+ },
+ {
+  "element": "way/1214094788",
+  "name": "Road Ranger",
+  "brand": "Road Ranger",
+  "lat": 29.751464,
+  "lon": -96.264828,
+  "shadowedBy": "ts-osm-n12287672146",
+  "distMi": 0.076,
+  "state": "TX"
+ },
+ {
+  "element": "way/1301593825",
+  "name": "Road Ranger",
+  "brand": "Road Ranger",
+  "lat": 31.650852,
+  "lon": -97.097414,
+  "shadowedBy": "ts-osm-n12287624457",
+  "distMi": 0.074,
+  "state": "TX"
+ },
+ {
+  "element": "way/1306320368",
+  "name": "Mr. Fuel Travel Center",
+  "brand": "Mr. Fuel",
+  "lat": 32.802027,
+  "lon": -97.030655,
+  "shadowedBy": "ts-osm-n12098450438",
+  "distMi": 0.006,
+  "state": "TX"
+ },
+ {
+  "element": "way/1307173340",
+  "name": "QuikTrip",
+  "brand": "QuikTrip",
+  "lat": 33.115637,
+  "lon": -96.096176,
+  "shadowedBy": "ts-osm-n13006327943",
+  "distMi": 0.019,
+  "state": "TX"
+ },
+ {
+  "element": "way/1311868095",
+  "name": "Flying J Travel Center",
+  "brand": "Flying J",
+  "lat": 29.714507,
+  "lon": -95.196163,
+  "shadowedBy": "ts-osm-n12142892467",
+  "distMi": 0.009,
+  "state": "TX"
+ },
+ {
+  "element": "way/1314684439",
+  "name": "Road Ranger",
+  "brand": "Road Ranger",
+  "lat": 32.373187,
+  "lon": -98.968845,
+  "shadowedBy": "ts-osm-n12287606511",
+  "distMi": 0.01,
+  "state": "TX"
+ },
+ {
+  "element": "way/1324212624",
+  "name": "Love's Travel Stop",
+  "brand": "Love's",
+  "lat": 32.009892,
+  "lon": -97.092965,
+  "shadowedBy": "ts-osm-n12253731987",
+  "distMi": 0.023,
+  "state": "TX"
+ },
+ {
+  "element": "way/1324212897",
+  "name": "Love's Travel Stop",
+  "brand": "Love's",
+  "lat": 32.28785,
+  "lon": -96.543339,
+  "shadowedBy": "ts-osm-n12253727775",
+  "distMi": 0.044,
+  "state": "TX"
+ },
+ {
+  "element": "way/1324216683",
+  "name": "Love's Travel Stop",
+  "brand": "Love's",
+  "lat": 32.443676,
+  "lon": -95.063125,
+  "shadowedBy": "ts-osm-n12253796385",
+  "distMi": 0.045,
+  "state": "TX"
+ },
+ {
+  "element": "way/1324400204",
+  "name": "Love's Travel Stop",
+  "brand": "Love's",
+  "lat": 29.982022,
+  "lon": -98.902236,
+  "shadowedBy": "ts-osm-n12255386800",
+  "distMi": 0.012,
+  "state": "TX"
+ },
+ {
+  "element": "way/1324401994",
+  "name": "Love's Travel Stop",
+  "brand": "Love's",
+  "lat": 29.779628,
+  "lon": -95.882814,
+  "shadowedBy": "ts-osm-n12255405520",
+  "distMi": 0.033,
+  "state": "TX"
+ },
+ {
+  "element": "way/1328089114",
+  "name": "Road Ranger",
+  "brand": "Road Ranger",
+  "lat": 31.596165,
+  "lon": -96.151775,
+  "shadowedBy": "ts-osm-n12287617383",
+  "distMi": 0.009,
+  "state": "TX"
+ },
+ {
+  "element": "way/1330011398",
+  "name": "TA",
+  "brand": "TA",
+  "lat": 29.743199,
+  "lon": -96.330646,
+  "shadowedBy": "ts-osm-n12305494178",
+  "distMi": 0.012,
+  "state": "TX"
+ },
+ {
+  "element": "way/1330182536",
+  "name": "TA",
+  "brand": "TA",
+  "lat": 32.906752,
+  "lon": -96.4497,
+  "shadowedBy": "ts-osm-r14711047",
+  "distMi": 0.015,
+  "state": "TX"
+ },
+ {
+  "element": "way/1330225276",
+  "name": "TA",
+  "brand": "TA",
+  "lat": 32.448104,
+  "lon": -100.44337,
+  "shadowedBy": "ts-osm-w229316187",
+  "distMi": 0.046,
+  "state": "TX"
+ },
+ {
+  "element": "way/1331897556",
+  "name": "TA",
+  "brand": "TA",
+  "lat": 32.045053,
+  "lon": -97.089996,
+  "shadowedBy": "ts-osm-w479410664",
+  "distMi": 0.035,
+  "state": "TX"
+ },
+ {
+  "element": "way/1331897825",
+  "name": "Petro Stopping Centers",
+  "brand": "Petro",
+  "lat": 32.080001,
+  "lon": -97.053711,
+  "shadowedBy": "ts-osm-n12323220330",
+  "distMi": 0.049,
+  "state": "TX"
+ },
+ {
+  "element": "way/1331898058",
+  "name": "TA Express",
+  "brand": "TA",
+  "lat": 30.739268,
+  "lon": -95.591279,
+  "shadowedBy": "ts-osm-w1279109497",
+  "distMi": 0.024,
+  "state": "TX"
+ },
+ {
+  "element": "way/1333272882",
+  "name": "Road Ranger",
+  "brand": "Road Ranger",
+  "lat": 29.571224,
+  "lon": -98.012177,
+  "shadowedBy": "ts-osm-w1333272883",
+  "distMi": 0.052,
+  "state": "TX"
+ },
+ {
+  "element": "way/1378339929",
+  "name": "QuikTrip",
+  "brand": "QuikTrip",
+  "lat": 32.626795,
+  "lon": -97.323607,
+  "shadowedBy": "ts-osm-n13005901185",
+  "distMi": 0.025,
+  "state": "TX"
+ },
+ {
+  "element": "way/1415387288",
+  "name": "QuikTrip",
+  "brand": "QuikTrip",
+  "lat": 32.750879,
+  "lon": -96.921731,
+  "shadowedBy": "ts-osm-n13006310140",
+  "distMi": 0.02,
+  "state": "TX"
+ },
+ {
+  "element": "way/1415395896",
+  "name": "QuikTrip",
+  "brand": "QuikTrip",
+  "lat": 32.849865,
+  "lon": -96.568098,
+  "shadowedBy": "ts-osm-n13006512041",
+  "distMi": 0.018,
+  "state": "TX"
+ },
+ {
+  "element": "way/1415396877",
+  "name": "QuikTrip",
+  "brand": "QuikTrip",
+  "lat": 32.41523,
+  "lon": -97.228784,
+  "shadowedBy": "ts-osm-n13006392075",
+  "distMi": 0.024,
+  "state": "TX"
+ },
+ {
+  "element": "way/1415401709",
+  "name": "QuikTrip",
+  "brand": "QuikTrip",
+  "lat": 30.35125,
+  "lon": -95.089198,
+  "shadowedBy": "ts-osm-n11521892788",
+  "distMi": 0.022,
+  "state": "TX"
+ },
+ {
+  "element": "way/1415404461",
+  "name": "QuikTrip",
+  "brand": "QuikTrip",
+  "lat": 32.075694,
+  "lon": -96.447633,
+  "shadowedBy": "ts-osm-n13006600858",
+  "distMi": 0.014,
+  "state": "TX"
+ },
+ {
+  "element": "way/1415416390",
+  "name": "QuikTrip",
+  "brand": "QuikTrip",
+  "lat": 32.460183,
+  "lon": -96.841797,
+  "shadowedBy": "ts-osm-w871555030",
+  "distMi": 0.018,
+  "state": "TX"
+ },
+ {
+  "element": "way/1415417058",
+  "name": "QuikTrip",
+  "brand": "QuikTrip",
+  "lat": 29.132448,
+  "lon": -98.897951,
+  "shadowedBy": "ts-osm-n13006699221",
+  "distMi": 0.019,
+  "state": "TX"
+ },
+ {
+  "element": "way/1415418352",
+  "name": "QuikTrip",
+  "brand": "QuikTrip",
+  "lat": 32.46964,
+  "lon": -95.386896,
+  "shadowedBy": "ts-osm-w1339377615",
+  "distMi": 0.026,
+  "state": "TX"
+ },
+ {
+  "element": "way/1415418918",
+  "name": "QuikTrip",
+  "brand": "QuikTrip",
+  "lat": 29.600868,
+  "lon": -97.964158,
+  "shadowedBy": "ts-osm-n13006705681",
+  "distMi": 0.011,
+  "state": "TX"
+ },
+ {
+  "element": "way/1415419080",
+  "name": "QuikTrip",
+  "brand": "QuikTrip",
+  "lat": 30.593146,
+  "lon": -97.589562,
+  "shadowedBy": "ts-osm-n13006711954",
+  "distMi": 0.024,
+  "state": "TX"
+ },
+ {
+  "element": "way/1415419229",
+  "name": "QuikTrip",
+  "brand": "QuikTrip",
+  "lat": 32.704327,
+  "lon": -96.275233,
+  "shadowedBy": "ts-osm-n13006728001",
+  "distMi": 0.013,
+  "state": "TX"
+ },
+ {
+  "element": "way/1415419332",
+  "name": "QuikTrip",
+  "brand": "QuikTrip",
+  "lat": 32.631619,
+  "lon": -96.702799,
+  "shadowedBy": "ts-osm-n13006721588",
+  "distMi": 0.02,
+  "state": "TX"
+ },
+ {
+  "element": "way/1446069529",
+  "name": "Petro Stopping Centers",
+  "brand": "Petro",
+  "lat": 29.43756,
+  "lon": -98.379234,
+  "shadowedBy": "ts-osm-n12305717285",
+  "distMi": 0.066,
+  "state": "TX"
+ },
+ {
+  "element": "node/1256630208",
+  "name": "Pilot",
+  "brand": "Pilot",
+  "lat": 33.039153,
+  "lon": -80.14233,
+  "shadowedBy": "ts-osm-n2446467202",
+  "distMi": 0.034,
+  "state": "SC"
+ },
+ {
+  "element": "node/11980111048",
+  "name": "Pilot Travel Center",
+  "brand": "Pilot",
+  "lat": 32.903535,
+  "lon": -79.984608,
+  "shadowedBy": "ts-osm-n12196789223",
+  "distMi": 0.033,
+  "state": "SC"
+ },
+ {
+  "element": "node/12125439975",
+  "name": "Pilot",
+  "brand": "Pilot",
+  "lat": 33.632584,
+  "lon": -80.879116,
+  "shadowedBy": "ts-osm-n12125439976",
+  "distMi": 0.031,
+  "state": "SC"
+ },
+ {
+  "element": "node/12163321398",
+  "name": "Flying J",
+  "brand": "Flying J",
+  "lat": 33.080517,
+  "lon": -80.210248,
+  "shadowedBy": "ts-osm-n12163321397",
+  "distMi": 0.051,
+  "state": "SC"
+ },
+ {
+  "element": "way/219425373",
+  "name": "Petro Stopping Centers",
+  "brand": "Petro",
+  "lat": 29.409832,
+  "lon": -82.246555,
+  "shadowedBy": "ts-osm-n12302827857",
+  "distMi": 0.072,
+  "state": "FL"
+ },
+ {
+  "element": "way/223478773",
+  "name": "TA",
+  "brand": "TA",
+  "lat": 31.137665,
+  "lon": -81.57987,
+  "shadowedBy": "ts-osm-n12305226758",
+  "distMi": 0.034,
+  "state": "GA"
+ },
+ {
+  "element": "way/225048872",
+  "name": "Love's Travel Stop",
+  "brand": "Love's",
+  "lat": 32.496021,
+  "lon": -82.981468,
+  "shadowedBy": "ts-osm-n12262744984",
+  "distMi": 0.006,
+  "state": "GA"
+ },
+ {
+  "element": "way/225350674",
+  "name": "TA",
+  "brand": "TA",
+  "lat": 33.704719,
+  "lon": -80.241654,
+  "shadowedBy": "ts-osm-n4782125644",
+  "distMi": 0.047,
+  "state": "SC"
+ },
+ {
+  "element": "way/226883622",
+  "name": "TA",
+  "brand": "TA",
+  "lat": 30.285589,
+  "lon": -81.984094,
+  "shadowedBy": "ts-osm-n12312750068",
+  "distMi": 0.038,
+  "state": "FL"
+ },
+ {
+  "element": "way/226883760",
+  "name": "Pilot Travel Center",
+  "brand": "Pilot",
+  "lat": 30.283964,
+  "lon": -81.984221,
+  "shadowedBy": "ts-osm-n12103686264",
+  "distMi": 0.002,
+  "state": "FL"
+ },
+ {
+  "element": "way/230492226",
+  "name": "Flying J Travel Center",
+  "brand": "Flying J",
+  "lat": 29.750159,
+  "lon": -81.344835,
+  "shadowedBy": "ts-osm-n12101791978",
+  "distMi": 0.068,
+  "state": "FL"
+ },
+ {
+  "element": "way/231127720",
+  "name": "Flying J Travel Center",
+  "brand": "Flying J",
+  "lat": 33.193414,
+  "lon": -80.602476,
+  "shadowedBy": "ts-osm-n12196777073",
+  "distMi": 0.022,
+  "state": "SC"
+ },
+ {
+  "element": "way/236427140",
+  "name": "Pilot Travel Center",
+  "brand": "Pilot",
+  "lat": 29.024614,
+  "lon": -82.1591,
+  "shadowedBy": "ts-osm-n12103774877",
+  "distMi": 0.009,
+  "state": "FL"
+ },
+ {
+  "element": "way/236500107",
+  "name": "Pilot Travel Center",
+  "brand": "Pilot",
+  "lat": 32.188277,
+  "lon": -81.195523,
+  "shadowedBy": "ts-osm-n12103811572",
+  "distMi": 0.004,
+  "state": "GA"
+ },
+ {
+  "element": "way/236501557",
+  "name": "Mr. Fuel Travel Center",
+  "brand": "Mr. Fuel",
+  "lat": 32.072071,
+  "lon": -81.199797,
+  "shadowedBy": "ts-osm-n12098450433",
+  "distMi": 0.019,
+  "state": "GA"
+ },
+ {
+  "element": "way/236636284",
+  "name": "Mr. Fuel Travel Center",
+  "brand": "Mr. Fuel",
+  "lat": 33.038878,
+  "lon": -80.142373,
+  "shadowedBy": "ts-osm-n2446467202",
+  "distMi": 0.016,
+  "state": "SC"
+ },
+ {
+  "element": "way/408944359",
+  "name": "Love's Travel Stop",
+  "brand": "Love's",
+  "lat": 30.516347,
+  "lon": -81.632847,
+  "shadowedBy": "ts-osm-n12262826215",
+  "distMi": 0.013,
+  "state": "FL"
+ },
+ {
+  "element": "way/1094893181",
+  "name": "Love's Travel Stop",
+  "brand": "Love's",
+  "lat": 32.183921,
+  "lon": -81.456652,
+  "shadowedBy": "ts-osm-w1043294377",
+  "distMi": 0.034,
+  "state": "GA"
+ },
+ {
+  "element": "way/1104771478",
+  "name": "Circle K",
+  "brand": "",
+  "lat": 33.609188,
+  "lon": -81.846107,
+  "shadowedBy": "ts-osm-n12361083729",
+  "distMi": 0.015,
+  "state": "SC"
+ },
+ {
+  "element": "way/1159524695",
+  "name": "Love's Travel Stop",
+  "brand": "Love's",
+  "lat": 30.451891,
+  "lon": -82.934742,
+  "shadowedBy": "ts-osm-n12262744974",
+  "distMi": 0.034,
+  "state": "FL"
+ },
+ {
+  "element": "way/1162357238",
+  "name": "Busy Bee Truck Stop",
+  "brand": "",
+  "lat": 30.332297,
+  "lon": -82.96017,
+  "shadowedBy": "ts-osm-w840194261",
+  "distMi": 0.021,
+  "state": "FL"
+ },
+ {
+  "element": "way/1306991928",
+  "name": "Pilot Travel Center",
+  "brand": "Pilot",
+  "lat": 32.490407,
+  "lon": -82.934349,
+  "shadowedBy": "ts-osm-n12103895699",
+  "distMi": 0.006,
+  "state": "GA"
+ },
+ {
+  "element": "way/1309481744",
+  "name": "Pilot Travel Center",
+  "brand": "Pilot",
+  "lat": 33.63291,
+  "lon": -80.87934,
+  "shadowedBy": "ts-osm-n12125439976",
+  "distMi": 0.034,
+  "state": "SC"
+ },
+ {
+  "element": "way/1314144169",
+  "name": "Flying J Travel Center",
+  "brand": "Flying J",
+  "lat": 33.081004,
+  "lon": -80.210866,
+  "shadowedBy": "ts-osm-n12163321397",
+  "distMi": 0.006,
+  "state": "SC"
+ },
+ {
+  "element": "way/1317853096",
+  "name": "Pilot Travel Center",
+  "brand": "Pilot",
+  "lat": 32.903534,
+  "lon": -79.984114,
+  "shadowedBy": "ts-osm-n12196789223",
+  "distMi": 0.01,
+  "state": "SC"
+ },
+ {
+  "element": "way/1325260852",
+  "name": "Love's Travel Stop",
+  "brand": "Love's",
+  "lat": 30.002344,
+  "lon": -82.599358,
+  "shadowedBy": "ts-osm-n12262758040",
+  "distMi": 0.025,
+  "state": "FL"
+ },
+ {
+  "element": "way/1325270049",
+  "name": "Love's Travel Stop",
+  "brand": "Love's",
+  "lat": 31.959963,
+  "lon": -81.331953,
+  "shadowedBy": "ts-osm-n12262766900",
+  "distMi": 0.029,
+  "state": "GA"
+ },
+ {
+  "element": "way/1325271264",
+  "name": "Love's Travel Stop",
+  "brand": "Love's",
+  "lat": 29.339994,
+  "lon": -81.134446,
+  "shadowedBy": "ts-osm-n12141596248",
+  "distMi": 0.01,
+  "state": "FL"
+ },
+ {
+  "element": "way/1331887152",
+  "name": "TA Express",
+  "brand": "TA",
+  "lat": 32.30398,
+  "lon": -81.870353,
+  "shadowedBy": "ts-osm-n12323108129",
+  "distMi": 0.022,
+  "state": "GA"
+ },
+ {
+  "element": "way/1365984792",
+  "name": "Love's Travel Stop",
+  "brand": "Love's",
+  "lat": 29.74544,
+  "lon": -81.349258,
+  "shadowedBy": "ts-osm-n12649893334",
+  "distMi": 0.018,
+  "state": "FL"
+ },
+ {
+  "element": "way/1415333266",
+  "name": "QuikTrip",
+  "brand": "QuikTrip",
+  "lat": 31.136485,
+  "lon": -81.569738,
+  "shadowedBy": "ts-osm-n13005905243",
+  "distMi": 0.011,
+  "state": "GA"
+ },
+ {
+  "element": "way/1415334995",
+  "name": "QuikTrip",
+  "brand": "QuikTrip",
+  "lat": 33.456285,
+  "lon": -80.735427,
+  "shadowedBy": "ts-osm-n13005914940",
+  "distMi": 0.018,
+  "state": "SC"
+ },
+ {
+  "element": "way/1415416302",
+  "name": "QuikTrip",
+  "brand": "QuikTrip",
+  "lat": 32.270513,
+  "lon": -81.079026,
+  "shadowedBy": "ts-osm-n13006704707",
+  "distMi": 0.018,
+  "state": "SC"
+ },
+ {
+  "element": "relation/13711920",
+  "name": "Mr. Fuel Travel Center",
+  "brand": "Mr. Fuel",
+  "lat": 30.41285,
+  "lon": -81.571801,
+  "shadowedBy": "ts-osm-n12098429339",
+  "distMi": 0.037,
+  "state": "FL"
+ },
+ {
+  "element": "way/53052666",
+  "name": "Love's Travel Stop",
+  "brand": "Love's",
+  "lat": 35.617471,
+  "lon": -119.65851,
+  "shadowedBy": "ts-osm-n12263057780",
+  "distMi": 0.013,
+  "state": "CA"
+ },
+ {
+  "element": "way/53052783",
+  "name": "EZ Trip Travel Center",
+  "brand": "EZ Trip",
+  "lat": 35.353933,
+  "lon": -119.331278,
+  "shadowedBy": "ts-osm-n12098381796",
+  "distMi": 0.015,
+  "state": "CA"
+ },
+ {
+  "element": "way/53053648",
+  "name": "Flying J Travel Center",
+  "brand": "Flying J",
+  "lat": 35.532023,
+  "lon": -119.189052,
+  "shadowedBy": "ts-osm-n12101453134",
+  "distMi": 0.078,
+  "state": "CA"
+ },
+ {
+  "element": "way/61244537",
+  "name": "EZ Trip Travel Center",
+  "brand": "EZ Trip",
+  "lat": 36.07557,
+  "lon": -120.103956,
+  "shadowedBy": "ts-osm-n12098421559",
+  "distMi": 0.078,
+  "state": "CA"
+ },
+ {
+  "element": "way/98572507",
+  "name": "Pilot Travel Center",
+  "brand": "Pilot",
+  "lat": 35.615114,
+  "lon": -119.658464,
+  "shadowedBy": "ts-osm-n12101463257",
+  "distMi": 0.014,
+  "state": "CA"
+ },
+ {
+  "element": "way/99627758",
+  "name": "Pilot Travel Center",
+  "brand": "Pilot",
+  "lat": 37.019769,
+  "lon": -120.133347,
+  "shadowedBy": "ts-osm-n2665225341",
+  "distMi": 0.022,
+  "state": "CA"
+ },
+ {
+  "element": "way/99631215",
+  "name": "United Park",
+  "brand": "",
+  "lat": 37.09773,
+  "lon": -120.217331,
+  "shadowedBy": "ts-osm-n12687182395",
+  "distMi": 0.007,
+  "state": "CA"
+ },
+ {
+  "element": "way/99633226",
+  "name": "Petro Stopping Centers",
+  "brand": "Petro",
+  "lat": 37.054443,
+  "lon": -121.014202,
+  "shadowedBy": "ts-osm-n12141610522",
+  "distMi": 0.093,
+  "state": "CA"
+ },
+ {
+  "element": "way/223421230",
+  "name": "Flying J Travel Center",
+  "brand": "Flying J",
+  "lat": 38.117916,
+  "lon": -121.394895,
+  "shadowedBy": "ts-osm-n12101772807",
+  "distMi": 0.038,
+  "state": "CA"
+ },
+ {
+  "element": "way/224316548",
+  "name": "Flying J Travel Center",
+  "brand": "Flying J",
+  "lat": 37.755592,
+  "lon": -121.144272,
+  "shadowedBy": "ts-osm-n12100186371",
+  "distMi": 0.038,
+  "state": "CA"
+ },
+ {
+  "element": "way/226879876",
+  "name": "TA",
+  "brand": "TA",
+  "lat": 37.387094,
+  "lon": -120.738446,
+  "shadowedBy": "ts-osm-n12302382027",
+  "distMi": 0.018,
+  "state": "CA"
+ },
+ {
+  "element": "way/408906285",
+  "name": "Love's Travel Stop",
+  "brand": "Love's",
+  "lat": 38.118536,
+  "lon": -121.392385,
+  "shadowedBy": "ts-osm-n12263068790",
+  "distMi": 0.019,
+  "state": "CA"
+ },
+ {
+  "element": "way/547104655",
+  "name": "Flying J Travel Center",
+  "brand": "Flying J",
+  "lat": 37.466378,
+  "lon": -121.164344,
+  "shadowedBy": "ts-osm-n12100180759",
+  "distMi": 0.025,
+  "state": "CA"
+ },
+ {
+  "element": "way/996019338",
+  "name": "TA",
+  "brand": "TA",
+  "lat": 36.853146,
+  "lon": -119.952489,
+  "shadowedBy": "ts-osm-n12303050433",
+  "distMi": 0.039,
+  "state": "CA"
+ },
+ {
+  "element": "way/1221636495",
+  "name": "EZ Trip Travel Center",
+  "brand": "EZ Trip",
+  "lat": 36.926021,
+  "lon": -120.026081,
+  "shadowedBy": "ts-osm-n12098407819",
+  "distMi": 0.052,
+  "state": "CA"
+ },
+ {
+  "element": "way/1293726643",
+  "name": "Valley Fuel Travel Plaza",
+  "brand": "",
+  "lat": 36.350253,
+  "lon": -119.424918,
+  "shadowedBy": "ts-osm-n11992654129",
+  "distMi": 0.024,
+  "state": "CA"
+ },
+ {
+  "element": "way/1306511405",
+  "name": "Flying J Travel Center",
+  "brand": "Flying J",
+  "lat": 36.181131,
+  "lon": -119.332704,
+  "shadowedBy": "ts-osm-n12100184995",
+  "distMi": 0.013,
+  "state": "CA"
+ },
+ {
+  "element": "way/1306692726",
+  "name": "Flying J Travel Center",
+  "brand": "Flying J",
+  "lat": 37.856656,
+  "lon": -121.276099,
+  "shadowedBy": "ts-osm-n12101505073",
+  "distMi": 0.006,
+  "state": "CA"
+ },
+ {
+  "element": "way/1325289576",
+  "name": "Love's Travel Stop",
+  "brand": "Love's",
+  "lat": 37.111312,
+  "lon": -121.017449,
+  "shadowedBy": "ts-osm-n12263122796",
+  "distMi": 0.023,
+  "state": "CA"
+ },
+ {
+  "element": "way/1330050072",
+  "name": "TA",
+  "brand": "TA",
+  "lat": 37.110094,
+  "lon": -121.014122,
+  "shadowedBy": "ts-osm-n12302379307",
+  "distMi": 0.042,
+  "state": "CA"
+ },
+ {
+  "element": "way/1392456674",
+  "name": "Lost Hills Travel Center",
+  "brand": "",
+  "lat": 35.61509,
+  "lon": -119.655897,
+  "shadowedBy": "ts-osm-w1190060832",
+  "distMi": 0.018,
+  "state": "CA"
+ },
+ {
+  "element": "way/27726749",
+  "name": "TA",
+  "brand": "TA",
+  "lat": 36.043268,
+  "lon": -115.186298,
+  "shadowedBy": "ts-osm-n12302490013",
+  "distMi": 0.064,
+  "state": "NV"
+ },
+ {
+  "element": "way/84736443",
+  "name": "Pilot Travel Center",
+  "brand": "Pilot",
+  "lat": 34.494304,
+  "lon": -118.619446,
+  "shadowedBy": "ts-osm-n12101745410",
+  "distMi": 0.015,
+  "state": "CA"
+ },
+ {
+  "element": "way/99616256",
+  "name": "Pilot Travel Center",
+  "brand": "Pilot",
+  "lat": 34.85484,
+  "lon": -117.086988,
+  "shadowedBy": "ts-osm-n12101462234",
+  "distMi": 0.013,
+  "state": "CA"
+ },
+ {
+  "element": "way/99619665",
+  "name": "Pilot Travel Center",
+  "brand": "Pilot",
+  "lat": 34.408726,
+  "lon": -117.397038,
+  "shadowedBy": "ts-osm-n12101445819",
+  "distMi": 0.088,
+  "state": "CA"
+ },
+ {
+  "element": "way/99624692",
+  "name": "Petro Stopping Centers",
+  "brand": "Petro",
+  "lat": 34.065601,
+  "lon": -117.555018,
+  "shadowedBy": "ts-osm-n12302816649",
+  "distMi": 0.054,
+  "state": "CA"
+ },
+ {
+  "element": "way/99624697",
+  "name": "TA",
+  "brand": "TA",
+  "lat": 34.065623,
+  "lon": -117.561289,
+  "shadowedBy": "ts-osm-n12305184794",
+  "distMi": 0.124,
+  "state": "CA"
+ },
+ {
+  "element": "way/218547859",
+  "name": "Petro Stopping Centers",
+  "brand": "Petro",
+  "lat": 35.176802,
+  "lon": -113.786693,
+  "shadowedBy": "ts-osm-n12297579570",
+  "distMi": 0.06,
+  "state": "AZ"
+ },
+ {
+  "element": "way/219297836",
+  "name": "Petro Stopping Centers",
+  "brand": "Petro",
+  "lat": 34.986405,
+  "lon": -118.949117,
+  "shadowedBy": "ts-osm-n12297531104",
+  "distMi": 0.091,
+  "state": "CA"
+ },
+ {
+  "element": "way/219298424",
+  "name": "TA",
+  "brand": "TA",
+  "lat": 34.992919,
+  "lon": -118.940316,
+  "shadowedBy": "ts-osm-n12297556401",
+  "distMi": 0.083,
+  "state": "CA"
+ },
+ {
+  "element": "way/220068652",
+  "name": "Petro Stopping Centers",
+  "brand": "Petro",
+  "lat": 36.278601,
+  "lon": -115.02615,
+  "shadowedBy": "ts-osm-w485562217",
+  "distMi": 0.104,
+  "state": "NV"
+ },
+ {
+  "element": "way/223417194",
+  "name": "Love's Travel Stop",
+  "brand": "Love's",
+  "lat": 34.856993,
+  "lon": -117.092247,
+  "shadowedBy": "ts-osm-n12263094909",
+  "distMi": 0.019,
+  "state": "CA"
+ },
+ {
+  "element": "way/223539707",
+  "name": "Pilot Travel Center",
+  "brand": "Pilot",
+  "lat": 34.728311,
+  "lon": -114.315011,
+  "shadowedBy": "ts-osm-n12163968937",
+  "distMi": 0.01,
+  "state": "AZ"
+ },
+ {
+  "element": "way/226825663",
+  "name": "TA",
+  "brand": "TA",
+  "lat": 35.190488,
+  "lon": -114.070076,
+  "shadowedBy": "ts-osm-w226825662",
+  "distMi": 0.051,
+  "state": "AZ"
+ },
+ {
+  "element": "way/264993830",
+  "name": "Love's Travel Stop",
+  "brand": "Love's",
+  "lat": 34.724095,
+  "lon": -114.315378,
+  "shadowedBy": "ts-osm-n12263057587",
+  "distMi": 0.022,
+  "state": "AZ"
+ },
+ {
+  "element": "way/815710167",
+  "name": "TA",
+  "brand": "TA",
+  "lat": 35.685191,
+  "lon": -114.467747,
+  "shadowedBy": "ts-osm-n12323085753",
+  "distMi": 0.016,
+  "state": "AZ"
+ },
+ {
+  "element": "way/818872560",
+  "name": "Eagles Landing Plaza",
+  "brand": "",
+  "lat": 36.783061,
+  "lon": -114.140821,
+  "shadowedBy": "ts-osm-n12302426587",
+  "distMi": 0.012,
+  "state": "NV"
+ },
+ {
+  "element": "way/1102478977",
+  "name": "Pilot Travel Center",
+  "brand": "Pilot",
+  "lat": 34.137712,
+  "lon": -117.423102,
+  "shadowedBy": "ts-osm-n12100211477",
+  "distMi": 0.101,
+  "state": "CA"
+ },
+ {
+  "element": "way/1184310536",
+  "name": "Petro Stopping Centers",
+  "brand": "Petro",
+  "lat": 35.966508,
+  "lon": -114.916163,
+  "shadowedBy": "ts-osm-w1186051615",
+  "distMi": 0.021,
+  "state": "NV"
+ },
+ {
+  "element": "way/1242398933",
+  "name": "TA Express",
+  "brand": "TA",
+  "lat": 36.88808,
+  "lon": -113.938871,
+  "shadowedBy": "ts-osm-w1242085086",
+  "distMi": 0.045,
+  "state": "AZ"
+ },
+ {
+  "element": "way/1306446022",
+  "name": "Pride Travel Center",
+  "brand": "",
+  "lat": 34.863363,
+  "lon": -114.144103,
+  "shadowedBy": "ts-osm-n12099595993",
+  "distMi": 0.057,
+  "state": "AZ"
+ },
+ {
+  "element": "way/1306526819",
+  "name": "Pilot Travel Center",
+  "brand": "Pilot",
+  "lat": 34.544182,
+  "lon": -118.035967,
+  "shadowedBy": "ts-osm-n12100285731",
+  "distMi": 0.004,
+  "state": "CA"
+ },
+ {
+  "element": "way/1306693187",
+  "name": "Flying J Travel Center",
+  "brand": "Flying J",
+  "lat": 34.064097,
+  "lon": -117.49345,
+  "shadowedBy": "ts-osm-n12101468454",
+  "distMi": 0.008,
+  "state": "CA"
+ },
+ {
+  "element": "way/1306723831",
+  "name": "Pilot Travel Center",
+  "brand": "Pilot",
+  "lat": 34.062309,
+  "lon": -117.288317,
+  "shadowedBy": "ts-osm-n12101718059",
+  "distMi": 0.026,
+  "state": "CA"
+ },
+ {
+  "element": "way/220148906",
+  "name": "Love's Travel Stop",
+  "brand": "Love's",
+  "lat": 35.183908,
+  "lon": -107.899924,
+  "shadowedBy": "ts-osm-n12256307737",
+  "distMi": 0.032,
+  "state": "NM"
+ },
+ {
+  "element": "way/220149157",
+  "name": "Petro Stopping Centers",
+  "brand": "Petro",
+  "lat": 35.179921,
+  "lon": -107.903013,
+  "shadowedBy": "ts-osm-n12307607118",
+  "distMi": 0.059,
+  "state": "NM"
+ },
+ {
+  "element": "way/226327874",
+  "name": "Love's Travel Stop",
+  "brand": "Love's",
+  "lat": 35.506389,
+  "lon": -108.834196,
+  "shadowedBy": "ts-osm-n12256371567",
+  "distMi": 0.018,
+  "state": "NM"
+ },
+ {
+  "element": "way/226328152",
+  "name": "TA",
+  "brand": "TA",
+  "lat": 35.505994,
+  "lon": -108.836004,
+  "shadowedBy": "ts-osm-n12305509460",
+  "distMi": 0.036,
+  "state": "NM"
+ },
+ {
+  "element": "way/226825606",
+  "name": "TA",
+  "brand": "TA",
+  "lat": 34.90502,
+  "lon": -110.210627,
+  "shadowedBy": "ts-osm-n12323069445",
+  "distMi": 0.016,
+  "state": "AZ"
+ },
+ {
+  "element": "way/235563751",
+  "name": "Pilot Travel Center",
+  "brand": "Pilot",
+  "lat": 35.481101,
+  "lon": -108.431937,
+  "shadowedBy": "ts-osm-n957789428",
+  "distMi": 0.051,
+  "state": "NM"
+ },
+ {
+  "element": "way/264996048",
+  "name": "Pilot Travel Center",
+  "brand": "Pilot",
+  "lat": 35.238801,
+  "lon": -111.822401,
+  "shadowedBy": "ts-osm-n12197880513",
+  "distMi": 0.022,
+  "state": "AZ"
+ },
+ {
+  "element": "way/360714712",
+  "name": "Love's Travel Stop",
+  "brand": "Love's",
+  "lat": 38.931786,
+  "lon": -111.853161,
+  "shadowedBy": "ts-osm-w1324453863",
+  "distMi": 0.014,
+  "state": "UT"
+ },
+ {
+  "element": "way/408901331",
+  "name": "Love's Travel Stop",
+  "brand": "Love's",
+  "lat": 35.263682,
+  "lon": -112.194,
+  "shadowedBy": "ts-osm-w1063712857",
+  "distMi": 0.027,
+  "state": "AZ"
+ },
+ {
+  "element": "way/1216383856",
+  "name": "Love's Travel Stop",
+  "brand": "Love's",
+  "lat": 34.335299,
+  "lon": -112.117548,
+  "shadowedBy": "ts-osm-w1086560671",
+  "distMi": 0.009,
+  "state": "AZ"
+ },
+ {
+  "element": "way/1216383857",
+  "name": "Pilot Travel Center",
+  "brand": "Pilot",
+  "lat": 34.327263,
+  "lon": -112.117614,
+  "shadowedBy": "ts-osm-w1525040504",
+  "distMi": 0.014,
+  "state": "AZ"
+ },
+ {
+  "element": "way/1324495746",
+  "name": "Love's Travel Stop",
+  "brand": "Love's",
+  "lat": 37.312971,
+  "lon": -108.608264,
+  "shadowedBy": "ts-osm-n12256393851",
+  "distMi": 0.016,
+  "state": "CO"
+ },
+ {
+  "element": "node/12287629780",
+  "name": "Road Ranger",
+  "brand": "Road Ranger",
+  "lat": 35.193498,
+  "lon": -101.70782,
+  "shadowedBy": "ts-osm-n12287629779",
+  "distMi": 0.059,
+  "state": "TX"
+ },
+ {
+  "element": "way/223167192",
+  "name": "TA",
+  "brand": "TA",
+  "lat": 35.111179,
+  "lon": -106.625425,
+  "shadowedBy": "ts-osm-w223167195",
+  "distMi": 0.04,
+  "state": "NM"
+ },
+ {
+  "element": "way/225718028",
+  "name": "Love's Travel Stop",
+  "brand": "Love's",
+  "lat": 35.188058,
+  "lon": -102.011437,
+  "shadowedBy": "ts-osm-n12248860765",
+  "distMi": 0.048,
+  "state": "TX"
+ },
+ {
+  "element": "way/226291982",
+  "name": "Love's Travel Stop",
+  "brand": "Love's",
+  "lat": 36.859448,
+  "lon": -101.208155,
+  "shadowedBy": "ts-osm-n12248905575",
+  "distMi": 0.029,
+  "state": "OK"
+ },
+ {
+  "element": "way/226327817",
+  "name": "Love's Travel Stop",
+  "brand": "Love's",
+  "lat": 36.44519,
+  "lon": -103.17965,
+  "shadowedBy": "ts-osm-n12263375706",
+  "distMi": 0.015,
+  "state": "NM"
+ },
+ {
+  "element": "way/226327844",
+  "name": "Love's Travel Stop",
+  "brand": "Love's",
+  "lat": 34.395185,
+  "lon": -103.144379,
+  "shadowedBy": "ts-osm-n3698264498",
+  "distMi": 0.039,
+  "state": "NM"
+ },
+ {
+  "element": "way/226328545",
+  "name": "Flying J Travel Center",
+  "brand": "Flying J",
+  "lat": 35.15832,
+  "lon": -103.704584,
+  "shadowedBy": "ts-osm-w226328544",
+  "distMi": 0.033,
+  "state": "NM"
+ },
+ {
+  "element": "way/236120077",
+  "name": "Flying J Travel Center",
+  "brand": "Flying J",
+  "lat": 35.194186,
+  "lon": -101.723006,
+  "shadowedBy": "ts-osm-n12247171679",
+  "distMi": 0.047,
+  "state": "TX"
+ },
+ {
+  "element": "way/359240195",
+  "name": "Pilot Travel Center",
+  "brand": "Pilot",
+  "lat": 35.010324,
+  "lon": -106.044883,
+  "shadowedBy": "ts-osm-n12108427559",
+  "distMi": 0.05,
+  "state": "NM"
+ },
+ {
+  "element": "way/397897508",
+  "name": "TA",
+  "brand": "TA",
+  "lat": 36.450376,
+  "lon": -104.592834,
+  "shadowedBy": "ts-osm-w397897518",
+  "distMi": 0.051,
+  "state": "NM"
+ },
+ {
+  "element": "way/1124744226",
+  "name": "Pilot Travel Center",
+  "brand": "Pilot",
+  "lat": 34.9601,
+  "lon": -106.65964,
+  "shadowedBy": "ts-osm-n12108528172",
+  "distMi": 0.025,
+  "state": "NM"
+ },
+ {
+  "element": "way/1214353301",
+  "name": "National Truck Stop Amarillo",
+  "brand": "",
+  "lat": 35.193804,
+  "lon": -101.705827,
+  "shadowedBy": "ts-osm-n12287629779",
+  "distMi": 0.121,
+  "state": "TX"
+ },
+ {
+  "element": "way/1288212487",
+  "name": "Love's Travel Stop",
+  "brand": "Love's",
+  "lat": 38.449648,
+  "lon": -105.157046,
+  "shadowedBy": "ts-osm-n12255891980",
+  "distMi": 0.014,
+  "state": "CO"
+ },
+ {
+  "element": "way/1309237626",
+  "name": "Pilot Travel Center",
+  "brand": "Pilot",
+  "lat": 36.330752,
+  "lon": -102.073477,
+  "shadowedBy": "ts-osm-n12123794743",
+  "distMi": 0.026,
+  "state": "TX"
+ },
+ {
+  "element": "way/1314144420",
+  "name": "Pilot Travel Center",
+  "brand": "Pilot",
+  "lat": 34.395618,
+  "lon": -103.153046,
+  "shadowedBy": "ts-osm-n12163337529",
+  "distMi": 0.01,
+  "state": "NM"
+ },
+ {
+  "element": "way/1325315061",
+  "name": "Love's Travel Stop",
+  "brand": "Love's",
+  "lat": 36.076824,
+  "lon": -102.536688,
+  "shadowedBy": "ts-osm-n12263311456",
+  "distMi": 0.019,
+  "state": "TX"
+ },
+ {
+  "element": "way/1328090876",
+  "name": "Road Ranger",
+  "brand": "Road Ranger",
+  "lat": 35.19445,
+  "lon": -101.707917,
+  "shadowedBy": "ts-osm-n12287629779",
+  "distMi": 0.007,
+  "state": "TX"
+ },
+ {
+  "element": "way/1331885999",
+  "name": "TA Express",
+  "brand": "TA",
+  "lat": 37.653651,
+  "lon": -104.794675,
+  "shadowedBy": "ts-osm-w534674815",
+  "distMi": 0.052,
+  "state": "CO"
+ },
+ {
+  "element": "way/1331886663",
+  "name": "TA Express",
+  "brand": "TA",
+  "lat": 38.096983,
+  "lon": -102.617873,
+  "shadowedBy": "ts-osm-n12323067023",
+  "distMi": 0.01,
+  "state": "CO"
+ },
+ {
+  "element": "way/1539427965",
+  "name": "Love's Travel Stop",
+  "brand": "Love's",
+  "lat": 37.226943,
+  "lon": -104.489602,
+  "shadowedBy": "ts-osm-n14017354955",
+  "distMi": 0.021,
+  "state": "CO"
+ },
+ {
+  "element": "way/220278747",
+  "name": "Petro Stopping Centers",
+  "brand": "Petro",
+  "lat": 35.466837,
+  "lon": -97.474268,
+  "shadowedBy": "ts-osm-n12305182161",
+  "distMi": 0.066,
+  "state": "OK"
+ },
+ {
+  "element": "way/221397704",
+  "name": "TA",
+  "brand": "TA",
+  "lat": 35.458401,
+  "lon": -97.656436,
+  "shadowedBy": "ts-osm-n12307851614",
+  "distMi": 0.046,
+  "state": "OK"
+ },
+ {
+  "element": "way/225364113",
+  "name": "Love's Travel Stop",
+  "brand": "Love's",
+  "lat": 38.94742,
+  "lon": -99.560806,
+  "shadowedBy": "ts-osm-n12251002349",
+  "distMi": 0.003,
+  "state": "KS"
+ },
+ {
+  "element": "way/225729011",
+  "name": "Love's Travel Stop",
+  "brand": "Love's",
+  "lat": 34.722977,
+  "lon": -100.533612,
+  "shadowedBy": "ts-osm-n12250999994",
+  "distMi": 0.037,
+  "state": "TX"
+ },
+ {
+  "element": "way/226293091",
+  "name": "Love's Travel Stop",
+  "brand": "Love's",
+  "lat": 35.458064,
+  "lon": -97.688343,
+  "shadowedBy": "ts-osm-n1923797592",
+  "distMi": 0.023,
+  "state": "OK"
+ },
+ {
+  "element": "way/226293826",
+  "name": "TA",
+  "brand": "TA",
+  "lat": 35.46161,
+  "lon": -97.690676,
+  "shadowedBy": "ts-osm-n1923797614",
+  "distMi": 0.044,
+  "state": "OK"
+ },
+ {
+  "element": "way/226294167",
+  "name": "Flying J Travel Center",
+  "brand": "Flying J",
+  "lat": 35.458575,
+  "lon": -97.690816,
+  "shadowedBy": "ts-osm-w226294165",
+  "distMi": 0.042,
+  "state": "OK"
+ },
+ {
+  "element": "way/226294987",
+  "name": "Pilot Travel Center",
+  "brand": "Pilot",
+  "lat": 35.461794,
+  "lon": -97.686982,
+  "shadowedBy": "ts-osm-n1923797613",
+  "distMi": 0.071,
+  "state": "OK"
+ },
+ {
+  "element": "way/226296154",
+  "name": "Love's Travel Stop",
+  "brand": "Love's",
+  "lat": 35.377825,
+  "lon": -97.496228,
+  "shadowedBy": "ts-osm-n12248775507",
+  "distMi": 0.008,
+  "state": "OK"
+ },
+ {
+  "element": "way/226296279",
+  "name": "Love's Travel Stop",
+  "brand": "Love's",
+  "lat": 34.708706,
+  "lon": -97.241696,
+  "shadowedBy": "ts-osm-w878463516",
+  "distMi": 0.028,
+  "state": "OK"
+ },
+ {
+  "element": "way/226296851",
+  "name": "Love's Travel Stop",
+  "brand": "Love's",
+  "lat": 36.650745,
+  "lon": -97.341692,
+  "shadowedBy": "ts-osm-n12250901099",
+  "distMi": 0.023,
+  "state": "OK"
+ },
+ {
+  "element": "way/229325665",
+  "name": "TA",
+  "brand": "TA",
+  "lat": 35.335044,
+  "lon": -99.595351,
+  "shadowedBy": "ts-osm-w229325664",
+  "distMi": 0.047,
+  "state": "OK"
+ },
+ {
+  "element": "way/231113903",
+  "name": "Flying J Travel Center",
+  "brand": "Flying J",
+  "lat": 38.41117,
+  "lon": -96.237377,
+  "shadowedBy": "ts-osm-w231113904",
+  "distMi": 0.026,
+  "state": "KS"
+ },
+ {
+  "element": "way/316912701",
+  "name": "TA",
+  "brand": "TA",
+  "lat": 38.00545,
+  "lon": -100.885024,
+  "shadowedBy": "ts-osm-n12305509437",
+  "distMi": 0.052,
+  "state": "KS"
+ },
+ {
+  "element": "way/497656780",
+  "name": "Checker's Truck Stop",
+  "brand": "",
+  "lat": 35.46498,
+  "lon": -97.478241,
+  "shadowedBy": "ts-osm-n12673488958",
+  "distMi": 0.02,
+  "state": "OK"
+ },
+ {
+  "element": "way/620924307",
+  "name": "Love's Travel Stop",
+  "brand": "Love's",
+  "lat": 35.277391,
+  "lon": -97.601699,
+  "shadowedBy": "ts-osm-w600865826",
+  "distMi": 0.005,
+  "state": "OK"
+ },
+ {
+  "element": "way/669010287",
+  "name": "Love's Travel Stop",
+  "brand": "Love's",
+  "lat": 35.183945,
+  "lon": -97.499303,
+  "shadowedBy": "ts-osm-w669010294",
+  "distMi": 0.02,
+  "state": "OK"
+ },
+ {
+  "element": "way/923984464",
+  "name": "Love's Travel Stop",
+  "brand": "Love's",
+  "lat": 37.639864,
+  "lon": -98.427317,
+  "shadowedBy": "ts-osm-n12251024021",
+  "distMi": 0.011,
+  "state": "KS"
+ },
+ {
+  "element": "way/1027163794",
+  "name": "Love's Travel Stop",
+  "brand": "Love's",
+  "lat": 38.001595,
+  "lon": -100.996404,
+  "shadowedBy": "ts-osm-n12248906221",
+  "distMi": 0.024,
+  "state": "KS"
+ },
+ {
+  "element": "way/1067719938",
+  "name": "Love's Travel Stop",
+  "brand": "Love's",
+  "lat": 34.291876,
+  "lon": -99.757669,
+  "shadowedBy": "ts-osm-n12251011932",
+  "distMi": 0.012,
+  "state": "TX"
+ },
+ {
+  "element": "way/1082221595",
+  "name": "TA Express",
+  "brand": "TA",
+  "lat": 34.833844,
+  "lon": -95.839505,
+  "shadowedBy": "ts-osm-n12323181645",
+  "distMi": 0.024,
+  "state": "OK"
+ },
+ {
+  "element": "way/1139070420",
+  "name": "Love's Travel Stop",
+  "brand": "Love's",
+  "lat": 36.568945,
+  "lon": -95.217723,
+  "shadowedBy": "ts-osm-w1139070431",
+  "distMi": 0.076,
+  "state": "OK"
+ },
+ {
+  "element": "way/1149746474",
+  "name": "OnCue",
+  "brand": "OnCue",
+  "lat": 36.534466,
+  "lon": -97.340216,
+  "shadowedBy": "ts-osm-w1149746501",
+  "distMi": 0.04,
+  "state": "OK"
+ },
+ {
+  "element": "way/1190013478",
+  "name": "QuikTrip",
+  "brand": "QuikTrip",
+  "lat": 36.160187,
+  "lon": -95.921354,
+  "shadowedBy": "ts-osm-n13617501700",
+  "distMi": 0.019,
+  "state": "OK"
+ },
+ {
+  "element": "way/1311874918",
+  "name": "Pilot Travel Center",
+  "brand": "Pilot",
+  "lat": 34.435093,
+  "lon": -100.230992,
+  "shadowedBy": "ts-osm-n12142979383",
+  "distMi": 0.009,
+  "state": "TX"
+ },
+ {
+  "element": "way/1323670574",
+  "name": "Love's Travel Stop",
+  "brand": "Love's",
+  "lat": 35.405556,
+  "lon": -97.93823,
+  "shadowedBy": "ts-osm-n12248764507",
+  "distMi": 0.014,
+  "state": "OK"
+ },
+ {
+  "element": "way/1323684916",
+  "name": "Love's Travel Stop",
+  "brand": "Love's",
+  "lat": 38.464379,
+  "lon": -100.905111,
+  "shadowedBy": "ts-osm-n12248878234",
+  "distMi": 0.009,
+  "state": "KS"
+ },
+ {
+  "element": "way/1323685508",
+  "name": "Love's Travel Stop",
+  "brand": "Love's",
+  "lat": 37.044038,
+  "lon": -100.901875,
+  "shadowedBy": "ts-osm-n12248905550",
+  "distMi": 0.02,
+  "state": "KS"
+ },
+ {
+  "element": "way/1323686606",
+  "name": "Love's Travel Stop",
+  "brand": "Love's",
+  "lat": 35.880021,
+  "lon": -97.391673,
+  "shadowedBy": "ts-osm-n12248926086",
+  "distMi": 0.023,
+  "state": "OK"
+ },
+ {
+  "element": "way/1323912912",
+  "name": "Love's Travel Stop",
+  "brand": "Love's",
+  "lat": 35.396196,
+  "lon": -97.266828,
+  "shadowedBy": "ts-osm-n12250928473",
+  "distMi": 0.045,
+  "state": "OK"
+ },
+ {
+  "element": "way/1323919755",
+  "name": "Love's Travel Stop",
+  "brand": "Love's",
+  "lat": 36.398842,
+  "lon": -97.820355,
+  "shadowedBy": "ts-osm-n12250980685",
+  "distMi": 0.01,
+  "state": "OK"
+ },
+ {
+  "element": "way/1323920005",
+  "name": "Love's Travel Stop",
+  "brand": "Love's",
+  "lat": 38.014055,
+  "lon": -97.942549,
+  "shadowedBy": "ts-osm-n12251018163",
+  "distMi": 0.011,
+  "state": "KS"
+ },
+ {
+  "element": "way/1331894556",
+  "name": "TA Express",
+  "brand": "TA",
+  "lat": 36.696012,
+  "lon": -97.350939,
+  "shadowedBy": "ts-osm-n11328498709",
+  "distMi": 0.022,
+  "state": "OK"
+ },
+ {
+  "element": "way/1389732882",
+  "name": "QuikTrip",
+  "brand": "QuikTrip",
+  "lat": 35.439774,
+  "lon": -95.969699,
+  "shadowedBy": "ts-osm-n13006565333",
+  "distMi": 0.021,
+  "state": "OK"
+ },
+ {
+  "element": "way/1415327225",
+  "name": "QuikTrip",
+  "brand": "QuikTrip",
+  "lat": 35.362701,
+  "lon": -97.496637,
+  "shadowedBy": "ts-osm-n13005859920",
+  "distMi": 0.01,
+  "state": "OK"
+ },
+ {
+  "element": "node/12649843751",
+  "name": "Road Ranger",
+  "brand": "Road Ranger",
+  "lat": 34.913202,
+  "lon": -91.194873,
+  "shadowedBy": "ts-osm-n11919476836",
+  "distMi": 0.053,
+  "state": "AR"
+ },
+ {
+  "element": "way/219424140",
+  "name": "Flying J Travel Center",
+  "brand": "Flying J",
+  "lat": 35.15422,
+  "lon": -90.143202,
+  "shadowedBy": "ts-osm-n12201859933",
+  "distMi": 0.042,
+  "state": "AR"
+ },
+ {
+  "element": "way/219424141",
+  "name": "Pilot Travel Center",
+  "brand": "Pilot",
+  "lat": 35.157823,
+  "lon": -90.137999,
+  "shadowedBy": "ts-osm-n11051805633",
+  "distMi": 0.038,
+  "state": "AR"
+ },
+ {
+  "element": "way/219424144",
+  "name": "Petro Stopping Centers",
+  "brand": "Petro",
+  "lat": 35.154644,
+  "lon": -90.134478,
+  "shadowedBy": "ts-osm-n12307364449",
+  "distMi": 0.036,
+  "state": "TN"
+ },
+ {
+  "element": "way/219424146",
+  "name": "Love's Travel Stop",
+  "brand": "Love's",
+  "lat": 35.154432,
+  "lon": -90.138956,
+  "shadowedBy": "ts-osm-n12259425738",
+  "distMi": 0.026,
+  "state": "TN"
+ },
+ {
+  "element": "way/220037109",
+  "name": "Petro Stopping Centers",
+  "brand": "Petro",
+  "lat": 37.006784,
+  "lon": -94.554486,
+  "shadowedBy": "ts-osm-n12323140235",
+  "distMi": 0.015,
+  "state": "MO"
+ },
+ {
+  "element": "way/220037943",
+  "name": "Pilot Travel Center",
+  "brand": "Pilot",
+  "lat": 37.004408,
+  "lon": -94.553195,
+  "shadowedBy": "ts-osm-n12234419191",
+  "distMi": 0.019,
+  "state": "MO"
+ },
+ {
+  "element": "way/220039244",
+  "name": "Petro Stopping Centers",
+  "brand": "Petro",
+  "lat": 38.939803,
+  "lon": -91.938695,
+  "shadowedBy": "ts-osm-n9951343713",
+  "distMi": 0.052,
+  "state": "MO"
+ },
+ {
+  "element": "way/223480509",
+  "name": "Flying J Travel Center",
+  "brand": "Flying J",
+  "lat": 38.760005,
+  "lon": -90.064327,
+  "shadowedBy": "ts-osm-n12105276545",
+  "distMi": 0.022,
+  "state": "IL"
+ },
+ {
+  "element": "way/224315867",
+  "name": "Love's Travel Stop",
+  "brand": "Love's",
+  "lat": 34.986569,
+  "lon": -90.904729,
+  "shadowedBy": "ts-osm-n12260537032",
+  "distMi": 0.008,
+  "state": "AR"
+ },
+ {
+  "element": "way/226181120",
+  "name": "Love's Travel Stop",
+  "brand": "Love's",
+  "lat": 37.013238,
+  "lon": -94.54424,
+  "shadowedBy": "ts-osm-n12249854436",
+  "distMi": 0.028,
+  "state": "MO"
+ },
+ {
+  "element": "way/226611756",
+  "name": "Love's Travel Stop",
+  "brand": "Love's",
+  "lat": 35.074985,
+  "lon": -89.951255,
+  "shadowedBy": "ts-osm-n12259383770",
+  "distMi": 0.044,
+  "state": "TN"
+ },
+ {
+  "element": "way/229563560",
+  "name": "TA",
+  "brand": "TA",
+  "lat": 38.81714,
+  "lon": -90.949783,
+  "shadowedBy": "ts-osm-n12300339876",
+  "distMi": 0.04,
+  "state": "MO"
+ },
+ {
+  "element": "way/229564062",
+  "name": "TA",
+  "brand": "TA",
+  "lat": 38.994803,
+  "lon": -93.567455,
+  "shadowedBy": "ts-osm-n12303053901",
+  "distMi": 0.07,
+  "state": "MO"
+ },
+ {
+  "element": "way/229590271",
+  "name": "TA",
+  "brand": "TA",
+  "lat": 35.595229,
+  "lon": -89.056201,
+  "shadowedBy": "ts-osm-w229590275",
+  "distMi": 0.055,
+  "state": "TN"
+ },
+ {
+  "element": "way/230489758",
+  "name": "Flying J Travel Center",
+  "brand": "Flying J",
+  "lat": 35.283154,
+  "lon": -93.089427,
+  "shadowedBy": "ts-osm-n12100214866",
+  "distMi": 0.025,
+  "state": "AR"
+ },
+ {
+  "element": "way/230774548",
+  "name": "Flying J Travel Center",
+  "brand": "Flying J",
+  "lat": 38.576607,
+  "lon": -90.099338,
+  "shadowedBy": "ts-osm-n12105240988",
+  "distMi": 0.076,
+  "state": "IL"
+ },
+ {
+  "element": "way/231120261",
+  "name": "Flying J Travel Center",
+  "brand": "Flying J",
+  "lat": 37.055911,
+  "lon": -94.42944,
+  "shadowedBy": "ts-osm-n12234444043",
+  "distMi": 0.042,
+  "state": "MO"
+ },
+ {
+  "element": "way/231121233",
+  "name": "Flying J Travel Center",
+  "brand": "Flying J",
+  "lat": 38.722777,
+  "lon": -94.451677,
+  "shadowedBy": "ts-osm-n12234434561",
+  "distMi": 0.037,
+  "state": "MO"
+ },
+ {
+  "element": "way/231121590",
+  "name": "Flying J Travel Center",
+  "brand": "Flying J",
+  "lat": 38.225122,
+  "lon": -91.158672,
+  "shadowedBy": "ts-osm-n12244378973",
+  "distMi": 0.054,
+  "state": "MO"
+ },
+ {
+  "element": "way/264221642",
+  "name": "Road Ranger",
+  "brand": "Road Ranger",
+  "lat": 38.436281,
+  "lon": -89.534169,
+  "shadowedBy": "ts-osm-n10005174672",
+  "distMi": 0.027,
+  "state": "IL"
+ },
+ {
+  "element": "way/264987549",
+  "name": "Pilot Travel Center",
+  "brand": "Pilot",
+  "lat": 34.608251,
+  "lon": -92.53291,
+  "shadowedBy": "ts-osm-n12100128935",
+  "distMi": 0.007,
+  "state": "AR"
+ },
+ {
+  "element": "way/264988863",
+  "name": "Pilot Travel Center",
+  "brand": "Pilot",
+  "lat": 35.280418,
+  "lon": -93.092049,
+  "shadowedBy": "ts-osm-n12100196789",
+  "distMi": 0.018,
+  "state": "AR"
+ },
+ {
+  "element": "way/265138991",
+  "name": "Road Ranger",
+  "brand": "Road Ranger",
+  "lat": 38.543652,
+  "lon": -90.440216,
+  "shadowedBy": "ts-osm-n12287648800",
+  "distMi": 0.024,
+  "state": "MO"
+ },
+ {
+  "element": "way/265139080",
+  "name": "Pilot Travel Center",
+  "brand": "Pilot",
+  "lat": 36.227259,
+  "lon": -89.725787,
+  "shadowedBy": "ts-osm-n12109842721",
+  "distMi": 0.036,
+  "state": "MO"
+ },
+ {
+  "element": "way/265142312",
+  "name": "Pilot Travel Center",
+  "brand": "Pilot",
+  "lat": 37.835376,
+  "lon": -94.325315,
+  "shadowedBy": "ts-osm-n2678431909",
+  "distMi": 0.032,
+  "state": "MO"
+ },
+ {
+  "element": "way/265142466",
+  "name": "Pilot Travel Center",
+  "brand": "Pilot",
+  "lat": 38.488026,
+  "lon": -90.758389,
+  "shadowedBy": "ts-osm-n12108528178",
+  "distMi": 0.014,
+  "state": "MO"
+ },
+ {
+  "element": "way/265142709",
+  "name": "Road Ranger",
+  "brand": "Road Ranger",
+  "lat": 37.836147,
+  "lon": -92.100757,
+  "shadowedBy": "ts-osm-n12287616727",
+  "distMi": 0.033,
+  "state": "MO"
+ },
+ {
+  "element": "way/291653927",
+  "name": "Pilot Travel Center",
+  "brand": "Pilot",
+  "lat": 35.390469,
+  "lon": -89.410735,
+  "shadowedBy": "ts-osm-n12201883802",
+  "distMi": 0.032,
+  "state": "TN"
+ },
+ {
+  "element": "way/291658243",
+  "name": "Love's",
+  "brand": "Love's",
+  "lat": 38.685084,
+  "lon": -90.218251,
+  "shadowedBy": "ts-osm-n12259400018",
+  "distMi": 0.085,
+  "state": "MO"
+ },
+ {
+  "element": "way/291658244",
+  "name": "Love's Travel Stop",
+  "brand": "Love's",
+  "lat": 38.685471,
+  "lon": -90.216764,
+  "shadowedBy": "ts-osm-n12259400018",
+  "distMi": 0.014,
+  "state": "MO"
+ },
+ {
+  "element": "way/408903859",
+  "name": "Love's Travel Stop",
+  "brand": "Love's",
+  "lat": 35.804158,
+  "lon": -90.634884,
+  "shadowedBy": "ts-osm-w557804580",
+  "distMi": 0.012,
+  "state": "AR"
+ },
+ {
+  "element": "way/479425818",
+  "name": "Mr. Fuel",
+  "brand": "",
+  "lat": 38.475714,
+  "lon": -90.851412,
+  "shadowedBy": "ts-osm-n12679791540",
+  "distMi": 0.024,
+  "state": "MO"
+ },
+ {
+  "element": "way/568530035",
+  "name": "TA",
+  "brand": "TA",
+  "lat": 38.074992,
+  "lon": -91.409554,
+  "shadowedBy": "ts-osm-n12305500365",
+  "distMi": 0.047,
+  "state": "MO"
+ },
+ {
+  "element": "way/598192769",
+  "name": "Love's Travel Stop",
+  "brand": "Love's",
+  "lat": 38.793653,
+  "lon": -90.447842,
+  "shadowedBy": "ts-osm-n12889446185",
+  "distMi": 0.017,
+  "state": "MO"
+ },
+ {
+  "element": "way/603203991",
+  "name": "B&D Auto/Truck Plaza",
+  "brand": "",
+  "lat": 37.649597,
+  "lon": -92.670724,
+  "shadowedBy": "ts-osm-n12846696918",
+  "distMi": 0.041,
+  "state": "MO"
+ },
+ {
+  "element": "way/915903246",
+  "name": "Love's Travel Stop",
+  "brand": "Love's",
+  "lat": 38.636632,
+  "lon": -94.357115,
+  "shadowedBy": "ts-osm-n12249853975",
+  "distMi": 0.051,
+  "state": "MO"
+ },
+ {
+  "element": "way/991022644",
+  "name": "Love's",
+  "brand": "Love's",
+  "lat": 38.685268,
+  "lon": -90.216688,
+  "shadowedBy": "ts-osm-n12259400018",
+  "distMi": 0.001,
+  "state": "MO"
+ },
+ {
+  "element": "way/1086050954",
+  "name": "Gasper's",
+  "brand": "",
+  "lat": 38.939457,
+  "lon": -91.943757,
+  "shadowedBy": "ts-osm-n9951343710",
+  "distMi": 0.082,
+  "state": "MO"
+ },
+ {
+  "element": "way/1086050955",
+  "name": "West Land Travel Center",
+  "brand": "",
+  "lat": 38.942123,
+  "lon": -91.93909,
+  "shadowedBy": "ts-osm-n9951354518",
+  "distMi": 0.029,
+  "state": "MO"
+ },
+ {
+  "element": "way/1092307982",
+  "name": "Pilot Travel Center",
+  "brand": "Pilot",
+  "lat": 38.554984,
+  "lon": -89.805524,
+  "shadowedBy": "ts-osm-n10003836507",
+  "distMi": 0.008,
+  "state": "IL"
+ },
+ {
+  "element": "way/1149761615",
+  "name": "Littlefield Express",
+  "brand": "Littlefield Express",
+  "lat": 35.394522,
+  "lon": -94.599527,
+  "shadowedBy": "ts-osm-w1149761607",
+  "distMi": 0.01,
+  "state": "OK"
+ },
+ {
+  "element": "way/1150876040",
+  "name": "QuikTrip",
+  "brand": "QuikTrip",
+  "lat": 38.765146,
+  "lon": -90.204818,
+  "shadowedBy": "ts-osm-n13006668627",
+  "distMi": 0.028,
+  "state": "MO"
+ },
+ {
+  "element": "way/1201524770",
+  "name": "Love's Travel Stop",
+  "brand": "Love's",
+  "lat": 34.786338,
+  "lon": -92.124205,
+  "shadowedBy": "ts-osm-w1324937383",
+  "distMi": 0.036,
+  "state": "AR"
+ },
+ {
+  "element": "way/1225525458",
+  "name": "Garden Inn Truck Plaza",
+  "brand": "",
+  "lat": 37.099921,
+  "lon": -92.06476,
+  "shadowedBy": "ts-osm-n12679809363",
+  "distMi": 0.021,
+  "state": "MO"
+ },
+ {
+  "element": "way/1303575022",
+  "name": "QwikTrip",
+  "brand": "QuikTrip",
+  "lat": 35.162597,
+  "lon": -90.174696,
+  "shadowedBy": "ts-osm-w1303575020",
+  "distMi": 0.057,
+  "state": "AR"
+ },
+ {
+  "element": "way/1306319856",
+  "name": "Mr. Fuel Travel Center",
+  "brand": "Mr. Fuel",
+  "lat": 38.818408,
+  "lon": -90.953428,
+  "shadowedBy": "ts-osm-n12098467220",
+  "distMi": 0.027,
+  "state": "MO"
+ },
+ {
+  "element": "way/1306320593",
+  "name": "Mr. Fuel Travel Center",
+  "brand": "Mr. Fuel",
+  "lat": 38.285819,
+  "lon": -90.405192,
+  "shadowedBy": "ts-osm-n12098445940",
+  "distMi": 0.012,
+  "state": "MO"
+ },
+ {
+  "element": "way/1307669845",
+  "name": "Pilot Travel Center",
+  "brand": "Pilot",
+  "lat": 37.874528,
+  "lon": -93.62122,
+  "shadowedBy": "ts-osm-w1307669842",
+  "distMi": 0.021,
+  "state": "MO"
+ },
+ {
+  "element": "way/1323783780",
+  "name": "Love's Travel Stop",
+  "brand": "Love's",
+  "lat": 36.879318,
+  "lon": -94.428607,
+  "shadowedBy": "ts-osm-n12249875116",
+  "distMi": 0.035,
+  "state": "MO"
+ },
+ {
+  "element": "way/1323784308",
+  "name": "Love's Travel Stop",
+  "brand": "Love's",
+  "lat": 35.541065,
+  "lon": -94.235417,
+  "shadowedBy": "ts-osm-n12249892107",
+  "distMi": 0.011,
+  "state": "AR"
+ },
+ {
+  "element": "way/1324845680",
+  "name": "Love's Travel Stop",
+  "brand": "Love's",
+  "lat": 38.562135,
+  "lon": -90.132555,
+  "shadowedBy": "ts-osm-n12259363642",
+  "distMi": 0.025,
+  "state": "IL"
+ },
+ {
+  "element": "way/1324937686",
+  "name": "Love's Travel Stop",
+  "brand": "Love's",
+  "lat": 34.388142,
+  "lon": -92.845963,
+  "shadowedBy": "ts-osm-n12260537013",
+  "distMi": 0.005,
+  "state": "AR"
+ },
+ {
+  "element": "way/1324939186",
+  "name": "Love's Travel Stop",
+  "brand": "Love's",
+  "lat": 34.815214,
+  "lon": -91.569054,
+  "shadowedBy": "ts-osm-w1324939185",
+  "distMi": 0.036,
+  "state": "MS"
+ },
+ {
+  "element": "way/1328095976",
+  "name": "Road Ranger",
+  "brand": "Road Ranger",
+  "lat": 34.912892,
+  "lon": -91.194001,
+  "shadowedBy": "ts-osm-n11919476836",
+  "distMi": 0.011,
+  "state": "AR"
+ },
+ {
+  "element": "way/1330049885",
+  "name": "TA",
+  "brand": "TA",
+  "lat": 37.089576,
+  "lon": -93.801345,
+  "shadowedBy": "ts-osm-n12305894065",
+  "distMi": 0.051,
+  "state": "MO"
+ },
+ {
+  "element": "way/1331883742",
+  "name": "TA",
+  "brand": "TA",
+  "lat": 35.807582,
+  "lon": -90.626112,
+  "shadowedBy": "ts-osm-n12323069795",
+  "distMi": 0.013,
+  "state": "AR"
+ },
+ {
+  "element": "way/1333892505",
+  "name": "Littlefield Express",
+  "brand": "Littlefield Express",
+  "lat": 35.314501,
+  "lon": -94.401551,
+  "shadowedBy": "ts-osm-n12341061087",
+  "distMi": 0.033,
+  "state": "AR"
+ },
+ {
+  "element": "way/1336363914",
+  "name": "QuikTrip",
+  "brand": "QuikTrip",
+  "lat": 37.055342,
+  "lon": -94.423328,
+  "shadowedBy": "ts-osm-n12360628897",
+  "distMi": 0.035,
+  "state": "MO"
+ },
+ {
+  "element": "way/1387779903",
+  "name": "Road Ranger",
+  "brand": "Road Ranger",
+  "lat": 37.066981,
+  "lon": -94.402811,
+  "shadowedBy": "ts-osm-n12846828495",
+  "distMi": 0.02,
+  "state": "MO"
+ },
+ {
+  "element": "way/1415327414",
+  "name": "QuikTrip",
+  "brand": "QuikTrip",
+  "lat": 34.887583,
+  "lon": -92.37519,
+  "shadowedBy": "ts-osm-w1415327418",
+  "distMi": 0.019,
+  "state": "AR"
+ },
+ {
+  "element": "way/1415388182",
+  "name": "QuikTrip",
+  "brand": "QuikTrip",
+  "lat": 38.857186,
+  "lon": -94.525249,
+  "shadowedBy": "ts-osm-n2780808575",
+  "distMi": 0.023,
+  "state": "MO"
+ },
+ {
+  "element": "way/1415391069",
+  "name": "QuikTrip",
+  "brand": "QuikTrip",
+  "lat": 34.942646,
+  "lon": -89.831793,
+  "shadowedBy": "ts-osm-n13006360383",
+  "distMi": 0.031,
+  "state": "MS"
+ },
+ {
+  "element": "way/1415398459",
+  "name": "QuikTrip",
+  "brand": "QuikTrip",
+  "lat": 38.254,
+  "lon": -90.40065,
+  "shadowedBy": "ts-osm-n13006536961",
+  "distMi": 0.034,
+  "state": "MO"
+ },
+ {
+  "element": "way/1415399697",
+  "name": "QuikTrip",
+  "brand": "QuikTrip",
+  "lat": 35.163088,
+  "lon": -90.174472,
+  "shadowedBy": "ts-osm-w1303575020",
+  "distMi": 0.025,
+  "state": "AR"
+ },
+ {
+  "element": "node/2810280103",
+  "name": "Red Rooster Terminal",
+  "brand": "",
+  "lat": 38.713598,
+  "lon": -88.091803,
+  "shadowedBy": "ts-osm-n12257888062",
+  "distMi": 0.136,
+  "state": "IL"
+ },
+ {
+  "element": "way/219429219",
+  "name": "Flying J Travel Center",
+  "brand": "Flying J",
+  "lat": 34.347434,
+  "lon": -83.322295,
+  "shadowedBy": "ts-osm-n12245938290",
+  "distMi": 0.007,
+  "state": "GA"
+ },
+ {
+  "element": "way/220058246",
+  "name": "Petro Stopping Centers",
+  "brand": "Petro",
+  "lat": 36.082747,
+  "lon": -87.095035,
+  "shadowedBy": "ts-osm-n12302807878",
+  "distMi": 0.025,
+  "state": "TN"
+ },
+ {
+  "element": "way/220072524",
+  "name": "Flying J Travel Center",
+  "brand": "Flying J",
+  "lat": 35.881967,
+  "lon": -84.235154,
+  "shadowedBy": "ts-osm-n12196938774",
+  "distMi": 0.05,
+  "state": "TN"
+ },
+ {
+  "element": "way/223171891",
+  "name": "TA",
+  "brand": "TA",
+  "lat": 36.01478,
+  "lon": -86.61811,
+  "shadowedBy": "ts-osm-n12307369222",
+  "distMi": 0.051,
+  "state": "TN"
+ },
+ {
+  "element": "way/223478057",
+  "name": "Pilot Travel Center",
+  "brand": "Pilot",
+  "lat": 36.717645,
+  "lon": -86.525702,
+  "shadowedBy": "ts-osm-n12167758089",
+  "distMi": 0.046,
+  "state": "KY"
+ },
+ {
+  "element": "way/223487573",
+  "name": "Pilot Travel Center",
+  "brand": "Pilot",
+  "lat": 38.175029,
+  "lon": -87.548689,
+  "shadowedBy": "ts-osm-n12167751665",
+  "distMi": 0.018,
+  "state": "IN"
+ },
+ {
+  "element": "way/225051864",
+  "name": "Love's Travel Stop",
+  "brand": "Love's",
+  "lat": 38.155702,
+  "lon": -88.910466,
+  "shadowedBy": "ts-osm-n12257910291",
+  "distMi": 0.03,
+  "state": "KY"
+ },
+ {
+  "element": "way/225342535",
+  "name": "Love's Travel Stop",
+  "brand": "Love's",
+  "lat": 38.490497,
+  "lon": -85.76901,
+  "shadowedBy": "ts-osm-n14017641599",
+  "distMi": 0.019,
+  "state": "IN"
+ },
+ {
+  "element": "way/225342705",
+  "name": "Pilot Travel Center",
+  "brand": "Pilot",
+  "lat": 38.492849,
+  "lon": -85.77293,
+  "shadowedBy": "ts-osm-n12142878348",
+  "distMi": 0.062,
+  "state": "IN"
+ },
+ {
+  "element": "way/225807077",
+  "name": "Pilot Travel Center",
+  "brand": "Pilot",
+  "lat": 36.974996,
+  "lon": -84.107227,
+  "shadowedBy": "ts-osm-n12142988660",
+  "distMi": 0.017,
+  "state": "KY"
+ },
+ {
+  "element": "way/225808569",
+  "name": "Love's Travel Stop",
+  "brand": "Love's",
+  "lat": 38.151541,
+  "lon": -85.069035,
+  "shadowedBy": "ts-osm-n12250841863",
+  "distMi": 0.049,
+  "state": "KY"
+ },
+ {
+  "element": "way/226609373",
+  "name": "Love's Travel Stop",
+  "brand": "Love's",
+  "lat": 35.724584,
+  "lon": -86.320131,
+  "shadowedBy": "ts-osm-n12251201082",
+  "distMi": 0.045,
+  "state": "TN"
+ },
+ {
+  "element": "way/226610046",
+  "name": "Love's Travel Stop",
+  "brand": "Love's",
+  "lat": 35.644339,
+  "lon": -86.891809,
+  "shadowedBy": "ts-osm-w226610045",
+  "distMi": 0.011,
+  "state": "TN"
+ },
+ {
+  "element": "way/226610532",
+  "name": "Love's Travel Stop",
+  "brand": "Love's",
+  "lat": 35.99218,
+  "lon": -87.487849,
+  "shadowedBy": "ts-osm-n12251202816",
+  "distMi": 0.026,
+  "state": "TN"
+ },
+ {
+  "element": "way/226929943",
+  "name": "Pilot Travel Center",
+  "brand": "Pilot",
+  "lat": 34.272017,
+  "lon": -84.80727,
+  "shadowedBy": "ts-osm-n12103900629",
+  "distMi": 0.022,
+  "state": "GA"
+ },
+ {
+  "element": "way/226930084",
+  "name": "TA",
+  "brand": "TA",
+  "lat": 34.252494,
+  "lon": -83.463448,
+  "shadowedBy": "ts-osm-n12307403354",
+  "distMi": 0.032,
+  "state": "GA"
+ },
+ {
+  "element": "way/229452682",
+  "name": "TA",
+  "brand": "TA",
+  "lat": 38.314135,
+  "lon": -88.959204,
+  "shadowedBy": "ts-osm-n12300377143",
+  "distMi": 0.056,
+  "state": "IL"
+ },
+ {
+  "element": "way/229558278",
+  "name": "TA",
+  "brand": "TA",
+  "lat": 38.956874,
+  "lon": -85.836294,
+  "shadowedBy": "ts-osm-w229558276",
+  "distMi": 0.064,
+  "state": "IN"
+ },
+ {
+  "element": "way/230498064",
+  "name": "Flying J Travel Center",
+  "brand": "Flying J",
+  "lat": 36.026997,
+  "lon": -87.171763,
+  "shadowedBy": "ts-osm-w230498062",
+  "distMi": 0.04,
+  "state": "TN"
+ },
+ {
+  "element": "way/230874094",
+  "name": "Flying J Travel Center",
+  "brand": "Flying J",
+  "lat": 36.662731,
+  "lon": -86.553371,
+  "shadowedBy": "ts-osm-n12167755232",
+  "distMi": 0.047,
+  "state": "KY"
+ },
+ {
+  "element": "way/230874854",
+  "name": "Flying J Travel Center",
+  "brand": "Flying J",
+  "lat": 36.697905,
+  "lon": -87.454975,
+  "shadowedBy": "ts-osm-n12125420597",
+  "distMi": 0.055,
+  "state": "KY"
+ },
+ {
+  "element": "way/230874936",
+  "name": "Pilot Travel Center",
+  "brand": "Pilot",
+  "lat": 36.692421,
+  "lon": -87.45067,
+  "shadowedBy": "ts-osm-n12166000623",
+  "distMi": 0.015,
+  "state": "KY"
+ },
+ {
+  "element": "way/230877339",
+  "name": "Pilot Travel Center",
+  "brand": "Pilot",
+  "lat": 36.67882,
+  "lon": -87.404024,
+  "shadowedBy": "ts-osm-n12125460175",
+  "distMi": 0.043,
+  "state": "KY"
+ },
+ {
+  "element": "way/231131450",
+  "name": "Pilot Travel Center",
+  "brand": "Pilot",
+  "lat": 38.275904,
+  "lon": -84.559579,
+  "shadowedBy": "ts-osm-n2395378566",
+  "distMi": 0.013,
+  "state": "KY"
+ },
+ {
+  "element": "way/231139675",
+  "name": "Pilot Travel Center",
+  "brand": "Pilot",
+  "lat": 38.086106,
+  "lon": -83.898233,
+  "shadowedBy": "ts-osm-n10232218091",
+  "distMi": 0.004,
+  "state": "KY"
+ },
+ {
+  "element": "way/236474438",
+  "name": "Pilot Travel Center",
+  "brand": "Pilot",
+  "lat": 34.119878,
+  "lon": -83.761469,
+  "shadowedBy": "ts-osm-n12105168789",
+  "distMi": 0.011,
+  "state": "GA"
+ },
+ {
+  "element": "way/267333698",
+  "name": "Pilot Travel Center",
+  "brand": "Pilot",
+  "lat": 38.454,
+  "lon": -85.297055,
+  "shadowedBy": "ts-osm-n12167757578",
+  "distMi": 0.042,
+  "state": "KY"
+ },
+ {
+  "element": "way/267333743",
+  "name": "Pilot Travel Center",
+  "brand": "Pilot",
+  "lat": 38.456966,
+  "lon": -85.299885,
+  "shadowedBy": "ts-osm-n12167767486",
+  "distMi": 0.024,
+  "state": "KY"
+ },
+ {
+  "element": "way/267333787",
+  "name": "Pilot Travel Center",
+  "brand": "Pilot",
+  "lat": 38.209858,
+  "lon": -85.348158,
+  "shadowedBy": "ts-osm-n12167761190",
+  "distMi": 0.007,
+  "state": "KY"
+ },
+ {
+  "element": "way/267333874",
+  "name": "Pilot Travel Center",
+  "brand": "Pilot",
+  "lat": 36.721601,
+  "lon": -84.16789,
+  "shadowedBy": "ts-osm-n12247116687",
+  "distMi": 0.027,
+  "state": "KY"
+ },
+ {
+  "element": "way/268168667",
+  "name": "Pilot Travel Center",
+  "brand": "Pilot",
+  "lat": 35.152113,
+  "lon": -84.95371,
+  "shadowedBy": "ts-osm-w1222609872",
+  "distMi": 0.028,
+  "state": "TN"
+ },
+ {
+  "element": "way/268173108",
+  "name": "Pilot Travel Center",
+  "brand": "Pilot",
+  "lat": 35.304757,
+  "lon": -86.884553,
+  "shadowedBy": "ts-osm-n2735363664",
+  "distMi": 0.013,
+  "state": "TN"
+ },
+ {
+  "element": "way/268180191",
+  "name": "Pilot Travel Center",
+  "brand": "Pilot",
+  "lat": 35.986162,
+  "lon": -85.012457,
+  "shadowedBy": "ts-osm-n12196889391",
+  "distMi": 0.013,
+  "state": "TN"
+ },
+ {
+  "element": "way/268190140",
+  "name": "Pilot Travel Center",
+  "brand": "Pilot",
+  "lat": 35.88234,
+  "lon": -87.802372,
+  "shadowedBy": "ts-osm-n12167746093",
+  "distMi": 0.023,
+  "state": "TN"
+ },
+ {
+  "element": "way/291533759",
+  "name": "Pilot Travel Center",
+  "brand": "Pilot",
+  "lat": 35.68243,
+  "lon": -88.776856,
+  "shadowedBy": "ts-osm-n12201853762",
+  "distMi": 0.027,
+  "state": "TN"
+ },
+ {
+  "element": "way/911947406",
+  "name": "Pilot Travel Center",
+  "brand": "Pilot",
+  "lat": 36.108111,
+  "lon": -83.339188,
+  "shadowedBy": "ts-osm-n12196922650",
+  "distMi": 0.03,
+  "state": "TN"
+ },
+ {
+  "element": "way/1005760533",
+  "name": "Road Ranger",
+  "brand": "Road Ranger",
+  "lat": 37.620099,
+  "lon": -88.985729,
+  "shadowedBy": "ts-osm-w1328087635",
+  "distMi": 0.057,
+  "state": "IL"
+ },
+ {
+  "element": "way/1005760534",
+  "name": "Road Ranger",
+  "brand": "Road Ranger",
+  "lat": 37.619694,
+  "lon": -88.986165,
+  "shadowedBy": "ts-osm-w1328087635",
+  "distMi": 0.025,
+  "state": "IL"
+ },
+ {
+  "element": "way/1092481607",
+  "name": "Love's Travel Stop",
+  "brand": "Love's",
+  "lat": 38.277078,
+  "lon": -88.903338,
+  "shadowedBy": "ts-osm-n12257870854",
+  "distMi": 0.023,
+  "state": "IL"
+ },
+ {
+  "element": "way/1092484302",
+  "name": "Road Ranger",
+  "brand": "Road Ranger",
+  "lat": 38.240511,
+  "lon": -87.999723,
+  "shadowedBy": "ts-osm-w1328093334",
+  "distMi": 0.033,
+  "state": "IL"
+ },
+ {
+  "element": "way/1116156721",
+  "name": "Pilot Travel Center",
+  "brand": "Pilot",
+  "lat": 35.998642,
+  "lon": -83.778107,
+  "shadowedBy": "ts-osm-n12196938260",
+  "distMi": 0.043,
+  "state": "TN"
+ },
+ {
+  "element": "way/1160596401",
+  "name": "Love's Travel Stop",
+  "brand": "Love's",
+  "lat": 35.969995,
+  "lon": -83.248488,
+  "shadowedBy": "ts-osm-n12251205396",
+  "distMi": 0.064,
+  "state": "TN"
+ },
+ {
+  "element": "way/1172586865",
+  "name": "Love's Travel Stop",
+  "brand": "Love's",
+  "lat": 34.952159,
+  "lon": -88.909719,
+  "shadowedBy": "ts-osm-n12248066469",
+  "distMi": 0.005,
+  "state": "MS"
+ },
+ {
+  "element": "way/1210215211",
+  "name": "Pilot Travel Center",
+  "brand": "Pilot",
+  "lat": 35.232722,
+  "lon": -85.825458,
+  "shadowedBy": "ts-osm-n12196935806",
+  "distMi": 0.019,
+  "state": "TN"
+ },
+ {
+  "element": "way/1211308169",
+  "name": "QuikTrip",
+  "brand": "QuikTrip",
+  "lat": 36.015766,
+  "lon": -87.331846,
+  "shadowedBy": "ts-osm-n13005847652",
+  "distMi": 0.015,
+  "state": "TN"
+ },
+ {
+  "element": "way/1219873487",
+  "name": "Pilot Travel Center",
+  "brand": "Pilot",
+  "lat": 36.109558,
+  "lon": -83.333883,
+  "shadowedBy": "ts-osm-n12142968764",
+  "distMi": 0.013,
+  "state": "TN"
+ },
+ {
+  "element": "way/1221401270",
+  "name": "Love's Travel Stop",
+  "brand": "Love's",
+  "lat": 36.06646,
+  "lon": -86.429073,
+  "shadowedBy": "ts-osm-w1323940615",
+  "distMi": 0.028,
+  "state": "TN"
+ },
+ {
+  "element": "way/1223249071",
+  "name": "Time Out Travel Center",
+  "brand": "",
+  "lat": 35.972775,
+  "lon": -83.248242,
+  "shadowedBy": "ts-osm-n12670973193",
+  "distMi": 0.012,
+  "state": "TN"
+ },
+ {
+  "element": "way/1225743056",
+  "name": "Love's Travel Stop",
+  "brand": "Love's",
+  "lat": 36.708771,
+  "lon": -87.455228,
+  "shadowedBy": "ts-osm-n12251199436",
+  "distMi": 0.009,
+  "state": "KY"
+ },
+ {
+  "element": "way/1229110407",
+  "name": "London Truck Center",
+  "brand": "",
+  "lat": 37.145453,
+  "lon": -84.115247,
+  "shadowedBy": "ts-osm-n12683651121",
+  "distMi": 0.071,
+  "state": "KY"
+ },
+ {
+  "element": "way/1270894172",
+  "name": "QuikTrip",
+  "brand": "QuikTrip",
+  "lat": 34.153784,
+  "lon": -83.65002,
+  "shadowedBy": "ts-osm-n12649872843",
+  "distMi": 0.019,
+  "state": "GA"
+ },
+ {
+  "element": "way/1271548478",
+  "name": "Love's Travel Stop",
+  "brand": "Love's",
+  "lat": 35.732585,
+  "lon": -84.401078,
+  "shadowedBy": "ts-osm-n12251190789",
+  "distMi": 0.06,
+  "state": "TN"
+ },
+ {
+  "element": "way/1272501810",
+  "name": "Love's Travel Stop",
+  "brand": "Love's",
+  "lat": 37.655222,
+  "lon": -85.88669,
+  "shadowedBy": "ts-osm-n12250887406",
+  "distMi": 0.004,
+  "state": "KY"
+ },
+ {
+  "element": "way/1323375944",
+  "name": "Pilot Travel Center",
+  "brand": "Pilot",
+  "lat": 34.389271,
+  "lon": -83.226746,
+  "shadowedBy": "ts-osm-n12245969969",
+  "distMi": 0.039,
+  "state": "GA"
+ },
+ {
+  "element": "way/1323508621",
+  "name": "Pilot Travel Center",
+  "brand": "Pilot",
+  "lat": 36.376688,
+  "lon": -84.249816,
+  "shadowedBy": "ts-osm-n12247200214",
+  "distMi": 0.007,
+  "state": "TN"
+ },
+ {
+  "element": "way/1323593920",
+  "name": "Love's Travel Stop",
+  "brand": "Love's",
+  "lat": 35.076374,
+  "lon": -88.54477,
+  "shadowedBy": "ts-osm-n12248092002",
+  "distMi": 0.005,
+  "state": "TN"
+ },
+ {
+  "element": "way/1323905622",
+  "name": "Love's Travel Stop",
+  "brand": "Love's",
+  "lat": 36.467551,
+  "lon": -86.686769,
+  "shadowedBy": "ts-osm-n12250858697",
+  "distMi": 0.03,
+  "state": "TN"
+ },
+ {
+  "element": "way/1323939981",
+  "name": "Love's Travel Stop",
+  "brand": "Love's",
+  "lat": 35.839916,
+  "lon": -88.083551,
+  "shadowedBy": "ts-osm-w1075138260",
+  "distMi": 0.016,
+  "state": "TN"
+ },
+ {
+  "element": "way/1324623284",
+  "name": "Love's Travel Stop",
+  "brand": "Love's",
+  "lat": 38.711833,
+  "lon": -88.09229,
+  "shadowedBy": "ts-osm-n12257888062",
+  "distMi": 0.018,
+  "state": "IL"
+ },
+ {
+  "element": "way/1324623793",
+  "name": "Love's Travel Stop",
+  "brand": "Love's",
+  "lat": 37.746077,
+  "lon": -88.949264,
+  "shadowedBy": "ts-osm-n12257907334",
+  "distMi": 0.014,
+  "state": "KY"
+ },
+ {
+  "element": "way/1331888828",
+  "name": "TA",
+  "brand": "TA",
+  "lat": 37.044919,
+  "lon": -86.211841,
+  "shadowedBy": "ts-osm-n12323093888",
+  "distMi": 0.06,
+  "state": "KY"
+ },
+ {
+  "element": "way/1331889007",
+  "name": "TA",
+  "brand": "TA",
+  "lat": 38.916623,
+  "lon": -84.626836,
+  "shadowedBy": "ts-osm-w674563810",
+  "distMi": 0.027,
+  "state": "KY"
+ },
+ {
+  "element": "way/1365814265",
+  "name": "QuikTrip",
+  "brand": "QuikTrip",
+  "lat": 34.379597,
+  "lon": -84.907611,
+  "shadowedBy": "ts-osm-n12648276944",
+  "distMi": 0.021,
+  "state": "GA"
+ },
+ {
+  "element": "way/1368338094",
+  "name": "I-24 Truck Plaza",
+  "brand": "",
+  "lat": 35.456177,
+  "lon": -86.045362,
+  "shadowedBy": "ts-osm-n12672605020",
+  "distMi": 0.017,
+  "state": "TN"
+ },
+ {
+  "element": "way/1415389630",
+  "name": "QuikTrip",
+  "brand": "QuikTrip",
+  "lat": 36.186102,
+  "lon": -86.266501,
+  "shadowedBy": "ts-osm-n13006346179",
+  "distMi": 0.03,
+  "state": "TN"
+ },
+ {
+  "element": "way/1415414303",
+  "name": "QuikTrip",
+  "brand": "QuikTrip",
+  "lat": 36.351048,
+  "lon": -86.716408,
+  "shadowedBy": "ts-osm-n13006680918",
+  "distMi": 0.024,
+  "state": "TN"
+ },
+ {
+  "element": "relation/13640549",
+  "name": "TA",
+  "brand": "TA",
+  "lat": 35.873287,
+  "lon": -84.238521,
+  "shadowedBy": "ts-osm-w220071880",
+  "distMi": 0.024,
+  "state": "TN"
+ },
+ {
+  "element": "node/9087731394",
+  "name": "QuikTrip",
+  "brand": "QuikTrip",
+  "lat": 34.913475,
+  "lon": -80.97816,
+  "shadowedBy": "ts-osm-n13006438824",
+  "distMi": 0.046,
+  "state": "SC"
+ },
+ {
+  "element": "node/10294709195",
+  "name": "Pilot Travel Center",
+  "brand": "Pilot",
+  "lat": 35.121949,
+  "lon": -78.749793,
+  "shadowedBy": "ts-osm-w624780443",
+  "distMi": 0.022,
+  "state": "NC"
+ },
+ {
+  "element": "way/219309489",
+  "name": "Petro Stopping Centers",
+  "brand": "Petro",
+  "lat": 34.267488,
+  "lon": -79.733173,
+  "shadowedBy": "ts-osm-n12303053911",
+  "distMi": 0.048,
+  "state": "SC"
+ },
+ {
+  "element": "way/220054963",
+  "name": "Petro Stopping Centers",
+  "brand": "Petro",
+  "lat": 36.771309,
+  "lon": -81.77808,
+  "shadowedBy": "ts-osm-n12307383441",
+  "distMi": 0.076,
+  "state": "VA"
+ },
+ {
+  "element": "way/220152188",
+  "name": "Flying J Travel Center",
+  "brand": "Flying J",
+  "lat": 35.574207,
+  "lon": -78.146675,
+  "shadowedBy": "ts-osm-w220152190",
+  "distMi": 0.041,
+  "state": "NC"
+ },
+ {
+  "element": "way/220259605",
+  "name": "Petro Stopping Centers",
+  "brand": "Petro",
+  "lat": 36.077065,
+  "lon": -79.226628,
+  "shadowedBy": "ts-osm-n12303095818",
+  "distMi": 0.088,
+  "state": "NC"
+ },
+ {
+  "element": "way/220529762",
+  "name": "Davis Travel Centers - Stony Creek",
+  "brand": "",
+  "lat": 36.976881,
+  "lon": -77.395409,
+  "shadowedBy": "ts-osm-n12648153887",
+  "distMi": 0.012,
+  "state": "VA"
+ },
+ {
+  "element": "way/220530317",
+  "name": "TA Express",
+  "brand": "TA",
+  "lat": 36.939871,
+  "lon": -77.735717,
+  "shadowedBy": "ts-osm-n12305240493",
+  "distMi": 0.033,
+  "state": "VA"
+ },
+ {
+  "element": "way/220728676",
+  "name": "Love's Travel Stop",
+  "brand": "Love's",
+  "lat": 38.757253,
+  "lon": -81.689816,
+  "shadowedBy": "ts-osm-w220728677",
+  "distMi": 0.016,
+  "state": "WV"
+ },
+ {
+  "element": "way/220733376",
+  "name": "Pilot Travel Center",
+  "brand": "Pilot",
+  "lat": 38.443832,
+  "lon": -81.830557,
+  "shadowedBy": "ts-osm-n12245954906",
+  "distMi": 0.0,
+  "state": "WV"
+ },
+ {
+  "element": "way/220773570",
+  "name": "Pilot Travel Center",
+  "brand": "Pilot",
+  "lat": 38.967315,
+  "lon": -78.437653,
+  "shadowedBy": "ts-osm-n12163821133",
+  "distMi": 0.032,
+  "state": "VA"
+ },
+ {
+  "element": "way/220774396",
+  "name": "Love's Travel Stop",
+  "brand": "Love's",
+  "lat": 38.341603,
+  "lon": -82.941648,
+  "shadowedBy": "ts-osm-n1712442855",
+  "distMi": 0.03,
+  "state": "KY"
+ },
+ {
+  "element": "way/220794339",
+  "name": "Flying J Travel Center",
+  "brand": "Flying J",
+  "lat": 37.939616,
+  "lon": -77.468685,
+  "shadowedBy": "ts-osm-n12246073731",
+  "distMi": 0.031,
+  "state": "VA"
+ },
+ {
+  "element": "way/220795019",
+  "name": "Flying J Travel Center",
+  "brand": "Flying J",
+  "lat": 37.933139,
+  "lon": -77.472539,
+  "shadowedBy": "ts-osm-w220795020",
+  "distMi": 0.027,
+  "state": "VA"
+ },
+ {
+  "element": "way/220796143",
+  "name": "Love's Travel Stop",
+  "brand": "Love's",
+  "lat": 36.951242,
+  "lon": -80.883923,
+  "shadowedBy": "ts-osm-n12262790770",
+  "distMi": 0.017,
+  "state": "VA"
+ },
+ {
+  "element": "way/220796445",
+  "name": "Love's Travel Stop",
+  "brand": "Love's",
+  "lat": 36.748276,
+  "lon": -78.098452,
+  "shadowedBy": "ts-osm-n12262786257",
+  "distMi": 0.017,
+  "state": "VA"
+ },
+ {
+  "element": "way/220796848",
+  "name": "TA",
+  "brand": "TA",
+  "lat": 37.760469,
+  "lon": -77.462829,
+  "shadowedBy": "ts-osm-n12307267931",
+  "distMi": 0.05,
+  "state": "VA"
+ },
+ {
+  "element": "way/220886402",
+  "name": "TA",
+  "brand": "TA",
+  "lat": 36.96469,
+  "lon": -81.067972,
+  "shadowedBy": "ts-osm-n12307305544",
+  "distMi": 0.035,
+  "state": "VA"
+ },
+ {
+  "element": "way/220889017",
+  "name": "Pilot Travel Center",
+  "brand": "Pilot",
+  "lat": 36.938886,
+  "lon": -80.991959,
+  "shadowedBy": "ts-osm-n12245905654",
+  "distMi": 0.019,
+  "state": "VA"
+ },
+ {
+  "element": "way/220906406",
+  "name": "Pilot Travel Center",
+  "brand": "Pilot",
+  "lat": 36.582616,
+  "lon": -79.355073,
+  "shadowedBy": "ts-osm-n12125480933",
+  "distMi": 0.006,
+  "state": "VA"
+ },
+ {
+  "element": "way/220910726",
+  "name": "Pilot Travel Center",
+  "brand": "Pilot",
+  "lat": 36.705002,
+  "lon": -77.55085,
+  "shadowedBy": "ts-osm-n12648172923",
+  "distMi": 0.033,
+  "state": "VA"
+ },
+ {
+  "element": "way/220915819",
+  "name": "Pilot Travel Center",
+  "brand": "Pilot",
+  "lat": 36.675714,
+  "lon": -78.927163,
+  "shadowedBy": "ts-osm-n12246016763",
+  "distMi": 0.036,
+  "state": "VA"
+ },
+ {
+  "element": "way/223168329",
+  "name": "Flying J Travel Center",
+  "brand": "Flying J",
+  "lat": 34.064995,
+  "lon": -81.02468,
+  "shadowedBy": "ts-osm-n12142828655",
+  "distMi": 0.029,
+  "state": "SC"
+ },
+ {
+  "element": "way/224604560",
+  "name": "Love's Travel Stop",
+  "brand": "Love's",
+  "lat": 35.657683,
+  "lon": -81.963898,
+  "shadowedBy": "ts-osm-n12262791525",
+  "distMi": 0.009,
+  "state": "NC"
+ },
+ {
+  "element": "way/225349160",
+  "name": "Love's Travel Stop",
+  "brand": "Love's",
+  "lat": 34.418846,
+  "lon": -79.415954,
+  "shadowedBy": "ts-osm-w225349159",
+  "distMi": 0.013,
+  "state": "SC"
+ },
+ {
+  "element": "way/225349692",
+  "name": "Love's Travel Stop",
+  "brand": "Love's",
+  "lat": 34.29681,
+  "lon": -81.543741,
+  "shadowedBy": "ts-osm-n12262780563",
+  "distMi": 0.022,
+  "state": "SC"
+ },
+ {
+  "element": "way/225353569",
+  "name": "Pilot Travel Center",
+  "brand": "Pilot",
+  "lat": 34.233175,
+  "lon": -79.801729,
+  "shadowedBy": "ts-osm-n12196779450",
+  "distMi": 0.058,
+  "state": "SC"
+ },
+ {
+  "element": "way/225353687",
+  "name": "Pilot Travel Center",
+  "brand": "Pilot",
+  "lat": 34.9157,
+  "lon": -82.107555,
+  "shadowedBy": "ts-osm-w225353688",
+  "distMi": 0.013,
+  "state": "SC"
+ },
+ {
+  "element": "way/226934371",
+  "name": "TA",
+  "brand": "TA",
+  "lat": 35.925323,
+  "lon": -80.591708,
+  "shadowedBy": "ts-osm-w226934372",
+  "distMi": 0.025,
+  "state": "NC"
+ },
+ {
+  "element": "way/226935013",
+  "name": "TA",
+  "brand": "TA",
+  "lat": 36.063592,
+  "lon": -79.562826,
+  "shadowedBy": "ts-osm-n12307648327",
+  "distMi": 0.072,
+  "state": "NC"
+ },
+ {
+  "element": "way/229591478",
+  "name": "TA",
+  "brand": "TA",
+  "lat": 36.325738,
+  "lon": -82.836256,
+  "shadowedBy": "ts-osm-n12323260373",
+  "distMi": 0.02,
+  "state": "TN"
+ },
+ {
+  "element": "way/229625061",
+  "name": "Flying J Travel Center",
+  "brand": "Flying J",
+  "lat": 36.072087,
+  "lon": -79.35365,
+  "shadowedBy": "ts-osm-n12246061065",
+  "distMi": 0.066,
+  "state": "NC"
+ },
+ {
+  "element": "way/229625110",
+  "name": "Pilot Travel Center",
+  "brand": "Pilot",
+  "lat": 36.070493,
+  "lon": -79.350851,
+  "shadowedBy": "ts-osm-n12246062024",
+  "distMi": 0.036,
+  "state": "NC"
+ },
+ {
+  "element": "way/231126396",
+  "name": "Flying J Travel Center",
+  "brand": "Flying J",
+  "lat": 34.339644,
+  "lon": -79.533746,
+  "shadowedBy": "ts-osm-n12196787274",
+  "distMi": 0.044,
+  "state": "SC"
+ },
+ {
+  "element": "way/236144485",
+  "name": "Pilot Travel Center",
+  "brand": "Pilot",
+  "lat": 35.270457,
+  "lon": -80.838346,
+  "shadowedBy": "ts-osm-n12245905652",
+  "distMi": 0.01,
+  "state": "NC"
+ },
+ {
+  "element": "way/236144896",
+  "name": "Pilot Travel Center",
+  "brand": "Pilot",
+  "lat": 35.498371,
+  "lon": -80.560937,
+  "shadowedBy": "ts-osm-n12163821109",
+  "distMi": 0.004,
+  "state": "NC"
+ },
+ {
+  "element": "way/236145257",
+  "name": "Pilot Travel Center",
+  "brand": "Pilot",
+  "lat": 36.066214,
+  "lon": -79.308909,
+  "shadowedBy": "ts-osm-n12142892223",
+  "distMi": 0.019,
+  "state": "NC"
+ },
+ {
+  "element": "way/236145342",
+  "name": "Pilot Travel Center",
+  "brand": "Pilot",
+  "lat": 35.572169,
+  "lon": -82.955449,
+  "shadowedBy": "ts-osm-n12196941378",
+  "distMi": 0.041,
+  "state": "NC"
+ },
+ {
+  "element": "way/236634914",
+  "name": "Pilot Travel Center",
+  "brand": "Pilot",
+  "lat": 34.267276,
+  "lon": -79.702064,
+  "shadowedBy": "ts-osm-n12196776854",
+  "distMi": 0.023,
+  "state": "SC"
+ },
+ {
+  "element": "way/236635041",
+  "name": "Pilot Travel Center",
+  "brand": "Pilot",
+  "lat": 35.077874,
+  "lon": -81.704099,
+  "shadowedBy": "ts-osm-n12196886495",
+  "distMi": 0.029,
+  "state": "SC"
+ },
+ {
+  "element": "way/236635974",
+  "name": "Pilot Travel Center",
+  "brand": "Pilot",
+  "lat": 34.710781,
+  "lon": -82.497478,
+  "shadowedBy": "ts-osm-n12245917288",
+  "distMi": 0.023,
+  "state": "SC"
+ },
+ {
+  "element": "way/268184389",
+  "name": "Pilot Travel Center",
+  "brand": "Pilot",
+  "lat": 36.320584,
+  "lon": -82.831981,
+  "shadowedBy": "ts-osm-n12196913271",
+  "distMi": 0.014,
+  "state": "TN"
+ },
+ {
+  "element": "way/845186501",
+  "name": "Pilot Travel Center",
+  "brand": "Pilot",
+  "lat": 34.192773,
+  "lon": -80.282509,
+  "shadowedBy": "ts-osm-n7885183492",
+  "distMi": 0.029,
+  "state": "SC"
+ },
+ {
+  "element": "way/1007160891",
+  "name": "Love's Travel Stop",
+  "brand": "Love's",
+  "lat": 36.276254,
+  "lon": -82.925887,
+  "shadowedBy": "ts-osm-n12251247363",
+  "distMi": 0.035,
+  "state": "TN"
+ },
+ {
+  "element": "way/1089762177",
+  "name": "TA",
+  "brand": "TA",
+  "lat": 35.047196,
+  "lon": -81.811786,
+  "shadowedBy": "ts-osm-n9982493725",
+  "distMi": 0.023,
+  "state": "SC"
+ },
+ {
+  "element": "way/1178715083",
+  "name": "Mountain Energy Truck Stop",
+  "brand": "",
+  "lat": 35.394225,
+  "lon": -82.505612,
+  "shadowedBy": "ts-osm-n10951109206",
+  "distMi": 0.014,
+  "state": "NC"
+ },
+ {
+  "element": "way/1206294806",
+  "name": "QuikTrip",
+  "brand": "QuikTrip",
+  "lat": 34.888991,
+  "lon": -82.15781,
+  "shadowedBy": "ts-osm-w540550309",
+  "distMi": 0.018,
+  "state": "SC"
+ },
+ {
+  "element": "way/1229447020",
+  "name": "Love's Travel Stop",
+  "brand": "Love's",
+  "lat": 37.794814,
+  "lon": -79.884219,
+  "shadowedBy": "ts-osm-w1061161518",
+  "distMi": 0.032,
+  "state": "VA"
+ },
+ {
+  "element": "way/1229743090",
+  "name": "Love's Travel Stop",
+  "brand": "Love's",
+  "lat": 38.965511,
+  "lon": -78.440342,
+  "shadowedBy": "ts-osm-n12255284129",
+  "distMi": 0.016,
+  "state": "VA"
+ },
+ {
+  "element": "way/1231401016",
+  "name": "Love's Travel Stop",
+  "brand": "Love's",
+  "lat": 37.156692,
+  "lon": -77.273501,
+  "shadowedBy": "ts-osm-n12262759239",
+  "distMi": 0.012,
+  "state": "VA"
+ },
+ {
+  "element": "way/1256810042",
+  "name": "Love's Travel Stop",
+  "brand": "Love's",
+  "lat": 35.812606,
+  "lon": -80.834355,
+  "shadowedBy": "ts-osm-n11670166447",
+  "distMi": 0.034,
+  "state": "NC"
+ },
+ {
+  "element": "way/1306315134",
+  "name": "Mr. Fuel Travel Center",
+  "brand": "Mr. Fuel",
+  "lat": 37.93983,
+  "lon": -77.466056,
+  "shadowedBy": "ts-osm-w781067027",
+  "distMi": 0.006,
+  "state": "VA"
+ },
+ {
+  "element": "way/1309481490",
+  "name": "Pilot Travel Center",
+  "brand": "Pilot",
+  "lat": 37.499567,
+  "lon": -77.08941,
+  "shadowedBy": "ts-osm-n12125431045",
+  "distMi": 0.019,
+  "state": "VA"
+ },
+ {
+  "element": "way/1311707908",
+  "name": "Pilot Travel Center",
+  "brand": "Pilot",
+  "lat": 38.480532,
+  "lon": -78.817118,
+  "shadowedBy": "ts-osm-n12141543853",
+  "distMi": 0.019,
+  "state": "VA"
+ },
+ {
+  "element": "way/1311862534",
+  "name": "Pilot Travel Center",
+  "brand": "Pilot",
+  "lat": 34.508164,
+  "lon": -81.000872,
+  "shadowedBy": "ts-osm-n12142891117",
+  "distMi": 0.033,
+  "state": "SC"
+ },
+ {
+  "element": "way/1311873774",
+  "name": "Pilot Travel Center",
+  "brand": "Pilot",
+  "lat": 34.99469,
+  "lon": -78.129602,
+  "shadowedBy": "ts-osm-w783526677",
+  "distMi": 0.039,
+  "state": "NC"
+ },
+ {
+  "element": "way/1317876389",
+  "name": "Pilot Travel Center",
+  "brand": "Pilot",
+  "lat": 35.642805,
+  "lon": -82.039806,
+  "shadowedBy": "ts-osm-n12196917923",
+  "distMi": 0.002,
+  "state": "NC"
+ },
+ {
+  "element": "way/1320726527",
+  "name": "Pilot Travel Center",
+  "brand": "Pilot",
+  "lat": 35.298479,
+  "lon": -79.726571,
+  "shadowedBy": "ts-osm-n12222214178",
+  "distMi": 0.01,
+  "state": "NC"
+ },
+ {
+  "element": "way/1323376528",
+  "name": "Pilot Travel Center",
+  "brand": "Pilot",
+  "lat": 35.720992,
+  "lon": -81.188921,
+  "shadowedBy": "ts-osm-n12245974605",
+  "distMi": 0.023,
+  "state": "NC"
+ },
+ {
+  "element": "way/1323376819",
+  "name": "Pilot Travel Center",
+  "brand": "Pilot",
+  "lat": 35.670891,
+  "lon": -80.856142,
+  "shadowedBy": "ts-osm-n12245977917",
+  "distMi": 0.032,
+  "state": "NC"
+ },
+ {
+  "element": "way/1323376981",
+  "name": "Pilot Travel Center",
+  "brand": "Pilot",
+  "lat": 35.612095,
+  "lon": -80.520223,
+  "shadowedBy": "ts-osm-n12245979018",
+  "distMi": 0.02,
+  "state": "NC"
+ },
+ {
+  "element": "way/1325265051",
+  "name": "Love's Travel Stop",
+  "brand": "Love's",
+  "lat": 37.501304,
+  "lon": -77.091491,
+  "shadowedBy": "ts-osm-n12262788342",
+  "distMi": 0.014,
+  "state": "VA"
+ },
+ {
+  "element": "way/1325265929",
+  "name": "Love's Travel Stop",
+  "brand": "Love's",
+  "lat": 36.067581,
+  "lon": -79.314385,
+  "shadowedBy": "ts-osm-n12262797269",
+  "distMi": 0.012,
+  "state": "NC"
+ },
+ {
+  "element": "way/1325266138",
+  "name": "Love's Travel Stop",
+  "brand": "Love's",
+  "lat": 36.327296,
+  "lon": -79.640432,
+  "shadowedBy": "ts-osm-n12262759264",
+  "distMi": 0.014,
+  "state": "NC"
+ },
+ {
+  "element": "way/1325266816",
+  "name": "Love's Travel Stop",
+  "brand": "Love's",
+  "lat": 35.635718,
+  "lon": -81.301795,
+  "shadowedBy": "ts-osm-n12262819376",
+  "distMi": 0.057,
+  "state": "NC"
+ },
+ {
+  "element": "way/1368757910",
+  "name": "Love's Travel Stop",
+  "brand": "Love's",
+  "lat": 36.22501,
+  "lon": -80.322171,
+  "shadowedBy": "ts-osm-n12676769010",
+  "distMi": 0.024,
+  "state": "NC"
+ },
+ {
+  "element": "way/1415391905",
+  "name": "QuikTrip",
+  "brand": "QuikTrip",
+  "lat": 35.498671,
+  "lon": -80.567485,
+  "shadowedBy": "ts-osm-n13006377810",
+  "distMi": 0.024,
+  "state": "NC"
+ },
+ {
+  "element": "way/1415402264",
+  "name": "QuikTrip",
+  "brand": "QuikTrip",
+  "lat": 34.577269,
+  "lon": -82.692198,
+  "shadowedBy": "ts-osm-n3367156990",
+  "distMi": 0.024,
+  "state": "SC"
+ },
+ {
+  "element": "way/1453237490",
+  "name": "A & A Truck Stop",
+  "brand": "",
+  "lat": 38.996968,
+  "lon": -82.553895,
+  "shadowedBy": "ts-osm-n12538522601",
+  "distMi": 0.068,
+  "state": "OH"
+ },
+ {
+  "element": "way/1466956182",
+  "name": "Eagles",
+  "brand": "",
+  "lat": 36.310879,
+  "lon": -79.940388,
+  "shadowedBy": "ts-osm-n12676853253",
+  "distMi": 0.01,
+  "state": "NC"
+ },
+ {
+  "element": "way/98569442",
+  "name": "TA",
+  "brand": "TA",
+  "lat": 40.504243,
+  "lon": -122.334887,
+  "shadowedBy": "ts-osm-w226882286",
+  "distMi": 0.049,
+  "state": "CA"
+ },
+ {
+  "element": "way/99637612",
+  "name": "TA",
+  "brand": "TA",
+  "lat": 39.902908,
+  "lon": -122.198722,
+  "shadowedBy": "ts-osm-n12288536210",
+  "distMi": 0.065,
+  "state": "CA"
+ },
+ {
+  "element": "way/99637614",
+  "name": "Petro Stopping Centers",
+  "brand": "Petro",
+  "lat": 39.905561,
+  "lon": -122.195463,
+  "shadowedBy": "ts-osm-n12302412780",
+  "distMi": 0.04,
+  "state": "CA"
+ },
+ {
+  "element": "way/217560288",
+  "name": "Love's Travel Stop",
+  "brand": "Love's",
+  "lat": 39.908365,
+  "lon": -122.196048,
+  "shadowedBy": "ts-osm-n12263099821",
+  "distMi": 0.07,
+  "state": "CA"
+ },
+ {
+  "element": "way/225047272",
+  "name": "Love's Travel Stop",
+  "brand": "Love's",
+  "lat": 43.150458,
+  "lon": -123.367218,
+  "shadowedBy": "ts-osm-n12263109427",
+  "distMi": 0.011,
+  "state": "OR"
+ },
+ {
+  "element": "way/225364561",
+  "name": "Pilot Travel Center",
+  "brand": "Pilot",
+  "lat": 39.614465,
+  "lon": -119.266377,
+  "shadowedBy": "ts-osm-w225364564",
+  "distMi": 0.014,
+  "state": "NV"
+ },
+ {
+  "element": "way/261971684",
+  "name": "Pilot Travel Center",
+  "brand": "Pilot",
+  "lat": 42.256529,
+  "lon": -121.798142,
+  "shadowedBy": "ts-osm-n12197866854",
+  "distMi": 0.015,
+  "state": "OR"
+ },
+ {
+  "element": "way/261979992",
+  "name": "Pilot Travel Center",
+  "brand": "Pilot",
+  "lat": 43.215308,
+  "lon": -121.784284,
+  "shadowedBy": "ts-osm-w261979990",
+  "distMi": 0.016,
+  "state": "OR"
+ },
+ {
+  "element": "way/261980583",
+  "name": "Pilot Travel Center",
+  "brand": "Pilot",
+  "lat": 42.377382,
+  "lon": -122.899014,
+  "shadowedBy": "ts-osm-n12167588841",
+  "distMi": 0.015,
+  "state": "OR"
+ },
+ {
+  "element": "way/581208106",
+  "name": "Pilot Travel Center",
+  "brand": "Pilot",
+  "lat": 39.750739,
+  "lon": -122.207416,
+  "shadowedBy": "ts-osm-n12100300417",
+  "distMi": 0.04,
+  "state": "CA"
+ },
+ {
+  "element": "way/1153975087",
+  "name": "Flying J Travel Center",
+  "brand": "Flying J",
+  "lat": 39.615084,
+  "lon": -119.216158,
+  "shadowedBy": "ts-osm-w520499023",
+  "distMi": 0.012,
+  "state": "NV"
+ },
+ {
+  "element": "way/1324232254",
+  "name": "TA",
+  "brand": "TA",
+  "lat": 39.534155,
+  "lon": -119.735791,
+  "shadowedBy": "ts-osm-n914015313",
+  "distMi": 0.046,
+  "state": "NV"
+ },
+ {
+  "element": "way/220070594",
+  "name": "Flying J Travel Center",
+  "brand": "Flying J",
+  "lat": 41.098024,
+  "lon": -114.956618,
+  "shadowedBy": "ts-osm-n12197860374",
+  "distMi": 0.051,
+  "state": "NV"
+ },
+ {
+  "element": "way/223312757",
+  "name": "Love's Travel Stop",
+  "brand": "Love's",
+  "lat": 42.564998,
+  "lon": -113.740686,
+  "shadowedBy": "ts-osm-w223312758",
+  "distMi": 0.02,
+  "state": "ID"
+ },
+ {
+  "element": "way/223467962",
+  "name": "Flying J Travel Center",
+  "brand": "Flying J",
+  "lat": 42.649271,
+  "lon": -114.441718,
+  "shadowedBy": "ts-osm-w223467961",
+  "distMi": 0.041,
+  "state": "ID"
+ },
+ {
+  "element": "way/226826333",
+  "name": "TA",
+  "brand": "TA",
+  "lat": 43.565601,
+  "lon": -116.19958,
+  "shadowedBy": "ts-osm-n12301848256",
+  "distMi": 0.046,
+  "state": "ID"
+ },
+ {
+  "element": "way/226826414",
+  "name": "Flying J Travel Center",
+  "brand": "Flying J",
+  "lat": 43.571179,
+  "lon": -116.189501,
+  "shadowedBy": "ts-osm-n12105236834",
+  "distMi": 0.031,
+  "state": "ID"
+ },
+ {
+  "element": "way/229588524",
+  "name": "TA",
+  "brand": "TA",
+  "lat": 40.6928,
+  "lon": -118.056602,
+  "shadowedBy": "ts-osm-n12302429173",
+  "distMi": 0.069,
+  "state": "NV"
+ },
+ {
+  "element": "way/230494855",
+  "name": "Flying J Travel Center",
+  "brand": "Flying J",
+  "lat": 43.661213,
+  "lon": -116.654267,
+  "shadowedBy": "ts-osm-n12105225780",
+  "distMi": 0.051,
+  "state": "ID"
+ },
+ {
+  "element": "way/264209939",
+  "name": "Pilot Travel Center",
+  "brand": "Pilot",
+  "lat": 40.739952,
+  "lon": -114.065681,
+  "shadowedBy": "ts-osm-w264209943",
+  "distMi": 0.051,
+  "state": "NV"
+ },
+ {
+  "element": "way/1086096109",
+  "name": "Mr. Gas",
+  "brand": "",
+  "lat": 42.722806,
+  "lon": -114.542089,
+  "shadowedBy": "ts-osm-n12301844857",
+  "distMi": 0.03,
+  "state": "ID"
+ },
+ {
+  "element": "way/1324491649",
+  "name": "Love's Travel Stop",
+  "brand": "Love's",
+  "lat": 41.982171,
+  "lon": -114.671324,
+  "shadowedBy": "ts-osm-n12256359707",
+  "distMi": 0.012,
+  "state": "NV"
+ },
+ {
+  "element": "way/229598469",
+  "name": "TA",
+  "brand": "TA",
+  "lat": 41.314138,
+  "lon": -110.508361,
+  "shadowedBy": "ts-osm-n12307608092",
+  "distMi": 0.033,
+  "state": "WY"
+ },
+ {
+  "element": "way/235560175",
+  "name": "Flying J Travel Center",
+  "brand": "Flying J",
+  "lat": 41.264795,
+  "lon": -110.977872,
+  "shadowedBy": "ts-osm-w1014893001",
+  "distMi": 0.027,
+  "state": "WY"
+ },
+ {
+  "element": "way/1324454488",
+  "name": "Love's Travel Stop",
+  "brand": "Love's",
+  "lat": 39.455483,
+  "lon": -108.04476,
+  "shadowedBy": "ts-osm-w1324454486",
+  "distMi": 0.001,
+  "state": "CO"
+ },
+ {
+  "element": "way/1324492139",
+  "name": "Love's Travel Stop",
+  "brand": "Love's",
+  "lat": 41.559806,
+  "lon": -109.538643,
+  "shadowedBy": "ts-osm-n12256360332",
+  "distMi": 0.024,
+  "state": "WY"
+ },
+ {
+  "element": "way/162342772",
+  "name": "TA",
+  "brand": "TA",
+  "lat": 39.271376,
+  "lon": -103.705901,
+  "shadowedBy": "ts-osm-n12141597546",
+  "distMi": 0.054,
+  "state": "CO"
+ },
+ {
+  "element": "way/199432471",
+  "name": "TA",
+  "brand": "TA",
+  "lat": 39.791406,
+  "lon": -104.905366,
+  "shadowedBy": "ts-osm-w223427033",
+  "distMi": 0.057,
+  "state": "CO"
+ },
+ {
+  "element": "way/221643194",
+  "name": "Sapp Brothers Travel Center",
+  "brand": "Sapp Bros.",
+  "lat": 39.784137,
+  "lon": -104.905626,
+  "shadowedBy": "ts-osm-n7487753183",
+  "distMi": 0.029,
+  "state": "CO"
+ },
+ {
+  "element": "way/225052783",
+  "name": "Flying J Travel Center",
+  "brand": "Flying J",
+  "lat": 41.098063,
+  "lon": -104.854141,
+  "shadowedBy": "ts-osm-w225052784",
+  "distMi": 0.024,
+  "state": "WY"
+ },
+ {
+  "element": "way/225053079",
+  "name": "Flying J Travel Center",
+  "brand": "Flying J",
+  "lat": 42.851971,
+  "lon": -106.269469,
+  "shadowedBy": "ts-osm-n12167539890",
+  "distMi": 0.021,
+  "state": "WY"
+ },
+ {
+  "element": "way/226615272",
+  "name": "TA",
+  "brand": "TA",
+  "lat": 39.779484,
+  "lon": -105.13459,
+  "shadowedBy": "ts-osm-n3639923330",
+  "distMi": 0.033,
+  "state": "CO"
+ },
+ {
+  "element": "way/229317320",
+  "name": "Pilot Travel Center",
+  "brand": "Pilot",
+  "lat": 39.363895,
+  "lon": -101.03217,
+  "shadowedBy": "ts-osm-n10001510549",
+  "distMi": 0.03,
+  "state": "KS"
+ },
+ {
+  "element": "way/236136533",
+  "name": "Pilot Travel Center",
+  "brand": "Pilot",
+  "lat": 41.32702,
+  "lon": -105.611194,
+  "shadowedBy": "ts-osm-n12167539072",
+  "distMi": 0.017,
+  "state": "WY"
+ },
+ {
+  "element": "way/314354407",
+  "name": "Petro Stopping Centers",
+  "brand": "Petro",
+  "lat": 40.362521,
+  "lon": -104.982556,
+  "shadowedBy": "ts-osm-w274466845",
+  "distMi": 0.025,
+  "state": "CO"
+ },
+ {
+  "element": "way/627248347",
+  "name": "TA Express",
+  "brand": "TA",
+  "lat": 43.398761,
+  "lon": -103.39573,
+  "shadowedBy": "ts-osm-w627248349",
+  "distMi": 0.033,
+  "state": "SD"
+ },
+ {
+  "element": "way/997417557",
+  "name": "Love's Travel Stop",
+  "brand": "Love's",
+  "lat": 40.304903,
+  "lon": -104.983575,
+  "shadowedBy": "ts-osm-w1217861186",
+  "distMi": 0.018,
+  "state": "CO"
+ },
+ {
+  "element": "way/1263367207",
+  "name": "QuikTrip",
+  "brand": "QuikTrip",
+  "lat": 40.386031,
+  "lon": -104.68837,
+  "shadowedBy": "ts-osm-n12889673109",
+  "distMi": 0.033,
+  "state": "CO"
+ },
+ {
+  "element": "way/1324492315",
+  "name": "Love's Travel Stop",
+  "brand": "Love's",
+  "lat": 41.329471,
+  "lon": -105.610709,
+  "shadowedBy": "ts-osm-n12256353705",
+  "distMi": 0.008,
+  "state": "WY"
+ },
+ {
+  "element": "way/1331885800",
+  "name": "TA Express",
+  "brand": "TA",
+  "lat": 40.266667,
+  "lon": -103.620944,
+  "shadowedBy": "ts-osm-n3782881642",
+  "distMi": 0.01,
+  "state": "CO"
+ },
+ {
+  "element": "way/1367288436",
+  "name": "Sapp Brothers Travel Center",
+  "brand": "Sapp Bros.",
+  "lat": 41.157743,
+  "lon": -104.661483,
+  "shadowedBy": "ts-osm-r18821375",
+  "distMi": 0.018,
+  "state": "WY"
+ },
+ {
+  "element": "relation/15938085",
+  "name": "Pilot Travel Center",
+  "brand": "Pilot",
+  "lat": 39.055489,
+  "lon": -104.852692,
+  "shadowedBy": "ts-osm-w768675940",
+  "distMi": 0.057,
+  "state": "CO"
+ },
+ {
+  "element": "way/221902203",
+  "name": "Sapp Brothers Travel Center",
+  "brand": "Sapp Bros.",
+  "lat": 41.235891,
+  "lon": -95.880898,
+  "shadowedBy": "ts-osm-r18821361",
+  "distMi": 0.001,
+  "state": "IA"
+ },
+ {
+  "element": "way/221904917",
+  "name": "Pilot Travel Center",
+  "brand": "Pilot",
+  "lat": 41.236198,
+  "lon": -95.878386,
+  "shadowedBy": "ts-osm-n2022526692",
+  "distMi": 0.011,
+  "state": "IA"
+ },
+ {
+  "element": "way/223405457",
+  "name": "Pilot Travel Center",
+  "brand": "Pilot",
+  "lat": 40.690433,
+  "lon": -95.792444,
+  "shadowedBy": "ts-osm-w223405455",
+  "distMi": 0.028,
+  "state": "IA"
+ },
+ {
+  "element": "way/225056798",
+  "name": "Love's Travel Stop",
+  "brand": "Love's",
+  "lat": 40.819314,
+  "lon": -97.998494,
+  "shadowedBy": "ts-osm-w225056801",
+  "distMi": 0.01,
+  "state": "NE"
+ },
+ {
+  "element": "way/225057812",
+  "name": "Flying J Travel Center",
+  "brand": "Flying J",
+  "lat": 41.101137,
+  "lon": -100.727235,
+  "shadowedBy": "ts-osm-n12176564432",
+  "distMi": 0.041,
+  "state": "NE"
+ },
+ {
+  "element": "way/225361257",
+  "name": "Love's Travel Stop",
+  "brand": "Love's",
+  "lat": 42.43466,
+  "lon": -96.380297,
+  "shadowedBy": "ts-osm-w225361255",
+  "distMi": 0.027,
+  "state": "IA"
+ },
+ {
+  "element": "way/225361842",
+  "name": "Pilot Travel Center",
+  "brand": "Pilot",
+  "lat": 42.435684,
+  "lon": -96.372509,
+  "shadowedBy": "ts-osm-w780038652",
+  "distMi": 0.05,
+  "state": "IA"
+ },
+ {
+  "element": "way/226825890",
+  "name": "TA",
+  "brand": "TA",
+  "lat": 41.229003,
+  "lon": -95.854305,
+  "shadowedBy": "ts-osm-w226825891",
+  "distMi": 0.008,
+  "state": "IA"
+ },
+ {
+  "element": "way/410058965",
+  "name": "Love's Travel Stop",
+  "brand": "Love's",
+  "lat": 41.312622,
+  "lon": -96.323169,
+  "shadowedBy": "ts-osm-w561192549",
+  "distMi": 0.017,
+  "state": "NE"
+ },
+ {
+  "element": "way/863881515",
+  "name": "Coffee Cub Travel Plaza - TA Express",
+  "brand": "",
+  "lat": 42.785318,
+  "lon": -96.796534,
+  "shadowedBy": "ts-osm-w570761397",
+  "distMi": 0.024,
+  "state": "SD"
+ },
+ {
+  "element": "way/891132983",
+  "name": "Holstein Travel Center",
+  "brand": "",
+  "lat": 42.473815,
+  "lon": -95.543485,
+  "shadowedBy": "ts-osm-n12305248799",
+  "distMi": 0.025,
+  "state": "IA"
+ },
+ {
+  "element": "way/1092228298",
+  "name": "Love's Travel Stop",
+  "brand": "Love's",
+  "lat": 41.046225,
+  "lon": -95.827351,
+  "shadowedBy": "ts-osm-n10003168597",
+  "distMi": 0.024,
+  "state": "IA"
+ },
+ {
+  "element": "way/1323669829",
+  "name": "Love's Travel Stop",
+  "brand": "Love's",
+  "lat": 40.674301,
+  "lon": -96.177692,
+  "shadowedBy": "ts-osm-w990216181",
+  "distMi": 0.009,
+  "state": "NE"
+ },
+ {
+  "element": "way/1323787423",
+  "name": "Love's Travel Stop",
+  "brand": "Love's",
+  "lat": 39.082324,
+  "lon": -95.727023,
+  "shadowedBy": "ts-osm-n12249919326",
+  "distMi": 0.021,
+  "state": "KS"
+ },
+ {
+  "element": "relation/13639408",
+  "name": "Shoemaker's Truck Station Inc",
+  "brand": "",
+  "lat": 40.811761,
+  "lon": -96.788719,
+  "shadowedBy": "ts-osm-w210507452",
+  "distMi": 0.032,
+  "state": "NE"
+ },
+ {
+  "element": "relation/18818249",
+  "name": "Sapp Brothers Travel Center",
+  "brand": "Sapp Bros.",
+  "lat": 41.161391,
+  "lon": -96.142691,
+  "shadowedBy": "ts-osm-n12660005879",
+  "distMi": 0.051,
+  "state": "NE"
+ },
+ {
+  "element": "relation/19036703",
+  "name": "Maverik Inc",
+  "brand": "",
+  "lat": 40.812798,
+  "lon": -96.786544,
+  "shadowedBy": "ts-osm-w210507452",
+  "distMi": 0.119,
+  "state": "NE"
+ },
+ {
+  "element": "way/132733836",
+  "name": "Pilot Travel Center",
+  "brand": "Pilot",
+  "lat": 41.630911,
+  "lon": -93.779844,
+  "shadowedBy": "ts-osm-n12234428909",
+  "distMi": 0.067,
+  "state": "IA"
+ },
+ {
+  "element": "way/219826799",
+  "name": "Petro Stopping Centers",
+  "brand": "Petro",
+  "lat": 43.656477,
+  "lon": -93.316834,
+  "shadowedBy": "ts-osm-n12302814897",
+  "distMi": 0.008,
+  "state": "MN"
+ },
+ {
+  "element": "way/220040773",
+  "name": "TA",
+  "brand": "TA",
+  "lat": 39.017832,
+  "lon": -94.130213,
+  "shadowedBy": "ts-osm-n12307383198",
+  "distMi": 0.028,
+  "state": "MO"
+ },
+ {
+  "element": "way/220280860",
+  "name": "Petro Stopping Centers",
+  "brand": "Petro",
+  "lat": 43.48731,
+  "lon": -89.498752,
+  "shadowedBy": "ts-osm-n12302790271",
+  "distMi": 0.042,
+  "state": "WI"
+ },
+ {
+  "element": "way/221388081",
+  "name": "Pilot Travel Center",
+  "brand": "Pilot",
+  "lat": 41.614506,
+  "lon": -90.782186,
+  "shadowedBy": "ts-osm-w803520356",
+  "distMi": 0.008,
+  "state": "IA"
+ },
+ {
+  "element": "way/223444086",
+  "name": "Flying J Travel Center",
+  "brand": "Flying J",
+  "lat": 41.660084,
+  "lon": -93.499785,
+  "shadowedBy": "ts-osm-n12165008306",
+  "distMi": 0.026,
+  "state": "IA"
+ },
+ {
+  "element": "way/223480683",
+  "name": "Road Ranger",
+  "brand": "Road Ranger",
+  "lat": 41.933614,
+  "lon": -89.035878,
+  "shadowedBy": "ts-osm-n12287637681",
+  "distMi": 0.005,
+  "state": "IL"
+ },
+ {
+  "element": "way/223480684",
+  "name": "Road Ranger",
+  "brand": "Road Ranger",
+  "lat": 41.933579,
+  "lon": -89.034829,
+  "shadowedBy": "ts-osm-n12287637681",
+  "distMi": 0.05,
+  "state": "IL"
+ },
+ {
+  "element": "way/225052360",
+  "name": "Love's Travel Stop",
+  "brand": "Love's",
+  "lat": 39.960858,
+  "lon": -89.562596,
+  "shadowedBy": "ts-osm-n12636167663",
+  "distMi": 0.012,
+  "state": "IL"
+ },
+ {
+  "element": "way/225053949",
+  "name": "Road Ranger",
+  "brand": "Road Ranger",
+  "lat": 43.963678,
+  "lon": -90.375131,
+  "shadowedBy": "ts-osm-n12141610844",
+  "distMi": 0.021,
+  "state": "WI"
+ },
+ {
+  "element": "way/226183424",
+  "name": "Love's Travel Stop",
+  "brand": "Love's",
+  "lat": 39.722218,
+  "lon": -94.786138,
+  "shadowedBy": "ts-osm-n12250917685",
+  "distMi": 0.026,
+  "state": "MO"
+ },
+ {
+  "element": "way/229597578",
+  "name": "TA",
+  "brand": "TA",
+  "lat": 43.174225,
+  "lon": -89.325859,
+  "shadowedBy": "ts-osm-w229597576",
+  "distMi": 0.04,
+  "state": "WI"
+ },
+ {
+  "element": "way/230776717",
+  "name": "Pilot Travel Center",
+  "brand": "Pilot",
+  "lat": 43.144784,
+  "lon": -93.358317,
+  "shadowedBy": "ts-osm-n12163330173",
+  "distMi": 0.029,
+  "state": "IA"
+ },
+ {
+  "element": "way/231122015",
+  "name": "Flying J Travel Center",
+  "brand": "Flying J",
+  "lat": 40.396163,
+  "lon": -91.56977,
+  "shadowedBy": "ts-osm-n12126043893",
+  "distMi": 0.027,
+  "state": "MO"
+ },
+ {
+  "element": "way/235551495",
+  "name": "Flying J Travel Center",
+  "brand": "Flying J",
+  "lat": 41.60242,
+  "lon": -90.624893,
+  "shadowedBy": "ts-osm-w235551494",
+  "distMi": 0.047,
+  "state": "IA"
+ },
+ {
+  "element": "way/235552232",
+  "name": "Flying J Travel Center",
+  "brand": "Flying J",
+  "lat": 42.470257,
+  "lon": -93.572075,
+  "shadowedBy": "ts-osm-n2435905948",
+  "distMi": 0.029,
+  "state": "IA"
+ },
+ {
+  "element": "way/263302698",
+  "name": "Pilot Travel Center",
+  "brand": "Pilot",
+  "lat": 41.040552,
+  "lon": -93.794923,
+  "shadowedBy": "ts-osm-n12234432927",
+  "distMi": 0.007,
+  "state": "IA"
+ },
+ {
+  "element": "way/264002970",
+  "name": "Pilot Travel Center",
+  "brand": "Pilot",
+  "lat": 40.156453,
+  "lon": -89.412508,
+  "shadowedBy": "ts-osm-n12647143182",
+  "distMi": 0.014,
+  "state": "IL"
+ },
+ {
+  "element": "way/264006394",
+  "name": "Road Ranger",
+  "brand": "Road Ranger",
+  "lat": 41.55327,
+  "lon": -89.066448,
+  "shadowedBy": "ts-osm-n2696835299",
+  "distMi": 0.022,
+  "state": "IL"
+ },
+ {
+  "element": "way/264217597",
+  "name": "Road Ranger",
+  "brand": "Road Ranger",
+  "lat": 39.732092,
+  "lon": -89.924505,
+  "shadowedBy": "ts-osm-n12287636933",
+  "distMi": 0.028,
+  "state": "IL"
+ },
+ {
+  "element": "way/264217599",
+  "name": "Road Ranger",
+  "brand": "Road Ranger",
+  "lat": 39.732384,
+  "lon": -89.924717,
+  "shadowedBy": "ts-osm-n12287636933",
+  "distMi": 0.009,
+  "state": "IL"
+ },
+ {
+  "element": "way/264236589",
+  "name": "Road Ranger",
+  "brand": "Road Ranger",
+  "lat": 41.402652,
+  "lon": -89.467878,
+  "shadowedBy": "ts-osm-n12287584624",
+  "distMi": 0.041,
+  "state": "IL"
+ },
+ {
+  "element": "way/264237294",
+  "name": "Road Ranger",
+  "brand": "Road Ranger",
+  "lat": 39.830502,
+  "lon": -89.584322,
+  "shadowedBy": "ts-osm-n12287577908",
+  "distMi": 0.021,
+  "state": "IL"
+ },
+ {
+  "element": "way/264237431",
+  "name": "Road Ranger",
+  "brand": "Road Ranger",
+  "lat": 39.712704,
+  "lon": -89.648882,
+  "shadowedBy": "ts-osm-n12287639989",
+  "distMi": 0.009,
+  "state": "IL"
+ },
+ {
+  "element": "way/264238301",
+  "name": "Road Ranger",
+  "brand": "Road Ranger",
+  "lat": 42.280349,
+  "lon": -89.242285,
+  "shadowedBy": "ts-osm-n12287643271",
+  "distMi": 0.017,
+  "state": "IL"
+ },
+ {
+  "element": "way/265139315",
+  "name": "Pilot Travel Center",
+  "brand": "Pilot",
+  "lat": 39.002676,
+  "lon": -93.733841,
+  "shadowedBy": "ts-osm-w265139316",
+  "distMi": 0.034,
+  "state": "MO"
+ },
+ {
+  "element": "way/267158950",
+  "name": "Pilot Travel Center",
+  "brand": "Pilot",
+  "lat": 43.797398,
+  "lon": -90.050318,
+  "shadowedBy": "ts-osm-w267158949",
+  "distMi": 0.032,
+  "state": "WI"
+ },
+ {
+  "element": "way/410034821",
+  "name": "Love's Travel Stop",
+  "brand": "Love's",
+  "lat": 39.762629,
+  "lon": -92.562454,
+  "shadowedBy": "ts-osm-n12249854472",
+  "distMi": 0.016,
+  "state": "MO"
+ },
+ {
+  "element": "way/410045514",
+  "name": "Love's Travel Stop",
+  "brand": "Love's",
+  "lat": 40.465466,
+  "lon": -93.979204,
+  "shadowedBy": "ts-osm-n12260518427",
+  "distMi": 0.009,
+  "state": "MO"
+ },
+ {
+  "element": "way/538391381",
+  "name": "Casey's General Store",
+  "brand": "",
+  "lat": 42.454523,
+  "lon": -92.407152,
+  "shadowedBy": "ts-osm-n12635864706",
+  "distMi": 0.017,
+  "state": "IA"
+ },
+ {
+  "element": "way/659533375",
+  "name": "Road Ranger",
+  "brand": "Road Ranger",
+  "lat": 42.998617,
+  "lon": -89.199212,
+  "shadowedBy": "ts-osm-n12287629047",
+  "distMi": 0.038,
+  "state": "WI"
+ },
+ {
+  "element": "way/766383726",
+  "name": "Road Ranger",
+  "brand": "Road Ranger",
+  "lat": 42.280459,
+  "lon": -89.242184,
+  "shadowedBy": "ts-osm-n12287643271",
+  "distMi": 0.023,
+  "state": "IL"
+ },
+ {
+  "element": "way/1096402673",
+  "name": "Pilot Travel Center",
+  "brand": "Pilot",
+  "lat": 41.936301,
+  "lon": -89.017468,
+  "shadowedBy": "ts-osm-n12222375214",
+  "distMi": 0.026,
+  "state": "IL"
+ },
+ {
+  "element": "way/1302097494",
+  "name": "TA Express",
+  "brand": "TA",
+  "lat": 39.842022,
+  "lon": -89.521873,
+  "shadowedBy": "ts-osm-n12307413259",
+  "distMi": 0.013,
+  "state": "IL"
+ },
+ {
+  "element": "way/1314143115",
+  "name": "Pilot Travel Center",
+  "brand": "Pilot",
+  "lat": 39.156307,
+  "lon": -94.476314,
+  "shadowedBy": "ts-osm-n12163315456",
+  "distMi": 0.019,
+  "state": "MO"
+ },
+ {
+  "element": "way/1314665292",
+  "name": "Waspy's Truck Stop",
+  "brand": "Waspy's Truck Stop",
+  "lat": 41.912231,
+  "lon": -94.936513,
+  "shadowedBy": "ts-osm-n12168329260",
+  "distMi": 0.063,
+  "state": "IA"
+ },
+ {
+  "element": "way/1323210315",
+  "name": "Pilot Travel Center",
+  "brand": "Pilot",
+  "lat": 40.982512,
+  "lon": -91.539653,
+  "shadowedBy": "ts-osm-n12244394839",
+  "distMi": 0.01,
+  "state": "IA"
+ },
+ {
+  "element": "way/1323785949",
+  "name": "Love's Travel Stop",
+  "brand": "Love's",
+  "lat": 39.152968,
+  "lon": -94.474973,
+  "shadowedBy": "ts-osm-n12249895588",
+  "distMi": 0.061,
+  "state": "MO"
+ },
+ {
+  "element": "way/1323922481",
+  "name": "Love's Travel Stop",
+  "brand": "Love's",
+  "lat": 42.312479,
+  "lon": -93.571573,
+  "shadowedBy": "ts-osm-n12251036351",
+  "distMi": 0.031,
+  "state": "IA"
+ },
+ {
+  "element": "way/1324606949",
+  "name": "Love's Travel Stop",
+  "brand": "Love's",
+  "lat": 42.099609,
+  "lon": -89.019765,
+  "shadowedBy": "ts-osm-n12257715866",
+  "distMi": 0.04,
+  "state": "IL"
+ },
+ {
+  "element": "way/1324622351",
+  "name": "Love's Travel Stop",
+  "brand": "Love's",
+  "lat": 39.893082,
+  "lon": -89.002399,
+  "shadowedBy": "ts-osm-n12257894281",
+  "distMi": 0.01,
+  "state": "IL"
+ },
+ {
+  "element": "way/1324938669",
+  "name": "Love's Travel Stop",
+  "brand": "Love's",
+  "lat": 40.898237,
+  "lon": -90.659892,
+  "shadowedBy": "ts-osm-n12260540741",
+  "distMi": 0.018,
+  "state": "IL"
+ },
+ {
+  "element": "way/1364824500",
+  "name": "Pleasant Springs Travel Plaza",
+  "brand": "",
+  "lat": 42.998093,
+  "lon": -89.201234,
+  "shadowedBy": "ts-osm-n12287629047",
+  "distMi": 0.09,
+  "state": "WI"
+ },
+ {
+  "element": "way/1367076163",
+  "name": "Sapp Brothers Travel Center",
+  "brand": "Sapp Bros.",
+  "lat": 41.366209,
+  "lon": -89.151615,
+  "shadowedBy": "ts-osm-n12659998886",
+  "distMi": 0.035,
+  "state": "IL"
+ },
+ {
+  "element": "way/1415400043",
+  "name": "QuikTrip",
+  "brand": "QuikTrip",
+  "lat": 41.648306,
+  "lon": -93.598958,
+  "shadowedBy": "ts-osm-w606612181",
+  "distMi": 0.015,
+  "state": "IA"
+ },
+ {
+  "element": "way/217561834",
+  "name": "TA",
+  "brand": "TA",
+  "lat": 41.033124,
+  "lon": -81.908116,
+  "shadowedBy": "ts-osm-n5580368131",
+  "distMi": 0.016,
+  "state": "OH"
+ },
+ {
+  "element": "way/217788749",
+  "name": "Petro Stopping Centers",
+  "brand": "Petro",
+  "lat": 40.230976,
+  "lon": -77.140839,
+  "shadowedBy": "ts-osm-r18251183",
+  "distMi": 0.077,
+  "state": "PA"
+ },
+ {
+  "element": "way/220262509",
+  "name": "Pilot Travel Center",
+  "brand": "Pilot",
+  "lat": 41.139776,
+  "lon": -80.719448,
+  "shadowedBy": "ts-osm-n12142950168",
+  "distMi": 0.001,
+  "state": "OH"
+ },
+ {
+  "element": "way/220263312",
+  "name": "Petro Stopping Centers",
+  "brand": "Petro",
+  "lat": 41.140234,
+  "lon": -80.715719,
+  "shadowedBy": "ts-osm-n12307284666",
+  "distMi": 0.067,
+  "state": "OH"
+ },
+ {
+  "element": "way/220514430",
+  "name": "Pilot Travel Center",
+  "brand": "Pilot",
+  "lat": 42.37764,
+  "lon": -77.364305,
+  "shadowedBy": "ts-osm-n12246017425",
+  "distMi": 0.027,
+  "state": "NY"
+ },
+ {
+  "element": "way/220516644",
+  "name": "TA",
+  "brand": "TA",
+  "lat": 42.56641,
+  "lon": -77.719914,
+  "shadowedBy": "ts-osm-n12305182793",
+  "distMi": 0.044,
+  "state": "NY"
+ },
+ {
+  "element": "way/220625099",
+  "name": "TA",
+  "brand": "TA",
+  "lat": 41.199255,
+  "lon": -79.976069,
+  "shadowedBy": "ts-osm-w220625100",
+  "distMi": 0.029,
+  "state": "PA"
+ },
+ {
+  "element": "way/220625682",
+  "name": "Pilot Travel Center",
+  "brand": "Pilot",
+  "lat": 40.965198,
+  "lon": -80.13955,
+  "shadowedBy": "ts-osm-w220625681",
+  "distMi": 0.006,
+  "state": "PA"
+ },
+ {
+  "element": "way/220626591",
+  "name": "Flying J Travel Center",
+  "brand": "Flying J",
+  "lat": 40.170633,
+  "lon": -79.731662,
+  "shadowedBy": "ts-osm-w220626589",
+  "distMi": 0.016,
+  "state": "PA"
+ },
+ {
+  "element": "way/220636010",
+  "name": "Pilot Travel Center",
+  "brand": "Pilot",
+  "lat": 41.141666,
+  "lon": -78.782548,
+  "shadowedBy": "ts-osm-n12163961646",
+  "distMi": 0.036,
+  "state": "PA"
+ },
+ {
+  "element": "way/220637817",
+  "name": "Flying J Travel Center",
+  "brand": "Flying J",
+  "lat": 41.172298,
+  "lon": -79.096063,
+  "shadowedBy": "ts-osm-n12247149678",
+  "distMi": 0.037,
+  "state": "PA"
+ },
+ {
+  "element": "way/220643756",
+  "name": "TA",
+  "brand": "TA",
+  "lat": 39.783925,
+  "lon": -77.712996,
+  "shadowedBy": "ts-osm-n12307682275",
+  "distMi": 0.119,
+  "state": "PA"
+ },
+ {
+  "element": "way/220644702",
+  "name": "Pilot",
+  "brand": "Pilot",
+  "lat": 41.034335,
+  "lon": -77.51636,
+  "shadowedBy": "ts-osm-n12246017428",
+  "distMi": 0.043,
+  "state": "PA"
+ },
+ {
+  "element": "way/220644703",
+  "name": "Pilot",
+  "brand": "Pilot",
+  "lat": 41.033953,
+  "lon": -77.51568,
+  "shadowedBy": "ts-osm-n12246017428",
+  "distMi": 0.001,
+  "state": "PA"
+ },
+ {
+  "element": "way/220644705",
+  "name": "Pilot Travel Center",
+  "brand": "Pilot",
+  "lat": 41.034084,
+  "lon": -77.515582,
+  "shadowedBy": "ts-osm-n12246017428",
+  "distMi": 0.01,
+  "state": "PA"
+ },
+ {
+  "element": "way/220649254",
+  "name": "Flying J Travel Center",
+  "brand": "Flying J",
+  "lat": 39.996703,
+  "lon": -78.236784,
+  "shadowedBy": "ts-osm-w1076663114",
+  "distMi": 0.054,
+  "state": "PA"
+ },
+ {
+  "element": "way/220656419",
+  "name": "TA",
+  "brand": "TA",
+  "lat": 40.069373,
+  "lon": -80.567001,
+  "shadowedBy": "ts-osm-n12302834417",
+  "distMi": 0.016,
+  "state": "WV"
+ },
+ {
+  "element": "way/220731476",
+  "name": "Pilot Travel Center",
+  "brand": "Pilot",
+  "lat": 39.539126,
+  "lon": -79.994046,
+  "shadowedBy": "ts-osm-n12244406583",
+  "distMi": 0.005,
+  "state": "WV"
+ },
+ {
+  "element": "way/220739937",
+  "name": "Flying J Travel Center",
+  "brand": "Flying J",
+  "lat": 39.289988,
+  "lon": -78.087207,
+  "shadowedBy": "ts-osm-n12164938378",
+  "distMi": 0.043,
+  "state": "VA"
+ },
+ {
+  "element": "way/220778963",
+  "name": "Love's Travel Stop",
+  "brand": "Love's",
+  "lat": 39.967939,
+  "lon": -81.903351,
+  "shadowedBy": "ts-osm-n12250807028",
+  "distMi": 0.019,
+  "state": "OH"
+ },
+ {
+  "element": "way/220784791",
+  "name": "Flying J Travel Center",
+  "brand": "Flying J",
+  "lat": 41.182956,
+  "lon": -80.57034,
+  "shadowedBy": "ts-osm-w220784789",
+  "distMi": 0.025,
+  "state": "OH"
+ },
+ {
+  "element": "way/223406461",
+  "name": "Sapp Brothers Travel Center",
+  "brand": "Sapp Bros.",
+  "lat": 41.041973,
+  "lon": -78.393167,
+  "shadowedBy": "ts-osm-n12662301361",
+  "distMi": 0.077,
+  "state": "PA"
+ },
+ {
+  "element": "way/225804000",
+  "name": "Pilot Travel Center",
+  "brand": "Pilot",
+  "lat": 41.465086,
+  "lon": -82.060506,
+  "shadowedBy": "ts-osm-n12244506635",
+  "distMi": 0.005,
+  "state": "OH"
+ },
+ {
+  "element": "way/225804797",
+  "name": "Pilot Travel Center",
+  "brand": "Pilot",
+  "lat": 41.029515,
+  "lon": -81.908336,
+  "shadowedBy": "ts-osm-n12244508705",
+  "distMi": 0.047,
+  "state": "OH"
+ },
+ {
+  "element": "way/229324452",
+  "name": "Pilot Travel Center",
+  "brand": "Pilot",
+  "lat": 39.558174,
+  "lon": -82.957231,
+  "shadowedBy": "ts-osm-n12125481417",
+  "distMi": 0.016,
+  "state": "OH"
+ },
+ {
+  "element": "way/268180333",
+  "name": "Pilot Travel Center",
+  "brand": "Pilot",
+  "lat": 42.976531,
+  "lon": -82.541477,
+  "shadowedBy": "ts-osm-n12101442673",
+  "distMi": 0.014,
+  "state": "MI"
+ },
+ {
+  "element": "way/291659968",
+  "name": "Pilot Travel Center",
+  "brand": "Pilot",
+  "lat": 40.057395,
+  "lon": -81.050561,
+  "shadowedBy": "ts-osm-n12244509194",
+  "distMi": 0.012,
+  "state": "OH"
+ },
+ {
+  "element": "way/320248141",
+  "name": "Middle Ridge Service Plaza",
+  "brand": "",
+  "lat": 41.379836,
+  "lon": -82.22353,
+  "shadowedBy": "ts-osm-w320248152",
+  "distMi": 0.023,
+  "state": "OH"
+ },
+ {
+  "element": "way/320248143",
+  "name": "Vermilion Valley Service Plaza",
+  "brand": "",
+  "lat": 41.377596,
+  "lon": -82.223882,
+  "shadowedBy": "ts-osm-w320248154",
+  "distMi": 0.02,
+  "state": "OH"
+ },
+ {
+  "element": "way/414419924",
+  "name": "Pilot Travel Center",
+  "brand": "Pilot",
+  "lat": 39.33915,
+  "lon": -82.952091,
+  "shadowedBy": "ts-osm-w1263385839",
+  "distMi": 0.029,
+  "state": "OH"
+ },
+ {
+  "element": "way/487061375",
+  "name": "Pilot Travel Center",
+  "brand": "Pilot",
+  "lat": 40.370388,
+  "lon": -82.830771,
+  "shadowedBy": "ts-osm-n12247157982",
+  "distMi": 0.003,
+  "state": "OH"
+ },
+ {
+  "element": "way/922944850",
+  "name": "Love's Travel Stop",
+  "brand": "Love's",
+  "lat": 39.5557,
+  "lon": -82.95795,
+  "shadowedBy": "ts-osm-n12250828077",
+  "distMi": 0.014,
+  "state": "OH"
+ },
+ {
+  "element": "way/1062742815",
+  "name": "Erie Islands Service Plaza",
+  "brand": "",
+  "lat": 41.369284,
+  "lon": -82.958733,
+  "shadowedBy": "ts-osm-n12328888762",
+  "distMi": 0.111,
+  "state": "OH"
+ },
+ {
+  "element": "way/1062742865",
+  "name": "Commodore Perry Service Plaza",
+  "brand": "",
+  "lat": 41.367681,
+  "lon": -82.957736,
+  "shadowedBy": "ts-osm-n12328888761",
+  "distMi": 0.057,
+  "state": "OH"
+ },
+ {
+  "element": "way/1110610071",
+  "name": "Love's Travel Stop",
+  "brand": "Love's",
+  "lat": 39.715665,
+  "lon": -82.671327,
+  "shadowedBy": "ts-osm-n12250823527",
+  "distMi": 0.025,
+  "state": "OH"
+ },
+ {
+  "element": "way/1209207511",
+  "name": "Mr. Fuel Travel Center",
+  "brand": "Mr. Fuel",
+  "lat": 40.35339,
+  "lon": -80.617311,
+  "shadowedBy": "ts-osm-n12098458995",
+  "distMi": 0.018,
+  "state": "OH"
+ },
+ {
+  "element": "way/1306316374",
+  "name": "Mr. Fuel Travel Center",
+  "brand": "Mr. Fuel",
+  "lat": 41.138681,
+  "lon": -80.718397,
+  "shadowedBy": "ts-osm-n12098432256",
+  "distMi": 0.001,
+  "state": "OH"
+ },
+ {
+  "element": "way/1306689877",
+  "name": "Love's Travel Stop",
+  "brand": "Love's",
+  "lat": 42.863697,
+  "lon": -82.560286,
+  "shadowedBy": "ts-osm-n12250971551",
+  "distMi": 0.032,
+  "state": "MI"
+ },
+ {
+  "element": "way/1323897096",
+  "name": "Love's Travel Stop",
+  "brand": "Love's",
+  "lat": 41.107572,
+  "lon": -81.048811,
+  "shadowedBy": "ts-osm-n12250804272",
+  "distMi": 0.014,
+  "state": "OH"
+ },
+ {
+  "element": "way/1323897890",
+  "name": "Love's Travel Stop",
+  "brand": "Love's",
+  "lat": 40.898675,
+  "lon": -81.438036,
+  "shadowedBy": "ts-osm-n12250820903",
+  "distMi": 0.01,
+  "state": "OH"
+ },
+ {
+  "element": "way/1324384232",
+  "name": "Love's Travel Stop",
+  "brand": "Love's",
+  "lat": 42.376209,
+  "lon": -77.361436,
+  "shadowedBy": "ts-osm-n12255253081",
+  "distMi": 0.015,
+  "state": "NY"
+ },
+ {
+  "element": "way/1324450773",
+  "name": "Love's Travel Stop",
+  "brand": "Love's",
+  "lat": 41.171021,
+  "lon": -79.046763,
+  "shadowedBy": "ts-osm-n12255852974",
+  "distMi": 0.046,
+  "state": "PA"
+ },
+ {
+  "element": "way/1331892891",
+  "name": "TA",
+  "brand": "TA",
+  "lat": 40.878786,
+  "lon": -81.429345,
+  "shadowedBy": "ts-osm-w220783851",
+  "distMi": 0.043,
+  "state": "OH"
+ },
+ {
+  "element": "way/1368408175",
+  "name": "Onvo Travel Plaza",
+  "brand": "Onvo",
+  "lat": 41.180638,
+  "lon": -77.326088,
+  "shadowedBy": "ts-osm-n12673247774",
+  "distMi": 0.005,
+  "state": "PA"
+ },
+ {
+  "element": "way/1392446773",
+  "name": "Love's Travel Stop",
+  "brand": "Love's",
+  "lat": 41.757845,
+  "lon": -81.045263,
+  "shadowedBy": "ts-osm-n12250797499",
+  "distMi": 0.042,
+  "state": "OH"
+ },
+ {
+  "element": "way/1539431535",
+  "name": "Love's Travel Stop",
+  "brand": "Love's",
+  "lat": 41.321626,
+  "lon": -82.612829,
+  "shadowedBy": "ts-osm-n14017380532",
+  "distMi": 0.024,
+  "state": "OH"
+ },
+ {
+  "element": "way/1539434558",
+  "name": "Love's Travel Stop",
+  "brand": "Love's",
+  "lat": 40.056138,
+  "lon": -81.054546,
+  "shadowedBy": "ts-osm-n14017460432",
+  "distMi": 0.02,
+  "state": "OH"
+ },
+ {
+  "element": "relation/8019147",
+  "name": "Pilot Travel Center",
+  "brand": "Pilot",
+  "lat": 40.405606,
+  "lon": -77.00931,
+  "shadowedBy": "ts-osm-w220632389",
+  "distMi": 0.036,
+  "state": "PA"
+ },
+ {
+  "element": "node/8427713413",
+  "name": "Canaan Truck Stop",
+  "brand": "",
+  "lat": 42.361469,
+  "lon": -73.427839,
+  "shadowedBy": "ts-osm-w245730339",
+  "distMi": 0.039,
+  "state": "NY"
+ },
+ {
+  "element": "way/217784111",
+  "name": "Petro Stopping Centers",
+  "brand": "Petro",
+  "lat": 40.123342,
+  "lon": -74.711079,
+  "shadowedBy": "ts-osm-n12302598497",
+  "distMi": 0.046,
+  "state": "NJ"
+ },
+ {
+  "element": "way/217784975",
+  "name": "Love's Travel Stop",
+  "brand": "Love's",
+  "lat": 41.026722,
+  "lon": -76.319204,
+  "shadowedBy": "ts-osm-n13383065074",
+  "distMi": 0.005,
+  "state": "PA"
+ },
+ {
+  "element": "way/217785332",
+  "name": "Love's Travel Stop",
+  "brand": "Love's",
+  "lat": 40.449067,
+  "lon": -76.515139,
+  "shadowedBy": "ts-osm-w217785329",
+  "distMi": 0.012,
+  "state": "PA"
+ },
+ {
+  "element": "way/217815539",
+  "name": "Flying J Travel Center",
+  "brand": "Flying J",
+  "lat": 40.352465,
+  "lon": -76.727092,
+  "shadowedBy": "ts-osm-w217815541",
+  "distMi": 0.038,
+  "state": "PA"
+ },
+ {
+  "element": "way/217815802",
+  "name": "TA",
+  "brand": "TA",
+  "lat": 40.354512,
+  "lon": -76.724937,
+  "shadowedBy": "ts-osm-w217815803",
+  "distMi": 0.027,
+  "state": "PA"
+ },
+ {
+  "element": "way/217816135",
+  "name": "Love's Travel Stop",
+  "brand": "Love's",
+  "lat": 40.517466,
+  "lon": -76.112172,
+  "shadowedBy": "ts-osm-n12255255339",
+  "distMi": 0.012,
+  "state": "PA"
+ },
+ {
+  "element": "way/217817066",
+  "name": "TA",
+  "brand": "TA",
+  "lat": 42.101761,
+  "lon": -75.841682,
+  "shadowedBy": "ts-osm-n12303059400",
+  "distMi": 0.028,
+  "state": "NY"
+ },
+ {
+  "element": "way/217821829",
+  "name": "Petro Stopping Centers",
+  "brand": "Petro",
+  "lat": 41.33013,
+  "lon": -75.741125,
+  "shadowedBy": "ts-osm-w217821827",
+  "distMi": 0.083,
+  "state": "PA"
+ },
+ {
+  "element": "way/220505477",
+  "name": "Pilot Travel Center",
+  "brand": "Pilot",
+  "lat": 41.520724,
+  "lon": -74.113023,
+  "shadowedBy": "ts-osm-w220505476",
+  "distMi": 0.023,
+  "state": "NY"
+ },
+ {
+  "element": "way/220510343",
+  "name": "Flying J Travel Center",
+  "brand": "Flying J",
+  "lat": 43.086581,
+  "lon": -76.16615,
+  "shadowedBy": "ts-osm-n12142870255",
+  "distMi": 0.027,
+  "state": "NY"
+ },
+ {
+  "element": "way/220518701",
+  "name": "TA",
+  "brand": "TA",
+  "lat": 42.948204,
+  "lon": -74.363037,
+  "shadowedBy": "ts-osm-n12323261424",
+  "distMi": 0.028,
+  "state": "NY"
+ },
+ {
+  "element": "way/220522190",
+  "name": "Pilot Travel Center",
+  "brand": "Pilot",
+  "lat": 42.065296,
+  "lon": -72.108414,
+  "shadowedBy": "ts-osm-n12247219305",
+  "distMi": 0.038,
+  "state": "MA"
+ },
+ {
+  "element": "way/220522674",
+  "name": "Pilot Travel Center",
+  "brand": "Pilot",
+  "lat": 41.443041,
+  "lon": -71.799782,
+  "shadowedBy": "ts-osm-w220522673",
+  "distMi": 0.046,
+  "state": "CT"
+ },
+ {
+  "element": "way/220524031",
+  "name": "TA",
+  "brand": "TA",
+  "lat": 41.916834,
+  "lon": -72.262529,
+  "shadowedBy": "ts-osm-n12300409843",
+  "distMi": 0.089,
+  "state": "CT"
+ },
+ {
+  "element": "way/220525828",
+  "name": "TA",
+  "brand": "TA",
+  "lat": 41.296891,
+  "lon": -72.760953,
+  "shadowedBy": "ts-osm-n12305242113",
+  "distMi": 0.043,
+  "state": "CT"
+ },
+ {
+  "element": "way/220547075",
+  "name": "TA",
+  "brand": "TA",
+  "lat": 39.818582,
+  "lon": -75.23922,
+  "shadowedBy": "ts-osm-n12323142809",
+  "distMi": 0.056,
+  "state": "NJ"
+ },
+ {
+  "element": "way/220548274",
+  "name": "Pilot Travel Center",
+  "brand": "Pilot",
+  "lat": 40.637017,
+  "lon": -74.967824,
+  "shadowedBy": "ts-osm-n12247150994",
+  "distMi": 0.031,
+  "state": "NJ"
+ },
+ {
+  "element": "way/220639785",
+  "name": "TA",
+  "brand": "TA",
+  "lat": 41.014124,
+  "lon": -76.493649,
+  "shadowedBy": "ts-osm-n537936903",
+  "distMi": 0.059,
+  "state": "PA"
+ },
+ {
+  "element": "way/220650046",
+  "name": "Flying J Travel Center",
+  "brand": "Flying J",
+  "lat": 40.463293,
+  "lon": -76.340476,
+  "shadowedBy": "ts-osm-w564897741",
+  "distMi": 0.042,
+  "state": "PA"
+ },
+ {
+  "element": "way/220655583",
+  "name": "TA",
+  "brand": "TA",
+  "lat": 40.53489,
+  "lon": -76.432774,
+  "shadowedBy": "ts-osm-w220655585",
+  "distMi": 0.062,
+  "state": "PA"
+ },
+ {
+  "element": "way/245730341",
+  "name": "Love's",
+  "brand": "Love's",
+  "lat": 42.363318,
+  "lon": -73.430556,
+  "shadowedBy": "ts-osm-n12255267732",
+  "distMi": 0.001,
+  "state": "NY"
+ },
+ {
+  "element": "way/382733172",
+  "name": "Love's Travel Stop",
+  "brand": "Love's",
+  "lat": 42.363072,
+  "lon": -73.430382,
+  "shadowedBy": "ts-osm-n12255267732",
+  "distMi": 0.02,
+  "state": "NY"
+ },
+ {
+  "element": "way/620206019",
+  "name": "Hickory Run Truck Plaza",
+  "brand": "",
+  "lat": 41.063227,
+  "lon": -75.749874,
+  "shadowedBy": "ts-osm-n12846612200",
+  "distMi": 0.028,
+  "state": "PA"
+ },
+ {
+  "element": "way/685954091",
+  "name": "Onvo Travel Plaza",
+  "brand": "Onvo",
+  "lat": 41.233054,
+  "lon": -75.496119,
+  "shadowedBy": "ts-osm-n12673139795",
+  "distMi": 0.013,
+  "state": "PA"
+ },
+ {
+  "element": "way/1107452401",
+  "name": "Flying J Travel Center",
+  "brand": "Flying J",
+  "lat": 39.683749,
+  "lon": -75.48526,
+  "shadowedBy": "ts-osm-n12247186308",
+  "distMi": 0.064,
+  "state": "NJ"
+ },
+ {
+  "element": "way/1107563506",
+  "name": "Pilot Travel Center",
+  "brand": "Pilot",
+  "lat": 39.681373,
+  "lon": -75.47936,
+  "shadowedBy": "ts-osm-n12247148958",
+  "distMi": 0.011,
+  "state": "NJ"
+ },
+ {
+  "element": "way/1112517706",
+  "name": "Pilot Express",
+  "brand": "Pilot",
+  "lat": 40.719328,
+  "lon": -74.124633,
+  "shadowedBy": "ts-osm-n12513818186",
+  "distMi": 0.02,
+  "state": "NJ"
+ },
+ {
+  "element": "way/1222942840",
+  "name": "Love's Travel Stop",
+  "brand": "Love's",
+  "lat": 42.964361,
+  "lon": -76.848722,
+  "shadowedBy": "ts-osm-n12255263344",
+  "distMi": 0.005,
+  "state": "NY"
+ },
+ {
+  "element": "way/1309969954",
+  "name": "Pilot Travel Center",
+  "brand": "Pilot",
+  "lat": 42.946373,
+  "lon": -74.356334,
+  "shadowedBy": "ts-osm-n12247150498",
+  "distMi": 0.019,
+  "state": "NY"
+ },
+ {
+  "element": "way/1330187800",
+  "name": "TA",
+  "brand": "TA",
+  "lat": 40.93833,
+  "lon": -76.035395,
+  "shadowedBy": "ts-osm-n12307318837",
+  "distMi": 0.016,
+  "state": "PA"
+ },
+ {
+  "element": "way/224605075",
+  "name": "Pilot Travel Center",
+  "brand": "Pilot",
+  "lat": 46.955387,
+  "lon": -114.133082,
+  "shadowedBy": "ts-osm-n12099502464",
+  "distMi": 0.025,
+  "state": "MT"
+ },
+ {
+  "element": "way/225047096",
+  "name": "Love's Travel Stop",
+  "brand": "Love's",
+  "lat": 44.04538,
+  "lon": -116.976043,
+  "shadowedBy": "ts-osm-w225047095",
+  "distMi": 0.033,
+  "state": "OR"
+ },
+ {
+  "element": "way/408875112",
+  "name": "TA",
+  "brand": "TA",
+  "lat": 46.948076,
+  "lon": -114.128375,
+  "shadowedBy": "ts-osm-n12307339630",
+  "distMi": 0.074,
+  "state": "MT"
+ },
+ {
+  "element": "way/1018879843",
+  "name": "Flying J Travel Center",
+  "brand": "Flying J",
+  "lat": 47.711085,
+  "lon": -116.997686,
+  "shadowedBy": "ts-osm-n12222372692",
+  "distMi": 0.024,
+  "state": "ID"
+ },
+ {
+  "element": "relation/8860975",
+  "name": "Maverik",
+  "brand": "Maverik",
+  "lat": 47.682125,
+  "lon": -117.197365,
+  "shadowedBy": "ts-osm-w966631264",
+  "distMi": 0.023,
+  "state": "WA"
+ },
+ {
+  "element": "way/408874764",
+  "name": "TA",
+  "brand": "TA",
+  "lat": 45.682571,
+  "lon": -108.703567,
+  "shadowedBy": "ts-osm-n12297685738",
+  "distMi": 0.045,
+  "state": "MT"
+ },
+ {
+  "element": "way/1306441488",
+  "name": "Pilot Travel Center",
+  "brand": "Pilot",
+  "lat": 45.644746,
+  "lon": -109.246657,
+  "shadowedBy": "ts-osm-w455059676",
+  "distMi": 0.058,
+  "state": "MT"
+ },
+ {
+  "element": "way/1306443752",
+  "name": "Pilot Travel Center",
+  "brand": "Pilot",
+  "lat": 47.470624,
+  "lon": -111.358238,
+  "shadowedBy": "ts-osm-w720545987",
+  "distMi": 0.045,
+  "state": "MT"
+ },
+ {
+  "element": "way/1324450371",
+  "name": "Love's Travel Stop",
+  "brand": "Love's",
+  "lat": 45.749384,
+  "lon": -107.609499,
+  "shadowedBy": "ts-osm-n12255852950",
+  "distMi": 0.065,
+  "state": "MT"
+ },
+ {
+  "element": "way/1329189069",
+  "name": "Love's Travel Stop",
+  "brand": "Love's",
+  "lat": 47.475099,
+  "lon": -111.360386,
+  "shadowedBy": "ts-osm-n12297680401",
+  "distMi": 0.015,
+  "state": "MT"
+ },
+ {
+  "element": "way/264992862",
+  "name": "Love's Travel Stop",
+  "brand": "Love's",
+  "lat": 48.24348,
+  "lon": -103.621217,
+  "shadowedBy": "ts-osm-w885291279",
+  "distMi": 0.014,
+  "state": "ND"
+ },
+ {
+  "element": "way/265138668",
+  "name": "Flying J Travel Center",
+  "brand": "Flying J",
+  "lat": 48.223944,
+  "lon": -101.35022,
+  "shadowedBy": "ts-osm-n12222299008",
+  "distMi": 0.005,
+  "state": "ND"
+ },
+ {
+  "element": "way/408876425",
+  "name": "Wild Bison Travel Center",
+  "brand": "",
+  "lat": 47.804989,
+  "lon": -103.644402,
+  "shadowedBy": "ts-osm-n12297661691",
+  "distMi": 0.056,
+  "state": "ND"
+ },
+ {
+  "element": "way/408947488",
+  "name": "Love's Travel Stop",
+  "brand": "Love's",
+  "lat": 44.12002,
+  "lon": -103.052485,
+  "shadowedBy": "ts-osm-w769221607",
+  "distMi": 0.016,
+  "state": "SD"
+ },
+ {
+  "element": "way/223176541",
+  "name": "TA",
+  "brand": "TA",
+  "lat": 44.966181,
+  "lon": -92.678823,
+  "shadowedBy": "ts-osm-n12323226901",
+  "distMi": 0.045,
+  "state": "WI"
+ },
+ {
+  "element": "way/1323924459",
+  "name": "Love's Travel Stop",
+  "brand": "Love's",
+  "lat": 45.511498,
+  "lon": -94.286567,
+  "shadowedBy": "ts-osm-n12251047314",
+  "distMi": 0.04,
+  "state": "MN"
+ },
+ {
+  "element": "way/1369154971",
+  "name": "TA Express",
+  "brand": "TA",
+  "lat": 44.169822,
+  "lon": -93.924695,
+  "shadowedBy": "ts-osm-n12680725217",
+  "distMi": 0.01,
+  "state": "MN"
+ },
+ {
+  "element": "way/480416228",
+  "name": "Depere Superstore",
+  "brand": "",
+  "lat": 44.45223,
+  "lon": -88.09189,
+  "shadowedBy": "ts-osm-n12670973196",
+  "distMi": 0.025,
+  "state": "WI"
+ },
+ {
+  "element": "way/733447422",
+  "name": "Speedway",
+  "brand": "Speedway",
+  "lat": 44.201426,
+  "lon": -88.484568,
+  "shadowedBy": "ts-osm-n12480381844",
+  "distMi": 0.01,
+  "state": "WI"
+ },
+ {
+  "element": "way/1368193363",
+  "name": "Eagle Express Travel Center",
+  "brand": "",
+  "lat": 45.049463,
+  "lon": -87.797944,
+  "shadowedBy": "ts-osm-n12670992240",
+  "distMi": 0.038,
+  "state": "WI"
+ },
+ {
+  "element": "way/1305766580",
+  "name": "Love's Travel Stop",
+  "brand": "Love's",
+  "lat": 44.001767,
+  "lon": -75.922902,
+  "shadowedBy": "ts-osm-n12255252634",
+  "distMi": 0.027,
+  "state": "NY"
+ },
+ {
+  "element": "node/9849198661",
+  "name": "Road Ranger",
+  "brand": "Road Ranger",
+  "lat": 41.378987,
+  "lon": -88.776399,
+  "shadowedBy": "ts-osm-n12287650820",
+  "distMi": 0.061,
+  "state": "IL"
+ },
+ {
+  "element": "way/105348694",
+  "name": "Petro Stopping Centers",
+  "brand": "Petro",
+  "lat": 42.713997,
+  "lon": -88.977921,
+  "shadowedBy": "ts-osm-n12312719176",
+  "distMi": 0.049,
+  "state": "WI"
+ },
+ {
+  "element": "way/120496437",
+  "name": "Blue Heron Service Area",
+  "brand": "",
+  "lat": 41.491523,
+  "lon": -83.368516,
+  "shadowedBy": "ts-osm-w120496470",
+  "distMi": 0.016,
+  "state": "OH"
+ },
+ {
+  "element": "way/120496446",
+  "name": "Wyandot Service Area",
+  "brand": "",
+  "lat": 41.489173,
+  "lon": -83.368995,
+  "shadowedBy": "ts-osm-w120496457",
+  "distMi": 0.015,
+  "state": "OH"
+ },
+ {
+  "element": "way/127661085",
+  "name": "Road Ranger",
+  "brand": "Road Ranger",
+  "lat": 39.61302,
+  "lon": -86.070764,
+  "shadowedBy": "ts-osm-w127661093",
+  "distMi": 0.062,
+  "state": "IN"
+ },
+ {
+  "element": "way/192033417",
+  "name": "Pilot Travel Center",
+  "brand": "Pilot",
+  "lat": 42.296106,
+  "lon": -83.87933,
+  "shadowedBy": "ts-osm-n12108506758",
+  "distMi": 0.008,
+  "state": "MI"
+ },
+ {
+  "element": "way/217562545",
+  "name": "Petro Stopping Centers",
+  "brand": "Petro",
+  "lat": 41.533884,
+  "lon": -83.46554,
+  "shadowedBy": "ts-osm-n12305517102",
+  "distMi": 0.058,
+  "state": "OH"
+ },
+ {
+  "element": "way/219681639",
+  "name": "Petro Stopping Centers",
+  "brand": "Petro",
+  "lat": 39.444916,
+  "lon": -87.127763,
+  "shadowedBy": "ts-osm-w219681636",
+  "distMi": 0.046,
+  "state": "IN"
+ },
+ {
+  "element": "way/219705122",
+  "name": "Petro Stopping Centers",
+  "brand": "Petro",
+  "lat": 39.318027,
+  "lon": -85.327697,
+  "shadowedBy": "ts-osm-n12307416407",
+  "distMi": 0.054,
+  "state": "IN"
+ },
+ {
+  "element": "way/219706704",
+  "name": "Petro Stopping Centers",
+  "brand": "Petro",
+  "lat": 40.767365,
+  "lon": -87.125581,
+  "shadowedBy": "ts-osm-n12323235522",
+  "distMi": 0.029,
+  "state": "IN"
+ },
+ {
+  "element": "way/219706897",
+  "name": "Pilot Travel Center",
+  "brand": "Pilot",
+  "lat": 40.766846,
+  "lon": -87.124005,
+  "shadowedBy": "ts-osm-n12163325524",
+  "distMi": 0.028,
+  "state": "IN"
+ },
+ {
+  "element": "way/220265884",
+  "name": "Petro Stopping Centers",
+  "brand": "Petro",
+  "lat": 41.418133,
+  "lon": -84.104271,
+  "shadowedBy": "ts-osm-n12307368626",
+  "distMi": 0.024,
+  "state": "OH"
+ },
+ {
+  "element": "way/220278401",
+  "name": "Petro Stopping Centers",
+  "brand": "Petro",
+  "lat": 41.174558,
+  "lon": -83.646944,
+  "shadowedBy": "ts-osm-w220278404",
+  "distMi": 0.043,
+  "state": "OH"
+ },
+ {
+  "element": "way/221632283",
+  "name": "Pilot Travel Center",
+  "brand": "Pilot",
+  "lat": 41.522841,
+  "lon": -83.461768,
+  "shadowedBy": "ts-osm-n12142984816",
+  "distMi": 0.017,
+  "state": "OH"
+ },
+ {
+  "element": "way/221632752",
+  "name": "Flying J Travel Center",
+  "brand": "Flying J",
+  "lat": 41.534092,
+  "lon": -83.460752,
+  "shadowedBy": "ts-osm-w221632753",
+  "distMi": 0.074,
+  "state": "OH"
+ },
+ {
+  "element": "way/221633490",
+  "name": "TA",
+  "brand": "TA",
+  "lat": 41.521081,
+  "lon": -83.461245,
+  "shadowedBy": "ts-osm-n12323128356",
+  "distMi": 0.045,
+  "state": "OH"
+ },
+ {
+  "element": "way/223165641",
+  "name": "TA",
+  "brand": "TA",
+  "lat": 39.947865,
+  "lon": -86.357541,
+  "shadowedBy": "ts-osm-n12301877639",
+  "distMi": 0.027,
+  "state": "IN"
+ },
+ {
+  "element": "way/224604420",
+  "name": "Love's Travel Stop",
+  "brand": "Love's",
+  "lat": 42.279397,
+  "lon": -84.93062,
+  "shadowedBy": "ts-osm-w224604419",
+  "distMi": 0.011,
+  "state": "MI"
+ },
+ {
+  "element": "way/225055426",
+  "name": "BP",
+  "brand": "BP",
+  "lat": 39.616898,
+  "lon": -83.604364,
+  "shadowedBy": "ts-osm-n12480388108",
+  "distMi": 0.048,
+  "state": "OH"
+ },
+ {
+  "element": "way/225342381",
+  "name": "Love's Travel Stop",
+  "brand": "Love's",
+  "lat": 39.450148,
+  "lon": -85.625934,
+  "shadowedBy": "ts-osm-n5194524301",
+  "distMi": 0.015,
+  "state": "IN"
+ },
+ {
+  "element": "way/225342476",
+  "name": "Love's Travel Stop",
+  "brand": "Love's",
+  "lat": 41.143636,
+  "lon": -87.261572,
+  "shadowedBy": "ts-osm-n12257837309",
+  "distMi": 0.013,
+  "state": "IN"
+ },
+ {
+  "element": "way/225344800",
+  "name": "Love's Travel Stop",
+  "brand": "Love's",
+  "lat": 39.877265,
+  "lon": -86.474664,
+  "shadowedBy": "ts-osm-n12250857141",
+  "distMi": 0.01,
+  "state": "IN"
+ },
+ {
+  "element": "way/225345484",
+  "name": "Love's Travel Stop",
+  "brand": "Love's",
+  "lat": 39.552497,
+  "lon": -86.044511,
+  "shadowedBy": "ts-osm-n941981022",
+  "distMi": 0.022,
+  "state": "IN"
+ },
+ {
+  "element": "way/225347185",
+  "name": "Pilot Travel Center",
+  "brand": "Pilot",
+  "lat": 39.552181,
+  "lon": -86.046358,
+  "shadowedBy": "ts-osm-n941981032",
+  "distMi": 0.026,
+  "state": "IN"
+ },
+ {
+  "element": "way/229319024",
+  "name": "Pilot Travel Center",
+  "brand": "Pilot",
+  "lat": 39.831424,
+  "lon": -84.630696,
+  "shadowedBy": "ts-osm-w229319026",
+  "distMi": 0.017,
+  "state": "OH"
+ },
+ {
+  "element": "way/229319174",
+  "name": "TA",
+  "brand": "TA",
+  "lat": 40.558144,
+  "lon": -84.165796,
+  "shadowedBy": "ts-osm-n12307862083",
+  "distMi": 0.044,
+  "state": "OH"
+ },
+ {
+  "element": "way/229319779",
+  "name": "Pilot Travel Center",
+  "brand": "Pilot",
+  "lat": 41.136336,
+  "lon": -83.66059,
+  "shadowedBy": "ts-osm-n12222329265",
+  "distMi": 0.022,
+  "state": "OH"
+ },
+ {
+  "element": "way/229321286",
+  "name": "Pilot Travel Center",
+  "brand": "Pilot",
+  "lat": 40.834418,
+  "lon": -83.245519,
+  "shadowedBy": "ts-osm-w229321287",
+  "distMi": 0.011,
+  "state": "OH"
+ },
+ {
+  "element": "way/229324848",
+  "name": "Pilot Travel Center",
+  "brand": "Pilot",
+  "lat": 41.724063,
+  "lon": -83.507461,
+  "shadowedBy": "ts-osm-n12164981845",
+  "distMi": 0.016,
+  "state": "OH"
+ },
+ {
+  "element": "way/229346933",
+  "name": "TA",
+  "brand": "TA",
+  "lat": 42.303426,
+  "lon": -85.080719,
+  "shadowedBy": "ts-osm-n462095875",
+  "distMi": 0.069,
+  "state": "MI"
+ },
+ {
+  "element": "way/229347254",
+  "name": "Pilot Travel Center",
+  "brand": "Pilot",
+  "lat": 42.30304,
+  "lon": -85.082575,
+  "shadowedBy": "ts-osm-n462095867",
+  "distMi": 0.01,
+  "state": "MI"
+ },
+ {
+  "element": "way/229347705",
+  "name": "TA",
+  "brand": "TA",
+  "lat": 41.92809,
+  "lon": -83.362343,
+  "shadowedBy": "ts-osm-n12101361995",
+  "distMi": 0.04,
+  "state": "MI"
+ },
+ {
+  "element": "way/229348474",
+  "name": "TA",
+  "brand": "TA",
+  "lat": 43.351757,
+  "lon": -83.869277,
+  "shadowedBy": "ts-osm-n12301100740",
+  "distMi": 0.023,
+  "state": "MI"
+ },
+ {
+  "element": "way/229348626",
+  "name": "TA",
+  "brand": "TA",
+  "lat": 41.884126,
+  "lon": -86.59951,
+  "shadowedBy": "ts-osm-n11742127336",
+  "distMi": 0.052,
+  "state": "MI"
+ },
+ {
+  "element": "way/229349239",
+  "name": "TA",
+  "brand": "TA",
+  "lat": 42.106952,
+  "lon": -84.989052,
+  "shadowedBy": "ts-osm-n12301799677",
+  "distMi": 0.028,
+  "state": "MI"
+ },
+ {
+  "element": "way/229351406",
+  "name": "Pilot Travel Center",
+  "brand": "Pilot",
+  "lat": 41.924555,
+  "lon": -83.366203,
+  "shadowedBy": "ts-osm-n12101361993",
+  "distMi": 0.017,
+  "state": "MI"
+ },
+ {
+  "element": "way/229352670",
+  "name": "Pilot Travel Center",
+  "brand": "Pilot",
+  "lat": 41.963297,
+  "lon": -83.353709,
+  "shadowedBy": "ts-osm-n12101361997",
+  "distMi": 0.006,
+  "state": "MI"
+ },
+ {
+  "element": "way/229352825",
+  "name": "Pilot Travel Center",
+  "brand": "Pilot",
+  "lat": 41.799444,
+  "lon": -83.694009,
+  "shadowedBy": "ts-osm-w229352827",
+  "distMi": 0.03,
+  "state": "MI"
+ },
+ {
+  "element": "way/229353195",
+  "name": "Pilot Travel Center",
+  "brand": "Pilot",
+  "lat": 42.088913,
+  "lon": -86.412605,
+  "shadowedBy": "ts-osm-n12108460715",
+  "distMi": 0.058,
+  "state": "MI"
+ },
+ {
+  "element": "way/229353579",
+  "name": "Flying J Travel Center",
+  "brand": "Flying J",
+  "lat": 42.787923,
+  "lon": -84.677959,
+  "shadowedBy": "ts-osm-n12142945469",
+  "distMi": 0.034,
+  "state": "MI"
+ },
+ {
+  "element": "way/229353630",
+  "name": "Flying J Travel Center",
+  "brand": "Flying J",
+  "lat": 43.451671,
+  "lon": -83.894757,
+  "shadowedBy": "ts-osm-n12222290886",
+  "distMi": 0.003,
+  "state": "MI"
+ },
+ {
+  "element": "way/229451785",
+  "name": "TA",
+  "brand": "TA",
+  "lat": 41.392258,
+  "lon": -88.419064,
+  "shadowedBy": "ts-osm-n12303047806",
+  "distMi": 0.048,
+  "state": "IL"
+ },
+ {
+  "element": "way/229466255",
+  "name": "TA",
+  "brand": "TA",
+  "lat": 41.571899,
+  "lon": -87.405939,
+  "shadowedBy": "ts-osm-w229466254",
+  "distMi": 0.088,
+  "state": "IN"
+ },
+ {
+  "element": "way/229468360",
+  "name": "Flying J Travel Center",
+  "brand": "Flying J",
+  "lat": 41.587107,
+  "lon": -87.236756,
+  "shadowedBy": "ts-osm-n12163861904",
+  "distMi": 0.082,
+  "state": "IN"
+ },
+ {
+  "element": "way/229468796",
+  "name": "Road Ranger",
+  "brand": "Road Ranger",
+  "lat": 41.578748,
+  "lon": -87.239476,
+  "shadowedBy": "ts-osm-w229468801",
+  "distMi": 0.022,
+  "state": "IN"
+ },
+ {
+  "element": "way/229469521",
+  "name": "TA",
+  "brand": "TA",
+  "lat": 41.590255,
+  "lon": -87.238518,
+  "shadowedBy": "ts-osm-w1263868294",
+  "distMi": 0.058,
+  "state": "IN"
+ },
+ {
+  "element": "way/229470050",
+  "name": "TA",
+  "brand": "TA",
+  "lat": 41.613389,
+  "lon": -87.098421,
+  "shadowedBy": "ts-osm-n12305235955",
+  "distMi": 0.087,
+  "state": "IN"
+ },
+ {
+  "element": "way/230775837",
+  "name": "Flying J Travel Center",
+  "brand": "Flying J",
+  "lat": 41.287475,
+  "lon": -87.293412,
+  "shadowedBy": "ts-osm-n12222369331",
+  "distMi": 0.065,
+  "state": "IN"
+ },
+ {
+  "element": "way/236630254",
+  "name": "Pilot Travel Center",
+  "brand": "Pilot",
+  "lat": 39.543411,
+  "lon": -84.29045,
+  "shadowedBy": "ts-osm-w205877921",
+  "distMi": 0.056,
+  "state": "OH"
+ },
+ {
+  "element": "way/263998057",
+  "name": "Pilot Travel Center",
+  "brand": "Pilot",
+  "lat": 39.907723,
+  "lon": -88.894788,
+  "shadowedBy": "ts-osm-w263998055",
+  "distMi": 0.024,
+  "state": "IL"
+ },
+ {
+  "element": "way/264001056",
+  "name": "Road Ranger",
+  "brand": "Road Ranger",
+  "lat": 42.149301,
+  "lon": -88.511658,
+  "shadowedBy": "ts-osm-n12287617267",
+  "distMi": 0.01,
+  "state": "IL"
+ },
+ {
+  "element": "way/264992750",
+  "name": "Flying J Travel Center",
+  "brand": "Flying J",
+  "lat": 39.902497,
+  "lon": -84.192689,
+  "shadowedBy": "ts-osm-n12141847658",
+  "distMi": 0.01,
+  "state": "OH"
+ },
+ {
+  "element": "way/267159747",
+  "name": "Pilot Travel Center",
+  "brand": "Pilot",
+  "lat": 40.045794,
+  "lon": -86.820729,
+  "shadowedBy": "ts-osm-n12234416391",
+  "distMi": 0.026,
+  "state": "IN"
+ },
+ {
+  "element": "way/267162028",
+  "name": "Pilot Travel Center",
+  "brand": "Pilot",
+  "lat": 39.821012,
+  "lon": -85.917073,
+  "shadowedBy": "ts-osm-n12234417745",
+  "distMi": 0.023,
+  "state": "IN"
+ },
+ {
+  "element": "way/267162804",
+  "name": "Pilot Travel Center",
+  "brand": "Pilot",
+  "lat": 41.341485,
+  "lon": -86.264364,
+  "shadowedBy": "ts-osm-w267162805",
+  "distMi": 0.032,
+  "state": "IN"
+ },
+ {
+  "element": "way/267162877",
+  "name": "Pilot Travel Center",
+  "brand": "Pilot",
+  "lat": 39.583318,
+  "lon": -85.817751,
+  "shadowedBy": "ts-osm-w267162876",
+  "distMi": 0.008,
+  "state": "IN"
+ },
+ {
+  "element": "way/268191605",
+  "name": "Road Ranger",
+  "brand": "Road Ranger",
+  "lat": 41.378723,
+  "lon": -88.777239,
+  "shadowedBy": "ts-osm-n12287650820",
+  "distMi": 0.02,
+  "state": "IL"
+ },
+ {
+  "element": "way/416115504",
+  "name": "Pilot Travel Center",
+  "brand": "Pilot",
+  "lat": 41.663361,
+  "lon": -87.701266,
+  "shadowedBy": "ts-osm-w1320737090",
+  "distMi": 0.02,
+  "state": "IL"
+ },
+ {
+  "element": "way/573022433",
+  "name": "Gallahan Travel Plaza",
+  "brand": "",
+  "lat": 40.779661,
+  "lon": -86.127949,
+  "shadowedBy": "ts-osm-n12683684257",
+  "distMi": 0.058,
+  "state": "IN"
+ },
+ {
+  "element": "way/596100338",
+  "name": "Tiffin River",
+  "brand": "",
+  "lat": 41.603367,
+  "lon": -84.406832,
+  "shadowedBy": "ts-osm-n12328873099",
+  "distMi": 0.008,
+  "state": "OH"
+ },
+ {
+  "element": "way/596100341",
+  "name": "Indian Meadow",
+  "brand": "",
+  "lat": 41.605738,
+  "lon": -84.409818,
+  "shadowedBy": "ts-osm-n12328873100",
+  "distMi": 0.066,
+  "state": "OH"
+ },
+ {
+  "element": "way/785478674",
+  "name": "TA",
+  "brand": "TA",
+  "lat": 39.616527,
+  "lon": -83.602956,
+  "shadowedBy": "ts-osm-n12480388108",
+  "distMi": 0.116,
+  "state": "OH"
+ },
+ {
+  "element": "way/830870288",
+  "name": "Love's Travel Stop",
+  "brand": "Love's",
+  "lat": 41.664885,
+  "lon": -85.890213,
+  "shadowedBy": "ts-osm-n12257847675",
+  "distMi": 0.041,
+  "state": "IN"
+ },
+ {
+  "element": "way/907163219",
+  "name": "Love's Travel Stop",
+  "brand": "Love's",
+  "lat": 41.965639,
+  "lon": -83.345104,
+  "shadowedBy": "ts-osm-n12101492180",
+  "distMi": 0.005,
+  "state": "MI"
+ },
+ {
+  "element": "way/984195599",
+  "name": "Love's Travel Stop",
+  "brand": "Love's",
+  "lat": 41.627547,
+  "lon": -84.768313,
+  "shadowedBy": "ts-osm-n12250980656",
+  "distMi": 0.022,
+  "state": "OH"
+ },
+ {
+  "element": "way/1046381366",
+  "name": "Thorntons",
+  "brand": "Thorntons",
+  "lat": 41.830669,
+  "lon": -87.696774,
+  "shadowedBy": "ts-osm-w1046381382",
+  "distMi": 0.009,
+  "state": "IL"
+ },
+ {
+  "element": "way/1049797944",
+  "name": "Love's Travel Stop",
+  "brand": "Love's",
+  "lat": 40.265369,
+  "lon": -84.185861,
+  "shadowedBy": "ts-osm-w1075251420",
+  "distMi": 0.009,
+  "state": "OH"
+ },
+ {
+  "element": "way/1065691969",
+  "name": "Speedway",
+  "brand": "",
+  "lat": 42.148031,
+  "lon": -88.510129,
+  "shadowedBy": "ts-osm-n12480407301",
+  "distMi": 0.023,
+  "state": "IL"
+ },
+ {
+  "element": "way/1089801670",
+  "name": "Mr. Fuel Travel Center",
+  "brand": "",
+  "lat": 41.58838,
+  "lon": -87.239225,
+  "shadowedBy": "ts-osm-w1263868294",
+  "distMi": 0.113,
+  "state": "IN"
+ },
+ {
+  "element": "way/1174214531",
+  "name": "Pilot Travel Center",
+  "brand": "Pilot",
+  "lat": 41.987882,
+  "lon": -87.960512,
+  "shadowedBy": "ts-osm-n12647484910",
+  "distMi": 0.019,
+  "state": "IL"
+ },
+ {
+  "element": "way/1234079333",
+  "name": "Pilot Travel Center",
+  "brand": "Pilot",
+  "lat": 41.457397,
+  "lon": -88.19204,
+  "shadowedBy": "ts-osm-n12201896119",
+  "distMi": 0.01,
+  "state": "IL"
+ },
+ {
+  "element": "way/1237285239",
+  "name": "Love's Travel Stop",
+  "brand": "Love's",
+  "lat": 39.87043,
+  "lon": -84.932777,
+  "shadowedBy": "ts-osm-w225345414",
+  "distMi": 0.021,
+  "state": "IN"
+ },
+ {
+  "element": "way/1257558321",
+  "name": "Pilot Travel Center",
+  "brand": "Pilot",
+  "lat": 41.395524,
+  "lon": -88.420217,
+  "shadowedBy": "ts-osm-n12201896121",
+  "distMi": 0.024,
+  "state": "IL"
+ },
+ {
+  "element": "way/1306282793",
+  "name": "Pilot Travel Center",
+  "brand": "Pilot",
+  "lat": 41.048163,
+  "lon": -86.217799,
+  "shadowedBy": "ts-osm-n12222314919",
+  "distMi": 0.022,
+  "state": "IN"
+ },
+ {
+  "element": "way/1306316121",
+  "name": "Mr. Fuel Travel Center",
+  "brand": "Mr. Fuel",
+  "lat": 39.697123,
+  "lon": -86.188112,
+  "shadowedBy": "ts-osm-n12098430270",
+  "distMi": 0.021,
+  "state": "IN"
+ },
+ {
+  "element": "way/1307516725",
+  "name": "Pilot Travel Center",
+  "brand": "Pilot",
+  "lat": 42.741225,
+  "lon": -86.070746,
+  "shadowedBy": "ts-osm-n12108463837",
+  "distMi": 0.03,
+  "state": "MI"
+ },
+ {
+  "element": "way/1323900552",
+  "name": "Love's Travel Stop",
+  "brand": "Love's",
+  "lat": 39.893151,
+  "lon": -83.722853,
+  "shadowedBy": "ts-osm-n12250837342",
+  "distMi": 0.011,
+  "state": "OH"
+ },
+ {
+  "element": "way/1323901078",
+  "name": "Love's Travel Stop",
+  "brand": "Love's",
+  "lat": 40.371947,
+  "lon": -83.725404,
+  "shadowedBy": "ts-osm-n12250837355",
+  "distMi": 0.018,
+  "state": "OH"
+ },
+ {
+  "element": "way/1323902315",
+  "name": "Love's Travel Stop",
+  "brand": "Love's",
+  "lat": 39.992298,
+  "lon": -85.845905,
+  "shadowedBy": "ts-osm-n12250841839",
+  "distMi": 0.044,
+  "state": "IN"
+ },
+ {
+  "element": "way/1323903306",
+  "name": "Love's Travel Stop",
+  "brand": "Love's",
+  "lat": 40.277037,
+  "lon": -86.129538,
+  "shadowedBy": "ts-osm-n12250863585",
+  "distMi": 0.03,
+  "state": "IN"
+ },
+ {
+  "element": "way/1323914655",
+  "name": "Love's Travel Stop",
+  "brand": "Love's",
+  "lat": 41.140869,
+  "lon": -84.850947,
+  "shadowedBy": "ts-osm-n12250931454",
+  "distMi": 0.018,
+  "state": "IN"
+ },
+ {
+  "element": "way/1323915756",
+  "name": "Love's Travel Stop",
+  "brand": "Love's",
+  "lat": 42.786515,
+  "lon": -84.669072,
+  "shadowedBy": "ts-osm-n12250977928",
+  "distMi": 0.066,
+  "state": "MI"
+ },
+ {
+  "element": "way/1323915948",
+  "name": "Love's Travel Stop",
+  "brand": "Love's",
+  "lat": 43.347846,
+  "lon": -83.860825,
+  "shadowedBy": "ts-osm-n12250980834",
+  "distMi": 0.034,
+  "state": "MI"
+ },
+ {
+  "element": "way/1323916114",
+  "name": "Love's Travel Stop",
+  "brand": "Love's",
+  "lat": 42.076415,
+  "lon": -83.668434,
+  "shadowedBy": "ts-osm-n12250971371",
+  "distMi": 0.013,
+  "state": "MI"
+ },
+ {
+  "element": "way/1323917444",
+  "name": "Love's Travel Stop",
+  "brand": "Love's",
+  "lat": 40.856087,
+  "lon": -83.30025,
+  "shadowedBy": "ts-osm-n12250989100",
+  "distMi": 0.002,
+  "state": "OH"
+ },
+ {
+  "element": "way/1324607295",
+  "name": "Love's Travel Stop",
+  "brand": "Love's",
+  "lat": 41.414974,
+  "lon": -88.367447,
+  "shadowedBy": "ts-osm-n12257684539",
+  "distMi": 0.039,
+  "state": "IL"
+ },
+ {
+  "element": "way/1324607368",
+  "name": "Love's Travel Stop",
+  "brand": "Love's",
+  "lat": 41.43337,
+  "lon": -88.191421,
+  "shadowedBy": "ts-osm-n12257767599",
+  "distMi": 0.059,
+  "state": "IL"
+ },
+ {
+  "element": "way/1324616435",
+  "name": "Love's Travel Stop",
+  "brand": "Love's",
+  "lat": 41.242101,
+  "lon": -87.629018,
+  "shadowedBy": "ts-osm-n12257837865",
+  "distMi": 0.016,
+  "state": "IL"
+ },
+ {
+  "element": "way/1324616850",
+  "name": "Love's Travel Stop",
+  "brand": "Love's",
+  "lat": 41.362163,
+  "lon": -86.350395,
+  "shadowedBy": "ts-osm-w1132330668",
+  "distMi": 0.02,
+  "state": "IN"
+ },
+ {
+  "element": "way/1324617410",
+  "name": "Love's Travel Stop",
+  "brand": "Love's",
+  "lat": 42.374538,
+  "lon": -85.659075,
+  "shadowedBy": "ts-osm-n12257809169",
+  "distMi": 0.007,
+  "state": "MI"
+ },
+ {
+  "element": "way/1324617499",
+  "name": "Love's Travel Stop",
+  "brand": "Love's",
+  "lat": 42.781941,
+  "lon": -86.024086,
+  "shadowedBy": "ts-osm-n12257844147",
+  "distMi": 0.053,
+  "state": "MI"
+ },
+ {
+  "element": "way/1324617601",
+  "name": "Love's Travel Stop",
+  "brand": "Love's",
+  "lat": 40.887315,
+  "lon": -85.523817,
+  "shadowedBy": "ts-osm-n12257837586",
+  "distMi": 0.02,
+  "state": "IN"
+ },
+ {
+  "element": "way/1324618299",
+  "name": "Love's Travel Stop",
+  "brand": "Love's",
+  "lat": 39.347743,
+  "lon": -87.390788,
+  "shadowedBy": "ts-osm-n12257868253",
+  "distMi": 0.006,
+  "state": "IN"
+ },
+ {
+  "element": "way/1330011854",
+  "name": "TA",
+  "brand": "TA",
+  "lat": 41.612299,
+  "lon": -87.099149,
+  "shadowedBy": "ts-osm-n12305235955",
+  "distMi": 0.004,
+  "state": "IN"
+ },
+ {
+  "element": "way/1369516464",
+  "name": "Cloverdale Travel Plaza",
+  "brand": "",
+  "lat": 39.530572,
+  "lon": -86.804136,
+  "shadowedBy": "ts-osm-n12683663823",
+  "distMi": 0.044,
+  "state": "IN"
+ },
+ {
+  "element": "way/1415410941",
+  "name": "QuikTrip",
+  "brand": "QuikTrip",
+  "lat": 41.933717,
+  "lon": -88.04118,
+  "shadowedBy": "ts-osm-n13006664003",
+  "distMi": 0.019,
+  "state": "IL"
+ },
+ {
+  "element": "relation/6945941",
+  "name": "TA",
+  "brand": "TA",
+  "lat": 41.610851,
+  "lon": -87.097374,
+  "shadowedBy": "ts-osm-n12305235955",
+  "distMi": 0.138,
+  "state": "IN"
+ },
+ {
+  "element": "way/225048183",
+  "name": "Pilot Travel Center",
+  "brand": "Pilot",
+  "lat": 48.849256,
+  "lon": -122.572133,
+  "shadowedBy": "ts-osm-w225048184",
+  "distMi": 0.003,
+  "state": "WA"
+ },
+ {
+  "element": "way/229326479",
+  "name": "TA",
+  "brand": "TA",
+  "lat": 44.135776,
+  "lon": -123.057105,
+  "shadowedBy": "ts-osm-n12305717311",
+  "distMi": 0.03,
+  "state": "OR"
+ },
+ {
+  "element": "way/261983953",
+  "name": "Pilot Travel Center",
+  "brand": "Pilot",
+  "lat": 45.048197,
+  "lon": -122.975298,
+  "shadowedBy": "ts-osm-n12142736512",
+  "distMi": 0.01,
+  "state": "OR"
+ },
+ {
+  "element": "way/387276197",
+  "name": "EZ Trip Travel Center",
+  "brand": "EZ Trip",
+  "lat": 45.669597,
+  "lon": -120.831295,
+  "shadowedBy": "ts-osm-w387276214",
+  "distMi": 0.013,
+  "state": "OR"
+ },
+ {
+  "element": "way/520589001",
+  "name": "TA",
+  "brand": "TA",
+  "lat": 45.543209,
+  "lon": -122.396438,
+  "shadowedBy": "ts-osm-w225047651",
+  "distMi": 0.081,
+  "state": "OR"
+ },
+ {
+  "element": "way/686308078",
+  "name": "Pilot Travel Center",
+  "brand": "Pilot",
+  "lat": 45.765642,
+  "lon": -119.20606,
+  "shadowedBy": "ts-osm-n12167559484",
+  "distMi": 0.024,
+  "state": "OR"
+ },
+ {
+  "element": "way/1016983683",
+  "name": "Colville Fuels Half Sun Travel Plaza",
+  "brand": "",
+  "lat": 47.098723,
+  "lon": -119.316345,
+  "shadowedBy": "ts-osm-n12670919199",
+  "distMi": 0.021,
+  "state": "WA"
+ },
+ {
+  "element": "way/1108382011",
+  "name": "Love's Travel Stop",
+  "brand": "Love's",
+  "lat": 44.698648,
+  "lon": -123.055169,
+  "shadowedBy": "ts-osm-n12263123776",
+  "distMi": 0.009,
+  "state": "OR"
+ },
+ {
+  "element": "way/1311846413",
+  "name": "Pilot Travel Center",
+  "brand": "Pilot",
+  "lat": 48.187014,
+  "lon": -122.196019,
+  "shadowedBy": "ts-osm-n11725788409",
+  "distMi": 0.023,
+  "state": "WA"
+ },
+ {
+  "element": "way/1320811551",
+  "name": "Love's Travel Stop",
+  "brand": "Love's",
+  "lat": 47.102898,
+  "lon": -119.339665,
+  "shadowedBy": "ts-osm-n11725784282",
+  "distMi": 0.02,
+  "state": "WA"
+ },
+ {
+  "element": "way/1329758601",
+  "name": "TA",
+  "brand": "TA",
+  "lat": 47.468225,
+  "lon": -121.718004,
+  "shadowedBy": "ts-osm-n12303053903",
+  "distMi": 0.016,
+  "state": "WA"
+ },
+ {
+  "element": "way/1331895231",
+  "name": "TA Express",
+  "brand": "TA",
+  "lat": 45.667655,
+  "lon": -120.836889,
+  "shadowedBy": "ts-osm-n12323138440",
+  "distMi": 0.006,
+  "state": "OR"
+ },
+ {
+  "element": "way/220149953",
+  "name": "Petro Stopping Centers",
+  "brand": "Petro",
+  "lat": 46.849526,
+  "lon": -96.864932,
+  "shadowedBy": "ts-osm-w220149952",
+  "distMi": 0.083,
+  "state": "ND"
+ },
+ {
+  "element": "way/1053039684",
+  "name": "Stamart Travel Center",
+  "brand": "",
+  "lat": 46.829887,
+  "lon": -100.728679,
+  "shadowedBy": "ts-osm-w885439786",
+  "distMi": 0.021,
+  "state": "ND"
+ },
+ {
+  "element": "way/1212600802",
+  "name": "Love's Travel Stop",
+  "brand": "Love's",
+  "lat": 46.910709,
+  "lon": -98.004769,
+  "shadowedBy": "ts-osm-n12251034389",
+  "distMi": 0.089,
+  "state": "ND"
+ },
+ {
+  "element": "way/1306321967",
+  "name": "Stamart Travel Center",
+  "brand": "",
+  "lat": 46.888444,
+  "lon": -96.836209,
+  "shadowedBy": "ts-osm-w132864149",
+  "distMi": 0.028,
+  "state": "ND"
+ },
+ {
+  "element": "way/1323925496",
+  "name": "Love's Travel Stop",
+  "brand": "Love's",
+  "lat": 48.569928,
+  "lon": -97.189085,
+  "shadowedBy": "ts-osm-n12251076529",
+  "distMi": 0.011,
+  "state": "ND"
+ }
+]

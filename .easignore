@@ -1,0 +1,9 @@
+# Build #105: the EAS project archive outgrew a reliable
+# upload (1.1 GB — the upload died twice at ~1.0 GB with a
+# socket hang-up). hidden_files/ is build tooling only
+# (generator scripts, manifests, sweep data, art sources —
+# ~290 MB); nothing in the app imports it. Excluding it
+# returns the archive to the size that uploaded cleanly
+# for builds through #104. The files stay in the repo and
+# in git — they just don't ride to the build server.
+hidden_files

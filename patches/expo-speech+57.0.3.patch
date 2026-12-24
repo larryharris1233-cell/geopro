@@ -1,0 +1,848 @@
+diff --git a/node_modules/expo-speech/android/src/main/java/expo/modules/speech/SpeechModule.kt b/node_modules/expo-speech/android/src/main/java/expo/modules/speech/SpeechModule.kt
+index ed8d2a7..f6aa41c 100644
+--- a/node_modules/expo-speech/android/src/main/java/expo/modules/speech/SpeechModule.kt
++++ b/node_modules/expo-speech/android/src/main/java/expo/modules/speech/SpeechModule.kt
+@@ -1,10 +1,15 @@
+ package expo.modules.speech
+ 
++import android.content.Intent
+ import android.os.Bundle
++import android.os.Handler
++import android.os.Looper
++import android.os.SystemClock
+ import android.speech.tts.TextToSpeech
+ import android.speech.tts.UtteranceProgressListener
+ import android.speech.tts.Voice
+ import expo.modules.kotlin.Promise
++import expo.modules.kotlin.exception.CodedException
+ import expo.modules.kotlin.modules.Module
+ import expo.modules.kotlin.modules.ModuleDefinition
+ import java.util.ArrayDeque
+@@ -22,6 +27,45 @@ class SpeechModule : Module() {
+   private val delayedGetVoices: Queue<Promise> = ArrayDeque()
+   private var ttsState = TtsState.PENDING
+ 
++  // Hammer Lane patch (Build #69): generation counter for the
++  // rebuildable engine below — bumped on every engine create and
++  // every activity-destroy reset, so an init callback that was
++  // still in flight for a since-replaced engine can recognize
++  // itself as stale and stand down instead of stamping its state
++  // (and utterance listener) onto the replacement engine.
++  private var ttsGeneration = 0
++
++  // Hammer Lane patch (Build #77): when the current engine
++  // was created (uptimeMillis). An engine still PENDING past
++  // PENDING_WEDGE_MS has a wedged service bind — its init
++  // callback is never coming — and every queued call would
++  // hang on it forever (see discardWedgedEngineLocked).
++  private var engineCreatedAtMs = 0L
++
++  // Hammer Lane patch (Build #80): restart bookkeeping. The
++  // #77 restart promise rode the shared delayedGetVoices
++  // queue, whose init drain resolves an EMPTY LIST when the
++  // fresh init fails — so when the restart failed on Austin's
++  // phone (Dec 17, 7:02 PM CT: 'engine-restart · foreground ·
++  // restart-failed'), the failure REASON (init ERROR? bind
++  // timeout? engine with no voices?) existed nowhere. Restart
++  // promises now live in their own slot and are settled with
++  // a coded rejection carrying the reason; every init outcome
++  // is also recorded in the lastInit* fields below and exposed
++  // through getTtsDiagnostics.
++  private val pendingRestarts: MutableList<PendingRestart> = ArrayList()
++  private var pendingEnginePackage: String? = null
++  private var lastCreatedEnginePackage: String? = null
++  private var lastInitStatus: Int? = null
++  private var lastInitEnginePackage: String? = null
++  private var lastInitElapsedMs: Long? = null
++  private var lastRestartEnginePackage: String? = null
++
++  private data class PendingRestart(
++    val promise: Promise,
++    val alternateTried: Boolean = false
++  )
++
+   override fun definition() = ModuleDefinition {
+     Name("ExpoSpeech")
+ 
+@@ -38,7 +82,19 @@ class SpeechModule : Module() {
+     }
+ 
+     OnActivityDestroys {
+-      textToSpeech.shutdown()
++      // Hammer Lane patch (Build #69): the stock hook shut the
++      // engine down here but kept both the process-lifetime lazy
++      // instance and the READY state — orphaning TTS for the rest
++      // of the process. From then on getVoices threw on the dead
++      // engine ("Unable to get voices…") and speak() was silently
++      // dropped, with no re-init path short of a process restart.
++      // Shut down AND reset instead, so the next call through the
++      // textToSpeech getter rebuilds a fresh engine in-session.
++      // Build #73: the reset lives in resetEngineLocked() now —
++      // the in-session death paths below use the same discard.
++      synchronized(this@SpeechModule) {
++        resetEngineLocked()
++      }
+     }
+ 
+     AsyncFunction<Boolean>("isSpeaking") {
+@@ -46,9 +102,82 @@ class SpeechModule : Module() {
+     }
+ 
+     AsyncFunction("getVoices") { promise: Promise ->
++      // Hammer Lane patch (Build #77): break a wedged
++      // PENDING engine before the state read below queues
++      // this call on a corpse (see discardWedgedEngineLocked).
++      synchronized(this@SpeechModule) {
++        discardWedgedEngineLocked()
++      }
+       when (ttsState) {
+-        TtsState.READY -> promise.resolve(getVoices())
+-        TtsState.FAILED -> promise.resolve(emptyList<VoiceRecord>())
++        TtsState.READY -> {
++          try {
++            val voices = getVoices()
++            if (voices.isEmpty()) {
++              // Hammer Lane patch (Build #75): the ZOMBIE
++              // answer — the state says READY but the engine
++              // lists ZERO voices. Every real Android TTS
++              // engine has at least one voice, so an empty
++              // list means the service connection died
++              // quietly (the background→foreground death in
++              // Austin's Dec 16 report: he left the app, came
++              // back, and the sound was gone — while nothing
++              // had thrown). Through #74 this resolved empty
++              // and NO rebuild ever triggered: the picker's
++              // retries and the watchdog's probe all re-asked
++              // the same corpse and got the same empty answer,
++              // which is why the cold-start picker load kept
++              // failing across sessions. Treat empty exactly
++              // like the throw below: discard, queue this
++              // promise on the fresh engine, rebuild. No loop
++              // is possible — the promise is settled by the
++              // fresh engine's init drain, which reads the
++              // private getVoices() helper directly and never
++              // re-enters this branch.
++              synchronized(this@SpeechModule) {
++                resetEngineLocked()
++                delayedGetVoices.add(promise)
++              }
++              // Init the fresh engine; onInit fulfills the queue.
++              textToSpeech
++            } else {
++              promise.resolve(voices)
++            }
++          } catch (err: SpeechUnableToGetVoicesException) {
++            // Hammer Lane patch (Build #73): the state said
++            // READY but the engine's voices getter threw — the
++            // Android TTS connection died IN-SESSION, with the
++            // activity alive (Austin's #72 road test: getVoices
++            // rejecting while diagnostics still showed 474
++            // voices from an earlier probe). #69's reset only
++            // fired on activity destroy, so this corpse was
++            // never discarded and every later call hit it.
++            // Discard it now, queue this promise on the fresh
++            // engine, and start the rebuild: the promise
++            // resolves with the new engine's voices (or an
++            // empty list if the fresh init fails) instead of
++            // rejecting — a rejection is what poisoned the
++            // voice picker in #72.
++            synchronized(this@SpeechModule) {
++              resetEngineLocked()
++              delayedGetVoices.add(promise)
++            }
++            // Init the fresh engine; onInit fulfills the queue.
++            textToSpeech
++          }
++        }
++        TtsState.FAILED -> {
++          // Hammer Lane patch (Build #73): FAILED used to be
++          // terminal — every later call resolved empty /
++          // errored until the process died. Rebuild once and
++          // queue the call on the fresh engine instead; if the
++          // fresh init fails too, the drain settles it exactly
++          // as the stock FAILED path did.
++          synchronized(this@SpeechModule) {
++            resetEngineLocked()
++            delayedGetVoices.add(promise)
++          }
++          textToSpeech
++        }
+         TtsState.PENDING -> {
+           delayedGetVoices.add(promise)
+ 
+@@ -58,6 +187,61 @@ class SpeechModule : Module() {
+       }
+     }
+ 
++    AsyncFunction("restartEngine") { promise: Promise ->
++      // Hammer Lane patch (Build #77): the explicit engine
++      // restart — the JS recovery's escalation when the probe
++      // loop has proven the current engine dead (getVoices
++      // rejecting "Unable to get voices… TTS is initialized
++      // correctly", empty answers, or a wedged PENDING bind).
++      // Austin's spec, in his words: the app does "install it
++      // again so it comes back" INSIDE itself — a manual
++      // reinstall revived the voice for ~3 hours on Dec 16
++      // because a fresh process builds a fresh engine; this
++      // is that fresh engine without the reinstall.
++      // Hammer Lane patch (Build #80): three changes aimed at
++      // the Dec 17 restart-failed evidence. (1) The promise
++      // lives in pendingRestarts now, NOT the shared
++      // delayedGetVoices queue: it resolves with the fresh
++      // engine's voices, or REJECTS with a coded reason
++      // (TTS_INIT_FAILED / TTS_INIT_TIMEOUT / TTS_NO_VOICES,
++      // see createTextToSpeech and armRestartWatchdogLocked)
++      // so the JS stamp can carry WHY, not just 'failed'.
++      // (2) Recreation is DELAYED by RESTART_RECREATE_DELAY_MS:
++      // #77/#78 shut the old engine down and constructed the
++      // new one in the same instant, and on Samsung builds the
++      // new bind can race the old service connection's
++      // teardown and ERROR or wedge. (3) If the restart-created
++      // engine's init ERRORs, ONE retry runs on an alternate
++      // installed engine before the promise settles (see the
++      // init ERROR branch in createTextToSpeech).
++      synchronized(this@SpeechModule) {
++        resetEngineLocked()
++        pendingRestarts.add(PendingRestart(promise))
++      }
++      Handler(Looper.getMainLooper()).postDelayed({
++        synchronized(this@SpeechModule) {
++          if (pendingRestarts.isNotEmpty()) {
++            if (_textToSpeech == null) {
++              // Init the fresh engine; its init settles the
++              // pending restart promises.
++              textToSpeech
++            }
++            armRestartWatchdogLocked()
++          }
++        }
++      }, RESTART_RECREATE_DELAY_MS)
++    }
++
++    Function("getTtsDiagnostics") {
++      // Hammer Lane patch (Build #80): the last init outcome
++      // (status, engine package, bind time), the live engine
++      // state, and the alternate engine a restart retry used —
++      // read by the JS side when a restart rejects, so the
++      // diagnostics stamp names the failure instead of just
++      // 'restart-failed'.
++      buildTtsDiagnostics()
++    }
++
+     AsyncFunction<Unit>("stop") {
+       textToSpeech.stop()
+     }
+@@ -67,9 +251,25 @@ class SpeechModule : Module() {
+         throw SpeechInputIsToLongException()
+       }
+ 
++      // Hammer Lane patch (Build #77): same wedge break as
++      // getVoices — an utterance must never queue onto an
++      // engine whose init callback is never coming.
++      synchronized(this@SpeechModule) {
++        discardWedgedEngineLocked()
++      }
+       when (ttsState) {
+-        TtsState.READY -> speakOut(id, text, options)
+-        TtsState.FAILED -> sendEvent(speakingErrorEvent, idToMap(id))
++        TtsState.READY -> speakOut(Utterance(id, text, options))
++        TtsState.FAILED -> {
++          // Hammer Lane patch (Build #73): same rebuild as
++          // getVoices above — queue the utterance on the fresh
++          // engine instead of erroring it on the spot. If the
++          // fresh init fails, the drain errors it as before.
++          synchronized(this@SpeechModule) {
++            resetEngineLocked()
++            delayedUtterances.add(Utterance(id, text, options))
++          }
++          textToSpeech
++        }
+         TtsState.PENDING -> {
+           delayedUtterances.add(Utterance(id, text, options))
+ 
+@@ -104,28 +304,38 @@ class SpeechModule : Module() {
+     }
+   }
+ 
+-  private fun speakOut(id: String, text: String, options: SpeechOptions) {
+-    options.pitch?.let(textToSpeech::setPitch)
+-    options.rate?.let(textToSpeech::setSpeechRate)
+-
+-    textToSpeech.language = options.language?.let {
+-      val locale = Locale(it)
+-      val languageAvailable = textToSpeech.isLanguageAvailable(locale)
++  private fun speakOut(utterance: Utterance) {
++    val (id, text, options) = utterance
++    try {
++      options.pitch?.let(textToSpeech::setPitch)
++      options.rate?.let(textToSpeech::setSpeechRate)
++
++      textToSpeech.language = options.language?.let {
++        val locale = Locale(it)
++        val languageAvailable = textToSpeech.isLanguageAvailable(locale)
++
++        return@let if (
++          languageAvailable != TextToSpeech.LANG_MISSING_DATA &&
++          languageAvailable != TextToSpeech.LANG_NOT_SUPPORTED
++        ) {
++          locale
++        } else {
++          Locale.getDefault()
++        }
++      } ?: Locale.getDefault()
+ 
+-      return@let if (
+-        languageAvailable != TextToSpeech.LANG_MISSING_DATA &&
+-        languageAvailable != TextToSpeech.LANG_NOT_SUPPORTED
+-      ) {
+-        locale
+-      } else {
+-        Locale.getDefault()
++      options.voice?.let { voiceName ->
++        textToSpeech.voices
++          .firstOrNull { it.name == voiceName }
++          ?.let(textToSpeech::setVoice)
+       }
+-    } ?: Locale.getDefault()
+-
+-    options.voice?.let { voiceName ->
+-      textToSpeech.voices
+-        .firstOrNull { it.name == voiceName }
+-        ?.let(textToSpeech::setVoice)
++    } catch (err: Exception) {
++      // Hammer Lane patch (Build #73): configuring a dead
++      // engine throws (the voices getter above is the proven
++      // corpse symptom) — treat it exactly like a refused
++      // speak() below: rebuild and retry the utterance once.
++      onSpeakRefused(utterance)
++      return
+     }
+ 
+     val params = Bundle().apply {
+@@ -135,22 +345,140 @@ class SpeechModule : Module() {
+       }
+     }
+ 
+-    textToSpeech.speak(
++    val result = textToSpeech.speak(
+       text,
+       TextToSpeech.QUEUE_ADD,
+       params,
+       id
+     )
++    if (result == TextToSpeech.ERROR) {
++      // Hammer Lane patch (Build #73): stock code DISCARDED
++      // this result. An ERROR return means the utterance was
++      // refused and NO progress callback will ever fire for it
++      // — on the JS side that is the watchdog's "utterance
++      // produced no callback (engine presumed dead)", the #72
++      // field failure. The engine is a corpse: rebuild it and
++      // retry the utterance once on the fresh engine.
++      onSpeakRefused(utterance)
++    }
++  }
++
++  // Hammer Lane patch (Build #73): the engine refused an
++  // utterance (speak() returned ERROR, or configuration threw).
++  // Discard the corpse, queue the utterance ONCE on the fresh
++  // engine, and start the rebuild. An utterance that was
++  // already retried errors out for real — the retry budget is
++  // exactly one, so no rebuild loop is possible.
++  private fun onSpeakRefused(utterance: Utterance) {
++    if (utterance.retried) {
++      sendEvent(speakingErrorEvent, idToMap(utterance.id))
++      return
++    }
++    synchronized(this@SpeechModule) {
++      resetEngineLocked()
++      delayedUtterances.add(utterance.copy(retried = true))
++    }
++    // Init the fresh engine; onInit speaks the queue.
++    textToSpeech
++  }
++
++  // Hammer Lane patch (Build #77): how long an engine may sit
++  // PENDING before its init is declared wedged. A healthy
++  // Android TTS bind settles in well under a second warm and
++  // a few seconds cold; past this, the callback is not late —
++  // it is never coming.
++  private val PENDING_WEDGE_MS = 6000L
++
++  // Hammer Lane patch (Build #77): discard an engine whose
++  // init callback never arrived. Through #76 the rebuild
++  // machinery only triggered from the READY and FAILED
++  // states; a service bind that wedged mid-init (the OEM
++  // battery manager killing the TTS service while it bound —
++  // the Dec 16 pattern: works at install, dead hours later,
++  // probes stamping probe-failed against a state stuck at
++  // PENDING) left every later call queueing onto the corpse:
++  // getVoices promises that never settle, utterances that
++  // never start. The generation guard in createTextToSpeech
++  // retires the wedged engine's callback if it ever does
++  // fire, so discarding here cannot double-stamp state.
++  // Entered with the module monitor held.
++  private fun discardWedgedEngineLocked() {
++    if (
++      ttsState == TtsState.PENDING &&
++      _textToSpeech != null &&
++      SystemClock.uptimeMillis() - engineCreatedAtMs > PENDING_WEDGE_MS
++    ) {
++      resetEngineLocked()
++    }
++  }
++
++  // Hammer Lane patch (Build #73): discard the current engine
++  // so the next call through the textToSpeech getter builds a
++  // fresh one. Entered with the module monitor held (the
++  // generation bump also retires any init callback still in
++  // flight for the discarded engine — see createTextToSpeech).
++  private fun resetEngineLocked() {
++    try {
++      _textToSpeech?.shutdown()
++    } catch (err: Exception) {
++      // A corpse may throw on shutdown too — discarding it is
++      // the whole point; the reset itself must never fail.
++    }
++    _textToSpeech = null
++    ttsState = TtsState.PENDING
++    ttsGeneration++
+   }
+ 
+   // TextToSpeech object related code
+ 
+-  private val textToSpeech: TextToSpeech by lazy {
+-    val newTtsInstance = TextToSpeech(appContext.reactContext) { status: Int ->
+-      if (status == TextToSpeech.SUCCESS) {
+-        // synchronize because in some cases this runs on another thread and _textToSpeech is null
+-        synchronized(this@SpeechModule) {
+-          ttsState = TtsState.READY
++  // Hammer Lane patch (Build #69): the stock module held the
++  // engine in a process-lifetime `by lazy` val — created once,
++  // never rebuildable — while OnActivityDestroys shut it down
++  // (see above). The getter below rebuilds on demand: after a
++  // destroy reset, the next speak/getVoices/stop call constructs
++  // a fresh engine and the PENDING queue machinery carries the
++  // waiting calls into it, so TTS recovers in-session.
++  private val textToSpeech: TextToSpeech
++    get() = synchronized(this) {
++      _textToSpeech ?: createTextToSpeech()
++    }
++
++  private fun createTextToSpeech(): TextToSpeech {
++    // Entered with the module monitor held (via the getter).
++    val generation = ++ttsGeneration
++    // Hammer Lane patch (Build #77): the wedge clock starts
++    // at creation (see discardWedgedEngineLocked).
++    engineCreatedAtMs = SystemClock.uptimeMillis()
++    // Hammer Lane patch (Build #80): an alternate-engine
++    // restart retry (see the init ERROR branch below) hands
++    // its engine package over through pendingEnginePackage,
++    // consumed here; lastCreatedEnginePackage feeds the
++    // getTtsDiagnostics record.
++    val enginePackage = pendingEnginePackage
++    pendingEnginePackage = null
++    lastCreatedEnginePackage = enginePackage
++    val initListener = TextToSpeech.OnInitListener { status: Int ->
++      // synchronize because in some cases this runs on another thread and _textToSpeech is null
++      synchronized(this@SpeechModule) {
++        // Hammer Lane patch (Build #69): a shutdown + rebuild may
++        // have replaced this engine while its init callback was
++        // still in flight — a stale callback must not stamp its
++        // state (or its utterance listener) onto the replacement.
++        if (generation == ttsGeneration && _textToSpeech != null) {
++          // Hammer Lane patch (Build #80): record EVERY init
++          // outcome — status, engine, and bind time — the
++          // failure reason the #77–#79 stamps never had. Read
++          // by getTtsDiagnostics and quoted in the restart
++          // rejection messages below.
++          lastInitStatus = status
++          lastInitElapsedMs = SystemClock.uptimeMillis() - engineCreatedAtMs
++          lastInitEnginePackage = try {
++            _textToSpeech?.defaultEngine
++          } catch (err: Exception) {
++            null
++          } ?: enginePackage
++          if (status == TextToSpeech.SUCCESS) {
++            ttsState = TtsState.READY
+           _textToSpeech!!.setOnUtteranceProgressListener(object : UtteranceProgressListener() {
+ 
+             override fun onStart(utteranceId: String) {
+@@ -178,23 +506,201 @@ class SpeechModule : Module() {
+               sendEvent(speakingErrorEvent, idToMap(utteranceId))
+             }
+           })
+-          for ((id, text, options) in delayedUtterances) {
+-            speakOut(id, text, options)
++          // Hammer Lane patch (Build #73): the queues are
++          // drained from a SNAPSHOT and cleared first. Stock
++          // code iterated them live and never cleared them —
++          // harmless while an engine was created exactly once,
++          // but with #69/#73 rebuilds a second init would have
++          // re-spoken every old utterance and re-resolved every
++          // old promise. Snapshotting also keeps speakOut's
++          // rebuild-requeue (onSpeakRefused adds to
++          // delayedUtterances) from mutating a live iteration.
++          val utterancesToSpeak = delayedUtterances.toList()
++          delayedUtterances.clear()
++          for (utterance in utterancesToSpeak) {
++            speakOut(utterance)
+           }
+-          for (promise in delayedGetVoices) {
+-            promise.resolve(getVoices())
++          val voicePromises = delayedGetVoices.toList()
++          delayedGetVoices.clear()
++          for (promise in voicePromises) {
++            try {
++              promise.resolve(getVoices())
++            } catch (err: Exception) {
++              // A fresh engine whose voices still throw
++              // settles this promise with an empty list rather
++              // than crashing the init callback; the NEXT call
++              // hits the READY-state rebuild path above.
++              promise.resolve(emptyList<VoiceRecord>())
++            }
++          }
++          // Hammer Lane patch (Build #80): settle any pending
++          // RESTART promises on this fresh engine — resolve
++          // with its voices, or reject TTS_NO_VOICES when the
++          // engine initialized but lists none (missing voice
++          // data is a different failure than a dead bind, and
++          // the diagnostics stamp should say which).
++          val restartsToSettle = pendingRestarts.toList()
++          pendingRestarts.clear()
++          if (restartsToSettle.isNotEmpty()) {
++            val restartVoices = try {
++              getVoices()
++            } catch (err: Exception) {
++              emptyList()
++            }
++            for (restart in restartsToSettle) {
++              if (restartVoices.isNotEmpty()) {
++                restart.promise.resolve(restartVoices)
++              } else {
++                restart.promise.reject(
++                  CodedException(
++                    "TTS_NO_VOICES",
++                    "TTS engine initialized (engine=${lastInitEnginePackage ?: "default"}) but reports no voices"
++                  )
++                )
++              }
++            }
++          }
++          } else {
++            // Hammer Lane patch (Build #80): a RESTART-created
++            // engine whose init ERRORs gets ONE retry on an
++            // alternate installed TTS engine before anything
++            // settles — if the default engine's service is the
++            // broken piece (the Dec 17 pattern: the restart
++            // fires, the restart fails, no reason recorded),
++            // the other engine is the way back. On a retry the
++            // pending restart promises and the regular queues
++            // ride the replacement engine; nothing drains here.
++            var alternateStarted = false
++            if (pendingRestarts.isNotEmpty() && pendingRestarts.any { !it.alternateTried }) {
++              val alternate = findAlternateEnginePackageLocked(lastInitEnginePackage)
++              if (alternate != null) {
++                for (i in pendingRestarts.indices) {
++                  pendingRestarts[i] = pendingRestarts[i].copy(alternateTried = true)
++                }
++                lastRestartEnginePackage = alternate
++                pendingEnginePackage = alternate
++                resetEngineLocked()
++                createTextToSpeech()
++                armRestartWatchdogLocked()
++                alternateStarted = true
++              }
++            }
++            if (!alternateStarted) {
++              ttsState = TtsState.FAILED
++              val failedPromises = delayedGetVoices.toList()
++              delayedGetVoices.clear()
++              failedPromises.forEach { it.resolve(emptyList<VoiceRecord>()) }
++              val failedUtterances = delayedUtterances.toList()
++              delayedUtterances.clear()
++              failedUtterances.forEach { sendEvent(speakingErrorEvent, idToMap(it.id)) }
++              // Hammer Lane patch (Build #80): reject pending
++              // restarts with the REASON — init status, engine,
++              // and how long the bind took — instead of the
++              // empty list that left #77–#79 with nothing but
++              // 'restart-failed' to stamp.
++              val failedRestarts = pendingRestarts.toList()
++              pendingRestarts.clear()
++              for (restart in failedRestarts) {
++                restart.promise.reject(
++                  CodedException(
++                    "TTS_INIT_FAILED",
++                    "TTS init returned ERROR (status=$status) engine=${lastInitEnginePackage ?: "unknown"} after ${lastInitElapsedMs ?: -1}ms"
++                  )
++                )
++              }
++            }
+           }
+-        }
+-      } else {
+-        synchronized(this@SpeechModule) {
+-          ttsState = TtsState.FAILED
+-          delayedGetVoices.forEach { it.resolve(emptyList<VoiceRecord>()) }
+-          delayedUtterances.forEach { sendEvent(speakingErrorEvent, idToMap(it.id)) }
+         }
+       }
+     }
++    val newTtsInstance = if (enginePackage != null) {
++      TextToSpeech(appContext.reactContext, initListener, enginePackage)
++    } else {
++      TextToSpeech(appContext.reactContext, initListener)
++    }
+     _textToSpeech = newTtsInstance
+-    newTtsInstance
++    return newTtsInstance
++  }
++
++  // Hammer Lane patch (Build #80): how long restartEngine
++  // waits after shutting the old engine down before binding
++  // the new one, and how long a restart-created engine may
++  // sit PENDING before its pending restart promises reject
++  // with TTS_INIT_TIMEOUT. The JS side races its own 10 s
++  // timeout; the native watchdog fires first so the stamp
++  // carries the native reason.
++  private val RESTART_RECREATE_DELAY_MS = 600L
++  private val RESTART_INIT_TIMEOUT_MS = 9000L
++
++  // Hammer Lane patch (Build #80): reject pending restart
++  // promises whose engine never calls init back. Captures the
++  // current generation: a later reset/rebuild retires this
++  // watchdog (generation mismatch or PENDING cleared), so it
++  // can only fire against the engine it was armed for.
++  // Entered with the module monitor held.
++  private fun armRestartWatchdogLocked() {
++    val generationAtArm = ttsGeneration
++    Handler(Looper.getMainLooper()).postDelayed({
++      synchronized(this@SpeechModule) {
++        if (
++          pendingRestarts.isNotEmpty() &&
++          ttsGeneration == generationAtArm &&
++          ttsState == TtsState.PENDING
++        ) {
++          val timedOut = pendingRestarts.toList()
++          pendingRestarts.clear()
++          for (restart in timedOut) {
++            restart.promise.reject(
++              CodedException(
++                "TTS_INIT_TIMEOUT",
++                "No TTS init callback within ${RESTART_INIT_TIMEOUT_MS}ms (engine=${lastCreatedEnginePackage ?: "default"})"
++              )
++            )
++          }
++        }
++      }
++    }, RESTART_INIT_TIMEOUT_MS)
++  }
++
++  // Hammer Lane patch (Build #80): an installed TTS engine
++  // other than `exclude` — Google first, then Samsung, then
++  // any other — or null when the device has only one engine.
++  // Used for the single alternate-engine retry when a
++  // restart-created engine's init ERRORs.
++  private fun findAlternateEnginePackageLocked(exclude: String?): String? {
++    val context = appContext.reactContext ?: return null
++    val intent = Intent(TextToSpeech.Engine.INTENT_ACTION_TTS_SERVICE)
++    val services = try {
++      context.packageManager.queryIntentServices(intent, 0)
++    } catch (err: Exception) {
++      return null
++    }
++    val packages = services.mapNotNull { it.serviceInfo?.packageName }.distinct()
++    val preferred = listOf("com.google.android.tts", "com.samsung.SMT")
++    for (pkg in preferred) {
++      if (pkg != exclude && packages.contains(pkg)) return pkg
++    }
++    return packages.firstOrNull { it != exclude }
++  }
++
++  // Hammer Lane patch (Build #80): snapshot for the
++  // getTtsDiagnostics native function.
++  private fun buildTtsDiagnostics(): TtsDiagnosticsRecord {
++    val liveEngine = try {
++      _textToSpeech?.defaultEngine
++    } catch (err: Exception) {
++      null
++    }
++    return TtsDiagnosticsRecord(
++      state = ttsState.name,
++      lastInitStatus = lastInitStatus,
++      lastInitEngine = lastInitEnginePackage ?: liveEngine,
++      lastInitElapsedMs = lastInitElapsedMs?.let {
++        if (it > Int.MAX_VALUE) Int.MAX_VALUE else it.toInt()
++      },
++      lastRestartEngine = lastRestartEnginePackage,
++      pendingRestarts = pendingRestarts.size
++    )
+   }
+ 
+   // Helpers
+@@ -205,7 +711,11 @@ class SpeechModule : Module() {
+   private data class Utterance(
+     val id: String,
+     val text: String,
+-    val options: SpeechOptions
++    val options: SpeechOptions,
++    // Hammer Lane patch (Build #73): true once this utterance
++    // has already been retried on a rebuilt engine — the retry
++    // budget that keeps onSpeakRefused from looping.
++    val retried: Boolean = false
+   )
+ 
+   private enum class TtsState {
+diff --git a/node_modules/expo-speech/android/src/main/java/expo/modules/speech/TtsDiagnosticsRecord.kt b/node_modules/expo-speech/android/src/main/java/expo/modules/speech/TtsDiagnosticsRecord.kt
+new file mode 100644
+index 0000000..6f328f1
+--- /dev/null
++++ b/node_modules/expo-speech/android/src/main/java/expo/modules/speech/TtsDiagnosticsRecord.kt
+@@ -0,0 +1,22 @@
++package expo.modules.speech
++
++import expo.modules.kotlin.records.Field
++import expo.modules.kotlin.records.Record
++import expo.modules.kotlin.types.OptimizedRecord
++
++// Hammer Lane patch (Build #80): the diagnostics snapshot the
++// patched native module hands to JS via getTtsDiagnostics —
++// the last TTS init outcome (status, engine package, bind
++// time), the live engine state, and which alternate engine a
++// restart retry used, so a failed voice restart can stamp its
++// REASON in the app's diagnostics instead of just
++// 'restart-failed'.
++@OptimizedRecord
++data class TtsDiagnosticsRecord(
++  @Field val state: String,
++  @Field val lastInitStatus: Int?,
++  @Field val lastInitEngine: String?,
++  @Field val lastInitElapsedMs: Int?,
++  @Field val lastRestartEngine: String?,
++  @Field val pendingRestarts: Int
++) : Record
+diff --git a/node_modules/expo-speech/build/Speech.d.ts b/node_modules/expo-speech/build/Speech.d.ts
+index 36cd3b7..f509d9e 100644
+--- a/node_modules/expo-speech/build/Speech.d.ts
++++ b/node_modules/expo-speech/build/Speech.d.ts
+@@ -12,6 +12,24 @@ export declare function speak(text: string, options?: SpeechOptions): void;
+  * @return List of `Voice` objects.
+  */
+ export declare function getAvailableVoicesAsync(): Promise<Voice[]>;
++/**
++ * Hammer Lane patch (Build #77): force a full native TTS engine restart
++ * (Android, patched native module). Resolves with the fresh engine's voices.
++ */
++export declare function restartEngineAsync(): Promise<Voice[]>;
++/**
++ * Hammer Lane patch (Build #80): the native TTS diagnostics
++ * snapshot (patched native module); null where unavailable.
++ */
++export type TtsDiagnostics = {
++    state: string;
++    lastInitStatus: number | null;
++    lastInitEngine: string | null;
++    lastInitElapsedMs: number | null;
++    lastRestartEngine: string | null;
++    pendingRestarts: number;
++};
++export declare function getTtsDiagnostics(): TtsDiagnostics | null;
+ /**
+  * Determine whether the Text-to-speech utility is currently speaking. Will return `true` if speaker
+  * is paused.
+diff --git a/node_modules/expo-speech/build/Speech.js b/node_modules/expo-speech/build/Speech.js
+index 02eb164..7e98010 100644
+--- a/node_modules/expo-speech/build/Speech.js
++++ b/node_modules/expo-speech/build/Speech.js
+@@ -87,6 +87,33 @@ export async function getAvailableVoicesAsync() {
+     }
+     return ExponentSpeech.getVoices();
+ }
++/**
++ * Hammer Lane patch (Build #77): force a full native TTS
++ * engine restart — the current engine instance is torn down
++ * and a fresh one created in-process (the in-app equivalent
++ * of the reinstall that revived the voice in the field).
++ * Resolves with the fresh engine's voices, or an empty list
++ * if the fresh init failed. Android only (patched native
++ * module); elsewhere it throws UnavailabilityError and the
++ * caller falls back to a plain voice-list probe.
++ */
++export async function restartEngineAsync() {
++    if (!ExponentSpeech.restartEngine) {
++        throw new UnavailabilityError('Speech', 'restartEngine');
++    }
++    return ExponentSpeech.restartEngine();
++}
++export function getTtsDiagnostics() {
++    if (!ExponentSpeech.getTtsDiagnostics) {
++        return null;
++    }
++    try {
++        return ExponentSpeech.getTtsDiagnostics();
++    }
++    catch {
++        return null;
++    }
++}
+ //@needsAudit
+ /**
+  * Determine whether the Text-to-speech utility is currently speaking. Will return `true` if speaker
+diff --git a/node_modules/expo-speech/src/Speech.ts b/node_modules/expo-speech/src/Speech.ts
+index 6a39058..b1fe79d 100644
+--- a/node_modules/expo-speech/src/Speech.ts
++++ b/node_modules/expo-speech/src/Speech.ts
+@@ -121,6 +121,53 @@ export async function getAvailableVoicesAsync(): Promise<Voice[]> {
+   return ExponentSpeech.getVoices();
+ }
+ 
++/**
++ * Hammer Lane patch (Build #77): force a full native TTS
++ * engine restart — the current engine instance is torn down
++ * and a fresh one created in-process. Resolves with the
++ * fresh engine's voices. Android only (patched native
++ * module); elsewhere it throws UnavailabilityError and the
++ * caller falls back to a plain voice-list probe.
++ * Hammer Lane patch (Build #80): a failed fresh init now
++ * REJECTS with a coded reason (TTS_INIT_FAILED /
++ * TTS_INIT_TIMEOUT / TTS_NO_VOICES, message carrying the
++ * init status, engine package, and bind time) instead of
++ * resolving an empty list — see getTtsDiagnostics.
++ */
++export async function restartEngineAsync(): Promise<Voice[]> {
++  if (!ExponentSpeech.restartEngine) {
++    throw new UnavailabilityError('Speech', 'restartEngine');
++  }
++  return ExponentSpeech.restartEngine();
++}
++
++/**
++ * Hammer Lane patch (Build #80): the native TTS diagnostics
++ * snapshot — last init status/engine/bind time, live engine
++ * state, and the alternate engine a restart retry used.
++ * Synchronous native read; returns null where the patched
++ * native function does not exist (iOS / web / unpatched).
++ */
++export type TtsDiagnostics = {
++  state: string;
++  lastInitStatus: number | null;
++  lastInitEngine: string | null;
++  lastInitElapsedMs: number | null;
++  lastRestartEngine: string | null;
++  pendingRestarts: number;
++};
++
++export function getTtsDiagnostics(): TtsDiagnostics | null {
++  if (!ExponentSpeech.getTtsDiagnostics) {
++    return null;
++  }
++  try {
++    return ExponentSpeech.getTtsDiagnostics() as TtsDiagnostics;
++  } catch {
++    return null;
++  }
++}
++
+ //@needsAudit
+ /**
+  * Determine whether the Text-to-speech utility is currently speaking. Will return `true` if speaker

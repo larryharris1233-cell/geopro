@@ -1,0 +1,9 @@
+Build #113 suite run (run_suite113_full.py, final tree, Dec 24, 2026):
+fresh apk url obtained: True
+keys loaded: google 39 here 43
+hereTrafficKey len (expect 43 - live since #97): 43
+suite54: 52 PASS, 3 FAIL — the 3 known Lake City FL failures only:
+  4a FAIL routes: JCT I-75 | US 90 | CR 252B | I-10 | US 41 | SR 47
+  4b FAIL destination street: Lake Shore Blvd
+  4c FAIL first instruction: "Head east on Lake Shore Blvd"
+suite exit: 1 (expected — the 3 known failures; identical to #112's run)

@@ -1,0 +1,965 @@
+/* Build #94 amendment #2: TURN-SIGNAL glow records +
+ * selectors — glow-only twins (-sigl / -sigr) of the base
+ * marker families, drawn by gen_lights94.py. The Google
+ * display overlays the signaling side's amber glows on the
+ * base marker while the signal window is live. Generated —
+ * do not hand-edit. */
+/* eslint-disable @typescript-eslint/no-require-imports */
+
+export const GOOGLE_NAV_MARKER_IMAGES_SIGL: Record<TruckMake, number> = {
+  // Build #72: the 11 new picks' sets, composed from the
+  // top-down masters at the new 92x150 dp canvas by
+  // gen_markers_nav72.py. The pre-#72 truck sets (white /
+  // blue / red / black / gold / silver) are retired with
+  // their picks; their files stay on disk unused.
+  cascadia: require('../assets/markers-nav/cascadia-sigl.png'),
+  'volvo-red': require('../assets/markers-nav/volvo-red-sigl.png'),
+  'teal-flatbed': require('../assets/markers-nav/teal-flatbed-sigl.png'),
+  'log-truck': require('../assets/markers-nav/log-truck-sigl.png'),
+  'green-tanker': require('../assets/markers-nav/green-tanker-sigl.png'),
+  'car-hauler': require('../assets/markers-nav/car-hauler-sigl.png'),
+  rv: require('../assets/markers-nav/rv-sigl.png'),
+  'purple-bulk': require('../assets/markers-nav/purple-bulk-sigl.png'),
+  'blue-doubles': require('../assets/markers-nav/blue-doubles-sigl.png'),
+  'volvo-bw': require('../assets/markers-nav/volvo-bw-sigl.png'),
+  'ram-hotshot': require('../assets/markers-nav/ram-hotshot-sigl.png'),
+  // Build #77 (item 3b): the three new picks' sets, composed
+  // by gen_markers_nav77.py on the same 92x150 dp canvas.
+  'pete-livestock': require('../assets/markers-nav/pete-livestock-sigl.png'),
+  'pete-grain': require('../assets/markers-nav/pete-grain-sigl.png'),
+  'volvo-van': require('../assets/markers-nav/volvo-van-sigl.png'),
+  // Build #83 (item 6): the new single-unit vehicles' sets,
+  // composed by gen_markers_nav83.py on the same canvas.
+  'tour-bus': require('../assets/markers-nav/tour-bus-sigl.png'),
+  'dump-truck': require('../assets/markers-nav/dump-truck-sigl.png'),
+  wrecker: require('../assets/markers-nav/wrecker-sigl.png'),
+  pacman: require('../assets/markers-nav/pacman.png'),
+};
+export const GOOGLE_NAV_MARKER_IMAGES_SIGR: Record<TruckMake, number> = {
+  // Build #72: the 11 new picks' sets, composed from the
+  // top-down masters at the new 92x150 dp canvas by
+  // gen_markers_nav72.py. The pre-#72 truck sets (white /
+  // blue / red / black / gold / silver) are retired with
+  // their picks; their files stay on disk unused.
+  cascadia: require('../assets/markers-nav/cascadia-sigr.png'),
+  'volvo-red': require('../assets/markers-nav/volvo-red-sigr.png'),
+  'teal-flatbed': require('../assets/markers-nav/teal-flatbed-sigr.png'),
+  'log-truck': require('../assets/markers-nav/log-truck-sigr.png'),
+  'green-tanker': require('../assets/markers-nav/green-tanker-sigr.png'),
+  'car-hauler': require('../assets/markers-nav/car-hauler-sigr.png'),
+  rv: require('../assets/markers-nav/rv-sigr.png'),
+  'purple-bulk': require('../assets/markers-nav/purple-bulk-sigr.png'),
+  'blue-doubles': require('../assets/markers-nav/blue-doubles-sigr.png'),
+  'volvo-bw': require('../assets/markers-nav/volvo-bw-sigr.png'),
+  'ram-hotshot': require('../assets/markers-nav/ram-hotshot-sigr.png'),
+  // Build #77 (item 3b): the three new picks' sets, composed
+  // by gen_markers_nav77.py on the same 92x150 dp canvas.
+  'pete-livestock': require('../assets/markers-nav/pete-livestock-sigr.png'),
+  'pete-grain': require('../assets/markers-nav/pete-grain-sigr.png'),
+  'volvo-van': require('../assets/markers-nav/volvo-van-sigr.png'),
+  // Build #83 (item 6): the new single-unit vehicles' sets,
+  // composed by gen_markers_nav83.py on the same canvas.
+  'tour-bus': require('../assets/markers-nav/tour-bus-sigr.png'),
+  'dump-truck': require('../assets/markers-nav/dump-truck-sigr.png'),
+  wrecker: require('../assets/markers-nav/wrecker-sigr.png'),
+  pacman: require('../assets/markers-nav/pacman.png'),
+};
+export const GOOGLE_NAV_MARKER_CAB_IMAGES_SIGL: Record<string, number> = {
+  cascadia: require('../assets/markers-nav/cascadia-cab-sigl.png'),
+  'volvo-red': require('../assets/markers-nav/volvo-red-cab-sigl.png'),
+  'teal-flatbed': require('../assets/markers-nav/teal-flatbed-cab-sigl.png'),
+  'log-truck': require('../assets/markers-nav/log-truck-cab-sigl.png'),
+  'green-tanker': require('../assets/markers-nav/green-tanker-cab-sigl.png'),
+  'car-hauler': require('../assets/markers-nav/car-hauler-cab-sigl.png'),
+  'purple-bulk': require('../assets/markers-nav/purple-bulk-cab-sigl.png'),
+  'blue-doubles': require('../assets/markers-nav/blue-doubles-cab-sigl.png'),
+  'volvo-bw': require('../assets/markers-nav/volvo-bw-cab-sigl.png'),
+  'ram-hotshot': require('../assets/markers-nav/ram-hotshot-cab-sigl.png'),
+  'pete-livestock': require('../assets/markers-nav/pete-livestock-cab-sigl.png'),
+  'pete-grain': require('../assets/markers-nav/pete-grain-cab-sigl.png'),
+  'volvo-van': require('../assets/markers-nav/volvo-van-cab-sigl.png'),
+};
+export const GOOGLE_NAV_MARKER_CAB_IMAGES_SIGR: Record<string, number> = {
+  cascadia: require('../assets/markers-nav/cascadia-cab-sigr.png'),
+  'volvo-red': require('../assets/markers-nav/volvo-red-cab-sigr.png'),
+  'teal-flatbed': require('../assets/markers-nav/teal-flatbed-cab-sigr.png'),
+  'log-truck': require('../assets/markers-nav/log-truck-cab-sigr.png'),
+  'green-tanker': require('../assets/markers-nav/green-tanker-cab-sigr.png'),
+  'car-hauler': require('../assets/markers-nav/car-hauler-cab-sigr.png'),
+  'purple-bulk': require('../assets/markers-nav/purple-bulk-cab-sigr.png'),
+  'blue-doubles': require('../assets/markers-nav/blue-doubles-cab-sigr.png'),
+  'volvo-bw': require('../assets/markers-nav/volvo-bw-cab-sigr.png'),
+  'ram-hotshot': require('../assets/markers-nav/ram-hotshot-cab-sigr.png'),
+  'pete-livestock': require('../assets/markers-nav/pete-livestock-cab-sigr.png'),
+  'pete-grain': require('../assets/markers-nav/pete-grain-cab-sigr.png'),
+  'volvo-van': require('../assets/markers-nav/volvo-van-cab-sigr.png'),
+};
+export const GOOGLE_NAV_MARKER_TRAILER_IMAGES_SIGL: Record<string, number> = {
+  cascadia: require('../assets/markers-nav/cascadia-trailer-sigl.png'),
+  'volvo-red': require('../assets/markers-nav/volvo-red-trailer-sigl.png'),
+  'teal-flatbed': require('../assets/markers-nav/teal-flatbed-trailer-sigl.png'),
+  'log-truck': require('../assets/markers-nav/log-truck-trailer-sigl.png'),
+  'green-tanker': require('../assets/markers-nav/green-tanker-trailer-sigl.png'),
+  'car-hauler': require('../assets/markers-nav/car-hauler-trailer-sigl.png'),
+  'purple-bulk': require('../assets/markers-nav/purple-bulk-trailer-sigl.png'),
+  'blue-doubles': require('../assets/markers-nav/blue-doubles-trailer-sigl.png'),
+  'volvo-bw': require('../assets/markers-nav/volvo-bw-trailer-sigl.png'),
+  'ram-hotshot': require('../assets/markers-nav/ram-hotshot-trailer-sigl.png'),
+  'pete-livestock': require('../assets/markers-nav/pete-livestock-trailer-sigl.png'),
+  'pete-grain': require('../assets/markers-nav/pete-grain-trailer-sigl.png'),
+  'volvo-van': require('../assets/markers-nav/volvo-van-trailer-sigl.png'),
+};
+export const GOOGLE_NAV_MARKER_TRAILER_IMAGES_SIGR: Record<string, number> = {
+  cascadia: require('../assets/markers-nav/cascadia-trailer-sigr.png'),
+  'volvo-red': require('../assets/markers-nav/volvo-red-trailer-sigr.png'),
+  'teal-flatbed': require('../assets/markers-nav/teal-flatbed-trailer-sigr.png'),
+  'log-truck': require('../assets/markers-nav/log-truck-trailer-sigr.png'),
+  'green-tanker': require('../assets/markers-nav/green-tanker-trailer-sigr.png'),
+  'car-hauler': require('../assets/markers-nav/car-hauler-trailer-sigr.png'),
+  'purple-bulk': require('../assets/markers-nav/purple-bulk-trailer-sigr.png'),
+  'blue-doubles': require('../assets/markers-nav/blue-doubles-trailer-sigr.png'),
+  'volvo-bw': require('../assets/markers-nav/volvo-bw-trailer-sigr.png'),
+  'ram-hotshot': require('../assets/markers-nav/ram-hotshot-trailer-sigr.png'),
+  'pete-livestock': require('../assets/markers-nav/pete-livestock-trailer-sigr.png'),
+  'pete-grain': require('../assets/markers-nav/pete-grain-trailer-sigr.png'),
+  'volvo-van': require('../assets/markers-nav/volvo-van-trailer-sigr.png'),
+};
+export const GOOGLE_NAV_MARKER_IMAGES_SMALL_SIGL: Partial<Record<TruckMake, number>> = {
+  cascadia: require('../assets/markers-nav/cascadia-small-sigl.png'),
+  'volvo-red': require('../assets/markers-nav/volvo-red-small-sigl.png'),
+  'teal-flatbed': require('../assets/markers-nav/teal-flatbed-small-sigl.png'),
+  'log-truck': require('../assets/markers-nav/log-truck-small-sigl.png'),
+  'green-tanker': require('../assets/markers-nav/green-tanker-small-sigl.png'),
+  'car-hauler': require('../assets/markers-nav/car-hauler-small-sigl.png'),
+  rv: require('../assets/markers-nav/rv-small-sigl.png'),
+  'purple-bulk': require('../assets/markers-nav/purple-bulk-small-sigl.png'),
+  'blue-doubles': require('../assets/markers-nav/blue-doubles-small-sigl.png'),
+  'volvo-bw': require('../assets/markers-nav/volvo-bw-small-sigl.png'),
+  'ram-hotshot': require('../assets/markers-nav/ram-hotshot-small-sigl.png'),
+  'pete-livestock': require('../assets/markers-nav/pete-livestock-small-sigl.png'),
+  'pete-grain': require('../assets/markers-nav/pete-grain-small-sigl.png'),
+  'volvo-van': require('../assets/markers-nav/volvo-van-small-sigl.png'),
+  // Build #83 (item 6): the new vehicles' small sets.
+  'tour-bus': require('../assets/markers-nav/tour-bus-small-sigl.png'),
+  'dump-truck': require('../assets/markers-nav/dump-truck-small-sigl.png'),
+  wrecker: require('../assets/markers-nav/wrecker-small-sigl.png'),
+};
+export const GOOGLE_NAV_MARKER_IMAGES_SMALL_SIGR: Partial<Record<TruckMake, number>> = {
+  cascadia: require('../assets/markers-nav/cascadia-small-sigr.png'),
+  'volvo-red': require('../assets/markers-nav/volvo-red-small-sigr.png'),
+  'teal-flatbed': require('../assets/markers-nav/teal-flatbed-small-sigr.png'),
+  'log-truck': require('../assets/markers-nav/log-truck-small-sigr.png'),
+  'green-tanker': require('../assets/markers-nav/green-tanker-small-sigr.png'),
+  'car-hauler': require('../assets/markers-nav/car-hauler-small-sigr.png'),
+  rv: require('../assets/markers-nav/rv-small-sigr.png'),
+  'purple-bulk': require('../assets/markers-nav/purple-bulk-small-sigr.png'),
+  'blue-doubles': require('../assets/markers-nav/blue-doubles-small-sigr.png'),
+  'volvo-bw': require('../assets/markers-nav/volvo-bw-small-sigr.png'),
+  'ram-hotshot': require('../assets/markers-nav/ram-hotshot-small-sigr.png'),
+  'pete-livestock': require('../assets/markers-nav/pete-livestock-small-sigr.png'),
+  'pete-grain': require('../assets/markers-nav/pete-grain-small-sigr.png'),
+  'volvo-van': require('../assets/markers-nav/volvo-van-small-sigr.png'),
+  // Build #83 (item 6): the new vehicles' small sets.
+  'tour-bus': require('../assets/markers-nav/tour-bus-small-sigr.png'),
+  'dump-truck': require('../assets/markers-nav/dump-truck-small-sigr.png'),
+  wrecker: require('../assets/markers-nav/wrecker-small-sigr.png'),
+};
+export const GOOGLE_NAV_MARKER_CAB_IMAGES_SMALL_SIGL: Record<string, number> = {
+  cascadia: require('../assets/markers-nav/cascadia-cab-small-sigl.png'),
+  'volvo-red': require('../assets/markers-nav/volvo-red-cab-small-sigl.png'),
+  'teal-flatbed': require('../assets/markers-nav/teal-flatbed-cab-small-sigl.png'),
+  'log-truck': require('../assets/markers-nav/log-truck-cab-small-sigl.png'),
+  'green-tanker': require('../assets/markers-nav/green-tanker-cab-small-sigl.png'),
+  'car-hauler': require('../assets/markers-nav/car-hauler-cab-small-sigl.png'),
+  'purple-bulk': require('../assets/markers-nav/purple-bulk-cab-small-sigl.png'),
+  'blue-doubles': require('../assets/markers-nav/blue-doubles-cab-small-sigl.png'),
+  'volvo-bw': require('../assets/markers-nav/volvo-bw-cab-small-sigl.png'),
+  'ram-hotshot': require('../assets/markers-nav/ram-hotshot-cab-small-sigl.png'),
+  'pete-livestock': require('../assets/markers-nav/pete-livestock-cab-small-sigl.png'),
+  'pete-grain': require('../assets/markers-nav/pete-grain-cab-small-sigl.png'),
+  'volvo-van': require('../assets/markers-nav/volvo-van-cab-small-sigl.png'),
+};
+export const GOOGLE_NAV_MARKER_CAB_IMAGES_SMALL_SIGR: Record<string, number> = {
+  cascadia: require('../assets/markers-nav/cascadia-cab-small-sigr.png'),
+  'volvo-red': require('../assets/markers-nav/volvo-red-cab-small-sigr.png'),
+  'teal-flatbed': require('../assets/markers-nav/teal-flatbed-cab-small-sigr.png'),
+  'log-truck': require('../assets/markers-nav/log-truck-cab-small-sigr.png'),
+  'green-tanker': require('../assets/markers-nav/green-tanker-cab-small-sigr.png'),
+  'car-hauler': require('../assets/markers-nav/car-hauler-cab-small-sigr.png'),
+  'purple-bulk': require('../assets/markers-nav/purple-bulk-cab-small-sigr.png'),
+  'blue-doubles': require('../assets/markers-nav/blue-doubles-cab-small-sigr.png'),
+  'volvo-bw': require('../assets/markers-nav/volvo-bw-cab-small-sigr.png'),
+  'ram-hotshot': require('../assets/markers-nav/ram-hotshot-cab-small-sigr.png'),
+  'pete-livestock': require('../assets/markers-nav/pete-livestock-cab-small-sigr.png'),
+  'pete-grain': require('../assets/markers-nav/pete-grain-cab-small-sigr.png'),
+  'volvo-van': require('../assets/markers-nav/volvo-van-cab-small-sigr.png'),
+};
+export const GOOGLE_NAV_MARKER_TRAILER_IMAGES_SMALL_SIGL: Record<string, number> = {
+  cascadia: require('../assets/markers-nav/cascadia-trailer-small-sigl.png'),
+  'volvo-red': require('../assets/markers-nav/volvo-red-trailer-small-sigl.png'),
+  'teal-flatbed': require('../assets/markers-nav/teal-flatbed-trailer-small-sigl.png'),
+  'log-truck': require('../assets/markers-nav/log-truck-trailer-small-sigl.png'),
+  'green-tanker': require('../assets/markers-nav/green-tanker-trailer-small-sigl.png'),
+  'car-hauler': require('../assets/markers-nav/car-hauler-trailer-small-sigl.png'),
+  'purple-bulk': require('../assets/markers-nav/purple-bulk-trailer-small-sigl.png'),
+  'blue-doubles': require('../assets/markers-nav/blue-doubles-trailer-small-sigl.png'),
+  'volvo-bw': require('../assets/markers-nav/volvo-bw-trailer-small-sigl.png'),
+  'ram-hotshot': require('../assets/markers-nav/ram-hotshot-trailer-small-sigl.png'),
+  'pete-livestock': require('../assets/markers-nav/pete-livestock-trailer-small-sigl.png'),
+  'pete-grain': require('../assets/markers-nav/pete-grain-trailer-small-sigl.png'),
+  'volvo-van': require('../assets/markers-nav/volvo-van-trailer-small-sigl.png'),
+};
+export const GOOGLE_NAV_MARKER_TRAILER_IMAGES_SMALL_SIGR: Record<string, number> = {
+  cascadia: require('../assets/markers-nav/cascadia-trailer-small-sigr.png'),
+  'volvo-red': require('../assets/markers-nav/volvo-red-trailer-small-sigr.png'),
+  'teal-flatbed': require('../assets/markers-nav/teal-flatbed-trailer-small-sigr.png'),
+  'log-truck': require('../assets/markers-nav/log-truck-trailer-small-sigr.png'),
+  'green-tanker': require('../assets/markers-nav/green-tanker-trailer-small-sigr.png'),
+  'car-hauler': require('../assets/markers-nav/car-hauler-trailer-small-sigr.png'),
+  'purple-bulk': require('../assets/markers-nav/purple-bulk-trailer-small-sigr.png'),
+  'blue-doubles': require('../assets/markers-nav/blue-doubles-trailer-small-sigr.png'),
+  'volvo-bw': require('../assets/markers-nav/volvo-bw-trailer-small-sigr.png'),
+  'ram-hotshot': require('../assets/markers-nav/ram-hotshot-trailer-small-sigr.png'),
+  'pete-livestock': require('../assets/markers-nav/pete-livestock-trailer-small-sigr.png'),
+  'pete-grain': require('../assets/markers-nav/pete-grain-trailer-small-sigr.png'),
+  'volvo-van': require('../assets/markers-nav/volvo-van-trailer-small-sigr.png'),
+};
+export const GOOGLE_NAV_MARKER_IMAGES_BIG_SIGL: Partial<Record<TruckMake, number>> = {
+  'car-hauler': require('../assets/markers-nav/car-hauler-big-sigl.png'),
+  'blue-doubles': require('../assets/markers-nav/blue-doubles-big-sigl.png'),
+  'volvo-van': require('../assets/markers-nav/volvo-van-big-sigl.png'),
+  'pete-livestock': require('../assets/markers-nav/pete-livestock-big-sigl.png'),
+};
+export const GOOGLE_NAV_MARKER_IMAGES_BIG_SIGR: Partial<Record<TruckMake, number>> = {
+  'car-hauler': require('../assets/markers-nav/car-hauler-big-sigr.png'),
+  'blue-doubles': require('../assets/markers-nav/blue-doubles-big-sigr.png'),
+  'volvo-van': require('../assets/markers-nav/volvo-van-big-sigr.png'),
+  'pete-livestock': require('../assets/markers-nav/pete-livestock-big-sigr.png'),
+};
+export const GOOGLE_NAV_MARKER_IMAGES_BIG_SMALL_SIGL: Partial<Record<TruckMake, number>> = {
+  'car-hauler': require('../assets/markers-nav/car-hauler-big-small-sigl.png'),
+  'blue-doubles': require('../assets/markers-nav/blue-doubles-big-small-sigl.png'),
+  'volvo-van': require('../assets/markers-nav/volvo-van-big-small-sigl.png'),
+  'pete-livestock': require('../assets/markers-nav/pete-livestock-big-small-sigl.png'),
+};
+export const GOOGLE_NAV_MARKER_IMAGES_BIG_SMALL_SIGR: Partial<Record<TruckMake, number>> = {
+  'car-hauler': require('../assets/markers-nav/car-hauler-big-small-sigr.png'),
+  'blue-doubles': require('../assets/markers-nav/blue-doubles-big-small-sigr.png'),
+  'volvo-van': require('../assets/markers-nav/volvo-van-big-small-sigr.png'),
+  'pete-livestock': require('../assets/markers-nav/pete-livestock-big-small-sigr.png'),
+};
+export const GOOGLE_NAV_MARKER_CAB_IMAGES_BIG_SIGL: Record<string, number> = {
+  'car-hauler': require('../assets/markers-nav/car-hauler-big-cab-sigl.png'),
+  'blue-doubles': require('../assets/markers-nav/blue-doubles-big-cab-sigl.png'),
+  'volvo-van': require('../assets/markers-nav/volvo-van-big-cab-sigl.png'),
+  'pete-livestock': require('../assets/markers-nav/pete-livestock-big-cab-sigl.png'),
+  // The black Volvo's cab-only bump (see TRUCK_ARTICULATION).
+  'volvo-bw': require('../assets/markers-nav/volvo-bw-big-cab-sigl.png'),
+};
+export const GOOGLE_NAV_MARKER_CAB_IMAGES_BIG_SIGR: Record<string, number> = {
+  'car-hauler': require('../assets/markers-nav/car-hauler-big-cab-sigr.png'),
+  'blue-doubles': require('../assets/markers-nav/blue-doubles-big-cab-sigr.png'),
+  'volvo-van': require('../assets/markers-nav/volvo-van-big-cab-sigr.png'),
+  'pete-livestock': require('../assets/markers-nav/pete-livestock-big-cab-sigr.png'),
+  // The black Volvo's cab-only bump (see TRUCK_ARTICULATION).
+  'volvo-bw': require('../assets/markers-nav/volvo-bw-big-cab-sigr.png'),
+};
+export const GOOGLE_NAV_MARKER_CAB_IMAGES_BIG_SMALL_SIGL: Record<string, number> = {
+  'car-hauler': require('../assets/markers-nav/car-hauler-big-cab-small-sigl.png'),
+  'blue-doubles': require('../assets/markers-nav/blue-doubles-big-cab-small-sigl.png'),
+  'volvo-van': require('../assets/markers-nav/volvo-van-big-cab-small-sigl.png'),
+  'pete-livestock': require('../assets/markers-nav/pete-livestock-big-cab-small-sigl.png'),
+  'volvo-bw': require('../assets/markers-nav/volvo-bw-big-cab-small-sigl.png'),
+};
+export const GOOGLE_NAV_MARKER_CAB_IMAGES_BIG_SMALL_SIGR: Record<string, number> = {
+  'car-hauler': require('../assets/markers-nav/car-hauler-big-cab-small-sigr.png'),
+  'blue-doubles': require('../assets/markers-nav/blue-doubles-big-cab-small-sigr.png'),
+  'volvo-van': require('../assets/markers-nav/volvo-van-big-cab-small-sigr.png'),
+  'pete-livestock': require('../assets/markers-nav/pete-livestock-big-cab-small-sigr.png'),
+  'volvo-bw': require('../assets/markers-nav/volvo-bw-big-cab-small-sigr.png'),
+};
+export const GOOGLE_NAV_MARKER_TRAILER_IMAGES_BIG_SIGL: Record<string, number> = {
+  'car-hauler': require('../assets/markers-nav/car-hauler-big-trailer-sigl.png'),
+  'blue-doubles': require('../assets/markers-nav/blue-doubles-big-trailer-sigl.png'),
+  'volvo-van': require('../assets/markers-nav/volvo-van-big-trailer-sigl.png'),
+  'pete-livestock': require('../assets/markers-nav/pete-livestock-big-trailer-sigl.png'),
+};
+export const GOOGLE_NAV_MARKER_TRAILER_IMAGES_BIG_SIGR: Record<string, number> = {
+  'car-hauler': require('../assets/markers-nav/car-hauler-big-trailer-sigr.png'),
+  'blue-doubles': require('../assets/markers-nav/blue-doubles-big-trailer-sigr.png'),
+  'volvo-van': require('../assets/markers-nav/volvo-van-big-trailer-sigr.png'),
+  'pete-livestock': require('../assets/markers-nav/pete-livestock-big-trailer-sigr.png'),
+};
+export const GOOGLE_NAV_MARKER_TRAILER_IMAGES_BIG_SMALL_SIGL: Record<string, number> = {
+  'car-hauler': require('../assets/markers-nav/car-hauler-big-trailer-small-sigl.png'),
+  'blue-doubles': require('../assets/markers-nav/blue-doubles-big-trailer-small-sigl.png'),
+  'volvo-van': require('../assets/markers-nav/volvo-van-big-trailer-small-sigl.png'),
+  'pete-livestock': require('../assets/markers-nav/pete-livestock-big-trailer-small-sigl.png'),
+};
+export const GOOGLE_NAV_MARKER_TRAILER_IMAGES_BIG_SMALL_SIGR: Record<string, number> = {
+  'car-hauler': require('../assets/markers-nav/car-hauler-big-trailer-small-sigr.png'),
+  'blue-doubles': require('../assets/markers-nav/blue-doubles-big-trailer-small-sigr.png'),
+  'volvo-van': require('../assets/markers-nav/volvo-van-big-trailer-small-sigr.png'),
+  'pete-livestock': require('../assets/markers-nav/pete-livestock-big-trailer-small-sigr.png'),
+};
+export const GOOGLE_NAV_MARKER_TRAILER2_IMAGES_SIGL: Record<string, number> = {
+  'blue-doubles': require('../assets/markers-nav/blue-doubles-trailer2-sigl.png'),
+};
+export const GOOGLE_NAV_MARKER_TRAILER2_IMAGES_SIGR: Record<string, number> = {
+  'blue-doubles': require('../assets/markers-nav/blue-doubles-trailer2-sigr.png'),
+};
+export const GOOGLE_NAV_MARKER_TRAILER2_IMAGES_SMALL_SIGL: Record<string, number> = {
+  'blue-doubles': require('../assets/markers-nav/blue-doubles-trailer2-small-sigl.png'),
+};
+export const GOOGLE_NAV_MARKER_TRAILER2_IMAGES_SMALL_SIGR: Record<string, number> = {
+  'blue-doubles': require('../assets/markers-nav/blue-doubles-trailer2-small-sigr.png'),
+};
+export const GOOGLE_NAV_MARKER_TRAILER2_IMAGES_BIG_SIGL: Record<string, number> = {
+  'blue-doubles': require('../assets/markers-nav/blue-doubles-big-trailer2-sigl.png'),
+};
+export const GOOGLE_NAV_MARKER_TRAILER2_IMAGES_BIG_SIGR: Record<string, number> = {
+  'blue-doubles': require('../assets/markers-nav/blue-doubles-big-trailer2-sigr.png'),
+};
+export const GOOGLE_NAV_MARKER_TRAILER2_IMAGES_BIG_SMALL_SIGL: Record<string, number> = {
+  'blue-doubles': require('../assets/markers-nav/blue-doubles-big-trailer2-small-sigl.png'),
+};
+export const GOOGLE_NAV_MARKER_TRAILER2_IMAGES_BIG_SMALL_SIGR: Record<string, number> = {
+  'blue-doubles': require('../assets/markers-nav/blue-doubles-big-trailer2-small-sigr.png'),
+};
+export const GOOGLE_NAV_MARKER_IMAGES_TINY_SIGL: Partial<Record<TruckMake, number>> = {
+  cascadia: require('../assets/markers-nav/cascadia-tiny-sigl.png'),
+  'volvo-red': require('../assets/markers-nav/volvo-red-tiny-sigl.png'),
+  'teal-flatbed': require('../assets/markers-nav/teal-flatbed-tiny-sigl.png'),
+  'log-truck': require('../assets/markers-nav/log-truck-tiny-sigl.png'),
+  'green-tanker': require('../assets/markers-nav/green-tanker-tiny-sigl.png'),
+  'car-hauler': require('../assets/markers-nav/car-hauler-tiny-sigl.png'),
+  rv: require('../assets/markers-nav/rv-tiny-sigl.png'),
+  'purple-bulk': require('../assets/markers-nav/purple-bulk-tiny-sigl.png'),
+  'blue-doubles': require('../assets/markers-nav/blue-doubles-tiny-sigl.png'),
+  'volvo-bw': require('../assets/markers-nav/volvo-bw-tiny-sigl.png'),
+  'ram-hotshot': require('../assets/markers-nav/ram-hotshot-tiny-sigl.png'),
+  'pete-livestock': require('../assets/markers-nav/pete-livestock-tiny-sigl.png'),
+  'pete-grain': require('../assets/markers-nav/pete-grain-tiny-sigl.png'),
+  'volvo-van': require('../assets/markers-nav/volvo-van-tiny-sigl.png'),
+  'tour-bus': require('../assets/markers-nav/tour-bus-tiny-sigl.png'),
+  'dump-truck': require('../assets/markers-nav/dump-truck-tiny-sigl.png'),
+  wrecker: require('../assets/markers-nav/wrecker-tiny-sigl.png'),
+};
+export const GOOGLE_NAV_MARKER_IMAGES_TINY_SIGR: Partial<Record<TruckMake, number>> = {
+  cascadia: require('../assets/markers-nav/cascadia-tiny-sigr.png'),
+  'volvo-red': require('../assets/markers-nav/volvo-red-tiny-sigr.png'),
+  'teal-flatbed': require('../assets/markers-nav/teal-flatbed-tiny-sigr.png'),
+  'log-truck': require('../assets/markers-nav/log-truck-tiny-sigr.png'),
+  'green-tanker': require('../assets/markers-nav/green-tanker-tiny-sigr.png'),
+  'car-hauler': require('../assets/markers-nav/car-hauler-tiny-sigr.png'),
+  rv: require('../assets/markers-nav/rv-tiny-sigr.png'),
+  'purple-bulk': require('../assets/markers-nav/purple-bulk-tiny-sigr.png'),
+  'blue-doubles': require('../assets/markers-nav/blue-doubles-tiny-sigr.png'),
+  'volvo-bw': require('../assets/markers-nav/volvo-bw-tiny-sigr.png'),
+  'ram-hotshot': require('../assets/markers-nav/ram-hotshot-tiny-sigr.png'),
+  'pete-livestock': require('../assets/markers-nav/pete-livestock-tiny-sigr.png'),
+  'pete-grain': require('../assets/markers-nav/pete-grain-tiny-sigr.png'),
+  'volvo-van': require('../assets/markers-nav/volvo-van-tiny-sigr.png'),
+  'tour-bus': require('../assets/markers-nav/tour-bus-tiny-sigr.png'),
+  'dump-truck': require('../assets/markers-nav/dump-truck-tiny-sigr.png'),
+  wrecker: require('../assets/markers-nav/wrecker-tiny-sigr.png'),
+};
+export const GOOGLE_NAV_MARKER_CAB_IMAGES_TINY_SIGL: Record<string, number> = {
+  cascadia: require('../assets/markers-nav/cascadia-cab-tiny-sigl.png'),
+  'volvo-red': require('../assets/markers-nav/volvo-red-cab-tiny-sigl.png'),
+  'teal-flatbed': require('../assets/markers-nav/teal-flatbed-cab-tiny-sigl.png'),
+  'log-truck': require('../assets/markers-nav/log-truck-cab-tiny-sigl.png'),
+  'green-tanker': require('../assets/markers-nav/green-tanker-cab-tiny-sigl.png'),
+  'car-hauler': require('../assets/markers-nav/car-hauler-cab-tiny-sigl.png'),
+  'purple-bulk': require('../assets/markers-nav/purple-bulk-cab-tiny-sigl.png'),
+  'blue-doubles': require('../assets/markers-nav/blue-doubles-cab-tiny-sigl.png'),
+  'volvo-bw': require('../assets/markers-nav/volvo-bw-cab-tiny-sigl.png'),
+  'ram-hotshot': require('../assets/markers-nav/ram-hotshot-cab-tiny-sigl.png'),
+  'pete-livestock': require('../assets/markers-nav/pete-livestock-cab-tiny-sigl.png'),
+  'pete-grain': require('../assets/markers-nav/pete-grain-cab-tiny-sigl.png'),
+  'volvo-van': require('../assets/markers-nav/volvo-van-cab-tiny-sigl.png'),
+};
+export const GOOGLE_NAV_MARKER_CAB_IMAGES_TINY_SIGR: Record<string, number> = {
+  cascadia: require('../assets/markers-nav/cascadia-cab-tiny-sigr.png'),
+  'volvo-red': require('../assets/markers-nav/volvo-red-cab-tiny-sigr.png'),
+  'teal-flatbed': require('../assets/markers-nav/teal-flatbed-cab-tiny-sigr.png'),
+  'log-truck': require('../assets/markers-nav/log-truck-cab-tiny-sigr.png'),
+  'green-tanker': require('../assets/markers-nav/green-tanker-cab-tiny-sigr.png'),
+  'car-hauler': require('../assets/markers-nav/car-hauler-cab-tiny-sigr.png'),
+  'purple-bulk': require('../assets/markers-nav/purple-bulk-cab-tiny-sigr.png'),
+  'blue-doubles': require('../assets/markers-nav/blue-doubles-cab-tiny-sigr.png'),
+  'volvo-bw': require('../assets/markers-nav/volvo-bw-cab-tiny-sigr.png'),
+  'ram-hotshot': require('../assets/markers-nav/ram-hotshot-cab-tiny-sigr.png'),
+  'pete-livestock': require('../assets/markers-nav/pete-livestock-cab-tiny-sigr.png'),
+  'pete-grain': require('../assets/markers-nav/pete-grain-cab-tiny-sigr.png'),
+  'volvo-van': require('../assets/markers-nav/volvo-van-cab-tiny-sigr.png'),
+};
+export const GOOGLE_NAV_MARKER_TRAILER_IMAGES_TINY_SIGL: Record<string, number> = {
+  cascadia: require('../assets/markers-nav/cascadia-trailer-tiny-sigl.png'),
+  'volvo-red': require('../assets/markers-nav/volvo-red-trailer-tiny-sigl.png'),
+  'teal-flatbed': require('../assets/markers-nav/teal-flatbed-trailer-tiny-sigl.png'),
+  'log-truck': require('../assets/markers-nav/log-truck-trailer-tiny-sigl.png'),
+  'green-tanker': require('../assets/markers-nav/green-tanker-trailer-tiny-sigl.png'),
+  'car-hauler': require('../assets/markers-nav/car-hauler-trailer-tiny-sigl.png'),
+  'purple-bulk': require('../assets/markers-nav/purple-bulk-trailer-tiny-sigl.png'),
+  'blue-doubles': require('../assets/markers-nav/blue-doubles-trailer-tiny-sigl.png'),
+  'volvo-bw': require('../assets/markers-nav/volvo-bw-trailer-tiny-sigl.png'),
+  'ram-hotshot': require('../assets/markers-nav/ram-hotshot-trailer-tiny-sigl.png'),
+  'pete-livestock': require('../assets/markers-nav/pete-livestock-trailer-tiny-sigl.png'),
+  'pete-grain': require('../assets/markers-nav/pete-grain-trailer-tiny-sigl.png'),
+  'volvo-van': require('../assets/markers-nav/volvo-van-trailer-tiny-sigl.png'),
+};
+export const GOOGLE_NAV_MARKER_TRAILER_IMAGES_TINY_SIGR: Record<string, number> = {
+  cascadia: require('../assets/markers-nav/cascadia-trailer-tiny-sigr.png'),
+  'volvo-red': require('../assets/markers-nav/volvo-red-trailer-tiny-sigr.png'),
+  'teal-flatbed': require('../assets/markers-nav/teal-flatbed-trailer-tiny-sigr.png'),
+  'log-truck': require('../assets/markers-nav/log-truck-trailer-tiny-sigr.png'),
+  'green-tanker': require('../assets/markers-nav/green-tanker-trailer-tiny-sigr.png'),
+  'car-hauler': require('../assets/markers-nav/car-hauler-trailer-tiny-sigr.png'),
+  'purple-bulk': require('../assets/markers-nav/purple-bulk-trailer-tiny-sigr.png'),
+  'blue-doubles': require('../assets/markers-nav/blue-doubles-trailer-tiny-sigr.png'),
+  'volvo-bw': require('../assets/markers-nav/volvo-bw-trailer-tiny-sigr.png'),
+  'ram-hotshot': require('../assets/markers-nav/ram-hotshot-trailer-tiny-sigr.png'),
+  'pete-livestock': require('../assets/markers-nav/pete-livestock-trailer-tiny-sigr.png'),
+  'pete-grain': require('../assets/markers-nav/pete-grain-trailer-tiny-sigr.png'),
+  'volvo-van': require('../assets/markers-nav/volvo-van-trailer-tiny-sigr.png'),
+};
+export const GOOGLE_NAV_MARKER_TRAILER2_IMAGES_TINY_SIGL: Record<string, number> = {
+  'blue-doubles': require('../assets/markers-nav/blue-doubles-trailer2-tiny-sigl.png'),
+};
+export const GOOGLE_NAV_MARKER_TRAILER2_IMAGES_TINY_SIGR: Record<string, number> = {
+  'blue-doubles': require('../assets/markers-nav/blue-doubles-trailer2-tiny-sigr.png'),
+};
+export const GOOGLE_NAV_MARKER_IMAGES_BIG_TINY_SIGL: Partial<Record<TruckMake, number>> = {
+  'car-hauler': require('../assets/markers-nav/car-hauler-big-tiny-sigl.png'),
+  'blue-doubles': require('../assets/markers-nav/blue-doubles-big-tiny-sigl.png'),
+  'volvo-van': require('../assets/markers-nav/volvo-van-big-tiny-sigl.png'),
+  'pete-livestock': require('../assets/markers-nav/pete-livestock-big-tiny-sigl.png'),
+};
+export const GOOGLE_NAV_MARKER_IMAGES_BIG_TINY_SIGR: Partial<Record<TruckMake, number>> = {
+  'car-hauler': require('../assets/markers-nav/car-hauler-big-tiny-sigr.png'),
+  'blue-doubles': require('../assets/markers-nav/blue-doubles-big-tiny-sigr.png'),
+  'volvo-van': require('../assets/markers-nav/volvo-van-big-tiny-sigr.png'),
+  'pete-livestock': require('../assets/markers-nav/pete-livestock-big-tiny-sigr.png'),
+};
+export const GOOGLE_NAV_MARKER_CAB_IMAGES_BIG_TINY_SIGL: Record<string, number> = {
+  'car-hauler': require('../assets/markers-nav/car-hauler-big-cab-tiny-sigl.png'),
+  'blue-doubles': require('../assets/markers-nav/blue-doubles-big-cab-tiny-sigl.png'),
+  'volvo-van': require('../assets/markers-nav/volvo-van-big-cab-tiny-sigl.png'),
+  'pete-livestock': require('../assets/markers-nav/pete-livestock-big-cab-tiny-sigl.png'),
+  'volvo-bw': require('../assets/markers-nav/volvo-bw-big-cab-tiny-sigl.png'),
+};
+export const GOOGLE_NAV_MARKER_CAB_IMAGES_BIG_TINY_SIGR: Record<string, number> = {
+  'car-hauler': require('../assets/markers-nav/car-hauler-big-cab-tiny-sigr.png'),
+  'blue-doubles': require('../assets/markers-nav/blue-doubles-big-cab-tiny-sigr.png'),
+  'volvo-van': require('../assets/markers-nav/volvo-van-big-cab-tiny-sigr.png'),
+  'pete-livestock': require('../assets/markers-nav/pete-livestock-big-cab-tiny-sigr.png'),
+  'volvo-bw': require('../assets/markers-nav/volvo-bw-big-cab-tiny-sigr.png'),
+};
+export const GOOGLE_NAV_MARKER_TRAILER_IMAGES_BIG_TINY_SIGL: Record<string, number> = {
+  'car-hauler': require('../assets/markers-nav/car-hauler-big-trailer-tiny-sigl.png'),
+  'blue-doubles': require('../assets/markers-nav/blue-doubles-big-trailer-tiny-sigl.png'),
+  'volvo-van': require('../assets/markers-nav/volvo-van-big-trailer-tiny-sigl.png'),
+  'pete-livestock': require('../assets/markers-nav/pete-livestock-big-trailer-tiny-sigl.png'),
+};
+export const GOOGLE_NAV_MARKER_TRAILER_IMAGES_BIG_TINY_SIGR: Record<string, number> = {
+  'car-hauler': require('../assets/markers-nav/car-hauler-big-trailer-tiny-sigr.png'),
+  'blue-doubles': require('../assets/markers-nav/blue-doubles-big-trailer-tiny-sigr.png'),
+  'volvo-van': require('../assets/markers-nav/volvo-van-big-trailer-tiny-sigr.png'),
+  'pete-livestock': require('../assets/markers-nav/pete-livestock-big-trailer-tiny-sigr.png'),
+};
+export const GOOGLE_NAV_MARKER_TRAILER2_IMAGES_BIG_TINY_SIGL: Record<string, number> = {
+  'blue-doubles': require('../assets/markers-nav/blue-doubles-big-trailer2-tiny-sigl.png'),
+};
+export const GOOGLE_NAV_MARKER_TRAILER2_IMAGES_BIG_TINY_SIGR: Record<string, number> = {
+  'blue-doubles': require('../assets/markers-nav/blue-doubles-big-trailer2-tiny-sigr.png'),
+};
+export const GOOGLE_NAV_MARKER_BOBTAIL_IMAGES_SIGL: Record<string, number> = {
+  cascadia: require('../assets/markers-nav/bobtail-cascadia-sigl.png'),
+  'volvo-red': require('../assets/markers-nav/bobtail-volvo-red-sigl.png'),
+  'teal-flatbed': require('../assets/markers-nav/bobtail-teal-flatbed-sigl.png'),
+  'log-truck': require('../assets/markers-nav/bobtail-log-truck-sigl.png'),
+  'green-tanker': require('../assets/markers-nav/bobtail-green-tanker-sigl.png'),
+  'car-hauler': require('../assets/markers-nav/bobtail-car-hauler-sigl.png'),
+  'purple-bulk': require('../assets/markers-nav/bobtail-purple-bulk-sigl.png'),
+  'blue-doubles': require('../assets/markers-nav/bobtail-blue-doubles-sigl.png'),
+  'volvo-bw': require('../assets/markers-nav/bobtail-volvo-bw-sigl.png'),
+  'ram-hotshot': require('../assets/markers-nav/bobtail-ram-hotshot-sigl.png'),
+  'pete-livestock': require('../assets/markers-nav/bobtail-pete-livestock-sigl.png'),
+  'pete-grain': require('../assets/markers-nav/bobtail-pete-grain-sigl.png'),
+  'volvo-van': require('../assets/markers-nav/bobtail-volvo-van-sigl.png'),
+};
+export const GOOGLE_NAV_MARKER_BOBTAIL_IMAGES_SIGR: Record<string, number> = {
+  cascadia: require('../assets/markers-nav/bobtail-cascadia-sigr.png'),
+  'volvo-red': require('../assets/markers-nav/bobtail-volvo-red-sigr.png'),
+  'teal-flatbed': require('../assets/markers-nav/bobtail-teal-flatbed-sigr.png'),
+  'log-truck': require('../assets/markers-nav/bobtail-log-truck-sigr.png'),
+  'green-tanker': require('../assets/markers-nav/bobtail-green-tanker-sigr.png'),
+  'car-hauler': require('../assets/markers-nav/bobtail-car-hauler-sigr.png'),
+  'purple-bulk': require('../assets/markers-nav/bobtail-purple-bulk-sigr.png'),
+  'blue-doubles': require('../assets/markers-nav/bobtail-blue-doubles-sigr.png'),
+  'volvo-bw': require('../assets/markers-nav/bobtail-volvo-bw-sigr.png'),
+  'ram-hotshot': require('../assets/markers-nav/bobtail-ram-hotshot-sigr.png'),
+  'pete-livestock': require('../assets/markers-nav/bobtail-pete-livestock-sigr.png'),
+  'pete-grain': require('../assets/markers-nav/bobtail-pete-grain-sigr.png'),
+  'volvo-van': require('../assets/markers-nav/bobtail-volvo-van-sigr.png'),
+};
+export const GOOGLE_NAV_MARKER_BOBTAIL_IMAGES_SMALL_SIGL: Record<string, number> = {
+  cascadia: require('../assets/markers-nav/bobtail-cascadia-small-sigl.png'),
+  'volvo-red': require('../assets/markers-nav/bobtail-volvo-red-small-sigl.png'),
+  'teal-flatbed': require('../assets/markers-nav/bobtail-teal-flatbed-small-sigl.png'),
+  'log-truck': require('../assets/markers-nav/bobtail-log-truck-small-sigl.png'),
+  'green-tanker': require('../assets/markers-nav/bobtail-green-tanker-small-sigl.png'),
+  'car-hauler': require('../assets/markers-nav/bobtail-car-hauler-small-sigl.png'),
+  'purple-bulk': require('../assets/markers-nav/bobtail-purple-bulk-small-sigl.png'),
+  'blue-doubles': require('../assets/markers-nav/bobtail-blue-doubles-small-sigl.png'),
+  'volvo-bw': require('../assets/markers-nav/bobtail-volvo-bw-small-sigl.png'),
+  'ram-hotshot': require('../assets/markers-nav/bobtail-ram-hotshot-small-sigl.png'),
+  'pete-livestock': require('../assets/markers-nav/bobtail-pete-livestock-small-sigl.png'),
+  'pete-grain': require('../assets/markers-nav/bobtail-pete-grain-small-sigl.png'),
+  'volvo-van': require('../assets/markers-nav/bobtail-volvo-van-small-sigl.png'),
+};
+export const GOOGLE_NAV_MARKER_BOBTAIL_IMAGES_SMALL_SIGR: Record<string, number> = {
+  cascadia: require('../assets/markers-nav/bobtail-cascadia-small-sigr.png'),
+  'volvo-red': require('../assets/markers-nav/bobtail-volvo-red-small-sigr.png'),
+  'teal-flatbed': require('../assets/markers-nav/bobtail-teal-flatbed-small-sigr.png'),
+  'log-truck': require('../assets/markers-nav/bobtail-log-truck-small-sigr.png'),
+  'green-tanker': require('../assets/markers-nav/bobtail-green-tanker-small-sigr.png'),
+  'car-hauler': require('../assets/markers-nav/bobtail-car-hauler-small-sigr.png'),
+  'purple-bulk': require('../assets/markers-nav/bobtail-purple-bulk-small-sigr.png'),
+  'blue-doubles': require('../assets/markers-nav/bobtail-blue-doubles-small-sigr.png'),
+  'volvo-bw': require('../assets/markers-nav/bobtail-volvo-bw-small-sigr.png'),
+  'ram-hotshot': require('../assets/markers-nav/bobtail-ram-hotshot-small-sigr.png'),
+  'pete-livestock': require('../assets/markers-nav/bobtail-pete-livestock-small-sigr.png'),
+  'pete-grain': require('../assets/markers-nav/bobtail-pete-grain-small-sigr.png'),
+  'volvo-van': require('../assets/markers-nav/bobtail-volvo-van-small-sigr.png'),
+};
+export const GOOGLE_NAV_MARKER_BOBTAIL_IMAGES_TINY_SIGL: Record<string, number> = {
+  cascadia: require('../assets/markers-nav/bobtail-cascadia-tiny-sigl.png'),
+  'volvo-red': require('../assets/markers-nav/bobtail-volvo-red-tiny-sigl.png'),
+  'teal-flatbed': require('../assets/markers-nav/bobtail-teal-flatbed-tiny-sigl.png'),
+  'log-truck': require('../assets/markers-nav/bobtail-log-truck-tiny-sigl.png'),
+  'green-tanker': require('../assets/markers-nav/bobtail-green-tanker-tiny-sigl.png'),
+  'car-hauler': require('../assets/markers-nav/bobtail-car-hauler-tiny-sigl.png'),
+  'purple-bulk': require('../assets/markers-nav/bobtail-purple-bulk-tiny-sigl.png'),
+  'blue-doubles': require('../assets/markers-nav/bobtail-blue-doubles-tiny-sigl.png'),
+  'volvo-bw': require('../assets/markers-nav/bobtail-volvo-bw-tiny-sigl.png'),
+  'ram-hotshot': require('../assets/markers-nav/bobtail-ram-hotshot-tiny-sigl.png'),
+  'pete-livestock': require('../assets/markers-nav/bobtail-pete-livestock-tiny-sigl.png'),
+  'pete-grain': require('../assets/markers-nav/bobtail-pete-grain-tiny-sigl.png'),
+  'volvo-van': require('../assets/markers-nav/bobtail-volvo-van-tiny-sigl.png'),
+};
+export const GOOGLE_NAV_MARKER_BOBTAIL_IMAGES_TINY_SIGR: Record<string, number> = {
+  cascadia: require('../assets/markers-nav/bobtail-cascadia-tiny-sigr.png'),
+  'volvo-red': require('../assets/markers-nav/bobtail-volvo-red-tiny-sigr.png'),
+  'teal-flatbed': require('../assets/markers-nav/bobtail-teal-flatbed-tiny-sigr.png'),
+  'log-truck': require('../assets/markers-nav/bobtail-log-truck-tiny-sigr.png'),
+  'green-tanker': require('../assets/markers-nav/bobtail-green-tanker-tiny-sigr.png'),
+  'car-hauler': require('../assets/markers-nav/bobtail-car-hauler-tiny-sigr.png'),
+  'purple-bulk': require('../assets/markers-nav/bobtail-purple-bulk-tiny-sigr.png'),
+  'blue-doubles': require('../assets/markers-nav/bobtail-blue-doubles-tiny-sigr.png'),
+  'volvo-bw': require('../assets/markers-nav/bobtail-volvo-bw-tiny-sigr.png'),
+  'ram-hotshot': require('../assets/markers-nav/bobtail-ram-hotshot-tiny-sigr.png'),
+  'pete-livestock': require('../assets/markers-nav/bobtail-pete-livestock-tiny-sigr.png'),
+  'pete-grain': require('../assets/markers-nav/bobtail-pete-grain-tiny-sigr.png'),
+  'volvo-van': require('../assets/markers-nav/bobtail-volvo-van-tiny-sigr.png'),
+};
+export const GOOGLE_NAV_MARKER_BOBTAIL_IMAGES_BIG_SIGL: Record<string, number> = {
+  'car-hauler': require('../assets/markers-nav/bobtail-car-hauler-big-sigl.png'),
+  'blue-doubles': require('../assets/markers-nav/bobtail-blue-doubles-big-sigl.png'),
+  'volvo-van': require('../assets/markers-nav/bobtail-volvo-van-big-sigl.png'),
+  'pete-livestock': require('../assets/markers-nav/bobtail-pete-livestock-big-sigl.png'),
+};
+export const GOOGLE_NAV_MARKER_BOBTAIL_IMAGES_BIG_SIGR: Record<string, number> = {
+  'car-hauler': require('../assets/markers-nav/bobtail-car-hauler-big-sigr.png'),
+  'blue-doubles': require('../assets/markers-nav/bobtail-blue-doubles-big-sigr.png'),
+  'volvo-van': require('../assets/markers-nav/bobtail-volvo-van-big-sigr.png'),
+  'pete-livestock': require('../assets/markers-nav/bobtail-pete-livestock-big-sigr.png'),
+};
+export const GOOGLE_NAV_MARKER_BOBTAIL_IMAGES_BIG_SMALL_SIGL: Record<string, number> = {
+  'car-hauler': require('../assets/markers-nav/bobtail-car-hauler-big-small-sigl.png'),
+  'blue-doubles': require('../assets/markers-nav/bobtail-blue-doubles-big-small-sigl.png'),
+  'volvo-van': require('../assets/markers-nav/bobtail-volvo-van-big-small-sigl.png'),
+  'pete-livestock': require('../assets/markers-nav/bobtail-pete-livestock-big-small-sigl.png'),
+};
+export const GOOGLE_NAV_MARKER_BOBTAIL_IMAGES_BIG_SMALL_SIGR: Record<string, number> = {
+  'car-hauler': require('../assets/markers-nav/bobtail-car-hauler-big-small-sigr.png'),
+  'blue-doubles': require('../assets/markers-nav/bobtail-blue-doubles-big-small-sigr.png'),
+  'volvo-van': require('../assets/markers-nav/bobtail-volvo-van-big-small-sigr.png'),
+  'pete-livestock': require('../assets/markers-nav/bobtail-pete-livestock-big-small-sigr.png'),
+};
+export const GOOGLE_NAV_MARKER_BOBTAIL_IMAGES_BIG_TINY_SIGL: Record<string, number> = {
+  'car-hauler': require('../assets/markers-nav/bobtail-car-hauler-big-tiny-sigl.png'),
+  'blue-doubles': require('../assets/markers-nav/bobtail-blue-doubles-big-tiny-sigl.png'),
+  'volvo-van': require('../assets/markers-nav/bobtail-volvo-van-big-tiny-sigl.png'),
+  'pete-livestock': require('../assets/markers-nav/bobtail-pete-livestock-big-tiny-sigl.png'),
+};
+export const GOOGLE_NAV_MARKER_BOBTAIL_IMAGES_BIG_TINY_SIGR: Record<string, number> = {
+  'car-hauler': require('../assets/markers-nav/bobtail-car-hauler-big-tiny-sigr.png'),
+  'blue-doubles': require('../assets/markers-nav/bobtail-blue-doubles-big-tiny-sigr.png'),
+  'volvo-van': require('../assets/markers-nav/bobtail-volvo-van-big-tiny-sigr.png'),
+  'pete-livestock': require('../assets/markers-nav/bobtail-pete-livestock-big-tiny-sigr.png'),
+};
+/* eslint-enable @typescript-eslint/no-require-imports */
+
+/* Per-side selector copies + side-dispatch wrappers. */
+function googleNavMarkerImageSigL(
+  make: TruckMake,
+  small = false,
+  tiny = false,
+): number {
+  // Build #83 (item 3): the tiny tier wins when asked; a
+  // missing tiny key falls through to the regular logic.
+  if (tiny) {
+    const t =
+      GOOGLE_NAV_MARKER_IMAGES_BIG_TINY_SIGL[make] ??
+      GOOGLE_NAV_MARKER_IMAGES_TINY_SIGL[make];
+    if (t) return t;
+  }
+  // Build #82 (item 4): a scaled pick draws its BIG set (see
+  // TRUCK_MARKER_SCALE); the big records hold only scaled
+  // keys, so consulting them first is a no-op for the rest.
+  if (small) {
+    return (
+      GOOGLE_NAV_MARKER_IMAGES_BIG_SMALL_SIGL[make] ??
+      GOOGLE_NAV_MARKER_IMAGES_SMALL_SIGL[make] ??
+      GOOGLE_NAV_MARKER_IMAGES_SMALL_SIGL.cascadia ??
+      GOOGLE_NAV_MARKER_IMAGES_BIG_SIGL[make] ??
+      GOOGLE_NAV_MARKER_IMAGES_SIGL[make] ??
+      GOOGLE_NAV_MARKER_IMAGES_SIGL.cascadia
+    );
+  }
+  return (
+    GOOGLE_NAV_MARKER_IMAGES_BIG_SIGL[make] ??
+    GOOGLE_NAV_MARKER_IMAGES_SIGL[make] ??
+    GOOGLE_NAV_MARKER_IMAGES_SIGL.cascadia
+  );
+}
+
+function googleNavMarkerImageSigR(
+  make: TruckMake,
+  small = false,
+  tiny = false,
+): number {
+  // Build #83 (item 3): the tiny tier wins when asked; a
+  // missing tiny key falls through to the regular logic.
+  if (tiny) {
+    const t =
+      GOOGLE_NAV_MARKER_IMAGES_BIG_TINY_SIGR[make] ??
+      GOOGLE_NAV_MARKER_IMAGES_TINY_SIGR[make];
+    if (t) return t;
+  }
+  // Build #82 (item 4): a scaled pick draws its BIG set (see
+  // TRUCK_MARKER_SCALE); the big records hold only scaled
+  // keys, so consulting them first is a no-op for the rest.
+  if (small) {
+    return (
+      GOOGLE_NAV_MARKER_IMAGES_BIG_SMALL_SIGR[make] ??
+      GOOGLE_NAV_MARKER_IMAGES_SMALL_SIGR[make] ??
+      GOOGLE_NAV_MARKER_IMAGES_SMALL_SIGR.cascadia ??
+      GOOGLE_NAV_MARKER_IMAGES_BIG_SIGR[make] ??
+      GOOGLE_NAV_MARKER_IMAGES_SIGR[make] ??
+      GOOGLE_NAV_MARKER_IMAGES_SIGR.cascadia
+    );
+  }
+  return (
+    GOOGLE_NAV_MARKER_IMAGES_BIG_SIGR[make] ??
+    GOOGLE_NAV_MARKER_IMAGES_SIGR[make] ??
+    GOOGLE_NAV_MARKER_IMAGES_SIGR.cascadia
+  );
+}
+
+export function googleNavMarkerImageSig(
+  make: TruckMake,
+  small = false,
+  tiny = false,
+  side: 'left' | 'right',
+): number {
+  return side === 'left'
+    ? googleNavMarkerImageSigL(make, small, tiny)
+    : googleNavMarkerImageSigR(make, small, tiny);
+}
+
+function googleNavMarkerCabImageSigL(
+  make: TruckMake,
+  small = false,
+  tiny = false,
+): number {
+  // Build #83 (item 3): the tiny tier wins when asked.
+  if (tiny) {
+    const t =
+      GOOGLE_NAV_MARKER_CAB_IMAGES_BIG_TINY_SIGL[make] ??
+      GOOGLE_NAV_MARKER_CAB_IMAGES_TINY_SIGL[make];
+    if (t) return t;
+  }
+  // Build #82 (item 4): BIG sets first (see googleNavMarkerImage).
+  if (small) {
+    return (
+      GOOGLE_NAV_MARKER_CAB_IMAGES_BIG_SMALL_SIGL[make] ??
+      GOOGLE_NAV_MARKER_CAB_IMAGES_SMALL_SIGL[make] ??
+      GOOGLE_NAV_MARKER_CAB_IMAGES_SMALL_SIGL.cascadia
+    );
+  }
+  return (
+    GOOGLE_NAV_MARKER_CAB_IMAGES_BIG_SIGL[make] ??
+    GOOGLE_NAV_MARKER_CAB_IMAGES_SIGL[make] ??
+    GOOGLE_NAV_MARKER_CAB_IMAGES_SIGL.cascadia
+  );
+}
+
+function googleNavMarkerCabImageSigR(
+  make: TruckMake,
+  small = false,
+  tiny = false,
+): number {
+  // Build #83 (item 3): the tiny tier wins when asked.
+  if (tiny) {
+    const t =
+      GOOGLE_NAV_MARKER_CAB_IMAGES_BIG_TINY_SIGR[make] ??
+      GOOGLE_NAV_MARKER_CAB_IMAGES_TINY_SIGR[make];
+    if (t) return t;
+  }
+  // Build #82 (item 4): BIG sets first (see googleNavMarkerImage).
+  if (small) {
+    return (
+      GOOGLE_NAV_MARKER_CAB_IMAGES_BIG_SMALL_SIGR[make] ??
+      GOOGLE_NAV_MARKER_CAB_IMAGES_SMALL_SIGR[make] ??
+      GOOGLE_NAV_MARKER_CAB_IMAGES_SMALL_SIGR.cascadia
+    );
+  }
+  return (
+    GOOGLE_NAV_MARKER_CAB_IMAGES_BIG_SIGR[make] ??
+    GOOGLE_NAV_MARKER_CAB_IMAGES_SIGR[make] ??
+    GOOGLE_NAV_MARKER_CAB_IMAGES_SIGR.cascadia
+  );
+}
+
+export function googleNavMarkerCabImageSig(
+  make: TruckMake,
+  small = false,
+  tiny = false,
+  side: 'left' | 'right',
+): number {
+  return side === 'left'
+    ? googleNavMarkerCabImageSigL(make, small, tiny)
+    : googleNavMarkerCabImageSigR(make, small, tiny);
+}
+
+function googleNavMarkerTrailerImageSigL(
+  make: TruckMake,
+  small = false,
+  tiny = false,
+): number {
+  // Build #83 (item 3): the tiny tier wins when asked.
+  if (tiny) {
+    const t =
+      GOOGLE_NAV_MARKER_TRAILER_IMAGES_BIG_TINY_SIGL[make] ??
+      GOOGLE_NAV_MARKER_TRAILER_IMAGES_TINY_SIGL[make];
+    if (t) return t;
+  }
+  // Build #82 (item 4): BIG sets first (see googleNavMarkerImage).
+  if (small) {
+    return (
+      GOOGLE_NAV_MARKER_TRAILER_IMAGES_BIG_SMALL_SIGL[make] ??
+      GOOGLE_NAV_MARKER_TRAILER_IMAGES_SMALL_SIGL[make] ??
+      GOOGLE_NAV_MARKER_TRAILER_IMAGES_SMALL_SIGL.cascadia
+    );
+  }
+  return (
+    GOOGLE_NAV_MARKER_TRAILER_IMAGES_BIG_SIGL[make] ??
+    GOOGLE_NAV_MARKER_TRAILER_IMAGES_SIGL[make] ??
+    GOOGLE_NAV_MARKER_TRAILER_IMAGES_SIGL.cascadia
+  );
+}
+
+function googleNavMarkerTrailerImageSigR(
+  make: TruckMake,
+  small = false,
+  tiny = false,
+): number {
+  // Build #83 (item 3): the tiny tier wins when asked.
+  if (tiny) {
+    const t =
+      GOOGLE_NAV_MARKER_TRAILER_IMAGES_BIG_TINY_SIGR[make] ??
+      GOOGLE_NAV_MARKER_TRAILER_IMAGES_TINY_SIGR[make];
+    if (t) return t;
+  }
+  // Build #82 (item 4): BIG sets first (see googleNavMarkerImage).
+  if (small) {
+    return (
+      GOOGLE_NAV_MARKER_TRAILER_IMAGES_BIG_SMALL_SIGR[make] ??
+      GOOGLE_NAV_MARKER_TRAILER_IMAGES_SMALL_SIGR[make] ??
+      GOOGLE_NAV_MARKER_TRAILER_IMAGES_SMALL_SIGR.cascadia
+    );
+  }
+  return (
+    GOOGLE_NAV_MARKER_TRAILER_IMAGES_BIG_SIGR[make] ??
+    GOOGLE_NAV_MARKER_TRAILER_IMAGES_SIGR[make] ??
+    GOOGLE_NAV_MARKER_TRAILER_IMAGES_SIGR.cascadia
+  );
+}
+
+export function googleNavMarkerTrailerImageSig(
+  make: TruckMake,
+  small = false,
+  tiny = false,
+  side: 'left' | 'right',
+): number {
+  return side === 'left'
+    ? googleNavMarkerTrailerImageSigL(make, small, tiny)
+    : googleNavMarkerTrailerImageSigR(make, small, tiny);
+}
+
+function googleNavMarkerTrailer2ImageSigL(
+  make: TruckMake,
+  small = false,
+  tiny = false,
+): number | null {
+  // Build #83 (item 3): the tiny tier wins when asked.
+  if (tiny) {
+    const t =
+      GOOGLE_NAV_MARKER_TRAILER2_IMAGES_BIG_TINY_SIGL[make] ??
+      GOOGLE_NAV_MARKER_TRAILER2_IMAGES_TINY_SIGL[make];
+    if (t) return t;
+  }
+  if (truckMarkerScale(make) !== 1) {
+    const big = small
+      ? GOOGLE_NAV_MARKER_TRAILER2_IMAGES_BIG_SMALL_SIGL[make]
+      : GOOGLE_NAV_MARKER_TRAILER2_IMAGES_BIG_SIGL[make];
+    if (big) return big;
+  }
+  const img = small
+    ? GOOGLE_NAV_MARKER_TRAILER2_IMAGES_SMALL_SIGL[make]
+    : GOOGLE_NAV_MARKER_TRAILER2_IMAGES_SIGL[make];
+  return img ?? null;
+}
+
+function googleNavMarkerTrailer2ImageSigR(
+  make: TruckMake,
+  small = false,
+  tiny = false,
+): number | null {
+  // Build #83 (item 3): the tiny tier wins when asked.
+  if (tiny) {
+    const t =
+      GOOGLE_NAV_MARKER_TRAILER2_IMAGES_BIG_TINY_SIGR[make] ??
+      GOOGLE_NAV_MARKER_TRAILER2_IMAGES_TINY_SIGR[make];
+    if (t) return t;
+  }
+  if (truckMarkerScale(make) !== 1) {
+    const big = small
+      ? GOOGLE_NAV_MARKER_TRAILER2_IMAGES_BIG_SMALL_SIGR[make]
+      : GOOGLE_NAV_MARKER_TRAILER2_IMAGES_BIG_SIGR[make];
+    if (big) return big;
+  }
+  const img = small
+    ? GOOGLE_NAV_MARKER_TRAILER2_IMAGES_SMALL_SIGR[make]
+    : GOOGLE_NAV_MARKER_TRAILER2_IMAGES_SIGR[make];
+  return img ?? null;
+}
+
+export function googleNavMarkerTrailer2ImageSig(
+  make: TruckMake,
+  small = false,
+  tiny = false,
+  side: 'left' | 'right',
+): number | null {
+  return side === 'left'
+    ? googleNavMarkerTrailer2ImageSigL(make, small, tiny)
+    : googleNavMarkerTrailer2ImageSigR(make, small, tiny);
+}
+
+function googleNavMarkerBobtailImageSigL(
+  make: TruckMake,
+  tier: MarkerTier = 'regular',
+  smoke = false,
+): number | null {
+  const big = truckMarkerScale(make) !== 1;
+  const chain: (Record<string, number> | undefined)[] = smoke
+    ? [
+        big
+          ? tier === 'tiny'
+            ? GOOGLE_NAV_MARKER_BOBTAIL_SMOKE_IMAGES_BIG_TINY
+            : tier === 'small'
+              ? GOOGLE_NAV_MARKER_BOBTAIL_SMOKE_IMAGES_BIG_SMALL
+              : GOOGLE_NAV_MARKER_BOBTAIL_SMOKE_IMAGES_BIG
+          : undefined,
+        tier === 'tiny'
+          ? GOOGLE_NAV_MARKER_BOBTAIL_SMOKE_IMAGES_TINY
+          : tier === 'small'
+            ? GOOGLE_NAV_MARKER_BOBTAIL_SMOKE_IMAGES_SMALL
+            : GOOGLE_NAV_MARKER_BOBTAIL_SMOKE_IMAGES,
+      ]
+    : [
+        big
+          ? tier === 'tiny'
+            ? GOOGLE_NAV_MARKER_BOBTAIL_IMAGES_BIG_TINY_SIGL
+            : tier === 'small'
+              ? GOOGLE_NAV_MARKER_BOBTAIL_IMAGES_BIG_SMALL_SIGL
+              : GOOGLE_NAV_MARKER_BOBTAIL_IMAGES_BIG_SIGL
+          : undefined,
+        tier === 'tiny'
+          ? GOOGLE_NAV_MARKER_BOBTAIL_IMAGES_TINY_SIGL
+          : tier === 'small'
+            ? GOOGLE_NAV_MARKER_BOBTAIL_IMAGES_SMALL_SIGL
+            : GOOGLE_NAV_MARKER_BOBTAIL_IMAGES_SIGL,
+      ];
+  for (const rec of chain) {
+    const img = rec?.[make];
+    if (img) return img;
+  }
+  return null;
+}
+
+function googleNavMarkerBobtailImageSigR(
+  make: TruckMake,
+  tier: MarkerTier = 'regular',
+  smoke = false,
+): number | null {
+  const big = truckMarkerScale(make) !== 1;
+  const chain: (Record<string, number> | undefined)[] = smoke
+    ? [
+        big
+          ? tier === 'tiny'
+            ? GOOGLE_NAV_MARKER_BOBTAIL_SMOKE_IMAGES_BIG_TINY
+            : tier === 'small'
+              ? GOOGLE_NAV_MARKER_BOBTAIL_SMOKE_IMAGES_BIG_SMALL
+              : GOOGLE_NAV_MARKER_BOBTAIL_SMOKE_IMAGES_BIG
+          : undefined,
+        tier === 'tiny'
+          ? GOOGLE_NAV_MARKER_BOBTAIL_SMOKE_IMAGES_TINY
+          : tier === 'small'
+            ? GOOGLE_NAV_MARKER_BOBTAIL_SMOKE_IMAGES_SMALL
+            : GOOGLE_NAV_MARKER_BOBTAIL_SMOKE_IMAGES,
+      ]
+    : [
+        big
+          ? tier === 'tiny'
+            ? GOOGLE_NAV_MARKER_BOBTAIL_IMAGES_BIG_TINY_SIGR
+            : tier === 'small'
+              ? GOOGLE_NAV_MARKER_BOBTAIL_IMAGES_BIG_SMALL_SIGR
+              : GOOGLE_NAV_MARKER_BOBTAIL_IMAGES_BIG_SIGR
+          : undefined,
+        tier === 'tiny'
+          ? GOOGLE_NAV_MARKER_BOBTAIL_IMAGES_TINY_SIGR
+          : tier === 'small'
+            ? GOOGLE_NAV_MARKER_BOBTAIL_IMAGES_SMALL_SIGR
+            : GOOGLE_NAV_MARKER_BOBTAIL_IMAGES_SIGR,
+      ];
+  for (const rec of chain) {
+    const img = rec?.[make];
+    if (img) return img;
+  }
+  return null;
+}
+
+export function googleNavMarkerBobtailImageSig(
+  make: TruckMake,
+  tier: MarkerTier = 'regular',
+  smoke = false,
+  side: 'left' | 'right',
+): number | null {
+  return side === 'left'
+    ? googleNavMarkerBobtailImageSigL(make, tier, smoke)
+    : googleNavMarkerBobtailImageSigR(make, tier, smoke);
+}

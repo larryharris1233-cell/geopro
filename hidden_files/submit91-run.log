@@ -1,0 +1,79 @@
+build:list before failed: Extra data: line 49 column 1 (char 2603) 9: final backup record (master f321957 -> snapshot fce7a82, remote tree b7ad90a == local tree at backup time; APK verified; gates clean)",
+    "priority": "HIGH",
+    "createdAt": "2026-12-19T23:49:41.231Z",
+    "updatedAt": "2026-12-20T00:13:26.661Z",
+    "completedAt": "2026-12-20T00:13:26.533Z",
+    "expirationDate": "2027-03-19T23:49:41.311Z",
+    "isForIosSimulator": false,
+    "metrics": {
+      "buildWaitTime": 889,
+      "buildQueueTime": 4350,
+      "buildDuration": 1420063
+    }
+  }
+]
+
+submitting #91 build (preview, android, non-interactive)...
+SUBMIT OUTPUT (scrubbed):
+[
+  {
+    "id": "61ecf2a3-5ec7-4de5-a216-930c865dd487",
+    "status": "NEW",
+    "platform": "ANDROID",
+    "artifacts": {},
+    "fingerprint": {
+      "id": "01a28f8e-1707-7fad-8837-050562e8477c",
+      "hash": "11d507365fad9934c523ac191ca9739657b83a2e"
+    },
+    "initiatingActor": {
+      "id": "65e6cad2-5adb-4a3b-bfcb-7d07aa383b0e",
+      "displayName": "haulpro"
+    },
+    "logFileUrls": [],
+    "app": {
+      "id": "0f7777aa-21ec-4bb0-bede-868385a8859f",
+      "name": "geopro",
+      "slug": "geopro",
+      "ownerAccount": {
+        "id": "c4ade33d-6f9c-4e55-9813-8f3eb4871782",
+        "name": "haulpro-larry"
+      }
+    },
+    "distribution": "INTERNAL",
+    "buildProfile": "preview",
+    "appIdentifier": "com.geopro.app",
+    "sdkVersion": "57.0.0",
+    "appVersion": "1.0.0",
+    "appBuildVersion": "1",
+    "gitCommitHash": "89aaa48215e695064518b1881b61d18c3584eddc",
+    "gitCommitMessage": "Build #90: final backup record (master fce7a82 -> snapshot a9487c4, remote tree 3bb005d == local tree at backup time; APK verified; gates clean)",
+    "priority": "HIGH",
+    "createdAt": "2026-12-20T01:43:10.310Z",
+    "updatedAt": "2026-12-20T01:43:10.310Z",
+    "expirationDate": "2027-03-20T01:43:10.376Z",
+    "isForIosSimulator": false
+  }
+]
+Resolved "preview" environment for the build. Learn more: https://docs.expo.dev/eas/environment-variables/#setting-the-environment-for-your-builds
+Environment variables with visibility "Plain text" and "Sensitive" loaded from the "preview" environment on EAS: EXPO_PUBLIC_FIRESTORE_API_KEY, GOOGLE_MAPS_API_KEY, MAPILLARY_TOKEN.
+
+
+You've used 55 builds beyond your included credits this billing period ($10.00 in additional usage so far).
+Additional builds continue at pay-as-you-go rates. See usage in billing.: https://expo.dev/accounts/haulpro-larry/settings/billing
+
+✔ Using remote Android credentials (Expo server)
+✔ Using Keystore from configuration: Build Credentials qUp5bQqwsT (default)
+
+Compressing project files and uploading to EAS Build. Learn more: https://expo.fyi/eas-build-archive
+- Compressing project files
+Your project archive is 448 MB. You can reduce its size and the time it takes to upload by excluding files that are unnecessary for the build process in .easignore file. Learn more: https://expo.fyi/eas-build-archive
+- Uploading to EAS Build (0 / 448 MB)
+✔ Uploaded to EAS 2m 3s
+- Computing project fingerprint
+⌛️ Computing the project fingerprint is taking longer than expected...
+⏩ To skip this step, set the environment variable: EAS_SKIP_AUTO_FINGERPRINT=1
+✔ Computed project fingerprint
+
+See logs: https://expo.dev/accounts/haulpro-larry/projects/geopro/builds/61ecf2a3-5ec7-4de5-a216-930c865dd487
+
+

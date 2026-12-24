@@ -1,0 +1,112 @@
+local HEAD: 55daf90 tree: 410c891
+tree entries: 2084
+remote master: a9487c4 remote blobs: 2034
+blobs to upload: 49
+  uploaded app/(tabs)/map.tsx
+  uploaded assets/markers-nav/teal-flatbed-cab-small.png
+  uploaded assets/markers-nav/teal-flatbed-cab-small@2x.png
+  uploaded assets/markers-nav/teal-flatbed-cab-small@3x.png
+  uploaded assets/markers-nav/teal-flatbed-cab-smoke-small.png
+  uploaded assets/markers-nav/teal-flatbed-cab-smoke-small@2x.png
+  uploaded assets/markers-nav/teal-flatbed-cab-smoke-small@3x.png
+  uploaded assets/markers-nav/teal-flatbed-cab-smoke-tiny.png
+  uploaded assets/markers-nav/teal-flatbed-cab-smoke-tiny@2x.png
+  uploaded assets/markers-nav/teal-flatbed-cab-smoke-tiny@3x.png
+  uploaded assets/markers-nav/teal-flatbed-cab-smoke.png
+  uploaded assets/markers-nav/teal-flatbed-cab-smoke@2x.png
+  uploaded assets/markers-nav/teal-flatbed-cab-smoke@3x.png
+  uploaded assets/markers-nav/teal-flatbed-cab-tiny.png
+  uploaded assets/markers-nav/teal-flatbed-cab-tiny@2x.png
+  uploaded assets/markers-nav/teal-flatbed-cab-tiny@3x.png
+  uploaded assets/markers-nav/teal-flatbed-cab.png
+  uploaded assets/markers-nav/teal-flatbed-cab@2x.png
+  uploaded assets/markers-nav/teal-flatbed-cab@3x.png
+  uploaded assets/markers-nav/teal-flatbed-small.png
+  uploaded assets/markers-nav/teal-flatbed-small@2x.png
+  uploaded assets/markers-nav/teal-flatbed-small@3x.png
+  uploaded assets/markers-nav/teal-flatbed-smoke-small.png
+  uploaded assets/markers-nav/teal-flatbed-smoke-small@2x.png
+  uploaded assets/markers-nav/teal-flatbed-smoke-small@3x.png
+  uploaded assets/markers-nav/teal-flatbed-smoke-tiny.png
+  uploaded assets/markers-nav/teal-flatbed-smoke-tiny@2x.png
+  uploaded assets/markers-nav/teal-flatbed-smoke-tiny@3x.png
+  uploaded assets/markers-nav/teal-flatbed-smoke.png
+  uploaded assets/markers-nav/teal-flatbed-smoke@2x.png
+  uploaded assets/markers-nav/teal-flatbed-smoke@3x.png
+  uploaded assets/markers-nav/teal-flatbed-tiny.png
+  uploaded assets/markers-nav/teal-flatbed-tiny@2x.png
+  uploaded assets/markers-nav/teal-flatbed-tiny@3x.png
+  uploaded assets/markers-nav/teal-flatbed.png
+  uploaded assets/markers-nav/teal-flatbed@2x.png
+  uploaded assets/markers-nav/teal-flatbed@3x.png
+  uploaded assets/trucks/top-teal-flatbed.png
+  uploaded components/GoogleMapDisplay.tsx
+  uploaded constants/firstLaunch.ts
+  uploaded hidden_files/backup90-fast.log
+  uploaded hidden_files/backup90_fast.py
+  uploaded hidden_files/build90-checklist.md
+  uploaded hidden_files/build90-report.md
+  uploaded hidden_files/repair_blob91.py
+  uploaded hidden_files/repair_blob91b.py
+  uploaded hidden_files/run_suite91_full.py
+  uploaded hidden_files/submit91-run.log
+  uploaded hidden_files/submit_build91.py
+all blobs present
+  chunk 1: tree a85ec11
+  chunk 2: tree f8d9ede
+  chunk 3: tree 2263edd
+  chunk 4: tree 5b6b2f8
+  chunk 5: tree 0196402
+  chunk 6: tree 2ba82d1
+  chunk 7: tree 7ee7d37
+  chunk 8: tree 6c874c9
+  chunk 9: tree c395602
+  chunk 10: tree 91a6641
+  chunk 11: tree 58ac493
+  chunk 12: tree d88a3ea
+  chunk 13: tree 77cf35a
+  chunk 14: tree ab1a239
+  chunk 15: tree 6e2d9e1
+  chunk 16: tree c60e926
+  chunk 17: tree 6e40abe
+  chunk 18: tree c56ddfd
+  chunk 19: tree e3a4733
+  chunk 20: tree af2bc5a
+  chunk 21: tree 7c3182d
+  chunk 22: tree f47351f
+  chunk 23: tree d696094
+  chunk 24: tree e2a95e4
+  chunk 25: tree b8b0331
+  chunk 26: tree aaf73a3
+  chunk 27: tree 63f610d
+  chunk 28: tree dbea3f1
+  chunk 29: tree 351ea18
+  chunk 30: tree 30b8c47
+  chunk 31: tree 249901e
+  chunk 32: tree 9f86ae3
+  chunk 33: tree aa80d00
+  chunk 34: tree 6b7737b
+  chunk 35: tree 9c41a4d
+  chunk 36: tree 294d711
+  chunk 37: tree 1f06989
+  chunk 38: tree 08f939e
+  chunk 39: tree b6f097f
+  chunk 40: tree 7c3bb46
+  chunk 41: tree 97d4b92
+  chunk 42: tree 2ffd31c
+  chunk 43: tree 6d13360
+  chunk 44: tree b0044fe
+  chunk 45: tree 525f730
+  chunk 46: tree 13d5100
+  chunk 47: tree a4e07e8
+  chunk 48: tree 540f01c
+  chunk 49: tree 2da52e3
+  chunk 50: tree f1ac46a
+  chunk 51: tree 83b33b3
+  chunk 52: tree cc7827d
+  chunk 53: tree 410c891
+remote tree: 410c891 | match local: True
+commit: 3f60997
+master before: a9487c4
+master updated: a9487c4 -> 3f60997
+READBACK master: 3f60997 | == snapshot commit: True | remote tree == local tree: True

@@ -1,0 +1,45 @@
+status: IN_PROGRESS
+status: IN_PROGRESS
+status: IN_PROGRESS
+status: IN_PROGRESS
+status: IN_PROGRESS
+status: IN_PROGRESS
+status: IN_PROGRESS
+status: IN_PROGRESS
+status: IN_PROGRESS
+status: IN_PROGRESS
+status: IN_PROGRESS
+status: IN_PROGRESS
+status: IN_PROGRESS
+status: IN_PROGRESS
+status: IN_PROGRESS
+status: IN_PROGRESS
+status: IN_PROGRESS
+status: IN_PROGRESS
+status: IN_PROGRESS
+status: IN_PROGRESS
+status: IN_PROGRESS
+status: IN_PROGRESS
+status: IN_PROGRESS
+status: IN_PROGRESS
+status: IN_PROGRESS
+status: IN_PROGRESS
+status: IN_PROGRESS
+status: FINISHED
+build id: 19617689-c783-49ac-92cf-1aca22c87849
+apk url: https://expo.dev/artifacts/eas/5AWMLVqSpLXfU-Flrtp64XHq-xTKbE5d3IRmt8qtgWM.apk
+range GET status: 206 first bytes: b'PK'
+apk bytes: 166119405
+hereApiKey length: 43 (expect 43, non-empty)
+googleGeocodeKey length: 39 (expect 39, non-empty)
+firestoreApiKey length: 39 (expect 39, non-empty)
+bundle contains 'Pin this spot': True
+bundle contains 'Navigate here': True
+bundle contains 'find it anytime in Saved places': True
+bundle contains 'auto zoom': True
+bundle contains 'Previous trip ended when the app closed': True
+bundle contains 'Background location not granted at nav start': True
+bundle contains 'ts-cat-3144': True
+bundle contains 'Command Panel': True
+bundle contains 'Patty': True
+VERIFY OK

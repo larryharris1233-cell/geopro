@@ -1,0 +1,3 @@
+STATUS: IN_PROGRESS
+STATUS: FINISHED
+FINAL_JSON: {"id": "7aa7af3c-46be-4066-bdae-93602c1e2f0d", "status": "FINISHED", "artifacts": {"buildUrl": "https://expo.dev/artifacts/eas/N5Ct_sgAR_tnt-rOLfba5194u3t86jnYDSzg0hw9lgM.apk", "applicationArchiveUrl": "https://expo.dev/artifacts/eas/N5Ct_sgAR_tnt-rOLfba5194u3t86jnYDSzg0hw9lgM.apk"}, "expirationDate": "2027-02-21T19:16:33.850Z", "error": null}

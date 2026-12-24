@@ -1,0 +1,4 @@
+22:52:39 status: IN_QUEUE | url: None
+22:53:39 status: IN_PROGRESS | url: None
+23:12:48 status: FINISHED | url: https://expo.dev/artifacts/eas/VYwYniQtctiqg39AJKxIIz3pnenz_SYv52JHGkq8g2s.apk
+FINAL: {"id": "1b756cb7-376e-4148-be33-7e7d5fdb7d5a", "status": "FINISHED", "platform": "ANDROID", "createdAt": "2026-11-21T22:52:36.335Z", "artifacts": {"buildUrl": "https://expo.dev/artifacts/eas/VYwYniQtctiqg39AJKxIIz3pnenz_SYv52JHGkq8g2s.apk"}}

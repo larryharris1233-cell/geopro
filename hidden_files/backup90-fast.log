@@ -1,0 +1,84 @@
+local HEAD: 8e8a7be tree: 3bb005d
+tree entries: 2074
+remote master: fce7a82 remote blobs: 2016
+blobs to upload: 22
+  uploaded app/(tabs)/map.tsx
+  uploaded components/GoogleMapDisplay.tsx
+  uploaded constants/firstLaunch.ts
+  uploaded hidden_files/backup89-run.log
+  uploaded hidden_files/backup89_fast.py
+  uploaded hidden_files/backup_build90.py
+  uploaded hidden_files/build89-checklist.md
+  uploaded hidden_files/build90-checklist.md
+  uploaded hidden_files/build90-report.md
+  uploaded hidden_files/build90/art-audit90.json
+  uploaded hidden_files/build90/bobtail-contact-before.png
+  uploaded hidden_files/build90/classic-lights-sim90.png
+  uploaded hidden_files/build90/fullrig-contact-before.png
+  uploaded hidden_files/build90/screenshot-region-bright.png
+  uploaded hidden_files/build90/teal-pieces.png
+  uploaded hidden_files/list_build90.py
+  uploaded hidden_files/poll90-run.log
+  uploaded hidden_files/poll90-run2.log
+  uploaded hidden_files/poll_build90.py
+  uploaded hidden_files/submit90-run.log
+  uploaded hidden_files/submit_build90.py
+  uploaded hidden_files/view_build90.py
+all blobs present
+  chunk 1: tree 5435e16
+  chunk 2: tree 3673622
+  chunk 3: tree 3f5f61c
+  chunk 4: tree 0f57c6b
+  chunk 5: tree 3d620fb
+  chunk 6: tree 9946208
+  chunk 7: tree 48d8cf3
+  chunk 8: tree 47813f6
+  chunk 9: tree 7ad5fd3
+  chunk 10: tree a2652cd
+  chunk 11: tree 4a53423
+  chunk 12: tree 7ab5dd5
+  chunk 13: tree 2e3e50f
+  chunk 14: tree 9d09532
+  chunk 15: tree 4d77c2e
+  chunk 16: tree 758afd3
+  chunk 17: tree 5191e10
+  chunk 18: tree 7959267
+  chunk 19: tree ba8d7ed
+  chunk 20: tree 88c8076
+  chunk 21: tree bd79574
+  chunk 22: tree 4b15088
+  chunk 23: tree b518988
+  chunk 24: tree 7876dcb
+  chunk 25: tree 34af527
+  chunk 26: tree e3bd166
+  chunk 27: tree fda340b
+  chunk 28: tree 6a7f900
+  chunk 29: tree 08ba53e
+  chunk 30: tree c9255eb
+  chunk 31: tree 1c26d86
+  chunk 32: tree 562c57d
+  chunk 33: tree 8d3d84e
+  chunk 34: tree 5c76b68
+  chunk 35: tree d15c092
+  chunk 36: tree dfb8d79
+  chunk 37: tree 1c897c1
+  chunk 38: tree c948679
+  chunk 39: tree 6746ad9
+  chunk 40: tree 0a831bb
+  chunk 41: tree 6902864
+  chunk 42: tree 925eaf9
+  chunk 43: tree 1d7bd17
+  chunk 44: tree 9675bc9
+  chunk 45: tree 2ccdc32
+  chunk 46: tree 1dfafba
+  chunk 47: tree fc7fdc4
+  chunk 48: tree 6dcde91
+  chunk 49: tree 8f8499e
+  chunk 50: tree ca57784
+  chunk 51: tree 1c49bba
+  chunk 52: tree 3bb005d
+remote tree: 3bb005d | match local: True
+commit: a9487c4
+master before: fce7a82
+master updated: fce7a82 -> a9487c4
+READBACK master: a9487c4 | == snapshot commit: True | remote tree == local tree: True

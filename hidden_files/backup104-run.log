@@ -1,0 +1,148 @@
+local HEAD: bedb406 tree: 367c059
+tree entries: 5135
+remote master: f17470c remote blobs: 4235
+blobs to upload: 9
+  uploaded app/(tabs)/map.tsx
+  uploaded constants/firstLaunch.ts
+  uploaded hidden_files/build104-id.txt
+  uploaded hidden_files/run_suite104_full.py
+  uploaded hidden_files/submit104.log
+  uploaded hidden_files/submit104b.log
+  uploaded hidden_files/submit104c.log
+  uploaded hidden_files/verify104-run.log
+  uploaded hidden_files/verify104.py
+all blobs present
+  chunk 1: tree ca45c5a
+  chunk 2: tree 74d7cf5
+  chunk 3: tree 2cce6a5
+  chunk 4: tree bb2aefc
+  chunk 5: tree 1fdecf2
+  chunk 6: tree 48b84c8
+  chunk 7: tree 0fa366e
+  chunk 8: tree 2aec294
+  chunk 9: tree 15c7a8d
+  chunk 10: tree 72231cf
+  chunk 11: tree 12d220b
+  chunk 12: tree 49ed1af
+  chunk 13: tree bb2796f
+  chunk 14: tree 8d357ec
+  chunk 15: tree 4c42072
+  chunk 16: tree aa32814
+  chunk 17: tree 99f9425
+  chunk 18: tree 714b825
+  chunk 19: tree ff80de8
+  chunk 20: tree 2d24900
+  chunk 21: tree 3e481ec
+  chunk 22: tree 89dbcb0
+  chunk 23: tree 6d44cb2
+  chunk 24: tree a0edc65
+  chunk 25: tree cb70c04
+  chunk 26: tree e84423c
+  chunk 27: tree eea7326
+  chunk 28: tree b95ac8a
+  chunk 29: tree 8907da7
+  chunk 30: tree a5f71fb
+  chunk 31: tree eadcb30
+  chunk 32: tree 0e0d49c
+  chunk 33: tree 632474d
+  chunk 34: tree 30678c7
+  chunk 35: tree bc03e33
+  chunk 36: tree 682bc2e
+  chunk 37: tree 0c8df3d
+  chunk 38: tree dee8bd7
+  chunk 39: tree 810c0aa
+  chunk 40: tree da6ae71
+  chunk 41: tree 2af1d9a
+  chunk 42: tree 60284e7
+  chunk 43: tree dcd0951
+  chunk 44: tree a376175
+  chunk 45: tree 7a275c4
+  chunk 46: tree 9398619
+  chunk 47: tree 77e6a19
+  chunk 48: tree 56bbd70
+  chunk 49: tree c488c54
+  chunk 50: tree 57655f5
+  chunk 51: tree d9a5068
+  chunk 52: tree fa0b784
+  chunk 53: tree 6dba6d7
+  chunk 54: tree 7c761e9
+  chunk 55: tree 6464e6c
+  chunk 56: tree a6a456d
+  chunk 57: tree 98139ae
+  chunk 58: tree 3311c96
+  chunk 59: tree a3ba14f
+  chunk 60: tree c623336
+  chunk 61: tree 794fbc7
+  chunk 62: tree 6829404
+  chunk 63: tree 6e6c5e7
+  chunk 64: tree dac773d
+  chunk 65: tree c8e231b
+  chunk 66: tree 6e003f5
+  chunk 67: tree 5246a52
+  chunk 68: tree e327fa1
+  chunk 69: tree fd12b21
+  chunk 70: tree 2bc7ddb
+  chunk 71: tree a258d63
+  chunk 72: tree a5866ff
+  chunk 73: tree 4cda61f
+  chunk 74: tree c1ac062
+  chunk 75: tree 8bb0a44
+  chunk 76: tree daf6bc8
+  chunk 77: tree 43fad93
+  chunk 78: tree e9a339d
+  chunk 79: tree 1fa5393
+  chunk 80: tree fa4a32d
+  chunk 81: tree b2ea16d
+  chunk 82: tree 539e344
+  chunk 83: tree fefb035
+  chunk 84: tree 11e8c10
+  chunk 85: tree 67e3edc
+  chunk 86: tree 162c6d9
+  chunk 87: tree 6150a48
+  chunk 88: tree 0718f50
+  chunk 89: tree ce548c7
+  chunk 90: tree 25aedb9
+  chunk 91: tree 3c4df28
+  chunk 92: tree b88d06d
+  chunk 93: tree 17ffb90
+  chunk 94: tree ef71584
+  chunk 95: tree d7020b5
+  chunk 96: tree 3b871ab
+  chunk 97: tree c40d843
+  chunk 98: tree 5b957c8
+  chunk 99: tree 18cc670
+  chunk 100: tree a0e07f0
+  chunk 101: tree ee8b0f0
+  chunk 102: tree 1d96b1b
+  chunk 103: tree aaf8d7e
+  chunk 104: tree 3687e2d
+  chunk 105: tree b53fd2f
+  chunk 106: tree 7f08be5
+  chunk 107: tree 206f67d
+  chunk 108: tree 8884936
+  chunk 109: tree ef38be4
+  chunk 110: tree 1568bd3
+  chunk 111: tree 81eef58
+  chunk 112: tree adc3b66
+  chunk 113: tree e7192ce
+  chunk 114: tree 5cc4428
+  chunk 115: tree 779e4cd
+  chunk 116: tree f9faf99
+  chunk 117: tree 5df1f99
+  chunk 118: tree 2190e77
+  chunk 119: tree bb77998
+  chunk 120: tree e7ebc13
+  chunk 121: tree e36001b
+  chunk 122: tree e0bcdd1
+  chunk 123: tree aff61bb
+  chunk 124: tree 77599f6
+  chunk 125: tree 82b31e5
+  chunk 126: tree df9219f
+  chunk 127: tree 33ae5f2
+  chunk 128: tree 0776fa5
+  chunk 129: tree 367c059
+remote tree: 367c059 | match local: True
+commit: 870d8a2
+master before: f17470c
+master updated: f17470c -> 870d8a2
+READBACK master: 870d8a2 | == snapshot commit: True | remote tree == local tree: True

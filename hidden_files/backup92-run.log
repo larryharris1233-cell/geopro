@@ -1,0 +1,10 @@
+Build #92 GitHub backup (backup92_fast.py) — run output, key lines:
+  chunk 53: tree f5777a8
+remote tree: f5777a8 | match local: True
+commit: 5bb35e7
+master before: 3f60997
+master updated: 3f60997 -> 5bb35e7
+READBACK master: 5bb35e7 | == snapshot commit: True | remote tree == local tree: True
+(53 incremental tree chunks uploaded; parentless snapshot commit created via the
+GitHub API; ONLY the master ref was force-updated — main untouched; ref read back
+and its tree verified equal to the local HEAD tree at backup time.)

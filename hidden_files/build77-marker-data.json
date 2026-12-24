@@ -1,0 +1,435 @@
+{
+ "enlarge": {
+  "volvo-bw": {
+   "split_frac_art": 0.19,
+   "split_y_px": 257,
+   "scale": 1.15,
+   "orig_art": [
+    446,
+    1352
+   ],
+   "new_art": [
+    446,
+    1391
+   ],
+   "cab_bbox": [
+    64,
+    0,
+    375,
+    257
+   ],
+   "gain_px": 39,
+   "new_stacks": [
+    0.2,
+    0.79,
+    0.015
+   ],
+   "new_ratio": 0.321
+  },
+  "blue-doubles": {
+   "split_frac_art": 0.095,
+   "split_y_px": 108,
+   "scale": 1.15,
+   "orig_art": [
+    350,
+    1142
+   ],
+   "new_art": [
+    350,
+    1158
+   ],
+   "cab_bbox": [
+    38,
+    0,
+    308,
+    108
+   ],
+   "gain_px": 16,
+   "new_stacks": [
+    0.2,
+    0.79,
+    0.02
+   ],
+   "new_ratio": 0.302
+  },
+  "volvo-red": {
+   "split_frac_art": 0.13,
+   "split_y_px": 183,
+   "scale": 1.15,
+   "orig_art": [
+    538,
+    1404
+   ],
+   "new_art": [
+    538,
+    1431
+   ],
+   "cab_bbox": [
+    128,
+    0,
+    390,
+    183
+   ],
+   "gain_px": 27,
+   "new_stacks": [
+    0.27,
+    0.69,
+    0.015
+   ],
+   "new_ratio": 0.376
+  }
+ },
+ "splits": {
+  "cascadia": {
+   "fw_frac_art": 0.175,
+   "fw_y_dp": 27.0,
+   "fw_frac_canvas": 0.18,
+   "cab_h_dp": 27.0,
+   "trailer_h_dp": 123.0,
+   "cab_len_frac_canvas": 0.18,
+   "trailer_len_frac_canvas": 0.82,
+   "art_box_3x": [
+    68,
+    3,
+    140,
+    444
+   ],
+   "art_size": [
+    644,
+    2043
+   ],
+   "ratio": 0.315,
+   "stacks": [
+    0.16,
+    0.84,
+    0.055
+   ]
+  },
+  "volvo-red": {
+   "fw_frac_art": 0.13,
+   "fw_y_dp": 20.33,
+   "fw_frac_canvas": 0.1356,
+   "cab_h_dp": 20.33,
+   "trailer_h_dp": 129.67,
+   "cab_len_frac_canvas": 0.1356,
+   "trailer_len_frac_canvas": 0.8644,
+   "art_box_3x": [
+    54,
+    3,
+    167,
+    444
+   ],
+   "art_size": [
+    538,
+    1431
+   ],
+   "ratio": 0.376,
+   "stacks": [
+    0.27,
+    0.69,
+    0.015
+   ]
+  },
+  "teal-flatbed": {
+   "fw_frac_art": 0.185,
+   "fw_y_dp": 28.33,
+   "fw_frac_canvas": 0.1889,
+   "cab_h_dp": 28.33,
+   "trailer_h_dp": 121.67,
+   "cab_len_frac_canvas": 0.1889,
+   "trailer_len_frac_canvas": 0.8111,
+   "art_box_3x": [
+    4,
+    3,
+    268,
+    444
+   ],
+   "art_size": [
+    415,
+    688
+   ],
+   "ratio": 0.603,
+   "stacks": [
+    0.14,
+    0.86,
+    0.05
+   ]
+  },
+  "log-truck": {
+   "fw_frac_art": 0.14,
+   "fw_y_dp": 21.67,
+   "fw_frac_canvas": 0.1444,
+   "cab_h_dp": 21.67,
+   "trailer_h_dp": 128.33,
+   "cab_len_frac_canvas": 0.1444,
+   "trailer_len_frac_canvas": 0.8556,
+   "art_box_3x": [
+    26,
+    3,
+    224,
+    444
+   ],
+   "art_size": [
+    352,
+    698
+   ],
+   "ratio": 0.504,
+   "stacks": [
+    0.11,
+    0.89,
+    0.05
+   ]
+  },
+  "green-tanker": {
+   "fw_frac_art": 0.16,
+   "fw_y_dp": 24.67,
+   "fw_frac_canvas": 0.1644,
+   "cab_h_dp": 24.67,
+   "trailer_h_dp": 125.33,
+   "cab_len_frac_canvas": 0.1644,
+   "trailer_len_frac_canvas": 0.8356,
+   "art_box_3x": [
+    31,
+    3,
+    213,
+    444
+   ],
+   "art_size": [
+    337,
+    704
+   ],
+   "ratio": 0.479,
+   "stacks": [
+    0.09,
+    0.91,
+    0.05
+   ]
+  },
+  "car-hauler": {
+   "fw_frac_art": 0.135,
+   "fw_y_dp": 21.0,
+   "fw_frac_canvas": 0.14,
+   "cab_h_dp": 21.0,
+   "trailer_h_dp": 129.0,
+   "cab_len_frac_canvas": 0.14,
+   "trailer_len_frac_canvas": 0.86,
+   "art_box_3x": [
+    63,
+    3,
+    150,
+    444
+   ],
+   "art_size": [
+    460,
+    1366
+   ],
+   "ratio": 0.337,
+   "stacks": [
+    0.07,
+    0.93,
+    0.03
+   ]
+  },
+  "rv": {
+   "fw_frac_art": 0.2,
+   "fw_y_dp": 30.67,
+   "fw_frac_canvas": 0.2044,
+   "cab_h_dp": 30.67,
+   "trailer_h_dp": 119.33,
+   "cab_len_frac_canvas": 0.2044,
+   "trailer_len_frac_canvas": 0.7956,
+   "art_box_3x": [
+    28,
+    3,
+    219,
+    444
+   ],
+   "art_size": [
+    717,
+    1455
+   ],
+   "ratio": 0.493,
+   "stacks": null
+  },
+  "purple-bulk": {
+   "fw_frac_art": 0.16,
+   "fw_y_dp": 24.67,
+   "fw_frac_canvas": 0.1644,
+   "cab_h_dp": 24.67,
+   "trailer_h_dp": 125.33,
+   "cab_len_frac_canvas": 0.1644,
+   "trailer_len_frac_canvas": 0.8356,
+   "art_box_3x": [
+    36,
+    3,
+    204,
+    444
+   ],
+   "art_size": [
+    723,
+    1577
+   ],
+   "ratio": 0.458,
+   "stacks": [
+    0.14,
+    0.86,
+    0.035
+   ]
+  },
+  "blue-doubles": {
+   "fw_frac_art": 0.095,
+   "fw_y_dp": 15.0,
+   "fw_frac_canvas": 0.1,
+   "cab_h_dp": 15.0,
+   "trailer_h_dp": 135.0,
+   "cab_len_frac_canvas": 0.1,
+   "trailer_len_frac_canvas": 0.9,
+   "art_box_3x": [
+    71,
+    3,
+    134,
+    444
+   ],
+   "art_size": [
+    350,
+    1158
+   ],
+   "ratio": 0.302,
+   "stacks": [
+    0.2,
+    0.79,
+    0.02
+   ]
+  },
+  "volvo-bw": {
+   "fw_frac_art": 0.19,
+   "fw_y_dp": 29.0,
+   "fw_frac_canvas": 0.1933,
+   "cab_h_dp": 29.0,
+   "trailer_h_dp": 121.0,
+   "cab_len_frac_canvas": 0.1933,
+   "trailer_len_frac_canvas": 0.8067,
+   "art_box_3x": [
+    67,
+    3,
+    142,
+    444
+   ],
+   "art_size": [
+    446,
+    1391
+   ],
+   "ratio": 0.321,
+   "stacks": [
+    0.2,
+    0.79,
+    0.015
+   ]
+  },
+  "ram-hotshot": {
+   "fw_frac_art": 0.26,
+   "fw_y_dp": 39.33,
+   "fw_frac_canvas": 0.2622,
+   "cab_h_dp": 39.33,
+   "trailer_h_dp": 110.67,
+   "cab_len_frac_canvas": 0.2622,
+   "trailer_len_frac_canvas": 0.7378,
+   "art_box_3x": [
+    8,
+    3,
+    259,
+    444
+   ],
+   "art_size": [
+    680,
+    1166
+   ],
+   "ratio": 0.583,
+   "stacks": null
+  },
+  "pete-livestock": {
+   "fw_frac_art": 0.105,
+   "fw_y_dp": 16.67,
+   "fw_frac_canvas": 0.1111,
+   "cab_h_dp": 16.67,
+   "trailer_h_dp": 133.33,
+   "cab_len_frac_canvas": 0.1111,
+   "trailer_len_frac_canvas": 0.8889,
+   "art_box_3x": [
+    53,
+    3,
+    169,
+    444
+   ],
+   "art_size": [
+    612,
+    1610
+   ],
+   "ratio": 0.38,
+   "stacks": [
+    0.27,
+    0.72,
+    0.015
+   ]
+  },
+  "pete-grain": {
+   "fw_frac_art": 0.135,
+   "fw_y_dp": 21.0,
+   "fw_frac_canvas": 0.14,
+   "cab_h_dp": 21.0,
+   "trailer_h_dp": 129.0,
+   "cab_len_frac_canvas": 0.14,
+   "trailer_len_frac_canvas": 0.86,
+   "art_box_3x": [
+    40,
+    3,
+    195,
+    444
+   ],
+   "art_size": [
+    689,
+    1569
+   ],
+   "ratio": 0.439,
+   "stacks": [
+    0.26,
+    0.72,
+    0.015
+   ]
+  },
+  "volvo-van": {
+   "fw_frac_art": 0.105,
+   "fw_y_dp": 16.67,
+   "fw_frac_canvas": 0.1111,
+   "cab_h_dp": 16.67,
+   "trailer_h_dp": 133.33,
+   "cab_len_frac_canvas": 0.1111,
+   "trailer_len_frac_canvas": 0.8889,
+   "art_box_3x": [
+    43,
+    3,
+    190,
+    444
+   ],
+   "art_size": [
+    656,
+    1536
+   ],
+   "ratio": 0.427,
+   "stacks": null
+  }
+ },
+ "stacks_new": {
+  "pete-livestock": [
+   0.27,
+   0.72,
+   0.015
+  ],
+  "pete-grain": [
+   0.26,
+   0.72,
+   0.015
+  ],
+  "volvo-van": null
+ }
+}
