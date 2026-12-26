@@ -1,0 +1,536 @@
+// ---- UNION ----
+  | 'black-lowboy'
+  | 'blue-reefer'
+  | 'red-tanker'
+  | 'white-car-hauler'
+  | 'blue-van'
+  | 'green-volvo-lowboy'
+  | 'blue-peterbilt-van'
+  | 'white-kenworth-reefer'
+  | 'black-volvo-flatbed'
+  | 'red-volvo-carhauler'
+  | 'black-kenworth-tanker'
+  | 'blue-volvo-van'
+  | 'red-peterbilt-carhauler'
+  | 'purple-freightliner-van'
+  | 'green-mack-sidedump'
+  | 'white-kenworth-log'
+  | 'teal-kenworth-grain'
+  | 'black-volvo-livestock'
+  | 'yellow-peterbilt-lowboy'
+  | 'orange-international-van'
+  | 'maroon-freightliner-van'
+  | 'silver-mack-tanker'
+  | 'blue-kenworth-coil'
+  | 'white-volvo-flatbed'
+  | 'red-kenworth-tanker'
+// ---- IS ----
+    value === 'black-lowboy' ||
+    value === 'blue-reefer' ||
+    value === 'red-tanker' ||
+    value === 'white-car-hauler' ||
+    value === 'blue-van' ||
+    value === 'green-volvo-lowboy' ||
+    value === 'blue-peterbilt-van' ||
+    value === 'white-kenworth-reefer' ||
+    value === 'black-volvo-flatbed' ||
+    value === 'red-volvo-carhauler' ||
+    value === 'black-kenworth-tanker' ||
+    value === 'blue-volvo-van' ||
+    value === 'red-peterbilt-carhauler' ||
+    value === 'purple-freightliner-van' ||
+    value === 'green-mack-sidedump' ||
+    value === 'white-kenworth-log' ||
+    value === 'teal-kenworth-grain' ||
+    value === 'black-volvo-livestock' ||
+    value === 'yellow-peterbilt-lowboy' ||
+    value === 'orange-international-van' ||
+    value === 'maroon-freightliner-van' ||
+    value === 'silver-mack-tanker' ||
+    value === 'blue-kenworth-coil' ||
+    value === 'white-volvo-flatbed' ||
+    value === 'red-kenworth-tanker' ||
+// ---- TRUCK_MAKES ----
+  {
+    key: 'black-lowboy',
+    label: 'Black Lowboy Excavator',
+    image: require('../assets/trucks/picker-black-lowboy.png'),
+  },
+  {
+    key: 'blue-reefer',
+    label: 'Blue Reefer',
+    image: require('../assets/trucks/picker-blue-reefer.png'),
+  },
+  {
+    key: 'red-tanker',
+    label: 'Red Fuel Tanker',
+    image: require('../assets/trucks/picker-red-tanker.png'),
+  },
+  {
+    key: 'white-car-hauler',
+    label: 'White Car Hauler',
+    image: require('../assets/trucks/picker-white-car-hauler.png'),
+  },
+  {
+    key: 'blue-van',
+    label: 'Blue Dry Van',
+    image: require('../assets/trucks/picker-blue-van.png'),
+  },
+  {
+    key: 'green-volvo-lowboy',
+    label: 'Green Volvo Lowboy',
+    image: require('../assets/trucks/picker-green-volvo-lowboy.png'),
+  },
+  {
+    key: 'blue-peterbilt-van',
+    label: 'Blue Peterbilt Van',
+    image: require('../assets/trucks/picker-blue-peterbilt-van.png'),
+  },
+  {
+    key: 'white-kenworth-reefer',
+    label: 'White Kenworth Reefer',
+    image: require('../assets/trucks/picker-white-kenworth-reefer.png'),
+  },
+  {
+    key: 'black-volvo-flatbed',
+    label: 'Black Volvo Flatbed',
+    image: require('../assets/trucks/picker-black-volvo-flatbed.png'),
+  },
+  {
+    key: 'red-volvo-carhauler',
+    label: 'Red Volvo Car Hauler',
+    image: require('../assets/trucks/picker-red-volvo-carhauler.png'),
+  },
+  {
+    key: 'black-kenworth-tanker',
+    label: 'Black Kenworth Tanker',
+    image: require('../assets/trucks/picker-black-kenworth-tanker.png'),
+  },
+  {
+    key: 'blue-volvo-van',
+    label: 'Blue Volvo Van',
+    image: require('../assets/trucks/picker-blue-volvo-van.png'),
+  },
+  {
+    key: 'red-peterbilt-carhauler',
+    label: 'Red Peterbilt Car Hauler',
+    image: require('../assets/trucks/picker-red-peterbilt-carhauler.png'),
+  },
+  {
+    key: 'purple-freightliner-van',
+    label: 'Purple Freightliner Van',
+    image: require('../assets/trucks/picker-purple-freightliner-van.png'),
+  },
+  {
+    key: 'green-mack-sidedump',
+    label: 'Green Mack Side Dump',
+    image: require('../assets/trucks/picker-green-mack-sidedump.png'),
+  },
+  {
+    key: 'white-kenworth-log',
+    label: 'White Kenworth Log Truck',
+    image: require('../assets/trucks/picker-white-kenworth-log.png'),
+  },
+  {
+    key: 'teal-kenworth-grain',
+    label: 'Teal Kenworth Hopper',
+    image: require('../assets/trucks/picker-teal-kenworth-grain.png'),
+  },
+  {
+    key: 'black-volvo-livestock',
+    label: 'Black Volvo Livestock',
+    image: require('../assets/trucks/picker-black-volvo-livestock.png'),
+  },
+  {
+    key: 'yellow-peterbilt-lowboy',
+    label: 'Yellow Peterbilt Lowboy',
+    image: require('../assets/trucks/picker-yellow-peterbilt-lowboy.png'),
+  },
+  {
+    key: 'orange-international-van',
+    label: 'Orange International Van',
+    image: require('../assets/trucks/picker-orange-international-van.png'),
+  },
+  {
+    key: 'maroon-freightliner-van',
+    label: 'Maroon Freightliner Van',
+    image: require('../assets/trucks/picker-maroon-freightliner-van.png'),
+  },
+  {
+    key: 'silver-mack-tanker',
+    label: 'Silver Mack Tanker',
+    image: require('../assets/trucks/picker-silver-mack-tanker.png'),
+  },
+  {
+    key: 'blue-kenworth-coil',
+    label: 'Blue Kenworth Coil Flatbed',
+    image: require('../assets/trucks/picker-blue-kenworth-coil.png'),
+  },
+  {
+    key: 'white-volvo-flatbed',
+    label: 'White Volvo Flatbed',
+    image: require('../assets/trucks/picker-white-volvo-flatbed.png'),
+  },
+  {
+    key: 'red-kenworth-tanker',
+    label: 'Red Kenworth Tanker',
+    image: require('../assets/trucks/picker-red-kenworth-tanker.png'),
+  },
+// ---- TRUCK_TOP_IMAGES ----
+  'black-lowboy': require('../assets/trucks/top-black-lowboy.png'),
+  'blue-reefer': require('../assets/trucks/top-blue-reefer.png'),
+  'red-tanker': require('../assets/trucks/top-red-tanker.png'),
+  'white-car-hauler': require('../assets/trucks/top-white-car-hauler.png'),
+  'blue-van': require('../assets/trucks/top-blue-van.png'),
+  'green-volvo-lowboy': require('../assets/trucks/top-green-volvo-lowboy.png'),
+  'blue-peterbilt-van': require('../assets/trucks/top-blue-peterbilt-van.png'),
+  'white-kenworth-reefer': require('../assets/trucks/top-white-kenworth-reefer.png'),
+  'black-volvo-flatbed': require('../assets/trucks/top-black-volvo-flatbed.png'),
+  'red-volvo-carhauler': require('../assets/trucks/top-red-volvo-carhauler.png'),
+  'black-kenworth-tanker': require('../assets/trucks/top-black-kenworth-tanker.png'),
+  'blue-volvo-van': require('../assets/trucks/top-blue-volvo-van.png'),
+  'red-peterbilt-carhauler': require('../assets/trucks/top-red-peterbilt-carhauler.png'),
+  'purple-freightliner-van': require('../assets/trucks/top-purple-freightliner-van.png'),
+  'green-mack-sidedump': require('../assets/trucks/top-green-mack-sidedump.png'),
+  'white-kenworth-log': require('../assets/trucks/top-white-kenworth-log.png'),
+  'teal-kenworth-grain': require('../assets/trucks/top-teal-kenworth-grain.png'),
+  'black-volvo-livestock': require('../assets/trucks/top-black-volvo-livestock.png'),
+  'yellow-peterbilt-lowboy': require('../assets/trucks/top-yellow-peterbilt-lowboy.png'),
+  'orange-international-van': require('../assets/trucks/top-orange-international-van.png'),
+  'maroon-freightliner-van': require('../assets/trucks/top-maroon-freightliner-van.png'),
+  'silver-mack-tanker': require('../assets/trucks/top-silver-mack-tanker.png'),
+  'blue-kenworth-coil': require('../assets/trucks/top-blue-kenworth-coil.png'),
+  'white-volvo-flatbed': require('../assets/trucks/top-white-volvo-flatbed.png'),
+  'red-kenworth-tanker': require('../assets/trucks/top-red-kenworth-tanker.png'),
+// ---- BOBTAIL_TOP_IMAGES ----
+  'black-lowboy': require('../assets/trucks/bobtail-black-lowboy.png'),
+  'blue-reefer': require('../assets/trucks/bobtail-blue-reefer.png'),
+  'red-tanker': require('../assets/trucks/bobtail-red-tanker.png'),
+  'white-car-hauler': require('../assets/trucks/bobtail-white-car-hauler.png'),
+  'blue-van': require('../assets/trucks/bobtail-blue-van.png'),
+  'green-volvo-lowboy': require('../assets/trucks/bobtail-green-volvo-lowboy.png'),
+  'blue-peterbilt-van': require('../assets/trucks/bobtail-blue-peterbilt-van.png'),
+  'white-kenworth-reefer': require('../assets/trucks/bobtail-white-kenworth-reefer.png'),
+  'black-volvo-flatbed': require('../assets/trucks/bobtail-black-volvo-flatbed.png'),
+  'red-volvo-carhauler': require('../assets/trucks/bobtail-red-volvo-carhauler.png'),
+  'black-kenworth-tanker': require('../assets/trucks/bobtail-black-kenworth-tanker.png'),
+  'blue-volvo-van': require('../assets/trucks/bobtail-blue-volvo-van.png'),
+  'red-peterbilt-carhauler': require('../assets/trucks/bobtail-red-peterbilt-carhauler.png'),
+  'purple-freightliner-van': require('../assets/trucks/bobtail-purple-freightliner-van.png'),
+  'green-mack-sidedump': require('../assets/trucks/bobtail-green-mack-sidedump.png'),
+  'white-kenworth-log': require('../assets/trucks/bobtail-white-kenworth-log.png'),
+  'teal-kenworth-grain': require('../assets/trucks/bobtail-teal-kenworth-grain.png'),
+  'black-volvo-livestock': require('../assets/trucks/bobtail-black-volvo-livestock.png'),
+  'yellow-peterbilt-lowboy': require('../assets/trucks/bobtail-yellow-peterbilt-lowboy.png'),
+  'orange-international-van': require('../assets/trucks/bobtail-orange-international-van.png'),
+  'maroon-freightliner-van': require('../assets/trucks/bobtail-maroon-freightliner-van.png'),
+  'silver-mack-tanker': require('../assets/trucks/bobtail-silver-mack-tanker.png'),
+  'blue-kenworth-coil': require('../assets/trucks/bobtail-blue-kenworth-coil.png'),
+  'white-volvo-flatbed': require('../assets/trucks/bobtail-white-volvo-flatbed.png'),
+  'red-kenworth-tanker': require('../assets/trucks/bobtail-red-kenworth-tanker.png'),
+// ---- TRUCK_MIRROR_SPOTS ----
+  'black-lowboy': { lx: 0.241, rx: 0.754, y: 0.125 },
+  'blue-reefer': { lx: 0.33, rx: 0.67, y: 0.055 },
+  'red-tanker': { lx: 0.135, rx: 0.855, y: 0.146 },
+  'white-car-hauler': { lx: 0.154, rx: 0.848, y: 0.105 },
+  'blue-van': { lx: 0.11, rx: 0.882, y: 0.085 },
+  'green-volvo-lowboy': { lx: 0.049, rx: 0.955, y: 0.145 },
+  'blue-peterbilt-van': { lx: 0.055, rx: 0.945, y: 0.235 },
+  'white-kenworth-reefer': { lx: 0.055, rx: 0.945, y: 0.25 },
+  'black-volvo-flatbed': { lx: 0.06, rx: 0.94, y: 0.19 },
+  'red-volvo-carhauler': { lx: 0.295, rx: 0.705, y: 0.215 },
+  'black-kenworth-tanker': { lx: 0.155, rx: 0.44, y: 0.125 },
+  'blue-volvo-van': { lx: 0.075, rx: 0.925, y: 0.126 },
+  'red-peterbilt-carhauler': { lx: 0.14, rx: 0.86, y: 0.135 },
+  'purple-freightliner-van': { lx: 0.045, rx: 0.955, y: 0.19 },
+  'green-mack-sidedump': { lx: 0.035, rx: 0.965, y: 0.25 },
+  'white-kenworth-log': { lx: 0.045, rx: 0.955, y: 0.2 },
+  'teal-kenworth-grain': { lx: 0.05, rx: 0.95, y: 0.18 },
+  'black-volvo-livestock': { lx: 0.1, rx: 0.9, y: 0.06 },
+  'yellow-peterbilt-lowboy': { lx: 0.04, rx: 0.96, y: 0.216 },
+  'orange-international-van': { lx: 0.045, rx: 0.955, y: 0.17 },
+  'maroon-freightliner-van': { lx: 0.06, rx: 0.94, y: 0.145 },
+  'silver-mack-tanker': { lx: 0.045, rx: 0.955, y: 0.216 },
+  'blue-kenworth-coil': { lx: 0.1, rx: 0.9, y: 0.135 },
+  'white-volvo-flatbed': { lx: 0.05, rx: 0.95, y: 0.17 },
+  'red-kenworth-tanker': { lx: 0.045, rx: 0.955, y: 0.17 },
+// ---- BOBTAIL_MIRROR_SPOTS ----
+  'black-lowboy': { lx: 0.04, rx: 0.96, y: 0.25 },
+  'blue-reefer': { lx: 0.055, rx: 0.945, y: 0.28 },
+  'red-tanker': { lx: 0.083, rx: 0.92, y: 0.157 },
+  'white-car-hauler': { lx: 0.03, rx: 0.97, y: 0.3 },
+  'blue-van': { lx: 0.005, rx: 0.993, y: 0.25 },
+  'green-volvo-lowboy': { lx: 0.119, rx: 0.876, y: 0.215 },
+  'blue-peterbilt-van': { lx: 0.045, rx: 0.955, y: 0.26 },
+  'white-kenworth-reefer': { lx: 0.05, rx: 0.95, y: 0.225 },
+  'black-volvo-flatbed': { lx: 0.045, rx: 0.955, y: 0.28 },
+  'red-volvo-carhauler': { lx: 0.031, rx: 0.972, y: 0.162 },
+  'black-kenworth-tanker': { lx: 0.075, rx: 0.925, y: 0.235 },
+  'blue-volvo-van': { lx: 0.05, rx: 0.95, y: 0.216 },
+  'red-peterbilt-carhauler': { lx: 0.03, rx: 0.97, y: 0.25 },
+  'purple-freightliner-van': { lx: 0.099, rx: 0.897, y: 0.075 },
+  'green-mack-sidedump': { lx: 0.015, rx: 0.985, y: 0.4 },
+  'white-kenworth-log': { lx: 0.03, rx: 0.97, y: 0.325 },
+  'teal-kenworth-grain': { lx: 0.025, rx: 0.975, y: 0.325 },
+  'black-volvo-livestock': { lx: 0.01, rx: 0.99, y: 0.35 },
+  'yellow-peterbilt-lowboy': { lx: 0.02, rx: 0.98, y: 0.325 },
+  'orange-international-van': { lx: 0.015, rx: 0.985, y: 0.31 },
+  'maroon-freightliner-van': { lx: 0.045, rx: 0.955, y: 0.135 },
+  'silver-mack-tanker': { lx: 0.02, rx: 0.98, y: 0.35 },
+  'blue-kenworth-coil': { lx: 0.015, rx: 0.985, y: 0.35 },
+  'white-volvo-flatbed': { lx: 0.02, rx: 0.98, y: 0.34 },
+  'red-kenworth-tanker': { lx: 0.02, rx: 0.98, y: 0.235 },
+// ---- TRUCK_LAMP_IMAGES ----
+  'black-lowboy': require('../assets/trucks/lamps/lamp-top-black-lowboy.png'),
+  'blue-reefer': require('../assets/trucks/lamps/lamp-top-blue-reefer.png'),
+  'red-tanker': require('../assets/trucks/lamps/lamp-top-red-tanker.png'),
+  'white-car-hauler': require('../assets/trucks/lamps/lamp-top-white-car-hauler.png'),
+  'blue-van': require('../assets/trucks/lamps/lamp-top-blue-van.png'),
+  'green-volvo-lowboy': require('../assets/trucks/lamps/lamp-top-green-volvo-lowboy.png'),
+  'blue-peterbilt-van': require('../assets/trucks/lamps/lamp-top-blue-peterbilt-van.png'),
+  'white-kenworth-reefer': require('../assets/trucks/lamps/lamp-top-white-kenworth-reefer.png'),
+  'black-volvo-flatbed': require('../assets/trucks/lamps/lamp-top-black-volvo-flatbed.png'),
+  'red-volvo-carhauler': require('../assets/trucks/lamps/lamp-top-red-volvo-carhauler.png'),
+  'black-kenworth-tanker': require('../assets/trucks/lamps/lamp-top-black-kenworth-tanker.png'),
+  'blue-volvo-van': require('../assets/trucks/lamps/lamp-top-blue-volvo-van.png'),
+  'red-peterbilt-carhauler': require('../assets/trucks/lamps/lamp-top-red-peterbilt-carhauler.png'),
+  'purple-freightliner-van': require('../assets/trucks/lamps/lamp-top-purple-freightliner-van.png'),
+  'green-mack-sidedump': require('../assets/trucks/lamps/lamp-top-green-mack-sidedump.png'),
+  'white-kenworth-log': require('../assets/trucks/lamps/lamp-top-white-kenworth-log.png'),
+  'teal-kenworth-grain': require('../assets/trucks/lamps/lamp-top-teal-kenworth-grain.png'),
+  'black-volvo-livestock': require('../assets/trucks/lamps/lamp-top-black-volvo-livestock.png'),
+  'yellow-peterbilt-lowboy': require('../assets/trucks/lamps/lamp-top-yellow-peterbilt-lowboy.png'),
+  'orange-international-van': require('../assets/trucks/lamps/lamp-top-orange-international-van.png'),
+  'maroon-freightliner-van': require('../assets/trucks/lamps/lamp-top-maroon-freightliner-van.png'),
+  'silver-mack-tanker': require('../assets/trucks/lamps/lamp-top-silver-mack-tanker.png'),
+  'blue-kenworth-coil': require('../assets/trucks/lamps/lamp-top-blue-kenworth-coil.png'),
+  'white-volvo-flatbed': require('../assets/trucks/lamps/lamp-top-white-volvo-flatbed.png'),
+  'red-kenworth-tanker': require('../assets/trucks/lamps/lamp-top-red-kenworth-tanker.png'),
+// ---- BOBTAIL_LAMP_IMAGES ----
+  'black-lowboy': require('../assets/trucks/lamps/lamp-bobtail-black-lowboy.png'),
+  'blue-reefer': require('../assets/trucks/lamps/lamp-bobtail-blue-reefer.png'),
+  'red-tanker': require('../assets/trucks/lamps/lamp-bobtail-red-tanker.png'),
+  'white-car-hauler': require('../assets/trucks/lamps/lamp-bobtail-white-car-hauler.png'),
+  'blue-van': require('../assets/trucks/lamps/lamp-bobtail-blue-van.png'),
+  'green-volvo-lowboy': require('../assets/trucks/lamps/lamp-bobtail-green-volvo-lowboy.png'),
+  'blue-peterbilt-van': require('../assets/trucks/lamps/lamp-bobtail-blue-peterbilt-van.png'),
+  'white-kenworth-reefer': require('../assets/trucks/lamps/lamp-bobtail-white-kenworth-reefer.png'),
+  'black-volvo-flatbed': require('../assets/trucks/lamps/lamp-bobtail-black-volvo-flatbed.png'),
+  'red-volvo-carhauler': require('../assets/trucks/lamps/lamp-bobtail-red-volvo-carhauler.png'),
+  'black-kenworth-tanker': require('../assets/trucks/lamps/lamp-bobtail-black-kenworth-tanker.png'),
+  'blue-volvo-van': require('../assets/trucks/lamps/lamp-bobtail-blue-volvo-van.png'),
+  'red-peterbilt-carhauler': require('../assets/trucks/lamps/lamp-bobtail-red-peterbilt-carhauler.png'),
+  'purple-freightliner-van': require('../assets/trucks/lamps/lamp-bobtail-purple-freightliner-van.png'),
+  'green-mack-sidedump': require('../assets/trucks/lamps/lamp-bobtail-green-mack-sidedump.png'),
+  'white-kenworth-log': require('../assets/trucks/lamps/lamp-bobtail-white-kenworth-log.png'),
+  'teal-kenworth-grain': require('../assets/trucks/lamps/lamp-bobtail-teal-kenworth-grain.png'),
+  'black-volvo-livestock': require('../assets/trucks/lamps/lamp-bobtail-black-volvo-livestock.png'),
+  'yellow-peterbilt-lowboy': require('../assets/trucks/lamps/lamp-bobtail-yellow-peterbilt-lowboy.png'),
+  'orange-international-van': require('../assets/trucks/lamps/lamp-bobtail-orange-international-van.png'),
+  'maroon-freightliner-van': require('../assets/trucks/lamps/lamp-bobtail-maroon-freightliner-van.png'),
+  'silver-mack-tanker': require('../assets/trucks/lamps/lamp-bobtail-silver-mack-tanker.png'),
+  'blue-kenworth-coil': require('../assets/trucks/lamps/lamp-bobtail-blue-kenworth-coil.png'),
+  'white-volvo-flatbed': require('../assets/trucks/lamps/lamp-bobtail-white-volvo-flatbed.png'),
+  'red-kenworth-tanker': require('../assets/trucks/lamps/lamp-bobtail-red-kenworth-tanker.png'),
+// ---- TRUCK_SEQ_LAMPS ----
+  'black-lowboy': {
+    l: [require('../assets/trucks/lamps/seq-top-black-lowboy-l1.png'), require('../assets/trucks/lamps/seq-top-black-lowboy-l2.png'), require('../assets/trucks/lamps/seq-top-black-lowboy-l3.png')],
+    r: [require('../assets/trucks/lamps/seq-top-black-lowboy-r1.png'), require('../assets/trucks/lamps/seq-top-black-lowboy-r2.png'), require('../assets/trucks/lamps/seq-top-black-lowboy-r3.png')],
+  },
+  'blue-reefer': {
+    l: [require('../assets/trucks/lamps/seq-top-blue-reefer-l1.png'), require('../assets/trucks/lamps/seq-top-blue-reefer-l2.png'), require('../assets/trucks/lamps/seq-top-blue-reefer-l3.png')],
+    r: [require('../assets/trucks/lamps/seq-top-blue-reefer-r1.png'), require('../assets/trucks/lamps/seq-top-blue-reefer-r2.png'), require('../assets/trucks/lamps/seq-top-blue-reefer-r3.png')],
+  },
+  'red-tanker': {
+    l: [require('../assets/trucks/lamps/seq-top-red-tanker-l1.png'), require('../assets/trucks/lamps/seq-top-red-tanker-l2.png'), require('../assets/trucks/lamps/seq-top-red-tanker-l3.png')],
+    r: [require('../assets/trucks/lamps/seq-top-red-tanker-r1.png'), require('../assets/trucks/lamps/seq-top-red-tanker-r2.png'), require('../assets/trucks/lamps/seq-top-red-tanker-r3.png')],
+  },
+  'white-car-hauler': {
+    l: [require('../assets/trucks/lamps/seq-top-white-car-hauler-l1.png'), require('../assets/trucks/lamps/seq-top-white-car-hauler-l2.png'), require('../assets/trucks/lamps/seq-top-white-car-hauler-l3.png')],
+    r: [require('../assets/trucks/lamps/seq-top-white-car-hauler-r1.png'), require('../assets/trucks/lamps/seq-top-white-car-hauler-r2.png'), require('../assets/trucks/lamps/seq-top-white-car-hauler-r3.png')],
+  },
+  'blue-van': {
+    l: [require('../assets/trucks/lamps/seq-top-blue-van-l1.png'), require('../assets/trucks/lamps/seq-top-blue-van-l2.png'), require('../assets/trucks/lamps/seq-top-blue-van-l3.png')],
+    r: [require('../assets/trucks/lamps/seq-top-blue-van-r1.png'), require('../assets/trucks/lamps/seq-top-blue-van-r2.png'), require('../assets/trucks/lamps/seq-top-blue-van-r3.png')],
+  },
+  'green-volvo-lowboy': {
+    l: [require('../assets/trucks/lamps/seq-top-green-volvo-lowboy-l1.png'), require('../assets/trucks/lamps/seq-top-green-volvo-lowboy-l2.png'), require('../assets/trucks/lamps/seq-top-green-volvo-lowboy-l3.png')],
+    r: [require('../assets/trucks/lamps/seq-top-green-volvo-lowboy-r1.png'), require('../assets/trucks/lamps/seq-top-green-volvo-lowboy-r2.png'), require('../assets/trucks/lamps/seq-top-green-volvo-lowboy-r3.png')],
+  },
+  'blue-peterbilt-van': {
+    l: [require('../assets/trucks/lamps/seq-top-blue-peterbilt-van-l1.png'), require('../assets/trucks/lamps/seq-top-blue-peterbilt-van-l2.png'), require('../assets/trucks/lamps/seq-top-blue-peterbilt-van-l3.png')],
+    r: [require('../assets/trucks/lamps/seq-top-blue-peterbilt-van-r1.png'), require('../assets/trucks/lamps/seq-top-blue-peterbilt-van-r2.png'), require('../assets/trucks/lamps/seq-top-blue-peterbilt-van-r3.png')],
+  },
+  'white-kenworth-reefer': {
+    l: [require('../assets/trucks/lamps/seq-top-white-kenworth-reefer-l1.png'), require('../assets/trucks/lamps/seq-top-white-kenworth-reefer-l2.png'), require('../assets/trucks/lamps/seq-top-white-kenworth-reefer-l3.png')],
+    r: [require('../assets/trucks/lamps/seq-top-white-kenworth-reefer-r1.png'), require('../assets/trucks/lamps/seq-top-white-kenworth-reefer-r2.png'), require('../assets/trucks/lamps/seq-top-white-kenworth-reefer-r3.png')],
+  },
+  'black-volvo-flatbed': {
+    l: [require('../assets/trucks/lamps/seq-top-black-volvo-flatbed-l1.png'), require('../assets/trucks/lamps/seq-top-black-volvo-flatbed-l2.png'), require('../assets/trucks/lamps/seq-top-black-volvo-flatbed-l3.png')],
+    r: [require('../assets/trucks/lamps/seq-top-black-volvo-flatbed-r1.png'), require('../assets/trucks/lamps/seq-top-black-volvo-flatbed-r2.png'), require('../assets/trucks/lamps/seq-top-black-volvo-flatbed-r3.png')],
+  },
+  'red-volvo-carhauler': {
+    l: [require('../assets/trucks/lamps/seq-top-red-volvo-carhauler-l1.png'), require('../assets/trucks/lamps/seq-top-red-volvo-carhauler-l2.png'), require('../assets/trucks/lamps/seq-top-red-volvo-carhauler-l3.png')],
+    r: [require('../assets/trucks/lamps/seq-top-red-volvo-carhauler-r1.png'), require('../assets/trucks/lamps/seq-top-red-volvo-carhauler-r2.png'), require('../assets/trucks/lamps/seq-top-red-volvo-carhauler-r3.png')],
+  },
+  'black-kenworth-tanker': {
+    l: [require('../assets/trucks/lamps/seq-top-black-kenworth-tanker-l1.png'), require('../assets/trucks/lamps/seq-top-black-kenworth-tanker-l2.png'), require('../assets/trucks/lamps/seq-top-black-kenworth-tanker-l3.png')],
+    r: [require('../assets/trucks/lamps/seq-top-black-kenworth-tanker-r1.png'), require('../assets/trucks/lamps/seq-top-black-kenworth-tanker-r2.png'), require('../assets/trucks/lamps/seq-top-black-kenworth-tanker-r3.png')],
+  },
+  'blue-volvo-van': {
+    l: [require('../assets/trucks/lamps/seq-top-blue-volvo-van-l1.png'), require('../assets/trucks/lamps/seq-top-blue-volvo-van-l2.png'), require('../assets/trucks/lamps/seq-top-blue-volvo-van-l3.png')],
+    r: [require('../assets/trucks/lamps/seq-top-blue-volvo-van-r1.png'), require('../assets/trucks/lamps/seq-top-blue-volvo-van-r2.png'), require('../assets/trucks/lamps/seq-top-blue-volvo-van-r3.png')],
+  },
+  'red-peterbilt-carhauler': {
+    l: [require('../assets/trucks/lamps/seq-top-red-peterbilt-carhauler-l1.png'), require('../assets/trucks/lamps/seq-top-red-peterbilt-carhauler-l2.png'), require('../assets/trucks/lamps/seq-top-red-peterbilt-carhauler-l3.png')],
+    r: [require('../assets/trucks/lamps/seq-top-red-peterbilt-carhauler-r1.png'), require('../assets/trucks/lamps/seq-top-red-peterbilt-carhauler-r2.png'), require('../assets/trucks/lamps/seq-top-red-peterbilt-carhauler-r3.png')],
+  },
+  'purple-freightliner-van': {
+    l: [require('../assets/trucks/lamps/seq-top-purple-freightliner-van-l1.png'), require('../assets/trucks/lamps/seq-top-purple-freightliner-van-l2.png'), require('../assets/trucks/lamps/seq-top-purple-freightliner-van-l3.png')],
+    r: [require('../assets/trucks/lamps/seq-top-purple-freightliner-van-r1.png'), require('../assets/trucks/lamps/seq-top-purple-freightliner-van-r2.png'), require('../assets/trucks/lamps/seq-top-purple-freightliner-van-r3.png')],
+  },
+  'green-mack-sidedump': {
+    l: [require('../assets/trucks/lamps/seq-top-green-mack-sidedump-l1.png'), require('../assets/trucks/lamps/seq-top-green-mack-sidedump-l2.png'), require('../assets/trucks/lamps/seq-top-green-mack-sidedump-l3.png')],
+    r: [require('../assets/trucks/lamps/seq-top-green-mack-sidedump-r1.png'), require('../assets/trucks/lamps/seq-top-green-mack-sidedump-r2.png'), require('../assets/trucks/lamps/seq-top-green-mack-sidedump-r3.png')],
+  },
+  'white-kenworth-log': {
+    l: [require('../assets/trucks/lamps/seq-top-white-kenworth-log-l1.png'), require('../assets/trucks/lamps/seq-top-white-kenworth-log-l2.png'), require('../assets/trucks/lamps/seq-top-white-kenworth-log-l3.png')],
+    r: [require('../assets/trucks/lamps/seq-top-white-kenworth-log-r1.png'), require('../assets/trucks/lamps/seq-top-white-kenworth-log-r2.png'), require('../assets/trucks/lamps/seq-top-white-kenworth-log-r3.png')],
+  },
+  'teal-kenworth-grain': {
+    l: [require('../assets/trucks/lamps/seq-top-teal-kenworth-grain-l1.png'), require('../assets/trucks/lamps/seq-top-teal-kenworth-grain-l2.png'), require('../assets/trucks/lamps/seq-top-teal-kenworth-grain-l3.png')],
+    r: [require('../assets/trucks/lamps/seq-top-teal-kenworth-grain-r1.png'), require('../assets/trucks/lamps/seq-top-teal-kenworth-grain-r2.png'), require('../assets/trucks/lamps/seq-top-teal-kenworth-grain-r3.png')],
+  },
+  'black-volvo-livestock': {
+    l: [require('../assets/trucks/lamps/seq-top-black-volvo-livestock-l1.png'), require('../assets/trucks/lamps/seq-top-black-volvo-livestock-l2.png'), require('../assets/trucks/lamps/seq-top-black-volvo-livestock-l3.png')],
+    r: [require('../assets/trucks/lamps/seq-top-black-volvo-livestock-r1.png'), require('../assets/trucks/lamps/seq-top-black-volvo-livestock-r2.png'), require('../assets/trucks/lamps/seq-top-black-volvo-livestock-r3.png')],
+  },
+  'yellow-peterbilt-lowboy': {
+    l: [require('../assets/trucks/lamps/seq-top-yellow-peterbilt-lowboy-l1.png'), require('../assets/trucks/lamps/seq-top-yellow-peterbilt-lowboy-l2.png'), require('../assets/trucks/lamps/seq-top-yellow-peterbilt-lowboy-l3.png')],
+    r: [require('../assets/trucks/lamps/seq-top-yellow-peterbilt-lowboy-r1.png'), require('../assets/trucks/lamps/seq-top-yellow-peterbilt-lowboy-r2.png'), require('../assets/trucks/lamps/seq-top-yellow-peterbilt-lowboy-r3.png')],
+  },
+  'orange-international-van': {
+    l: [require('../assets/trucks/lamps/seq-top-orange-international-van-l1.png'), require('../assets/trucks/lamps/seq-top-orange-international-van-l2.png'), require('../assets/trucks/lamps/seq-top-orange-international-van-l3.png')],
+    r: [require('../assets/trucks/lamps/seq-top-orange-international-van-r1.png'), require('../assets/trucks/lamps/seq-top-orange-international-van-r2.png'), require('../assets/trucks/lamps/seq-top-orange-international-van-r3.png')],
+  },
+  'maroon-freightliner-van': {
+    l: [require('../assets/trucks/lamps/seq-top-maroon-freightliner-van-l1.png'), require('../assets/trucks/lamps/seq-top-maroon-freightliner-van-l2.png'), require('../assets/trucks/lamps/seq-top-maroon-freightliner-van-l3.png')],
+    r: [require('../assets/trucks/lamps/seq-top-maroon-freightliner-van-r1.png'), require('../assets/trucks/lamps/seq-top-maroon-freightliner-van-r2.png'), require('../assets/trucks/lamps/seq-top-maroon-freightliner-van-r3.png')],
+  },
+  'silver-mack-tanker': {
+    l: [require('../assets/trucks/lamps/seq-top-silver-mack-tanker-l1.png'), require('../assets/trucks/lamps/seq-top-silver-mack-tanker-l2.png'), require('../assets/trucks/lamps/seq-top-silver-mack-tanker-l3.png')],
+    r: [require('../assets/trucks/lamps/seq-top-silver-mack-tanker-r1.png'), require('../assets/trucks/lamps/seq-top-silver-mack-tanker-r2.png'), require('../assets/trucks/lamps/seq-top-silver-mack-tanker-r3.png')],
+  },
+  'blue-kenworth-coil': {
+    l: [require('../assets/trucks/lamps/seq-top-blue-kenworth-coil-l1.png'), require('../assets/trucks/lamps/seq-top-blue-kenworth-coil-l2.png'), require('../assets/trucks/lamps/seq-top-blue-kenworth-coil-l3.png')],
+    r: [require('../assets/trucks/lamps/seq-top-blue-kenworth-coil-r1.png'), require('../assets/trucks/lamps/seq-top-blue-kenworth-coil-r2.png'), require('../assets/trucks/lamps/seq-top-blue-kenworth-coil-r3.png')],
+  },
+  'white-volvo-flatbed': {
+    l: [require('../assets/trucks/lamps/seq-top-white-volvo-flatbed-l1.png'), require('../assets/trucks/lamps/seq-top-white-volvo-flatbed-l2.png'), require('../assets/trucks/lamps/seq-top-white-volvo-flatbed-l3.png')],
+    r: [require('../assets/trucks/lamps/seq-top-white-volvo-flatbed-r1.png'), require('../assets/trucks/lamps/seq-top-white-volvo-flatbed-r2.png'), require('../assets/trucks/lamps/seq-top-white-volvo-flatbed-r3.png')],
+  },
+  'red-kenworth-tanker': {
+    l: [require('../assets/trucks/lamps/seq-top-red-kenworth-tanker-l1.png'), require('../assets/trucks/lamps/seq-top-red-kenworth-tanker-l2.png'), require('../assets/trucks/lamps/seq-top-red-kenworth-tanker-l3.png')],
+    r: [require('../assets/trucks/lamps/seq-top-red-kenworth-tanker-r1.png'), require('../assets/trucks/lamps/seq-top-red-kenworth-tanker-r2.png'), require('../assets/trucks/lamps/seq-top-red-kenworth-tanker-r3.png')],
+  },
+// ---- BOBTAIL_SEQ_LAMPS ----
+  'black-lowboy': {
+    l: [require('../assets/trucks/lamps/seq-bobtail-black-lowboy-l1.png'), require('../assets/trucks/lamps/seq-bobtail-black-lowboy-l2.png'), require('../assets/trucks/lamps/seq-bobtail-black-lowboy-l3.png')],
+    r: [require('../assets/trucks/lamps/seq-bobtail-black-lowboy-r1.png'), require('../assets/trucks/lamps/seq-bobtail-black-lowboy-r2.png'), require('../assets/trucks/lamps/seq-bobtail-black-lowboy-r3.png')],
+  },
+  'blue-reefer': {
+    l: [require('../assets/trucks/lamps/seq-bobtail-blue-reefer-l1.png'), require('../assets/trucks/lamps/seq-bobtail-blue-reefer-l2.png'), require('../assets/trucks/lamps/seq-bobtail-blue-reefer-l3.png')],
+    r: [require('../assets/trucks/lamps/seq-bobtail-blue-reefer-r1.png'), require('../assets/trucks/lamps/seq-bobtail-blue-reefer-r2.png'), require('../assets/trucks/lamps/seq-bobtail-blue-reefer-r3.png')],
+  },
+  'red-tanker': {
+    l: [require('../assets/trucks/lamps/seq-bobtail-red-tanker-l1.png'), require('../assets/trucks/lamps/seq-bobtail-red-tanker-l2.png'), require('../assets/trucks/lamps/seq-bobtail-red-tanker-l3.png')],
+    r: [require('../assets/trucks/lamps/seq-bobtail-red-tanker-r1.png'), require('../assets/trucks/lamps/seq-bobtail-red-tanker-r2.png'), require('../assets/trucks/lamps/seq-bobtail-red-tanker-r3.png')],
+  },
+  'white-car-hauler': {
+    l: [require('../assets/trucks/lamps/seq-bobtail-white-car-hauler-l1.png'), require('../assets/trucks/lamps/seq-bobtail-white-car-hauler-l2.png'), require('../assets/trucks/lamps/seq-bobtail-white-car-hauler-l3.png')],
+    r: [require('../assets/trucks/lamps/seq-bobtail-white-car-hauler-r1.png'), require('../assets/trucks/lamps/seq-bobtail-white-car-hauler-r2.png'), require('../assets/trucks/lamps/seq-bobtail-white-car-hauler-r3.png')],
+  },
+  'blue-van': {
+    l: [require('../assets/trucks/lamps/seq-bobtail-blue-van-l1.png'), require('../assets/trucks/lamps/seq-bobtail-blue-van-l2.png'), require('../assets/trucks/lamps/seq-bobtail-blue-van-l3.png')],
+    r: [require('../assets/trucks/lamps/seq-bobtail-blue-van-r1.png'), require('../assets/trucks/lamps/seq-bobtail-blue-van-r2.png'), require('../assets/trucks/lamps/seq-bobtail-blue-van-r3.png')],
+  },
+  'green-volvo-lowboy': {
+    l: [require('../assets/trucks/lamps/seq-bobtail-green-volvo-lowboy-l1.png'), require('../assets/trucks/lamps/seq-bobtail-green-volvo-lowboy-l2.png'), require('../assets/trucks/lamps/seq-bobtail-green-volvo-lowboy-l3.png')],
+    r: [require('../assets/trucks/lamps/seq-bobtail-green-volvo-lowboy-r1.png'), require('../assets/trucks/lamps/seq-bobtail-green-volvo-lowboy-r2.png'), require('../assets/trucks/lamps/seq-bobtail-green-volvo-lowboy-r3.png')],
+  },
+  'blue-peterbilt-van': {
+    l: [require('../assets/trucks/lamps/seq-bobtail-blue-peterbilt-van-l1.png'), require('../assets/trucks/lamps/seq-bobtail-blue-peterbilt-van-l2.png'), require('../assets/trucks/lamps/seq-bobtail-blue-peterbilt-van-l3.png')],
+    r: [require('../assets/trucks/lamps/seq-bobtail-blue-peterbilt-van-r1.png'), require('../assets/trucks/lamps/seq-bobtail-blue-peterbilt-van-r2.png'), require('../assets/trucks/lamps/seq-bobtail-blue-peterbilt-van-r3.png')],
+  },
+  'white-kenworth-reefer': {
+    l: [require('../assets/trucks/lamps/seq-bobtail-white-kenworth-reefer-l1.png'), require('../assets/trucks/lamps/seq-bobtail-white-kenworth-reefer-l2.png'), require('../assets/trucks/lamps/seq-bobtail-white-kenworth-reefer-l3.png')],
+    r: [require('../assets/trucks/lamps/seq-bobtail-white-kenworth-reefer-r1.png'), require('../assets/trucks/lamps/seq-bobtail-white-kenworth-reefer-r2.png'), require('../assets/trucks/lamps/seq-bobtail-white-kenworth-reefer-r3.png')],
+  },
+  'black-volvo-flatbed': {
+    l: [require('../assets/trucks/lamps/seq-bobtail-black-volvo-flatbed-l1.png'), require('../assets/trucks/lamps/seq-bobtail-black-volvo-flatbed-l2.png'), require('../assets/trucks/lamps/seq-bobtail-black-volvo-flatbed-l3.png')],
+    r: [require('../assets/trucks/lamps/seq-bobtail-black-volvo-flatbed-r1.png'), require('../assets/trucks/lamps/seq-bobtail-black-volvo-flatbed-r2.png'), require('../assets/trucks/lamps/seq-bobtail-black-volvo-flatbed-r3.png')],
+  },
+  'red-volvo-carhauler': {
+    l: [require('../assets/trucks/lamps/seq-bobtail-red-volvo-carhauler-l1.png'), require('../assets/trucks/lamps/seq-bobtail-red-volvo-carhauler-l2.png'), require('../assets/trucks/lamps/seq-bobtail-red-volvo-carhauler-l3.png')],
+    r: [require('../assets/trucks/lamps/seq-bobtail-red-volvo-carhauler-r1.png'), require('../assets/trucks/lamps/seq-bobtail-red-volvo-carhauler-r2.png'), require('../assets/trucks/lamps/seq-bobtail-red-volvo-carhauler-r3.png')],
+  },
+  'black-kenworth-tanker': {
+    l: [require('../assets/trucks/lamps/seq-bobtail-black-kenworth-tanker-l1.png'), require('../assets/trucks/lamps/seq-bobtail-black-kenworth-tanker-l2.png'), require('../assets/trucks/lamps/seq-bobtail-black-kenworth-tanker-l3.png')],
+    r: [require('../assets/trucks/lamps/seq-bobtail-black-kenworth-tanker-r1.png'), require('../assets/trucks/lamps/seq-bobtail-black-kenworth-tanker-r2.png'), require('../assets/trucks/lamps/seq-bobtail-black-kenworth-tanker-r3.png')],
+  },
+  'blue-volvo-van': {
+    l: [require('../assets/trucks/lamps/seq-bobtail-blue-volvo-van-l1.png'), require('../assets/trucks/lamps/seq-bobtail-blue-volvo-van-l2.png'), require('../assets/trucks/lamps/seq-bobtail-blue-volvo-van-l3.png')],
+    r: [require('../assets/trucks/lamps/seq-bobtail-blue-volvo-van-r1.png'), require('../assets/trucks/lamps/seq-bobtail-blue-volvo-van-r2.png'), require('../assets/trucks/lamps/seq-bobtail-blue-volvo-van-r3.png')],
+  },
+  'red-peterbilt-carhauler': {
+    l: [require('../assets/trucks/lamps/seq-bobtail-red-peterbilt-carhauler-l1.png'), require('../assets/trucks/lamps/seq-bobtail-red-peterbilt-carhauler-l2.png'), require('../assets/trucks/lamps/seq-bobtail-red-peterbilt-carhauler-l3.png')],
+    r: [require('../assets/trucks/lamps/seq-bobtail-red-peterbilt-carhauler-r1.png'), require('../assets/trucks/lamps/seq-bobtail-red-peterbilt-carhauler-r2.png'), require('../assets/trucks/lamps/seq-bobtail-red-peterbilt-carhauler-r3.png')],
+  },
+  'purple-freightliner-van': {
+    l: [require('../assets/trucks/lamps/seq-bobtail-purple-freightliner-van-l1.png'), require('../assets/trucks/lamps/seq-bobtail-purple-freightliner-van-l2.png'), require('../assets/trucks/lamps/seq-bobtail-purple-freightliner-van-l3.png')],
+    r: [require('../assets/trucks/lamps/seq-bobtail-purple-freightliner-van-r1.png'), require('../assets/trucks/lamps/seq-bobtail-purple-freightliner-van-r2.png'), require('../assets/trucks/lamps/seq-bobtail-purple-freightliner-van-r3.png')],
+  },
+  'green-mack-sidedump': {
+    l: [require('../assets/trucks/lamps/seq-bobtail-green-mack-sidedump-l1.png'), require('../assets/trucks/lamps/seq-bobtail-green-mack-sidedump-l2.png'), require('../assets/trucks/lamps/seq-bobtail-green-mack-sidedump-l3.png')],
+    r: [require('../assets/trucks/lamps/seq-bobtail-green-mack-sidedump-r1.png'), require('../assets/trucks/lamps/seq-bobtail-green-mack-sidedump-r2.png'), require('../assets/trucks/lamps/seq-bobtail-green-mack-sidedump-r3.png')],
+  },
+  'white-kenworth-log': {
+    l: [require('../assets/trucks/lamps/seq-bobtail-white-kenworth-log-l1.png'), require('../assets/trucks/lamps/seq-bobtail-white-kenworth-log-l2.png'), require('../assets/trucks/lamps/seq-bobtail-white-kenworth-log-l3.png')],
+    r: [require('../assets/trucks/lamps/seq-bobtail-white-kenworth-log-r1.png'), require('../assets/trucks/lamps/seq-bobtail-white-kenworth-log-r2.png'), require('../assets/trucks/lamps/seq-bobtail-white-kenworth-log-r3.png')],
+  },
+  'teal-kenworth-grain': {
+    l: [require('../assets/trucks/lamps/seq-bobtail-teal-kenworth-grain-l1.png'), require('../assets/trucks/lamps/seq-bobtail-teal-kenworth-grain-l2.png'), require('../assets/trucks/lamps/seq-bobtail-teal-kenworth-grain-l3.png')],
+    r: [require('../assets/trucks/lamps/seq-bobtail-teal-kenworth-grain-r1.png'), require('../assets/trucks/lamps/seq-bobtail-teal-kenworth-grain-r2.png'), require('../assets/trucks/lamps/seq-bobtail-teal-kenworth-grain-r3.png')],
+  },
+  'black-volvo-livestock': {
+    l: [require('../assets/trucks/lamps/seq-bobtail-black-volvo-livestock-l1.png'), require('../assets/trucks/lamps/seq-bobtail-black-volvo-livestock-l2.png'), require('../assets/trucks/lamps/seq-bobtail-black-volvo-livestock-l3.png')],
+    r: [require('../assets/trucks/lamps/seq-bobtail-black-volvo-livestock-r1.png'), require('../assets/trucks/lamps/seq-bobtail-black-volvo-livestock-r2.png'), require('../assets/trucks/lamps/seq-bobtail-black-volvo-livestock-r3.png')],
+  },
+  'yellow-peterbilt-lowboy': {
+    l: [require('../assets/trucks/lamps/seq-bobtail-yellow-peterbilt-lowboy-l1.png'), require('../assets/trucks/lamps/seq-bobtail-yellow-peterbilt-lowboy-l2.png'), require('../assets/trucks/lamps/seq-bobtail-yellow-peterbilt-lowboy-l3.png')],
+    r: [require('../assets/trucks/lamps/seq-bobtail-yellow-peterbilt-lowboy-r1.png'), require('../assets/trucks/lamps/seq-bobtail-yellow-peterbilt-lowboy-r2.png'), require('../assets/trucks/lamps/seq-bobtail-yellow-peterbilt-lowboy-r3.png')],
+  },
+  'orange-international-van': {
+    l: [require('../assets/trucks/lamps/seq-bobtail-orange-international-van-l1.png'), require('../assets/trucks/lamps/seq-bobtail-orange-international-van-l2.png'), require('../assets/trucks/lamps/seq-bobtail-orange-international-van-l3.png')],
+    r: [require('../assets/trucks/lamps/seq-bobtail-orange-international-van-r1.png'), require('../assets/trucks/lamps/seq-bobtail-orange-international-van-r2.png'), require('../assets/trucks/lamps/seq-bobtail-orange-international-van-r3.png')],
+  },
+  'maroon-freightliner-van': {
+    l: [require('../assets/trucks/lamps/seq-bobtail-maroon-freightliner-van-l1.png'), require('../assets/trucks/lamps/seq-bobtail-maroon-freightliner-van-l2.png'), require('../assets/trucks/lamps/seq-bobtail-maroon-freightliner-van-l3.png')],
+    r: [require('../assets/trucks/lamps/seq-bobtail-maroon-freightliner-van-r1.png'), require('../assets/trucks/lamps/seq-bobtail-maroon-freightliner-van-r2.png'), require('../assets/trucks/lamps/seq-bobtail-maroon-freightliner-van-r3.png')],
+  },
+  'silver-mack-tanker': {
+    l: [require('../assets/trucks/lamps/seq-bobtail-silver-mack-tanker-l1.png'), require('../assets/trucks/lamps/seq-bobtail-silver-mack-tanker-l2.png'), require('../assets/trucks/lamps/seq-bobtail-silver-mack-tanker-l3.png')],
+    r: [require('../assets/trucks/lamps/seq-bobtail-silver-mack-tanker-r1.png'), require('../assets/trucks/lamps/seq-bobtail-silver-mack-tanker-r2.png'), require('../assets/trucks/lamps/seq-bobtail-silver-mack-tanker-r3.png')],
+  },
+  'blue-kenworth-coil': {
+    l: [require('../assets/trucks/lamps/seq-bobtail-blue-kenworth-coil-l1.png'), require('../assets/trucks/lamps/seq-bobtail-blue-kenworth-coil-l2.png'), require('../assets/trucks/lamps/seq-bobtail-blue-kenworth-coil-l3.png')],
+    r: [require('../assets/trucks/lamps/seq-bobtail-blue-kenworth-coil-r1.png'), require('../assets/trucks/lamps/seq-bobtail-blue-kenworth-coil-r2.png'), require('../assets/trucks/lamps/seq-bobtail-blue-kenworth-coil-r3.png')],
+  },
+  'white-volvo-flatbed': {
+    l: [require('../assets/trucks/lamps/seq-bobtail-white-volvo-flatbed-l1.png'), require('../assets/trucks/lamps/seq-bobtail-white-volvo-flatbed-l2.png'), require('../assets/trucks/lamps/seq-bobtail-white-volvo-flatbed-l3.png')],
+    r: [require('../assets/trucks/lamps/seq-bobtail-white-volvo-flatbed-r1.png'), require('../assets/trucks/lamps/seq-bobtail-white-volvo-flatbed-r2.png'), require('../assets/trucks/lamps/seq-bobtail-white-volvo-flatbed-r3.png')],
+  },
+  'red-kenworth-tanker': {
+    l: [require('../assets/trucks/lamps/seq-bobtail-red-kenworth-tanker-l1.png'), require('../assets/trucks/lamps/seq-bobtail-red-kenworth-tanker-l2.png'), require('../assets/trucks/lamps/seq-bobtail-red-kenworth-tanker-l3.png')],
+    r: [require('../assets/trucks/lamps/seq-bobtail-red-kenworth-tanker-r1.png'), require('../assets/trucks/lamps/seq-bobtail-red-kenworth-tanker-r2.png'), require('../assets/trucks/lamps/seq-bobtail-red-kenworth-tanker-r3.png')],
+  },

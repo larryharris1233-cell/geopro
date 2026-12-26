@@ -1,0 +1,275 @@
+{
+  "_comment": "Build #62 (Dec 13, 2026): CAT Scale markers draw ONLY at these verified Casey's truck stops. Source: CAT Scale Company's official location list (catscale.com/exl.php, downloaded Dec 13, 2026) filtered to TruckstopName containing \"Casey's\" \u2014 27 of 2,364 listed scales. Cross-checks: OpenStreetMap (19 of 27 also carry an OSM CAT Scale element with operator \"Casey's General Store\" within 300 m of the Casey's) and truck-stop directories (AllStays/TruxSpot list these as truck stops with truck parking + diesel lanes). Full method: ~/workspace/goals/geopro-trucker-app/hidden_files/caseys-truck-stops-research.md. Do NOT add a location without the same verification.",
+  "locations": [
+    {
+      "name": "Casey's General Store",
+      "catScaleNumber": 3313,
+      "address": "1515 SE Corporate Woods Dr",
+      "city": "Ankeny",
+      "state": "IA",
+      "zip": "50021",
+      "latitude": 41.67888,
+      "longitude": -93.57298
+    },
+    {
+      "name": "Casey's General Store",
+      "catScaleNumber": 3624,
+      "address": "2079 US-71",
+      "city": "Audubon",
+      "state": "IA",
+      "zip": "50025",
+      "latitude": 41.704942248526486,
+      "longitude": -94.92594892455303
+    },
+    {
+      "name": "Casey's Just Diesel",
+      "catScaleNumber": 967,
+      "address": "9001 Sixth St SW",
+      "city": "Cedar Rapids",
+      "state": "IA",
+      "zip": "52404",
+      "latitude": 41.888356,
+      "longitude": -91.675542
+    },
+    {
+      "name": "Casey's General Store",
+      "catScaleNumber": 1056,
+      "address": "696 Grain Lane",
+      "city": "Center Point",
+      "state": "IA",
+      "zip": "52213",
+      "latitude": 42.173061,
+      "longitude": -91.77827
+    },
+    {
+      "name": "Casey's General Store",
+      "catScaleNumber": 3238,
+      "address": "US 20 & Exit 254",
+      "city": "Independence",
+      "state": "IA",
+      "zip": "50644",
+      "latitude": 42.451539,
+      "longitude": -91.888359
+    },
+    {
+      "name": "Casey's General Store",
+      "catScaleNumber": 1806,
+      "address": "33280 335th St",
+      "city": "Minden",
+      "state": "IA",
+      "zip": "51553",
+      "latitude": 41.496345,
+      "longitude": -95.547268
+    },
+    {
+      "name": "Casey's General Stores",
+      "catScaleNumber": 1781,
+      "address": "US HWY 151 & Exit 63",
+      "city": "Monticello",
+      "state": "IA",
+      "zip": "52310",
+      "latitude": 42.20963,
+      "longitude": -91.19123
+    },
+    {
+      "name": "Casey's General Store",
+      "catScaleNumber": 1784,
+      "address": "4701 US HWY 61 South",
+      "city": "Muscatine",
+      "state": "IA",
+      "zip": "52761",
+      "latitude": 41.374358,
+      "longitude": -91.125714
+    },
+    {
+      "name": "Casey's General Store",
+      "catScaleNumber": 1197,
+      "address": "I-35 & Exit 33",
+      "city": "Osceola",
+      "state": "IA",
+      "zip": "50213",
+      "latitude": 41.027276,
+      "longitude": -93.79031
+    },
+    {
+      "name": "Casey's General Store",
+      "catScaleNumber": 1252,
+      "address": "HWY 163 & Clark Street",
+      "city": "Pella",
+      "state": "IA",
+      "zip": "50219",
+      "latitude": 41.39187,
+      "longitude": -92.911117
+    },
+    {
+      "name": "Casey's Just Diesel",
+      "catScaleNumber": 668,
+      "address": "708 S Division St",
+      "city": "Stuart",
+      "state": "IA",
+      "zip": "50250",
+      "latitude": 41.495627,
+      "longitude": -94.319226
+    },
+    {
+      "name": "Casey's General Store",
+      "catScaleNumber": 1860,
+      "address": "13410 IA Hwy 78/ Hwy 61",
+      "city": "Wapello",
+      "state": "IA",
+      "zip": "52653",
+      "latitude": 41.088281,
+      "longitude": -91.184269
+    },
+    {
+      "name": "Casey's General Store",
+      "catScaleNumber": 1691,
+      "address": "US HWY 20 & Exit 227",
+      "city": "Waterloo",
+      "state": "IA",
+      "zip": "50701",
+      "latitude": 42.4542,
+      "longitude": -92.40688
+    },
+    {
+      "name": "Casey's General Store",
+      "catScaleNumber": 1850,
+      "address": "I-57 & Exit 190",
+      "city": "Mattoon",
+      "state": "IL",
+      "zip": "61938",
+      "latitude": 39.48337362220765,
+      "longitude": -88.30358768081663
+    },
+    {
+      "name": "Casey's General Store",
+      "catScaleNumber": 1996,
+      "address": "I-135 & Exit 40",
+      "city": "Hesston",
+      "state": "KS",
+      "zip": "67062",
+      "latitude": 38.145376,
+      "longitude": -97.421062
+    },
+    {
+      "name": "Casey's General Store",
+      "catScaleNumber": 3144,
+      "address": "21659 E 1100th Rd",
+      "city": "Pleasanton",
+      "state": "KS",
+      "zip": "66075",
+      "latitude": 38.18045,
+      "longitude": -94.70233
+    },
+    {
+      "name": "Casey's General Store",
+      "catScaleNumber": 1081,
+      "address": "Route 2, Hwy 25 East",
+      "city": "Middlesboro",
+      "state": "KY",
+      "zip": "40965",
+      "latitude": 36.643549,
+      "longitude": -83.70014
+    },
+    {
+      "name": "Casey's General Store",
+      "catScaleNumber": 1817,
+      "address": "I-35 & Exit 26",
+      "city": "Ellendale",
+      "state": "MN",
+      "zip": "56026",
+      "latitude": 43.86887,
+      "longitude": -93.28046
+    },
+    {
+      "name": "Casey's General Store",
+      "catScaleNumber": 1652,
+      "address": "I-35 & Exit 92",
+      "city": "Bethany",
+      "state": "MO",
+      "zip": "64424",
+      "latitude": 40.266483,
+      "longitude": -94.010643
+    },
+    {
+      "name": "Casey's General Store",
+      "catScaleNumber": 3432,
+      "address": "US Hwy 36",
+      "city": "Chillicothe",
+      "state": "MO",
+      "zip": "64601",
+      "latitude": 39.7745,
+      "longitude": -93.55091
+    },
+    {
+      "name": "Casey's General Stores",
+      "catScaleNumber": 3536,
+      "address": "I-49 & Exit 77",
+      "city": "Lamar",
+      "state": "MO",
+      "zip": "64759",
+      "latitude": 37.4914,
+      "longitude": -94.29751
+    },
+    {
+      "name": "Casey's General Store",
+      "catScaleNumber": 3121,
+      "address": "I-29 & Exit 44",
+      "city": "St. Joseph",
+      "state": "MO",
+      "zip": "64503",
+      "latitude": 39.72556,
+      "longitude": -94.79083
+    },
+    {
+      "name": "Casey's General Store",
+      "catScaleNumber": 3185,
+      "address": "I-80 & Exit 222",
+      "city": "Cozad",
+      "state": "NE",
+      "zip": "69130",
+      "latitude": 40.84843,
+      "longitude": -99.9847
+    },
+    {
+      "name": "Casey's General Store",
+      "catScaleNumber": 1984,
+      "address": "I-29 & Exit 2",
+      "city": "N Sioux City",
+      "state": "SD",
+      "zip": "57049",
+      "latitude": 42.52353,
+      "longitude": -96.49641
+    },
+    {
+      "name": "Casey's General Store",
+      "catScaleNumber": 3362,
+      "address": "I-29 Exit 73",
+      "city": "Tea",
+      "state": "SD",
+      "zip": "57064",
+      "latitude": 43.4638455786757,
+      "longitude": -96.80088107910156
+    },
+    {
+      "name": "Casey's General Store",
+      "catScaleNumber": 1008,
+      "address": "Gov JS Hwy SE & National Drive",
+      "city": "Knoxville",
+      "state": "TN",
+      "zip": "37914",
+      "latitude": 35.960552,
+      "longitude": -83.823801
+    },
+    {
+      "name": "Casey's General Store",
+      "catScaleNumber": 1218,
+      "address": "Highway 155 Exit 26, Briley Parkway",
+      "city": "Nashville",
+      "state": "TN",
+      "zip": "37207",
+      "latitude": 36.172566,
+      "longitude": -86.865463
+    }
+  ]
+}
