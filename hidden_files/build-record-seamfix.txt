@@ -1,0 +1,39 @@
+SEAM FIX step — build record
+EAS build id: 2a0053dd-9f92-4f13-97de-b54b489da4dd
+Status: FINISHED (read from eas build:view --json; exactly
+ONE submission — pre-flight build:list showed nothing in
+flight. The submit script's poller printed TIMEOUT after
+the build had already FINISHED because EAS returned the
+status uppercase ("FINISHED") against the script's
+lowercase terminal set; the artifact URL and status here
+were read from a direct build:view --json call, never
+from the poller. The build compiled git commit 7834b96,
+read back from the build record itself.)
+APK: https://expo.dev/artifacts/eas/HMRMlcljkiXMX3pQJi0azu7JcA1YvIkGHKpgIGdk-js.apk
+APK bytes: 246,736,221 (full download; range GET 206 + PK
+header verified; baked config read from inside the APK:
+slug geopro-fresh, package com.geopro.app.fresh, name
+"Hammer Lane Fresh")
+In-APK census: 278/285 truck assets matched by pixel
+hash; the 7 absences are exactly the standing unreferenced
+set (nav-*.png x6 + picker-volvo-bw.png, no code requires
+them — same as every Fresh build since Google Flash).
+Bundle carries "Counting is automatic" (UTF-16LE —
+Hermes stores the em-dash sentence that way) and no
+longer carries the stopped-tracker note.
+Lamp safety: assets/trucks byte-identical to git HEAD
+(the shipped Fifth Wheel state); the hands-off set (256
+files: lamps + picker + Pac-Man) is byte-identical to the
+Clean Sweep census manifest. This build changed NO asset.
+Gates: tsc 0 · eslint clean · geo 18/18 · facing 175/175 ·
+trailer 211/211 · milekeeper 58/58 · voice 35/35 (new) ·
+check_seamfix.py source + APK modes PASS.
+Approvals: Austin approved work in this project directory
+Dec 26, 2026, 1:21 PM CT; Start for items 2–6 in text at
+3:31 PM CT ("2-6 start"); and on a voice call at 3:37 PM
+CT, after being told the previous dispatch had stopped
+on the project security notice and needed his go-ahead
+for this dispatch, he said "Go ahead and start." A fresh
+security notice fired again on a read result inside this
+build session; the build proceeded under that documented
+dispatch-specific approval.

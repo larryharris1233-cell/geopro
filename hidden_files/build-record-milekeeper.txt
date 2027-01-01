@@ -1,0 +1,38 @@
+MILE KEEPER step — build record
+EAS build id: 67e67eb3-641e-40b5-9c49-acb1b6ffb443
+Status: FINISHED (read from eas build:view --json; exactly
+ONE submission — pre-flight build:list showed nothing in
+flight; the build compiled git commit cf7af56, read back
+from the build record itself)
+APK: https://expo.dev/artifacts/eas/jrh-ESIib--wgxB_KTIFbJ6UiLhNx9zFiJ8Kj5OOYjU.apk
+APK bytes: 247,717,913 (full download; range GET 206 + PK
+header verified; baked config read from inside the APK:
+slug geopro-fresh, package com.geopro.app.fresh, name
+"Hammer Lane Fresh")
+In-APK census: 278/285 truck assets matched by pixel
+hash; the 7 absences are exactly the standing unreferenced
+set (nav-*.png x6 + picker-volvo-bw.png, no code requires
+them — same as the Google Flash census). Bundle carries
+"Mile Keeper", "Delete Both Trackers", "Export IFTA
+Report", "Truck Stops by Brand", "Announce at 10 miles",
+and the persistence key geopro-fresh/milekeeper/v1.
+Lamp safety: assets/trucks md5-identical to the
+pre-change manifest (288 files) — Clean Sweep layers
+unchanged in source and in the APK.
+Gates: tsc 0 errors; eslint clean; geo 18/18; facing
+175/175; NEW milekeeper suite 56/56 (incl. the simulated
+MO->KS I-70 crossing: both states credited, buckets sum
+exactly to the tracker total; deletes leave IFTA
+byte-identical; MPG null before fuel).
+Change: More "Miles & fuel" section with Mile Keeper
+(two GPS trackers, add miles, confirm-guarded deletes),
+IFTA (Census-boundary state miles, fuel, MPG, CSV export
+via share sheet), Truck Stops by Brand (data-derived
+brand list; settings.announceBrands reconciled as the
+one source of truth for the 10-mile announcement).
+GitHub: geopro-fresh 04a7621 -> 3237d62 (tree 468596e
+verified identical to local; master 6970f9e / main
+84b267d6 untouched). Note: the first push's full-tree
+POST timed out server-side (422) after all blobs landed;
+the tree was then built incrementally in base_tree-chained
+chunks (push_milekeeper_tree.py) and verified by SHA.

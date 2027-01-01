@@ -1,0 +1,769 @@
+[
+ {
+  "name": "bobtail-black-kenworth-tanker",
+  "red_px": 1123,
+  "amber_px": 55,
+  "comps": 13,
+  "seq": "seq built L=3c/151px R=2c/84px",
+  "notes": [
+   "wide-bar lens profile (new art)"
+  ]
+ },
+ {
+  "name": "bobtail-black-lowboy",
+  "red_px": 8509,
+  "amber_px": 1597,
+  "comps": 67,
+  "seq": "seq built L=7c/1856px R=6c/1847px",
+  "notes": [
+   "wide-bar lens profile (new art)"
+  ]
+ },
+ {
+  "name": "bobtail-black-volvo-flatbed",
+  "red_px": 142,
+  "amber_px": 321,
+  "comps": 7,
+  "seq": "seq built L=1c/10px R=1c/13px",
+  "notes": [
+   "wide-bar lens profile (new art)"
+  ]
+ },
+ {
+  "name": "bobtail-black-volvo-livestock",
+  "red_px": 101,
+  "amber_px": 596,
+  "comps": 5,
+  "seq": "seq built L=1c/131px R=1c/131px",
+  "notes": [
+   "wide-bar lens profile (new art)"
+  ]
+ },
+ {
+  "name": "bobtail-blue-doubles",
+  "red_px": 8228,
+  "amber_px": 4993,
+  "comps": 27,
+  "seq": "existing seq untouched",
+  "notes": []
+ },
+ {
+  "name": "bobtail-blue-kenworth-coil",
+  "red_px": 1246,
+  "amber_px": 0,
+  "comps": 6,
+  "seq": "seq built L=0c/0px R=0c/0px",
+  "notes": [
+   "wide-bar lens profile (new art)"
+  ]
+ },
+ {
+  "name": "bobtail-blue-peterbilt-van",
+  "red_px": 1475,
+  "amber_px": 112,
+  "comps": 13,
+  "seq": "seq built L=0c/0px R=1c/47px",
+  "notes": [
+   "wide-bar lens profile (new art)"
+  ]
+ },
+ {
+  "name": "bobtail-blue-reefer",
+  "red_px": 1609,
+  "amber_px": 105,
+  "comps": 18,
+  "seq": "seq built L=3c/262px R=2c/297px",
+  "notes": [
+   "wide-bar lens profile (new art)"
+  ]
+ },
+ {
+  "name": "bobtail-blue-van",
+  "red_px": 1300,
+  "amber_px": 0,
+  "comps": 7,
+  "seq": "seq built L=2c/611px R=2c/567px",
+  "notes": [
+   "wide-bar lens profile (new art)"
+  ]
+ },
+ {
+  "name": "bobtail-blue-volvo-van",
+  "red_px": 824,
+  "amber_px": 0,
+  "comps": 10,
+  "seq": "seq built L=3c/267px R=2c/262px",
+  "notes": [
+   "wide-bar lens profile (new art)"
+  ]
+ },
+ {
+  "name": "bobtail-car-hauler",
+  "red_px": 22289,
+  "amber_px": 10423,
+  "comps": 102,
+  "seq": "existing seq untouched",
+  "notes": []
+ },
+ {
+  "name": "bobtail-cascadia",
+  "red_px": 22071,
+  "amber_px": 457,
+  "comps": 37,
+  "seq": "existing seq untouched",
+  "notes": []
+ },
+ {
+  "name": "bobtail-green-mack-sidedump",
+  "red_px": 861,
+  "amber_px": 421,
+  "comps": 5,
+  "seq": "seq built L=2c/505px R=1c/313px",
+  "notes": [
+   "wide-bar lens profile (new art)"
+  ]
+ },
+ {
+  "name": "bobtail-green-tanker",
+  "red_px": 13657,
+  "amber_px": 696,
+  "comps": 20,
+  "seq": "existing seq untouched",
+  "notes": []
+ },
+ {
+  "name": "bobtail-green-volvo-lowboy",
+  "red_px": 312,
+  "amber_px": 4132,
+  "comps": 45,
+  "seq": "seq built L=5c/682px R=6c/563px",
+  "notes": [
+   "wide-bar lens profile (new art)"
+  ]
+ },
+ {
+  "name": "bobtail-log-truck",
+  "red_px": 27059,
+  "amber_px": 752,
+  "comps": 37,
+  "seq": "existing seq untouched",
+  "notes": []
+ },
+ {
+  "name": "bobtail-maroon-freightliner-van",
+  "red_px": 7487,
+  "amber_px": 221,
+  "comps": 26,
+  "seq": "seq built L=4c/314px R=1c/70px",
+  "notes": [
+   "wide-bar lens profile (new art)"
+  ]
+ },
+ {
+  "name": "bobtail-orange-international-van",
+  "red_px": 3600,
+  "amber_px": 1916,
+  "comps": 27,
+  "seq": "seq built L=5c/1113px R=5c/1223px",
+  "notes": [
+   "wide-bar lens profile (new art)"
+  ]
+ },
+ {
+  "name": "bobtail-pete-grain",
+  "red_px": 30730,
+  "amber_px": 3276,
+  "comps": 51,
+  "seq": "existing seq untouched",
+  "notes": []
+ },
+ {
+  "name": "bobtail-pete-livestock",
+  "red_px": 43453,
+  "amber_px": 154,
+  "comps": 33,
+  "seq": "existing seq untouched",
+  "notes": []
+ },
+ {
+  "name": "bobtail-purple-bulk",
+  "red_px": 9737,
+  "amber_px": 0,
+  "comps": 2,
+  "seq": "existing seq untouched",
+  "notes": []
+ },
+ {
+  "name": "bobtail-purple-freightliner-van",
+  "red_px": 925,
+  "amber_px": 0,
+  "comps": 11,
+  "seq": "seq built L=1c/110px R=1c/94px",
+  "notes": [
+   "wide-bar lens profile (new art)"
+  ]
+ },
+ {
+  "name": "bobtail-ram-hotshot",
+  "red_px": 4443,
+  "amber_px": 2469,
+  "comps": 15,
+  "seq": "existing seq untouched",
+  "notes": []
+ },
+ {
+  "name": "bobtail-red-kenworth-tanker",
+  "red_px": 16150,
+  "amber_px": 4882,
+  "comps": 89,
+  "seq": "seq built L=17c/2737px R=21c/2373px",
+  "notes": [
+   "wide-bar lens profile (new art)"
+  ]
+ },
+ {
+  "name": "bobtail-red-peterbilt-carhauler",
+  "red_px": 10123,
+  "amber_px": 897,
+  "comps": 81,
+  "seq": "seq built L=12c/1639px R=10c/905px",
+  "notes": [
+   "wide-bar lens profile (new art)"
+  ]
+ },
+ {
+  "name": "bobtail-red-tanker",
+  "red_px": 5554,
+  "amber_px": 230,
+  "comps": 17,
+  "seq": "seq built L=5c/2111px R=4c/2096px",
+  "notes": [
+   "wide-bar lens profile (new art)"
+  ]
+ },
+ {
+  "name": "bobtail-red-volvo-carhauler",
+  "red_px": 739,
+  "amber_px": 6601,
+  "comps": 17,
+  "seq": "seq built L=2c/1619px R=6c/3630px",
+  "notes": [
+   "art paints almost no rear lamps: hazards = cab markers + rear frame marker + arrows"
+  ]
+ },
+ {
+  "name": "bobtail-silver-mack-tanker",
+  "red_px": 102,
+  "amber_px": 75,
+  "comps": 5,
+  "seq": "seq built L=2c/61px R=2c/75px",
+  "notes": [
+   "wide-bar lens profile (new art)"
+  ]
+ },
+ {
+  "name": "bobtail-teal-flatbed",
+  "red_px": 9670,
+  "amber_px": 3362,
+  "comps": 13,
+  "seq": "existing seq untouched",
+  "notes": []
+ },
+ {
+  "name": "bobtail-teal-kenworth-grain",
+  "red_px": 2083,
+  "amber_px": 0,
+  "comps": 11,
+  "seq": "seq built L=2c/122px R=2c/104px",
+  "notes": [
+   "wide-bar lens profile (new art)"
+  ]
+ },
+ {
+  "name": "bobtail-volvo-bw",
+  "red_px": 11910,
+  "amber_px": 314,
+  "comps": 26,
+  "seq": "existing seq untouched",
+  "notes": []
+ },
+ {
+  "name": "bobtail-volvo-red",
+  "red_px": 27264,
+  "amber_px": 5176,
+  "comps": 35,
+  "seq": "existing seq untouched",
+  "notes": []
+ },
+ {
+  "name": "bobtail-volvo-van",
+  "red_px": 6114,
+  "amber_px": 0,
+  "comps": 8,
+  "seq": "existing seq untouched",
+  "notes": []
+ },
+ {
+  "name": "bobtail-white-car-hauler",
+  "red_px": 3170,
+  "amber_px": 0,
+  "comps": 20,
+  "seq": "seq built L=4c/1096px R=3c/1077px",
+  "notes": [
+   "wide-bar lens profile (new art)"
+  ]
+ },
+ {
+  "name": "bobtail-white-kenworth-log",
+  "red_px": 2405,
+  "amber_px": 0,
+  "comps": 14,
+  "seq": "seq built L=2c/280px R=1c/132px",
+  "notes": [
+   "wide-bar lens profile (new art)"
+  ]
+ },
+ {
+  "name": "bobtail-white-kenworth-reefer",
+  "red_px": 789,
+  "amber_px": 63,
+  "comps": 5,
+  "seq": "seq built L=1c/184px R=2c/330px",
+  "notes": [
+   "wide-bar lens profile (new art)"
+  ]
+ },
+ {
+  "name": "bobtail-white-volvo-flatbed",
+  "red_px": 632,
+  "amber_px": 53,
+  "comps": 10,
+  "seq": "seq built L=2c/212px R=3c/259px",
+  "notes": [
+   "wide-bar lens profile (new art)"
+  ]
+ },
+ {
+  "name": "bobtail-yellow-peterbilt-lowboy",
+  "red_px": 4962,
+  "amber_px": 1578,
+  "comps": 42,
+  "seq": "seq built L=6c/305px R=3c/172px",
+  "notes": [
+   "wide-bar lens profile (new art)"
+  ]
+ },
+ {
+  "name": "top-black-kenworth-tanker",
+  "red_px": 394,
+  "amber_px": 0,
+  "comps": 12,
+  "seq": "seq built L=8c/230px R=0c/0px",
+  "notes": [
+   "dark-lens profile (dim painted lamps)"
+  ]
+ },
+ {
+  "name": "top-black-lowboy",
+  "red_px": 30975,
+  "amber_px": 3663,
+  "comps": 173,
+  "seq": "seq built L=29c/10942px R=32c/11880px",
+  "notes": [
+   "wide-bar lens profile (new art)"
+  ]
+ },
+ {
+  "name": "top-black-volvo-flatbed",
+  "red_px": 494,
+  "amber_px": 88,
+  "comps": 10,
+  "seq": "seq built L=0c/0px R=0c/0px",
+  "notes": [
+   "wide-bar lens profile (new art)"
+  ]
+ },
+ {
+  "name": "top-black-volvo-livestock",
+  "red_px": 187,
+  "amber_px": 0,
+  "comps": 10,
+  "seq": "seq built L=1c/13px R=1c/17px",
+  "notes": [
+   "dark-lens profile (dim painted lamps)",
+   "tape strip dropped cx=0.69 cy=0.97",
+   "tape strip dropped cx=0.73 cy=0.97",
+   "tape strip dropped cx=0.77 cy=0.97",
+   "tape strip dropped cx=0.20 cy=0.98",
+   "tape strip dropped cx=0.24 cy=0.98",
+   "tape strip dropped cx=0.28 cy=0.98",
+   "tape strip dropped cx=0.19 cy=0.98",
+   "tape strip dropped cx=0.31 cy=0.98",
+   "tape strip dropped cx=0.54 cy=0.98",
+   "tape strip dropped cx=0.66 cy=0.98",
+   "tape strip dropped cx=0.78 cy=0.98"
+  ]
+ },
+ {
+  "name": "top-blue-doubles",
+  "red_px": 1814,
+  "amber_px": 413,
+  "comps": 54,
+  "seq": "existing seq untouched",
+  "notes": [
+   "dropped y>=0.91: mudflap logos + bottom tape row"
+  ]
+ },
+ {
+  "name": "top-blue-kenworth-coil",
+  "red_px": 207,
+  "amber_px": 0,
+  "comps": 7,
+  "seq": "seq built L=1c/16px R=1c/8px",
+  "notes": [
+   "wide-bar lens profile (new art)"
+  ]
+ },
+ {
+  "name": "top-blue-peterbilt-van",
+  "red_px": 79,
+  "amber_px": 122,
+  "comps": 11,
+  "seq": "seq built L=3c/41px R=3c/38px",
+  "notes": [
+   "wide-bar lens profile (new art)"
+  ]
+ },
+ {
+  "name": "top-blue-reefer",
+  "red_px": 9583,
+  "amber_px": 0,
+  "comps": 31,
+  "seq": "seq built L=9c/3639px R=13c/3574px",
+  "notes": [
+   "wide-bar lens profile (new art)"
+  ]
+ },
+ {
+  "name": "top-blue-van",
+  "red_px": 4132,
+  "amber_px": 14,
+  "comps": 28,
+  "seq": "seq built L=9c/1340px R=9c/1324px",
+  "notes": [
+   "wide-bar lens profile (new art)"
+  ]
+ },
+ {
+  "name": "top-blue-volvo-van",
+  "red_px": 168,
+  "amber_px": 0,
+  "comps": 6,
+  "seq": "seq built L=2c/23px R=2c/19px",
+  "notes": [
+   "wide-bar lens profile (new art)"
+  ]
+ },
+ {
+  "name": "top-car-hauler",
+  "red_px": 164,
+  "amber_px": 111,
+  "comps": 12,
+  "seq": "existing seq untouched",
+  "notes": [
+   "rear band only cy>=0.86: deck cars are cargo, not rig lamps"
+  ]
+ },
+ {
+  "name": "top-cascadia",
+  "red_px": 22073,
+  "amber_px": 2108,
+  "comps": 85,
+  "seq": "existing seq untouched",
+  "notes": []
+ },
+ {
+  "name": "top-dump-truck",
+  "red_px": 37011,
+  "amber_px": 1124,
+  "comps": 22,
+  "seq": "existing seq untouched",
+  "notes": []
+ },
+ {
+  "name": "top-green-mack-sidedump",
+  "red_px": 419,
+  "amber_px": 16,
+  "comps": 5,
+  "seq": "seq built L=0c/0px R=0c/0px",
+  "notes": [
+   "wide-bar lens profile (new art)"
+  ]
+ },
+ {
+  "name": "top-green-tanker",
+  "red_px": 2231,
+  "amber_px": 29,
+  "comps": 25,
+  "seq": "existing seq untouched",
+  "notes": []
+ },
+ {
+  "name": "top-green-volvo-lowboy",
+  "red_px": 2322,
+  "amber_px": 1363,
+  "comps": 46,
+  "seq": "seq built L=3c/112px R=4c/88px",
+  "notes": [
+   "wide-bar lens profile (new art)"
+  ]
+ },
+ {
+  "name": "top-log-truck",
+  "red_px": 2615,
+  "amber_px": 502,
+  "comps": 56,
+  "seq": "existing seq untouched",
+  "notes": []
+ },
+ {
+  "name": "top-maroon-freightliner-van",
+  "red_px": 1957,
+  "amber_px": 38,
+  "comps": 22,
+  "seq": "seq built L=1c/6px R=1c/10px",
+  "notes": [
+   "wide-bar lens profile (new art)"
+  ]
+ },
+ {
+  "name": "top-orange-international-van",
+  "red_px": 692,
+  "amber_px": 1209,
+  "comps": 37,
+  "seq": "seq built L=5c/79px R=5c/98px",
+  "notes": [
+   "wide-bar lens profile (new art)"
+  ]
+ },
+ {
+  "name": "top-pete-grain",
+  "red_px": 12641,
+  "amber_px": 2042,
+  "comps": 52,
+  "seq": "existing seq untouched",
+  "notes": []
+ },
+ {
+  "name": "top-pete-livestock",
+  "red_px": 50015,
+  "amber_px": 547,
+  "comps": 75,
+  "seq": "existing seq untouched",
+  "notes": [
+   "tape strip dropped cx=0.53 cy=0.96",
+   "tape strip dropped cx=0.64 cy=0.96",
+   "tape strip dropped cx=0.31 cy=0.96",
+   "tape strip dropped cx=0.42 cy=0.96"
+  ]
+ },
+ {
+  "name": "top-purple-bulk",
+  "red_px": 27487,
+  "amber_px": 557,
+  "comps": 54,
+  "seq": "existing seq untouched",
+  "notes": []
+ },
+ {
+  "name": "top-purple-freightliner-van",
+  "red_px": 161,
+  "amber_px": 0,
+  "comps": 10,
+  "seq": "seq built L=2c/25px R=2c/29px",
+  "notes": [
+   "wide-bar lens profile (new art)"
+  ]
+ },
+ {
+  "name": "top-ram-hotshot",
+  "red_px": 28469,
+  "amber_px": 2707,
+  "comps": 87,
+  "seq": "existing seq untouched",
+  "notes": []
+ },
+ {
+  "name": "top-red-kenworth-tanker",
+  "red_px": 2069,
+  "amber_px": 362,
+  "comps": 24,
+  "seq": "seq built L=1c/6px R=4c/37px",
+  "notes": [
+   "wide-bar lens profile (new art)"
+  ]
+ },
+ {
+  "name": "top-red-peterbilt-carhauler",
+  "red_px": 327,
+  "amber_px": 0,
+  "comps": 9,
+  "seq": "seq built L=5c/146px R=4c/181px",
+  "notes": [
+   "wide-bar lens profile (new art)",
+   "rear band only cy>=0.86: deck cars are cargo, not rig lamps"
+  ]
+ },
+ {
+  "name": "top-red-tanker",
+  "red_px": 12325,
+  "amber_px": 122,
+  "comps": 49,
+  "seq": "seq built L=8c/2805px R=9c/2781px",
+  "notes": [
+   "wide-bar lens profile (new art)"
+  ]
+ },
+ {
+  "name": "top-red-volvo-carhauler",
+  "red_px": 2348,
+  "amber_px": 0,
+  "comps": 24,
+  "seq": "seq built L=12c/1313px R=9c/961px",
+  "notes": [
+   "wide-bar lens profile (new art)",
+   "rear band only cy>=0.86: deck cars are cargo, not rig lamps"
+  ]
+ },
+ {
+  "name": "top-rv",
+  "red_px": 8573,
+  "amber_px": 77,
+  "comps": 26,
+  "seq": "existing seq untouched",
+  "notes": [
+   "swoosh paint band y0.53-0.75 excluded"
+  ]
+ },
+ {
+  "name": "top-silver-mack-tanker",
+  "red_px": 746,
+  "amber_px": 0,
+  "comps": 13,
+  "seq": "seq built L=4c/159px R=4c/153px",
+  "notes": [
+   "wide-bar lens profile (new art)"
+  ]
+ },
+ {
+  "name": "top-teal-flatbed",
+  "red_px": 2198,
+  "amber_px": 772,
+  "comps": 52,
+  "seq": "existing seq untouched",
+  "notes": []
+ },
+ {
+  "name": "top-teal-kenworth-grain",
+  "red_px": 312,
+  "amber_px": 0,
+  "comps": 8,
+  "seq": "seq built L=0c/0px R=1c/7px",
+  "notes": [
+   "wide-bar lens profile (new art)"
+  ]
+ },
+ {
+  "name": "top-tour-bus",
+  "red_px": 4427,
+  "amber_px": 1136,
+  "comps": 20,
+  "seq": "existing seq untouched",
+  "notes": []
+ },
+ {
+  "name": "top-volvo-bw",
+  "red_px": 6535,
+  "amber_px": 599,
+  "comps": 56,
+  "seq": "existing seq untouched",
+  "notes": []
+ },
+ {
+  "name": "top-volvo-red",
+  "red_px": 8685,
+  "amber_px": 4794,
+  "comps": 78,
+  "seq": "existing seq untouched",
+  "notes": []
+ },
+ {
+  "name": "top-volvo-van",
+  "red_px": 10799,
+  "amber_px": 1124,
+  "comps": 51,
+  "seq": "existing seq untouched",
+  "notes": []
+ },
+ {
+  "name": "top-white-car-hauler",
+  "red_px": 5821,
+  "amber_px": 735,
+  "comps": 36,
+  "seq": "seq built L=16c/2946px R=17c/2841px",
+  "notes": [
+   "wide-bar lens profile (new art)",
+   "rear band only cy>=0.86: deck cars are cargo, not rig lamps"
+  ]
+ },
+ {
+  "name": "top-white-kenworth-log",
+  "red_px": 803,
+  "amber_px": 382,
+  "comps": 29,
+  "seq": "seq built L=8c/213px R=4c/130px",
+  "notes": [
+   "wide-bar lens profile (new art)"
+  ]
+ },
+ {
+  "name": "top-white-kenworth-reefer",
+  "red_px": 564,
+  "amber_px": 266,
+  "comps": 17,
+  "seq": "seq built L=3c/139px R=3c/130px",
+  "notes": [
+   "wide-bar lens profile (new art)"
+  ]
+ },
+ {
+  "name": "top-white-volvo-flatbed",
+  "red_px": 661,
+  "amber_px": 0,
+  "comps": 18,
+  "seq": "seq built L=6c/220px R=5c/194px",
+  "notes": [
+   "dark-lens profile (dim painted lamps)"
+  ]
+ },
+ {
+  "name": "top-wrecker",
+  "red_px": 0,
+  "amber_px": 2972,
+  "comps": 3,
+  "seq": "existing seq untouched",
+  "notes": [
+   "rear bar band only cy>=0.85 (machinery/hooks excluded); inner pair NOW INCLUDED (all-lights rule)"
+  ]
+ },
+ {
+  "name": "top-yellow-peterbilt-lowboy",
+  "red_px": 6933,
+  "amber_px": 3428,
+  "comps": 103,
+  "seq": "seq built L=15c/1844px R=7c/1560px",
+  "notes": [
+   "wide-bar lens profile (new art)"
+  ]
+ }
+]

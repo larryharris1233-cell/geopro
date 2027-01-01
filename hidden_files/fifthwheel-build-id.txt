@@ -1,0 +1,3 @@
+Fifth Wheel step — EAS build 09582b35-bbca-4d35-90ba-64c23bf4e7fc
+APK https://expo.dev/artifacts/eas/IhT7jQsLVm5mmIdoF7ZUnZ4EwZlhPp3niW7kBT2eqDY.apk (246,734,133 bytes)
+Compiled git 89228a7. Installs over the Mile Keeper build.

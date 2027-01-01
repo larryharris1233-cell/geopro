@@ -1,0 +1,53 @@
+"use strict";
+// Pure-logic checks for constants/geo.ts — run with:
+//   npx tsc --ignoreConfig constants/geo.ts tests/geo.test.ts --outDir /tmp/fresh-geo-test \
+//     --module commonjs --target es2022 --skipLibCheck
+//   node /tmp/fresh-geo-test/tests/geo.test.js
+// Exits non-zero on the first failed check.
+Object.defineProperty(exports, "__esModule", { value: true });
+const geo_1 = require("../constants/geo");
+let passed = 0;
+function check(name, cond) {
+    if (!cond) {
+        console.error(`FAIL: ${name}`);
+        process.exit(1);
+    }
+    passed++;
+}
+// Known Google polyline example (Google's own docs vector).
+const pts = (0, geo_1.decodePolyline)('_p~iF~ps|U_ulLnnqC_mqNvxq`@', 5);
+check('polyline5 count', pts.length === 3);
+check('polyline5 first', Math.abs(pts[0].latitude - 38.5) < 1e-5 && Math.abs(pts[0].longitude - -120.2) < 1e-5);
+check('polyline5 last', Math.abs(pts[2].latitude - 43.252) < 1e-3 && Math.abs(pts[2].longitude - -126.453) < 1e-3);
+// Haversine: Kansas City to St. Louis is ~248 mi by road, ~237 straight.
+const kc = { latitude: 39.0997, longitude: -94.5786 };
+const stl = { latitude: 38.627, longitude: -90.1994 };
+const d = (0, geo_1.haversineM)(kc, stl) / 1609.344;
+check('haversine KC-STL', d > 232 && d < 242);
+// Heading deltas wrap correctly.
+check('headingDelta wrap', (0, geo_1.headingDeltaDeg)(359, 1) === 2);
+check('headingDelta 180', (0, geo_1.headingDeltaDeg)(10, 190) === 180);
+// A straight east-west route: projection + along distances.
+const route = [
+    { latitude: 39.0, longitude: -94.0 },
+    { latitude: 39.0, longitude: -93.9 },
+    { latitude: 39.0, longitude: -93.8 },
+];
+const cum = (0, geo_1.cumulativeDistances)(route);
+check('cum monotonic', cum[2] > cum[1] && cum[1] > 0);
+const proj = (0, geo_1.projectOntoRoute)({ latitude: 39.001, longitude: -93.95 }, route, cum, 0);
+check('projection exists', proj !== null);
+check('projection along ~half of seg 1', proj !== null && Math.abs(proj.alongM - cum[1] / 2) < 60);
+check('projection cross ~111m', proj !== null && Math.abs(proj.crossM - 111) < 25);
+const at = (0, geo_1.coordAtAlong)(route, cum, cum[1]);
+check('coordAtAlong hits vertex', Math.abs(at.longitude - -93.9) < 1e-6);
+const brg = (0, geo_1.bearingAtAlong)(route, cum, cum[1] / 2);
+check('bearing east ~90', Math.abs(brg - 90) < 3);
+// Formatting — the strings the driver reads.
+check('formatMiles ft', (0, geo_1.formatMiles)(0.05) === '260 ft');
+check('formatMiles 1dp', (0, geo_1.formatMiles)(2.34) === '2.3 mi');
+check('formatMiles round', (0, geo_1.formatMiles)(123.6) === '124 mi');
+check('formatTurnDistance', (0, geo_1.formatTurnDistance)(0.5) === '0.5 mi');
+check('formatDuration min', (0, geo_1.formatDuration)(42) === '42 min');
+check('formatDuration h', (0, geo_1.formatDuration)(125) === '2 h 5 min');
+console.log(`geo.test: ${passed} checks passed`);

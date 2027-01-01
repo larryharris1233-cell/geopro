@@ -1,0 +1,11 @@
+FRESH SHOWCASE STEP — BUILD RECORD
+EAS build: 651d7acd-24da-44b4-b4c4-10c030497fd6
+APK: https://expo.dev/artifacts/eas/4mTTQFWY1LoN9gpWe5VMsljRSjrkMFMPqdMFJIHc3n8.apk
+Bytes: 274064257
+Verified: range GET 206 + PK; full download byte-exact; baked config
+com.geopro.app.fresh / geopro-fresh / "Hammer Lane Fresh" /
+projectId 7c0d8586-ef3e-4fad-abc9-81d96242ebd3 / Maps key present;
+bundle "HAMMER LANE CO" 0, "Next parking" 1, "Destination" 1, all 25
+new labels present; in-APK census 686/686 referenced truck assets
+matched (7 unreferenced source files correctly not bundled).
+Exactly ONE EAS submission (pre-flight showed nothing in flight).

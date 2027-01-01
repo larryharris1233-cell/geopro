@@ -1,0 +1,26 @@
+CLEAN SWEEP step — build record
+EAS build id: 95f2ca6e-a524-4e04-8b9a-7e6c08094263
+Status: FINISHED (read from eas build:view --json; the submit
+poller printed TIMEOUT after FINISHED — the known uppercase-
+status quirk; exactly ONE submission was made)
+APK: https://expo.dev/artifacts/eas/-JYG3bwkzKfoRtl_aOduRoXs0o_L9Lv1KEvUc4r6qJ4.apk
+APK bytes: 246,574,129 (full download; range GET 206 + PK
+header verified; baked config read from inside the APK:
+slug geopro-fresh, package com.geopro.app.fresh, name
+"Hammer Lane Fresh")
+In-APK census: 229/229 lamp-layer files matched by pixel
+hash; local census (check_cleansweep.py) PASS — all audited
+removals absent, all kept lamps present, all additions in,
+and every file outside the 28-file edited set byte-identical
+to the pre-edit manifest (wrecker 12/12 untouched; Green
+Tanker, Peterbilt Grain, Tour Bus, Dump Truck untouched).
+Gates: tsc 0 errors; eslint clean; geo 18/18; facing 175/175.
+Change: lamp-map audit of all 17 vehicles — flash points
+only on real lamps. Removed door-face/load/hose/tank glints
+on 20 hazard layers (+8 seq layers pruned by propagation);
+added livestock right-rail 4 markers (Austin's named catch),
+2 Cascadia rail markers, and 27 White Car Hauler lamps
+(frame rails, cab roof row, mirrors, rear posts — its layer
+was rear-only); hauled-car lamps off both car haulers except
+the White Car Hauler's blue-car taillights (hazard only,
+removed from its chase). No code changes.

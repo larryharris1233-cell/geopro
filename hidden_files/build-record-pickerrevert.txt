@@ -1,0 +1,15 @@
+FRESH PICKER REVERT STEP — BUILD RECORD
+EAS build: c59a4cea-bd4e-4175-b26d-3cde9eb40026
+APK: https://expo.dev/artifacts/eas/Jqgc8kKyMIomqfYQggOmlTxJLGhrgwvrOIlSJHXtnI0.apk
+Bytes: 274065001
+Verified: range GET 206 + PK; full download byte-exact (274,065,001 =
+the Content-Range total); baked config com.geopro.app.fresh /
+geopro-fresh / "Hammer Lane Fresh" / projectId
+7c0d8586-ef3e-4fad-abc9-81d96242ebd3 / Maps key present; bundle
+"HAMMER LANE CO" 0, "Next parking" 1, "Destination" 1,
+"Bobtail (no trailer)" 1, all 41 picker labels present; in-APK
+census 686/686 referenced truck assets matched (7 unreferenced
+source files correctly not bundled — same set as the showcase
+build).
+Exactly ONE EAS submission (pre-flight showed nothing in flight).
+Local step commit: 5881278 (app/(tabs)/more.tsx only).

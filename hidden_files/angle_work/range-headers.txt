@@ -1,0 +1,50 @@
+HTTP/1.1 200 Connection Established
+
+HTTP/1.1 307 Temporary Redirect
+Date: Sat, 26 Dec 2026 11:36:04 GMT
+CF-RAY: a6ffc9269b5eab71-ORD
+Server: cloudflare
+x-request-id: 4d791463-b47b-4d2f-80e7-f44fe5ba452a
+location: https://api.expo.dev/v2/artifacts/eas/qUVuMd8FkB5Tww2K5hx1rGXf4h_SBpwoFs0sO0VqSeY
+via: 1.1 google
+strict-transport-security: max-age=31536000; includeSubDomains
+alt-svc: h3=":443"; ma=86400
+cf-cache-status: BYPASS
+Transfer-Encoding: chunked
+
+HTTP/1.1 200 Connection Established
+
+HTTP/1.1 307 Temporary Redirect
+Date: Sat, 26 Dec 2026 11:36:05 GMT
+Content-Type: text/html; charset=utf-8
+CF-RAY: a6ffc928eb38d454-DEN
+Server: cloudflare
+vary: Accept-Encoding, Origin
+content-security-policy: default-src 'none';base-uri 'self';font-src 'self' https: data:;form-action 'self';frame-ancestors 'self';img-src 'self' data:;object-src 'none';script-src 'self';script-src-attr 'none';style-src 'self' https: 'unsafe-inline';upgrade-insecure-requests
+x-frame-options: SAMEORIGIN
+x-content-type-options: nosniff
+location: https://wf-artifacts.eascdn.net/builds/internal-xt/7c0d8586-ef3e-4fad-abc9-81d96242ebd3/a57ab33c-a05d-4958-a311-8bffa1ab2a2b/01a2b20e-7105-7658-884e-bbb6801bb8db/application-a57ab33c-a05d-4958-a311-8bffa1ab2a2b.apk?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=75d871a1a44e598975dd84fa2341c9b0%2F20261226%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261226T113605Z&X-Amz-Expires=900&X-Amz-Signature=6ff6d8e7729e2ba6691e86df5e1d677c2777d55526a8d6463a5ee65717d28144&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject
+via: 1.1 google
+strict-transport-security: max-age=31536000; includeSubDomains
+alt-svc: h3=":443"; ma=86400
+cf-cache-status: DYNAMIC
+Content-Length: 621
+
+HTTP/1.1 200 Connection Established
+
+HTTP/1.1 206 Partial Content
+Date: Sat, 26 Dec 2026 11:36:06 GMT
+Content-Type: application/octet-stream
+CF-RAY: a6ffc92e2dc1d501-DFW
+cf-cache-status: DYNAMIC
+Last-Modified: Sat, 26 Dec 2026 11:13:46 GMT
+Vary: Origin
+Content-Range: bytes 0-3/246711349
+x-amz-expiration: expiry-date="Fri, 26 Mar 2027 11:13:46 GMT", rule-id="expire-internal-paid-builds"
+Accept-Ranges: bytes
+Content-Disposition: attachment; filename="application-a57ab33c-a05d-4958-a311-8bffa1ab2a2b.apk"
+ETag: "2a7d1a78763d24f4fc2f57f3e11664bf"
+Strict-Transport-Security: max-age=15552000; includeSubDomains; preload
+Server: cloudflare
+Content-Length: 4
+

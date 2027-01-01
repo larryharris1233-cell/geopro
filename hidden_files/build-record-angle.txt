@@ -1,0 +1,20 @@
+FRESH REMOVAL + ANGLE STEP — BUILD RECORD
+EAS build: a57ab33c-a05d-4958-a311-8bffa1ab2a2b
+APK: https://expo.dev/artifacts/eas/qUVuMd8FkB5Tww2K5hx1rGXf4h_SBpwoFs0sO0VqSeY.apk
+Bytes: 246711349 (Picker Revert was 274,065,001 — 27.4 MB lighter)
+Verified: range GET 206 + PK; full download byte-exact (246,711,349 =
+the Content-Range total); baked config com.geopro.app.fresh /
+geopro-fresh / "Hammer Lane Fresh" / projectId
+7c0d8586-ef3e-4fad-abc9-81d96242ebd3 / Maps key present; bundle
+labels = the 17 kept trucks (each exactly once), ZERO removed
+truck names or keys anywhere in the bundle; "Next parking" 1,
+"Destination" 1, "Bobtail (no trailer)" 1; in-APK census
+278/278 referenced truck assets matched by pixel hash (the 7
+unreferenced source files — nav-*.png x6 + picker-volvo-bw.png —
+correctly not bundled, same set as the showcase/picker-revert
+builds).
+Exactly ONE EAS submission (pre-flight showed nothing in
+flight; the submit script's poller exited on a status-case
+quirk after printing FINISHED — the build was re-read via
+build:view --json, never resubmitted).
+Local step commit: eab769a.

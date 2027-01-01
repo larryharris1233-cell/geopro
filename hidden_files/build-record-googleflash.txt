@@ -1,0 +1,30 @@
+FRESH GOOGLE FLASH + PICKER STEP — BUILD RECORD
+EAS build: 549fde50-db87-43c2-ab97-6ff26843afe0
+APK: https://expo.dev/artifacts/eas/dmUGLxBCRQRuxjAYNHqTja91wJrnoJNRFIw0oNQ9sjI.apk
+Bytes: 246789173 (Removal + Angle was 246,711,349 — +77,824,
+the bigger front-view picker cutout replacing the old one)
+Verified: range GET 206 + PK; full download byte-exact
+(246,789,173 = the Content-Range total); baked config
+com.geopro.app.fresh / geopro-fresh / "Hammer Lane Fresh" /
+projectId 7c0d8586-ef3e-4fad-abc9-81d96242ebd3 / Maps key
+present (androidGoogleMapsApiKey + extra.googleMapsKey,
+values not printed); bundle: "Car Hauler" 1 (Hermes stores
+the two identical picker labels as ONE shared string —
+both cards reference it), "White Car Hauler" 0, "Next
+parking" 1, "Destination" 1, "Bobtail (no trailer)" 1;
+in-APK census 278/278 REFERENCED truck assets matched by
+pixel hash — the new picker cutout included; the only 7
+unmatched source files are the standing unreferenced set
+(nav-*.png x6 + picker-volvo-bw.png), correctly not
+bundled, identical to the showcase/picker-revert/angle
+builds.
+Gates: tsc 0 errors, eslint clean, geo 18/18, facing
+175/175; source census (check_googleflash.py) all passed:
+TRUCK_MAKES order exact, both car haulers labelled
+'Car Hauler', picker image RGBA landscape with true
+transparency, Google marker mechanism in code.
+Exactly ONE EAS submission (pre-flight showed nothing in
+flight; the submit script's poller printed TIMEOUT after
+seeing status FINISHED — the known status-case quirk; the
+build was re-read via build:view --json, never
+resubmitted).

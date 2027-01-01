@@ -1,0 +1,4 @@
+remote blobs known: 1047 | truncated: False
+state file shas: 220
+local blobs: 874 | missing: 180
+DONE: uploaded 180 | all 874 local blobs present

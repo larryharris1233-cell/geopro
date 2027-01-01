@@ -1,0 +1,3 @@
+Precise step (Austin Dec 26): shaped split layers + separation gap, opening line, mirror signals
+APK https://expo.dev/artifacts/eas/r_GCez9ojZV0WLId7WjV_Pm5U_u8fjnKpMuBgm6VPvM.apk
+EAS 0a9c494f-b586-488c-8126-7aae081a3b20, 274,054,990 bytes, range GET 206 + PK verified, baked config read from inside the APK.
